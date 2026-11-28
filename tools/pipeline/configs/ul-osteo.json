@@ -1,0 +1,17 @@
+{
+  "modelId": "ul-osteo",
+  "sourceIds": ["bodyparts3d"],
+  "compression": "draco",
+  "import": { "scale": 0.001, "upAxis": "Z", "forwardAxis": "Y" },
+  "center": "bounds",
+  "budget": { "maxTriangles": 300000, "maxBytes": 10485760 },
+  "meshes": [
+    {
+      "name": "humerus_R",
+      "structureId": "humerus",
+      "side": "R",
+      "source": { "file": "bodyparts3d/BodyParts3D_Humerus.stl", "half": "-X" },
+      "targetTriangles": 15000
+    }
+  ]
+}

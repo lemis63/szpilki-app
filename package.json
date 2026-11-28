@@ -20,7 +20,8 @@
     "check:tokens": "node tools/check-tokens.mjs",
     "content:check": "tsx tools/content-check.ts",
     "glb:inspect": "tsx tools/pipeline/inspect-glb.ts",
-    "ci": "npm run typecheck && npm run lint && npm run check:tokens && npm run format:check && npm run content:check && npm run test && npm run build && npm run check:no-editor"
+    "ci": "npm run typecheck && npm run lint && npm run check:tokens && npm run format:check && npm run content:check && npm run test && npm run build && npm run check:no-editor",
+    "pipeline": "tsx tools/pipeline/run.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
@@ -41,11 +42,13 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "draco3dgltf": "^1.5.9",
     "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.14.0",
     "jsdom": "^31.0.1",
+    "meshoptimizer": "^1.3.0",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",

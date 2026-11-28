@@ -8,8 +8,8 @@
     "url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Humerus.stl",
     "modified": true,
     "note": {
-      "pl": "Prawa kość ramienna, przekonwertowana do GLB; zmienione nazwy węzła i materiału.",
-      "en": "Right humerus, converted to GLB; node and material renamed."
+      "pl": "Kości wybrane ze zbioru (strona prawa), przeskalowane do metrów, zdecymowane i skompresowane (Draco) w pipeline szpilki-app.",
+      "en": "Bones selected from the dataset (right side), scaled to metres, decimated and compressed (Draco) by the szpilki-app pipeline."
     }
   }
 ]

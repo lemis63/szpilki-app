@@ -5,7 +5,9 @@
       "pl": "Osteologia kończyny górnej",
       "en": "Upper limb osteology"
     },
-    "modelIds": ["humerus-test"],
+    "modelIds": [
+      "ul-osteo"
+    ],
     "plateIds": [],
     "order": 1
   }

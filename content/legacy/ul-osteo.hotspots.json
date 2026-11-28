@@ -1,0 +1,139 @@
+{
+  "_comment": "Punkty orientacyjne ze starego projektu (przybliżone, bez ujęć kamery), przeliczone do układu public/models/ul-osteo.glb: (x,y,z) → (−x,y,−z); 0–4 mm od powierzchni. Do importu w edytorze w M2 — NIE są szpilkami.",
+  "modelId": "ul-osteo",
+  "mesh": "humerus_R",
+  "hotspots": {
+    "caput-humeri": {
+      "position": [
+        0.0444,
+        0.1468,
+        -0.0006
+      ],
+      "normal": [
+        0.7315,
+        0.6796,
+        -0.0552
+      ]
+    },
+    "tuberculum-majus-humeri": {
+      "position": [
+        0.0016,
+        0.1293,
+        0.0045
+      ],
+      "normal": [
+        -0.997,
+        0.0679,
+        -0.0375
+      ]
+    },
+    "tuberculum-minus-humeri": {
+      "position": [
+        0.0268,
+        0.1269,
+        0.0237
+      ],
+      "normal": [
+        0.0063,
+        -0.2076,
+        0.9782
+      ]
+    },
+    "collum-chirurgicum-humeri": {
+      "position": [
+        0.0033,
+        0.0881,
+        0.0112
+      ],
+      "normal": [
+        -0.3553,
+        0.0331,
+        0.9342
+      ]
+    },
+    "tuberositas-deltoidea": {
+      "position": [
+        -0.0163,
+        -0.0045,
+        0.0004
+      ],
+      "normal": [
+        -0.9277,
+        -0.0038,
+        0.3732
+      ]
+    },
+    "epicondylus-lateralis-humeri": {
+      "position": [
+        -0.0503,
+        -0.1295,
+        -0.0142
+      ],
+      "normal": [
+        -0.9846,
+        -0.1143,
+        0.1322
+      ]
+    },
+    "epicondylus-medialis-humeri": {
+      "position": [
+        0.0127,
+        -0.1345,
+        -0.0073
+      ],
+      "normal": [
+        0.983,
+        -0.1468,
+        0.1101
+      ]
+    },
+    "capitulum-humeri": {
+      "position": [
+        -0.0273,
+        -0.1369,
+        0.0029
+      ],
+      "normal": [
+        -0.0313,
+        -0.0009,
+        0.9995
+      ]
+    },
+    "trochlea-humeri": {
+      "position": [
+        -0.0094,
+        -0.1536,
+        -0.0036
+      ],
+      "normal": [
+        0.0471,
+        -0.9957,
+        0.0792
+      ]
+    },
+    "fossa-olecrani": {
+      "position": [
+        -0.0153,
+        -0.1295,
+        -0.01
+      ],
+      "normal": [
+        0.0353,
+        -0.0136,
+        -0.9993
+      ]
+    },
+    "fossa-coronoidea": {
+      "position": [
+        -0.0055,
+        -0.1111,
+        -0.0084
+      ],
+      "normal": [
+        0.4575,
+        0.2977,
+        0.8379
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ul-osteo",
+  "src": "/models/ul-osteo.glb",
+  "contentHash": "sha256-0c4bd32ab078105e39085acd6b948f8c24ae9a16614ea8b6993e9e0888698f9d",
+  "meshes": {
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

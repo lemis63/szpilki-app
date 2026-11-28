@@ -11,8 +11,8 @@
 | `structures.json` — id + nazwy PL/LA/EN | ✅ przeniesione |
 | `entities.json` — przypisanie cech do kości | ✅ jako `partOf` (cecha → kość) |
 | notatki, „facts”, połączenia stawowe, todo, kolory, `chapter.json` | ❌ pominięte (aplikacja nie zawiera teorii) |
-| `models/bodyparts3d-humerus.glb` | ✅ → `public/models/humerus-test.glb` (zmienione tylko nazwy węzła/materiału) |
-| hotspoty z `bodyparts3d-humerus.model.json` (11 pkt) | ✅ → `content/legacy/humerus-test.hotspots.json` — do importu w edytorze (M2), **nie** są szpilkami |
+| `models/bodyparts3d-humerus.glb` | ⚠️ nie używamy — to lustrzane odbicie lewej kości; model buduje pipeline z oryginalnego STL (zob. niżej) |
+| hotspoty z `bodyparts3d-humerus.model.json` (11 pkt) | ✅ → `content/legacy/ul-osteo.hotspots.json` (przeliczone do układu `ul-osteo`) — do importu w edytorze (M2), **nie** są szpilkami |
 | ryciny Sobotta 1909 (11 × webp + layers.json) | ⏳ zostają w źródle — wrócą w M8 (plansze 2D) |
 
 ## Pominięte struktury (5)
@@ -46,8 +46,15 @@ To były też jedyne 3 wpisy bez łaciny — po migracji braków LA nie ma.
 5. **`refs.ta2` / `refs.fma` nie są wypełnione** — nie wpisuję numerów identyfikatorów TA2/FMA z pamięci; do uzupełnienia z oficjalnej listy, gdy będzie potrzebne (np. do mapowania meshy Z-Anatomy).
 6. Wszystkie struktury mają `paired: true` (kończyna górna jest parzysta).
 
-## Model testowy kości ramiennej
+## Model kości ramiennej
 
-`public/models/humerus-test.glb` — BodyParts3D, prawa kość ramienna: 3 734 trójkąty, 91 KB, bez tekstur,
-metry, Y w górę, wyśrodkowana (długość 30,7 cm). Mesh `humerus_R`. Oznaczony `approximate: true` (geometria
-uproszczona) — służy do budowy viewera (M1.4) i edytora (M2); docelowy model działu powstanie w pipeline (M1.3).
+**M1.2:** dodany jako `humerus-test.glb` (stary plik z przemianowanym meshem).
+**M1.3:** zastąpiony przez `public/models/ul-osteo.glb` z pipeline, zbudowany z oryginalnego
+`private-assets/models/BodyParts3D_Humerus.stl` (Wikimedia Commons).
+
+Co wyszło przy okazji: STL zawiera **obie** kości ramienne (X ≈ ±190 mm). Stary `.glb` był **lustrzanym odbiciem
+lewej** (połowa +X) — kształtem to poprawna prawa kość, ale nie oryginalna geometria. Pipeline bierze połowę −X
+(prawdziwa prawa kość: pokrywa się ze starym modelem ±1,2 mm po obrocie). Hotspoty przeliczono:
+(x, y, z) → (−x, y, −z); leżą 0–4 mm od powierzchni, zgodność normalnych 95–100%.
+
+Wynik: mesh `humerus_R`, 3 710 trójkątów, 12 KB (Draco), metry, Y w górę, przód → +Z, długość 30,7 cm.

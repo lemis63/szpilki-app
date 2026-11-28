@@ -31,24 +31,16 @@ a lokalnie pokazuje placeholder. CI jest zielone.
 
 **Gotowe, gdy:** zepsuty JSON (duplikat ID, brak `la`, nieistniejąca struktura) failuje `content:check` z czytelnym komunikatem.
 
-## M1.3 Pipeline modelu 3D
+## M1.3 Pipeline modelu 3D ✅ *(2026-11-28, opis: `docs/pipeline.md`)*
 
-```
-tools/pipeline/
-  configs/ul-osteo.json     # źródło, mapowanie obiekt źródłowy → nazwa mesha, budżet trójkątów
-  blender_build.py          # blender -b -P: import, transformacje, skala (m), decymacja, nazwy, export .glb
-  optimize.mjs              # gltf-transform: dedup, weld, (simplify), draco, metadane, contentHash
-  validate.mjs              # nazwy meshy == meshes w Model3D, budżet MB/trójkątów
-```
+- `tools/pipeline/`: `configs/*.json` → `blender_build.py` (Blender 5.2 headless) → `optimize.ts` (gltf-transform,
+  Draco/Meshopt) → walidacja (`config.ts`) → `public/models` + `content/models`. Jedno polecenie: `npm run pipeline -- ul-osteo`.
+- Obsługa `.stl .obj .glb .gltf .blend`, wybór połowy pary kości (`half`), lustro (`mirrorX`), decymacja, wyśrodkowanie.
+- `ul-osteo` na razie z jedną kością (prawa ramienna, 3 710 trójkątów, 12 KB) — zastąpił testowy `humerus-test`.
 
-- Wejście: Z-Anatomy (`.blend`, nazwy TA2) lub BodyParts3D (OBJ per FMA). Wybór źródła w configu.
-- Blender: zastosowanie transformacji, wspólny układ (Y-up, metry, początek układu przy stawie ramiennym),
-  decymacja `Decimate` do budżetu per kość (np. ramienna 15k, paliczek 1,5k), łączenie podobiektów w 1 mesh na kość,
-  nazwa `<id>_R`, jeden materiał bez tekstur.
-- Wyjście: `public/models/ul-osteo.glb` + wpis `content/models/ul-osteo.json` (meshes, contentHash).
-- Budżet: ≤ 10 MB, ≤ 300k trójkątów. `npm run pipeline -- ul-osteo` robi wszystko jednym poleceniem.
-
-**Gotowe, gdy:** jedno polecenie produkuje `.glb`, który przechodzi `validate` i `content:check`.
+**Otwarte:** źródła pozostałych kości (łopatka, obojczyk, przedramię, ręka) — brak na dysku, trzeba pobrać
+pełny zestaw BodyParts3D lub Z-Anatomy, dopisać kości do `configs/ul-osteo.json` i przebudować.
+Dekoder Draco do `public/draco/` dochodzi w M1.4 (razem z three.js).
 
 ## M1.4 Viewer 3D
 

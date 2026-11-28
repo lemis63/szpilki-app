@@ -60,7 +60,7 @@ export const source = z.strictObject({
 
 export const model3d = z.strictObject({
   id: slug,
-  /** Ścieżka względem public/, np. "/models/humerus-test.glb". */
+  /** Ścieżka względem public/, np. "/models/ul-osteo.glb". */
   src: z.string().regex(/^\/models\/[a-z0-9-]+\.glb$/),
   /** sha256 pliku .glb — content:check wykrywa podmianę modelu bez aktualizacji szpilek. */
   contentHash: z.string().regex(/^sha256-[0-9a-f]{64}$/),

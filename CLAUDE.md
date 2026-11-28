@@ -92,7 +92,11 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
   albo edytuj JSON ręcznie i porzuć skrypt; nie mieszaj obu. Format plików `content/`: `JSON.stringify(…, 2)` (poza Prettierem).
 - Każda zmiana w `content/` musi przejść `npm run content:check` (Zod + spójność: szpilka → struktura/mesh/model istnieją,
   unikalne ID, zgodny `contentHash` modelu).
-- Modele: `tools/pipeline` (Blender headless → `.glb`, potem gltf-transform: weld, simplify, **Draco**, walidacja nazw).
+- Modele: `tools/pipeline` (Blender headless → `.glb`, potem gltf-transform: weld, **Draco**, walidacja nazw) —
+  szczegóły i konwencje osi w `docs/pipeline.md`. Nigdy nie edytuj `public/models/*.glb` ani `content/models/*.json`
+  ręcznie — zmień konfigurację w `tools/pipeline/configs/` i uruchom pipeline ponownie.
+- Układ modelu: metry, Y w górę, przód ciała → +Z, **prawa strona ciała = −X**. BodyParts3D: Z w górę, prawa = −X,
+  pliki często zawierają parę kości (wybór przez `source.half`).
   Dekoder Draco hostowany lokalnie w `public/draco/` (działa offline i w Capacitorze — nie z CDN).
 - Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
   `dpr={[1, 2]}`, `frameloop="demand"`, obsługa `webglcontextlost`.
@@ -120,8 +124,9 @@ npm run check:tokens     # zakaz surowych kolorów i arbitralnych wartości Tail
 npm run check:no-editor  # po buildzie: dist/ bez kodu edytora
 npm run content:check    # walidacja content/ (Zod + referencje + hashe modeli)
 npm run glb:inspect -- <plik.glb>   # węzły, meshe, trójkąty, wymiary
-npx tsx tools/pipeline/name-single-mesh.ts <in.glb> <out.glb> <mesh_R>  # nazwanie gotowego modelu
-# później: pipeline (M1.3), e2e
+npm run pipeline -- <modelId>      # model 3D: configs/<modelId>.json → Blender → Draco → public/models + content/models
+npx tsx tools/pipeline/name-single-mesh.ts <in.glb> <out.glb> <mesh_R>  # nazwanie gotowego modelu (bez pipeline)
+# później: e2e
 ```
 
 Routing: React Router 8 (`createBrowserRouter` z `react-router`, `RouterProvider` z `react-router/dom`).

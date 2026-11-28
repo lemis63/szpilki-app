@@ -26,6 +26,7 @@ export const pl = {
   },
 
   'viewer.title': 'Podgląd 3D',
+  'viewer.section': 'Dział',
   'viewer.hint': 'Obracaj model palcem, stuknij kość, aby zobaczyć nazwę.',
   'viewer.loading': 'Ładowanie modelu… {percent}%',
   'viewer.tapToSelect': 'Stuknij kość na modelu',

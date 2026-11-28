@@ -10,5 +10,17 @@
     ],
     "plateIds": [],
     "order": 1
+  },
+  {
+    "id": "ll-osteo",
+    "names": {
+      "pl": "Osteologia kończyny dolnej i miednicy",
+      "en": "Lower limb and pelvis osteology"
+    },
+    "modelIds": [
+      "ll-osteo"
+    ],
+    "plateIds": [],
+    "order": 2
   }
 ]

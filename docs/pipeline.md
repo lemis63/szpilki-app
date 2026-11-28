@@ -72,9 +72,13 @@ New-Item -ItemType Directory -Force tools/pipeline/sources/bodyparts3d/4.0
 foreach ($f in "isa_parts_list_e.txt","isa_element_parts.txt","isa_BP3D_4.0_obj_99.zip") { curl.exe -L -o "tools/pipeline/sources/bodyparts3d/4.0/$f" "$B/$f" }
 ```
 
-Konfigurację `ul-osteo` generuje `npx tsx tools/pipeline/bp3d-ul-osteo.ts`: tabela kość → pojęcie FMA
-(„right …”; dla paliczków pojęcie ogólne + wybór pliku po −X), wypakowanie potrzebnych `FJ*.obj` do `4.0/obj/`,
-zapis `configs/ul-osteo.json`. Potem `npm run pipeline -- ul-osteo`.
+Konfigurację modelu generuje `npx tsx tools/pipeline/bp3d-config.ts <model>` (`ul-osteo`, `ll-osteo`): tabela kość → pojęcie FMA
+w `tools/pipeline/bp3d/tables.ts` (pojęcie z „right” = 1 plik; pojęcie ogólne z 2 plikami = wybór po −X), wypakowanie
+potrzebnych `FJ*.obj` do `4.0/obj/`, zapis `configs/<model>.json`. Potem `npm run pipeline -- <model>`.
+
+**Nowy dział 3D (kości):** 1) decyzje migracji w `tools/migrate/chapters/<dział>.ts` + `run.ts`, 2) dział w `content/sections.json`,
+3) tabela kości w `bp3d/tables.ts`, 4) `bp3d-config.ts` + `npm run pipeline`, 5) `modelIds` działu, 6) szpilki w `/editor`
+(„Szkice: całe kości” + szpilki na cechach).
 
 Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0). Kości ręki mają 110–750 trójkątów,
 promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy

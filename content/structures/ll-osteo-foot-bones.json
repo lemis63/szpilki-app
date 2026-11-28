@@ -1,0 +1,287 @@
+[
+  {
+    "id": "os-metatarsi-i",
+    "names": {
+      "pl": "Kość śródstopia I",
+      "la": "Os metatarsi I",
+      "en": "First metatarsal bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24502"
+    }
+  },
+  {
+    "id": "os-metatarsi-ii",
+    "names": {
+      "pl": "Kość śródstopia II",
+      "la": "Os metatarsi II",
+      "en": "Second metatarsal bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24503"
+    }
+  },
+  {
+    "id": "os-metatarsi-iii",
+    "names": {
+      "pl": "Kość śródstopia III",
+      "la": "Os metatarsi III",
+      "en": "Third metatarsal bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24504"
+    }
+  },
+  {
+    "id": "os-metatarsi-iv",
+    "names": {
+      "pl": "Kość śródstopia IV",
+      "la": "Os metatarsi IV",
+      "en": "Fourth metatarsal bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24505"
+    }
+  },
+  {
+    "id": "os-metatarsi-v",
+    "names": {
+      "pl": "Kość śródstopia V",
+      "la": "Os metatarsi V",
+      "en": "Fifth metatarsal bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24506"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-hallucis",
+    "names": {
+      "pl": "Paliczek bliższy palucha",
+      "la": "Phalanx proximalis hallucis",
+      "en": "Proximal phalanx of big toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA43252"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-ii-pedis",
+    "names": {
+      "pl": "Paliczek bliższy palca II stopy",
+      "la": "Phalanx proximalis digiti II pedis",
+      "en": "Proximal phalanx of second toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32618"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-iii-pedis",
+    "names": {
+      "pl": "Paliczek bliższy palca III stopy",
+      "la": "Phalanx proximalis digiti III pedis",
+      "en": "Proximal phalanx of third toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32619"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-iv-pedis",
+    "names": {
+      "pl": "Paliczek bliższy palca IV stopy",
+      "la": "Phalanx proximalis digiti IV pedis",
+      "en": "Proximal phalanx of fourth toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32620"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-v-pedis",
+    "names": {
+      "pl": "Paliczek bliższy palca V stopy",
+      "la": "Phalanx proximalis digiti V pedis",
+      "en": "Proximal phalanx of little toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32621"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-ii-pedis",
+    "names": {
+      "pl": "Paliczek środkowy palca II stopy",
+      "la": "Phalanx media digiti II pedis",
+      "en": "Middle phalanx of second toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32623"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-iii-pedis",
+    "names": {
+      "pl": "Paliczek środkowy palca III stopy",
+      "la": "Phalanx media digiti III pedis",
+      "en": "Middle phalanx of third toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32624"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-iv-pedis",
+    "names": {
+      "pl": "Paliczek środkowy palca IV stopy",
+      "la": "Phalanx media digiti IV pedis",
+      "en": "Middle phalanx of fourth toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32625"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-v-pedis",
+    "names": {
+      "pl": "Paliczek środkowy palca V stopy",
+      "la": "Phalanx media digiti V pedis",
+      "en": "Middle phalanx of little toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA230984"
+    }
+  },
+  {
+    "id": "phalanx-distalis-hallucis",
+    "names": {
+      "pl": "Paliczek dalszy palucha",
+      "la": "Phalanx distalis hallucis",
+      "en": "Distal phalanx of big toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32627"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-ii-pedis",
+    "names": {
+      "pl": "Paliczek dalszy palca II stopy",
+      "la": "Phalanx distalis digiti II pedis",
+      "en": "Distal phalanx of second toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32628"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-iii-pedis",
+    "names": {
+      "pl": "Paliczek dalszy palca III stopy",
+      "la": "Phalanx distalis digiti III pedis",
+      "en": "Distal phalanx of third toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32629"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-iv-pedis",
+    "names": {
+      "pl": "Paliczek dalszy palca IV stopy",
+      "la": "Phalanx distalis digiti IV pedis",
+      "en": "Distal phalanx of fourth toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32630"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-v-pedis",
+    "names": {
+      "pl": "Paliczek dalszy palca V stopy",
+      "la": "Phalanx distalis digiti V pedis",
+      "en": "Distal phalanx of little toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32631"
+    }
+  }
+]

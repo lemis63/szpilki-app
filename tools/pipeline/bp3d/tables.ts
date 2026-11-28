@@ -1,0 +1,89 @@
+// Tabele kości modeli z BodyParts3D 4.0: struktura → pojęcie FMA (angielska nazwa z isa_element_parts.txt)
+// + docelowa liczba trójkątów. Używa ich tools/pipeline/bp3d-config.ts.
+//
+// Strona: pojęcie zawierające „right” (np. „right femur”, „navicular bone of right foot”) = jeden plik prawej kości; pojęcie ogólne z 2 plikami = wybór pliku po −X
+// (BodyParts3D: prawa strona ciała = −X, docs/pipeline.md).
+
+export type BoneRow = [structureId: string, fmaName: string, targetTriangles: number];
+
+export interface Bp3dModel {
+  /** Opis do komunikatów. */
+  label: string;
+  bones: BoneRow[];
+}
+
+export const BP3D_MODELS: Record<string, Bp3dModel> = {
+  'ul-osteo': {
+    label: 'kości prawej kończyny górnej',
+    bones: [
+      ['clavicula', 'right clavicle', 6000],
+      ['scapula', 'right scapula', 12000],
+      ['humerus', 'right humerus', 12000],
+      ['radius', 'right radius', 8000],
+      ['ulna', 'right ulna', 8000],
+      ['os-scaphoideum', 'right scaphoid', 3000],
+      ['os-lunatum', 'right lunate', 3000],
+      ['os-triquetrum', 'right triquetral', 3000],
+      ['os-pisiforme', 'right pisiform', 3000],
+      ['os-trapezium', 'right trapezium', 3000],
+      ['os-trapezoideum', 'right trapezoid', 3000],
+      ['os-capitatum', 'right capitate', 3000],
+      ['os-hamatum', 'right hamate', 3000],
+      ['os-metacarpi-i', 'right first metacarpal bone', 3000],
+      ['os-metacarpi-ii', 'right second metacarpal bone', 3000],
+      ['os-metacarpi-iii', 'right third metacarpal bone', 3000],
+      ['os-metacarpi-iv', 'right fourth metacarpal bone', 3000],
+      ['os-metacarpi-v', 'right fifth metacarpal bone', 3000],
+      ['phalanx-proximalis-pollicis', 'proximal phalanx of thumb', 2000],
+      ['phalanx-proximalis-digiti-ii-manus', 'proximal phalanx of index finger', 2000],
+      ['phalanx-proximalis-digiti-iii-manus', 'proximal phalanx of middle finger', 2000],
+      ['phalanx-proximalis-digiti-iv-manus', 'proximal phalanx of ring finger', 2000],
+      ['phalanx-proximalis-digiti-v-manus', 'proximal phalanx of little finger', 2000],
+      ['phalanx-media-digiti-ii-manus', 'middle phalanx of index finger', 2000],
+      ['phalanx-media-digiti-iii-manus', 'middle phalanx of middle finger', 2000],
+      ['phalanx-media-digiti-iv-manus', 'middle phalanx of ring finger', 2000],
+      ['phalanx-media-digiti-v-manus', 'middle phalanx of little finger', 2000],
+      ['phalanx-distalis-pollicis', 'distal phalanx of thumb', 2000],
+      ['phalanx-distalis-digiti-ii-manus', 'distal phalanx of index finger', 2000],
+      ['phalanx-distalis-digiti-iii-manus', 'distal phalanx of middle finger', 2000],
+      ['phalanx-distalis-digiti-iv-manus', 'distal phalanx of ring finger', 2000],
+      ['phalanx-distalis-digiti-v-manus', 'distal phalanx of little finger', 2000],
+    ],
+  },
+  'll-osteo': {
+    label: 'kości prawej kończyny dolnej i kość miedniczna',
+    bones: [
+      ['os-coxae', 'right hip bone', 15000],
+      ['femur', 'right femur', 12000],
+      ['patella', 'right patella', 4000],
+      ['tibia', 'right tibia', 10000],
+      ['fibula', 'right fibula', 8000],
+      ['talus', 'right talus', 4000],
+      ['calcaneus', 'right calcaneus', 4000],
+      ['os-naviculare', 'navicular bone of right foot', 3000],
+      ['os-cuboideum', 'right cuboid bone', 3000],
+      ['os-cuneiforme-mediale', 'right medial cuneiform bone', 3000],
+      ['os-cuneiforme-intermedium', 'right intermediate cuneiform bone', 3000],
+      ['os-cuneiforme-laterale', 'right lateral cuneiform bone', 3000],
+      ['os-metatarsi-i', 'right first metatarsal bone', 3000],
+      ['os-metatarsi-ii', 'right second metatarsal bone', 3000],
+      ['os-metatarsi-iii', 'right third metatarsal bone', 3000],
+      ['os-metatarsi-iv', 'right fourth metatarsal bone', 3000],
+      ['os-metatarsi-v', 'right fifth metatarsal bone', 3000],
+      ['phalanx-proximalis-hallucis', 'proximal phalanx of right big toe', 2000],
+      ['phalanx-proximalis-digiti-ii-pedis', 'proximal phalanx of right second toe', 2000],
+      ['phalanx-proximalis-digiti-iii-pedis', 'proximal phalanx of right third toe', 2000],
+      ['phalanx-proximalis-digiti-iv-pedis', 'proximal phalanx of right fourth toe', 2000],
+      ['phalanx-proximalis-digiti-v-pedis', 'proximal phalanx of right little toe', 2000],
+      ['phalanx-media-digiti-ii-pedis', 'middle phalanx of right second toe', 2000],
+      ['phalanx-media-digiti-iii-pedis', 'middle phalanx of right third toe', 2000],
+      ['phalanx-media-digiti-iv-pedis', 'middle phalanx of right fourth toe', 2000],
+      ['phalanx-media-digiti-v-pedis', 'middle phalanx of right little toe', 2000],
+      ['phalanx-distalis-hallucis', 'distal phalanx of right big toe', 2000],
+      ['phalanx-distalis-digiti-ii-pedis', 'distal phalanx of right second toe', 2000],
+      ['phalanx-distalis-digiti-iii-pedis', 'distal phalanx of right third toe', 2000],
+      ['phalanx-distalis-digiti-iv-pedis', 'distal phalanx of right fourth toe', 2000],
+      ['phalanx-distalis-digiti-v-pedis', 'distal phalanx of right little toe', 2000],
+    ],
+  },
+};

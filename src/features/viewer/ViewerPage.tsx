@@ -1,26 +1,30 @@
 import { useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { getModel, getStructure, sections } from '@/content/bundle';
 import { useT } from '@/i18n/useT';
 import { ModelViewer, type ModelViewerLabels } from '@/three/ModelViewer';
 import { isWebGLAvailable } from '@/three/webgl';
 import { Button } from '@/ui/Button';
+import { ChoiceChips } from '@/ui/ChoiceChips';
 import { Card, Page } from '@/ui/Page';
 import { ReportButton } from '@/features/feedback/ReportButton';
 import { NameEditDialog } from '@/features/names/NameEditDialog';
 import { StructureNamesPanel } from './StructureNamesPanel';
 
 export function ViewerPage() {
-  const { t } = useT();
+  const { t, lang } = useT();
+  const [params, setParams] = useSearchParams();
+  const section = sections.find((s) => s.id === params.get('section')) ?? sections[0];
   const [selectedMesh, setSelectedMesh] = useState<string | null>(null);
   const [resetSignal, setResetSignal] = useState(0);
   const [editingName, setEditingName] = useState(false);
   const webgl = useMemo(() => isWebGLAvailable(), []);
 
-  // Na razie: pierwszy model pierwszego działu (wybór działu/modelu dojdzie z kolejnymi modelami).
+  // Model działu (na razie jeden model na dział).
   const model = useMemo(() => {
-    const id = sections[0]?.modelIds[0];
+    const id = section?.modelIds[0];
     return id ? getModel(id) : undefined;
-  }, []);
+  }, [section]);
 
   const labels = useMemo<ModelViewerLabels>(
     () => ({
@@ -36,6 +40,17 @@ export function ViewerPage() {
 
   return (
     <Page title={t('viewer.title')}>
+      {sections.length > 1 && section && (
+        <ChoiceChips
+          legend={t('viewer.section')}
+          choices={sections.map((s) => ({ value: s.id, label: s.names[lang] }))}
+          selected={[section.id]}
+          onToggle={(id) => {
+            setSelectedMesh(null);
+            setParams({ section: id }, { replace: true });
+          }}
+        />
+      )}
       <p className="text-sm text-text-muted">{t('viewer.hint')}</p>
 
       <div className="relative h-viewport overflow-hidden rounded-lg md:h-viewport-lg">
@@ -46,6 +61,7 @@ export function ViewerPage() {
         ) : (
           <>
             <ModelViewer
+              key={model.id}
               model={model}
               selectedMesh={selectedMesh}
               onPick={(hit) => setSelectedMesh(hit?.mesh ?? null)}

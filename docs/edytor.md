@@ -8,7 +8,8 @@ Otwórz http://localhost:5173/editor (na produkcji ta trasa nie istnieje).
 ## Stawianie szpilki
 
 1. **Klik w kość** — punkt szpilki (dokładnie tam, gdzie kliknięto; bez tolerancji palca). Kolejny klik przesuwa punkt.
-2. **Struktura** — lista pokazuje najpierw trafioną kość i jej części; wyszukiwarka działa po PL/LA/EN, bez polskich znaków.
+2. **Struktura** — lista pokazuje najpierw trafioną kość i jej części na każdym poziomie (np. kość miedniczna → kość biodrowa →
+   grzebień biodrowy); wyszukiwarka działa po PL/LA/EN, bez polskich znaków.
 3. **Ujęcie**:
    - **C** — zapisz bieżący widok kamery (ustaw go myszą: obrót, kółko = przybliżenie do kursora, prawy przycisk = przesunięcie),
    - **A** — ujęcie automatyczne: wzdłuż normalnej powierzchni, a gdy punkt zasłania inna kość — pierwszy widoczny z kilku kierunków.
@@ -18,6 +19,13 @@ Otwórz http://localhost:5173/editor (na produkcji ta trasa nie istnieje).
 
 **Esc** zamyka szkic. Istniejącą szpilkę otwierasz z listy „Szpilki działu” (przelot do jej ujęcia); można ją przesunąć,
 zmienić strukturę/ujęcie albo usunąć.
+
+## Wybór działu i szkice automatyczne
+
+Dział wybierasz listą u góry panelu (adres `/editor?section=<dział>`).
+**„Szkice: całe kości”** tworzy kolejkę szpilek „na całej kości” dla każdej kości modelu, która jeszcze takiej nie ma:
+punkt = pierwsze trafienie promienia w środek kości z kilku kierunków, ujęcie automatyczne (bez zasłonięcia).
+**„Zapisz wszystkie”** zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice).
 
 ## Import hotspotów
 

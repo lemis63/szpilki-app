@@ -3,6 +3,8 @@ import { autoView } from '@/core/camera';
 import type { Model3D, Pin, Pin3D, Structure } from '@/core/content/schemas';
 import {
   chooseVisibleView,
+  descendantsOf,
+  wholeBoneTargets,
   draftFromHit,
   draftProblems,
   draftsFromHotspots,
@@ -182,5 +184,38 @@ describe('chooseVisibleView', () => {
   it('gdy żadne nie jest widoczne — pierwszy kandydat z flagą', () => {
     expect(chooseVisibleView([v(1), v(2)], () => false)).toEqual({ view: v(1), visible: false });
     expect(chooseVisibleView([], () => true)).toBeNull();
+  });
+});
+
+describe('hierarchia struktur', () => {
+  const tree = [
+    s('os-coxae', 'Kość miedniczna', 'Os coxae'),
+    s('os-ilium', 'Kość biodrowa', 'Os ilium', 'os-coxae'),
+    s('crista-iliaca', 'Grzebień biodrowy', 'Crista iliaca', 'os-ilium'),
+    s('acetabulum', 'Panewka', 'Acetabulum', 'os-coxae'),
+    s('femur', 'Kość udowa', 'Femur'),
+  ];
+  it('descendantsOf zbiera wszystkie poziomy', () => {
+    expect([...descendantsOf(tree, 'os-coxae')].sort()).toEqual([
+      'acetabulum',
+      'crista-iliaca',
+      'os-coxae',
+      'os-ilium',
+    ]);
+  });
+  it('lista dla kości pokazuje też cechy części kości (wnuki)', () => {
+    expect(rankStructures(tree, '', 'os-coxae').map((x) => x.id)).toContain('crista-iliaca');
+  });
+});
+
+describe('wholeBoneTargets', () => {
+  it('zwraca meshe bez szpilki na całej kości', () => {
+    expect(wholeBoneTargets(model, [])).toEqual(['humerus_R', 'radius_R']);
+    expect(wholeBoneTargets(model, [{ ...pin('p3d.ul-osteo.0001', 'humerus') }])).toEqual(['radius_R']);
+    // szpilka na cesze kości nie liczy się jako szpilka na całej kości
+    expect(wholeBoneTargets(model, [pin('p3d.ul-osteo.0002', 'caput-humeri')])).toEqual([
+      'humerus_R',
+      'radius_R',
+    ]);
   });
 });

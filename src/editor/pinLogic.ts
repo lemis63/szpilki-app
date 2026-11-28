@@ -20,18 +20,35 @@ export function normalizeSearch(s: string): string {
     .replace(/ł/g, 'l');
 }
 
+/** Struktura i wszystkie jej podrzędne (np. kość miedniczna → kość biodrowa → grzebień biodrowy). */
+export function descendantsOf(structures: readonly Structure[], rootId: string): Set<string> {
+  const children = new Map<string, string[]>();
+  for (const s of structures) if (s.partOf) children.set(s.partOf, [...(children.get(s.partOf) ?? []), s.id]);
+  const out = new Set<string>([rootId]);
+  const stack = [rootId];
+  while (stack.length) {
+    for (const c of children.get(stack.pop()!) ?? []) {
+      if (out.has(c)) continue;
+      out.add(c);
+      stack.push(c);
+    }
+  }
+  return out;
+}
+
 /**
  * Struktury do wyboru dla szpilki: pasujące do zapytania (wszystkie słowa w PL/LA/EN),
- * najpierw kość trafionego mesha i jej części. Pusta fraza = tylko kość i jej części.
+ * najpierw kość trafionego mesha i jej części (na każdym poziomie). Pusta fraza = tylko kość i jej części.
  */
 export function rankStructures(
   structures: readonly Structure[],
   query: string,
   boneId: string | null,
-  limit = 15,
+  limit?: number,
 ): Structure[] {
-  const words = normalizeSearch(query).split(/\s+/).filter(Boolean);
-  const onBone = (s: Structure) => boneId !== null && (s.id === boneId || s.partOf === boneId);
+  const words = normalizeSearch(query).split(/s+/).filter(Boolean);
+  const onBoneIds = boneId ? descendantsOf(structures, boneId) : new Set<string>();
+  const onBone = (s: Structure) => onBoneIds.has(s.id);
   const matches = structures.filter((s) => {
     if (s.deprecated) return false;
     if (!words.length) return onBone(s);
@@ -41,8 +58,21 @@ export function rankStructures(
   return matches
     .map((s, i) => ({ s, i, rank: s.id === boneId ? 0 : onBone(s) ? 1 : 2 }))
     .sort((a, b) => a.rank - b.rank || a.i - b.i)
-    .slice(0, limit)
+    .slice(0, limit ?? (words.length ? 15 : 80))
     .map((x) => x.s);
+}
+
+/**
+ * Meshe modelu, których kość nie ma jeszcze szpilki „na całej kości” (szpilka ze structureId = kość mesha).
+ * Kolejność jak w modelu.
+ */
+export function wholeBoneTargets(model: Model3D, pins: readonly Pin[]): string[] {
+  const pinned = new Set(
+    pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id).map((p) => p.structureId),
+  );
+  return Object.entries(model.meshes)
+    .filter(([, ref]) => !pinned.has(ref.structureId))
+    .map(([mesh]) => mesh);
 }
 
 /** Szkic szpilki w edytorze: jak Pin3D, ale bez id (nadawane przy zapisie) i z opcjonalnymi polami. */
@@ -56,7 +86,7 @@ export interface PinDraft {
   camera: CameraView | null;
   createdAt?: string;
   /** Skąd pochodzi szkic (do podpowiedzi w UI). */
-  origin: 'click' | 'hotspot' | 'existing';
+  origin: 'click' | 'hotspot' | 'existing' | 'auto';
 }
 
 export function draftFromHit(

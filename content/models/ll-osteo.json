@@ -1,0 +1,134 @@
+{
+  "id": "ll-osteo",
+  "src": "/models/ll-osteo.glb",
+  "contentHash": "sha256-66862c7faf9edce786198cd5288ed44d0b3a0fa5365a01adff4656bf01ff220c",
+  "meshes": {
+    "os-coxae_R": {
+      "structureId": "os-coxae",
+      "side": "R"
+    },
+    "femur_R": {
+      "structureId": "femur",
+      "side": "R"
+    },
+    "patella_R": {
+      "structureId": "patella",
+      "side": "R"
+    },
+    "tibia_R": {
+      "structureId": "tibia",
+      "side": "R"
+    },
+    "fibula_R": {
+      "structureId": "fibula",
+      "side": "R"
+    },
+    "talus_R": {
+      "structureId": "talus",
+      "side": "R"
+    },
+    "calcaneus_R": {
+      "structureId": "calcaneus",
+      "side": "R"
+    },
+    "os-naviculare_R": {
+      "structureId": "os-naviculare",
+      "side": "R"
+    },
+    "os-cuboideum_R": {
+      "structureId": "os-cuboideum",
+      "side": "R"
+    },
+    "os-cuneiforme-mediale_R": {
+      "structureId": "os-cuneiforme-mediale",
+      "side": "R"
+    },
+    "os-cuneiforme-intermedium_R": {
+      "structureId": "os-cuneiforme-intermedium",
+      "side": "R"
+    },
+    "os-cuneiforme-laterale_R": {
+      "structureId": "os-cuneiforme-laterale",
+      "side": "R"
+    },
+    "os-metatarsi-i_R": {
+      "structureId": "os-metatarsi-i",
+      "side": "R"
+    },
+    "os-metatarsi-ii_R": {
+      "structureId": "os-metatarsi-ii",
+      "side": "R"
+    },
+    "os-metatarsi-iii_R": {
+      "structureId": "os-metatarsi-iii",
+      "side": "R"
+    },
+    "os-metatarsi-iv_R": {
+      "structureId": "os-metatarsi-iv",
+      "side": "R"
+    },
+    "os-metatarsi-v_R": {
+      "structureId": "os-metatarsi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-hallucis_R": {
+      "structureId": "phalanx-proximalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-pedis_R": {
+      "structureId": "phalanx-media-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-pedis_R": {
+      "structureId": "phalanx-media-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-pedis_R": {
+      "structureId": "phalanx-media-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-pedis_R": {
+      "structureId": "phalanx-media-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-hallucis_R": {
+      "structureId": "phalanx-distalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-v-pedis",
+      "side": "R"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

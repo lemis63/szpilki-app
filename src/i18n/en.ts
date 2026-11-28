@@ -21,6 +21,7 @@ export const en: Messages = {
   },
 
   'viewer.title': '3D viewer',
+  'viewer.section': 'Section',
   'viewer.hint': 'Rotate the model with your finger, tap a bone to see its name.',
   'viewer.loading': 'Loading model… {percent}%',
   'viewer.tapToSelect': 'Tap a bone on the model',

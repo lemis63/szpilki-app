@@ -49,6 +49,10 @@ export interface ViewerApi {
   getMeshRadius(name: string): number;
   /** Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inna kość). */
   isPointVisible(view: CameraView, point: Vec3, mesh: string): boolean;
+  /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
+  getMeshBounds(name: string): { center: Vec3; radius: number } | null;
+  /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu). */
+  raycastFrom(origin: Vec3, target: Vec3): { mesh: string; point: Vec3; normal: Vec3 } | null;
 }
 
 export interface ModelViewerLabels {
@@ -272,6 +276,31 @@ function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
         if (!(obj instanceof Mesh)) return 0;
         if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
         return obj.geometry.boundingSphere?.radius ?? 0;
+      },
+      getMeshBounds: (name) => {
+        const obj = get().scene.getObjectByName(name);
+        if (!(obj instanceof Mesh)) return null;
+        if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
+        const sphere = obj.geometry.boundingSphere;
+        if (!sphere) return null;
+        const center = sphere.center.clone().applyMatrix4(obj.matrixWorld);
+        return { center: roundVec(center.toArray()), radius: sphere.radius };
+      },
+      raycastFrom: (origin, target) => {
+        const o = new Vector3(...origin);
+        const dir = new Vector3(...target).sub(o).normalize();
+        visibilityRay.set(o, dir);
+        visibilityRay.far = Infinity;
+        const hit = visibilityRay
+          .intersectObject(get().scene, true)
+          .find((h) => h.object instanceof Mesh && h.face);
+        if (!hit || !hit.face) return null;
+        const normal = hit.face.normal.clone().transformDirection(hit.object.matrixWorld);
+        return {
+          mesh: hit.object.name,
+          point: roundVec(hit.point.toArray()),
+          normal: roundVec(normal.toArray()),
+        };
       },
       isPointVisible: (view, point, mesh) => {
         const origin = new Vector3(...view.position);

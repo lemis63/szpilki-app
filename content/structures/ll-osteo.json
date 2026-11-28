@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "os-coxae",
+    "names": {
+      "pl": "Kość miedniczna",
+      "la": "Os coxae",
+      "en": "Hip bone"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA16585"
+    }
+  },
+  {
+    "id": "os-ilium",
+    "names": {
+      "pl": "Kość biodrowa",
+      "la": "Os ilium",
+      "en": "Ilium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "os-ischii",
+    "names": {
+      "pl": "Kość kulszowa",
+      "la": "Os ischii",
+      "en": "Ischium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "os-pubis",
+    "names": {
+      "pl": "Kość łonowa",
+      "la": "Os pubis",
+      "en": "Pubis"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "femur",
+    "names": {
+      "pl": "Kość udowa",
+      "la": "Femur",
+      "en": "Femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9611"
+    }
+  },
+  {
+    "id": "patella",
+    "names": {
+      "pl": "Rzepka",
+      "la": "Patella",
+      "en": "Patella"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24485"
+    }
+  },
+  {
+    "id": "tibia",
+    "names": {
+      "pl": "Kość piszczelowa",
+      "la": "Tibia",
+      "en": "Tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24476"
+    }
+  },
+  {
+    "id": "fibula",
+    "names": {
+      "pl": "Strzałka",
+      "la": "Fibula",
+      "en": "Fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24479"
+    }
+  },
+  {
+    "id": "talus",
+    "names": {
+      "pl": "Kość skokowa",
+      "la": "Talus",
+      "en": "Talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9708"
+    }
+  },
+  {
+    "id": "calcaneus",
+    "names": {
+      "pl": "Kość piętowa",
+      "la": "Calcaneus",
+      "en": "Calcaneus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24496"
+    }
+  },
+  {
+    "id": "os-naviculare",
+    "names": {
+      "pl": "Kość łódkowata",
+      "la": "Os naviculare",
+      "en": "Navicular"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24499"
+    }
+  },
+  {
+    "id": "os-cuboideum",
+    "names": {
+      "pl": "Kość sześcienna",
+      "la": "Os cuboideum",
+      "en": "Cuboid"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24527"
+    }
+  },
+  {
+    "id": "acetabulum",
+    "names": {
+      "pl": "Panewka",
+      "la": "Acetabulum",
+      "en": "Acetabulum"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "facies-lunata-acetabuli",
+    "names": {
+      "pl": "Powierzchnia księżycowata",
+      "la": "Facies lunata",
+      "en": "Lunate surface of acetabulum"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "fossa-acetabuli",
+    "names": {
+      "pl": "Dół panewki",
+      "la": "Fossa acetabuli",
+      "en": "Acetabular fossa"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "incisura-acetabuli",
+    "names": {
+      "pl": "Wcięcie panewki",
+      "la": "Incisura acetabuli",
+      "en": "Acetabular notch"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "incisura-iliopubica",
+    "names": {
+      "pl": "Wcięcie biodrowo-łonowe",
+      "la": "Incisura iliopubica",
+      "en": "Iliopubic notch"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "eminentia-iliopubica",
+    "names": {
+      "pl": "Wyniosłość biodrowo-łonowa",
+      "la": "Eminentia iliopubica",
+      "en": "Iliopubic eminence"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "incisura-ischiadica-major",
+    "names": {
+      "pl": "Wcięcie kulszowe większe",
+      "la": "Incisura ischiadica major",
+      "en": "Greater sciatic notch"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "incisura-ischiadica-minor",
+    "names": {
+      "pl": "Wcięcie kulszowe mniejsze",
+      "la": "Incisura ischiadica minor",
+      "en": "Lesser sciatic notch"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "foramen-obturatum",
+    "names": {
+      "pl": "Otwór zasłoniony",
+      "la": "Foramen obturatum",
+      "en": "Obturator foramen"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-coxae",
+    "paired": true
+  },
+  {
+    "id": "corpus-ossis-ilii",
+    "names": {
+      "pl": "Trzon kości biodrowej",
+      "la": "Corpus ossis ilii",
+      "en": "Body of ilium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "ala-ossis-ilii",
+    "names": {
+      "pl": "Talerz kości biodrowej",
+      "la": "Ala ossis ilii",
+      "en": "Ala of ilium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "fossa-iliaca",
+    "names": {
+      "pl": "Dół biodrowy",
+      "la": "Fossa iliaca",
+      "en": "Iliac fossa"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "linea-arcuata-ossis-ilii",
+    "names": {
+      "pl": "Kresa łukowata",
+      "la": "Linea arcuata",
+      "en": "Arcuate line of ilium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "facies-auricularis-ossis-ilii",
+    "names": {
+      "pl": "Powierzchnia uchowata",
+      "la": "Facies auricularis",
+      "en": "Auricular surface of ilium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-iliaca",
+    "names": {
+      "pl": "Guzowatość biodrowa",
+      "la": "Tuberositas iliaca",
+      "en": "Iliac tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "linea-glutea-posterior",
+    "names": {
+      "pl": "Kresa pośladkowa tylna",
+      "la": "Linea glutea posterior",
+      "en": "Posterior gluteal line"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "linea-glutea-anterior",
+    "names": {
+      "pl": "Kresa pośladkowa przednia",
+      "la": "Linea glutea anterior",
+      "en": "Anterior gluteal line"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "linea-glutea-inferior",
+    "names": {
+      "pl": "Kresa pośladkowa dolna",
+      "la": "Linea glutea inferior",
+      "en": "Inferior gluteal line"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "crista-iliaca",
+    "names": {
+      "pl": "Grzebień biodrowy",
+      "la": "Crista iliaca",
+      "en": "Iliac crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "labium-externum-cristae-iliacae",
+    "names": {
+      "pl": "Warga zewnętrzna grzebienia biodrowego",
+      "la": "Labium externum",
+      "en": "Outer lip of iliac crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "linea-intermedia-cristae-iliacae",
+    "names": {
+      "pl": "Kresa pośrednia grzebienia biodrowego",
+      "la": "Linea intermedia",
+      "en": "Intermediate zone of iliac crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "labium-internum-cristae-iliacae",
+    "names": {
+      "pl": "Warga wewnętrzna grzebienia biodrowego",
+      "la": "Labium internum",
+      "en": "Inner lip of iliac crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "spina-iliaca-anterior-superior",
+    "names": {
+      "pl": "Kolec biodrowy przedni górny",
+      "la": "Spina iliaca anterior superior",
+      "en": "Anterior superior iliac spine"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "spina-iliaca-anterior-inferior",
+    "names": {
+      "pl": "Kolec biodrowy przedni dolny",
+      "la": "Spina iliaca anterior inferior",
+      "en": "Anterior inferior iliac spine"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "spina-iliaca-posterior-superior",
+    "names": {
+      "pl": "Kolec biodrowy tylny górny",
+      "la": "Spina iliaca posterior superior",
+      "en": "Posterior superior iliac spine"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "spina-iliaca-posterior-inferior",
+    "names": {
+      "pl": "Kolec biodrowy tylny dolny",
+      "la": "Spina iliaca posterior inferior",
+      "en": "Posterior inferior iliac spine"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ilium",
+    "paired": true
+  },
+  {
+    "id": "corpus-ossis-pubis",
+    "names": {
+      "pl": "Trzon kości łonowej",
+      "la": "Corpus ossis pubis",
+      "en": "Body of pubis"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "ramus-superior-ossis-pubis",
+    "names": {
+      "pl": "Gałąź górna kości łonowej",
+      "la": "Ramus superior ossis pubis",
+      "en": "Superior pubic ramus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "facies-symphysialis-ossis-pubis",
+    "names": {
+      "pl": "Powierzchnia spojeniowa",
+      "la": "Facies symphysialis",
+      "en": "Symphysial surface of pubis"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-pubicum",
+    "names": {
+      "pl": "Guzek łonowy",
+      "la": "Tuberculum pubicum",
+      "en": "Pubic tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "pecten-ossis-pubis",
+    "names": {
+      "pl": "Grzebień kości łonowej",
+      "la": "Pecten ossis pubis",
+      "en": "Pecten pubis"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "crista-obturatoria",
+    "names": {
+      "pl": "Grzebień zasłonowy",
+      "la": "Crista obturatoria",
+      "en": "Obturator crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-obturatorium-anterius",
+    "names": {
+      "pl": "Guzek zasłonowy przedni",
+      "la": "Tuberculum obturatorium anterius",
+      "en": "Anterior obturator tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "sulcus-obturatorius",
+    "names": {
+      "pl": "Bruzda zasłonowa",
+      "la": "Sulcus obturatorius",
+      "en": "Obturator groove"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "ramus-inferior-ossis-pubis",
+    "names": {
+      "pl": "Gałąź dolna kości łonowej",
+      "la": "Ramus inferior ossis pubis",
+      "en": "Inferior pubic ramus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "crista-pubica",
+    "names": {
+      "pl": "Grzebień łonowy",
+      "la": "Crista pubica",
+      "en": "Pubic crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-pubis",
+    "paired": true
+  },
+  {
+    "id": "corpus-ossis-ischii",
+    "names": {
+      "pl": "Trzon kości kulszowej",
+      "la": "Corpus ossis ischii",
+      "en": "Body of ischium"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ischii",
+    "paired": true
+  },
+  {
+    "id": "spina-ischiadica",
+    "names": {
+      "pl": "Kolec kulszowy",
+      "la": "Spina ischiadica",
+      "en": "Ischial spine"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ischii",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-obturatorium-posterius",
+    "names": {
+      "pl": "Guzek zasłonowy tylny",
+      "la": "Tuberculum obturatorium posterius",
+      "en": "Posterior obturator tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ischii",
+    "paired": true
+  },
+  {
+    "id": "tuber-ischiadicum",
+    "names": {
+      "pl": "Guz kulszowy",
+      "la": "Tuber ischiadicum",
+      "en": "Ischial tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ischii",
+    "paired": true
+  },
+  {
+    "id": "ramus-ossis-ischii",
+    "names": {
+      "pl": "Gałąź kości kulszowej",
+      "la": "Ramus ossis ischii",
+      "en": "Ischial ramus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-ischii",
+    "paired": true
+  },
+  {
+    "id": "caput-femoris",
+    "names": {
+      "pl": "Głowa kości udowej",
+      "la": "Caput femoris",
+      "en": "Head of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "fovea-capitis-femoris",
+    "names": {
+      "pl": "Dołek głowy kości udowej",
+      "la": "Fovea capitis femoris",
+      "en": "Fovea for ligament of head of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "collum-femoris",
+    "names": {
+      "pl": "Szyjka kości udowej",
+      "la": "Collum femoris",
+      "en": "Neck of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "trochanter-major",
+    "names": {
+      "pl": "Krętarz większy",
+      "la": "Trochanter major",
+      "en": "Greater trochanter"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "fossa-trochanterica",
+    "names": {
+      "pl": "Dół krętarzowy",
+      "la": "Fossa trochanterica",
+      "en": "Trochanteric fossa"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "trochanter-minor",
+    "names": {
+      "pl": "Krętarz mniejszy",
+      "la": "Trochanter minor",
+      "en": "Lesser trochanter"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "crista-intertrochanterica",
+    "names": {
+      "pl": "Grzebień międzykrętarzowy",
+      "la": "Crista intertrochanterica",
+      "en": "Intertrochanteric crest"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "linea-intertrochanterica",
+    "names": {
+      "pl": "Kresa międzykrętarzowa",
+      "la": "Linea intertrochanterica",
+      "en": "Intertrochanteric line"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "corpus-femoris",
+    "names": {
+      "pl": "Trzon kości udowej",
+      "la": "Corpus femoris",
+      "en": "Shaft of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "linea-aspera",
+    "names": {
+      "pl": "Kresa chropawa",
+      "la": "Linea aspera",
+      "en": "Linea aspera"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "labium-laterale-lineae-asperae",
+    "names": {
+      "pl": "Warga boczna kresy chropawej",
+      "la": "Labium laterale",
+      "en": "Lateral lip of linea aspera"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "labium-mediale-lineae-asperae",
+    "names": {
+      "pl": "Warga przyśrodkowa kresy chropawej",
+      "la": "Labium mediale",
+      "en": "Medial lip of linea aspera"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "linea-pectinea-femoris",
+    "names": {
+      "pl": "Kresa grzebieniowa",
+      "la": "Linea pectinea",
+      "en": "Pectineal line of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-glutea",
+    "names": {
+      "pl": "Guzowatość pośladkowa",
+      "la": "Tuberositas glutea",
+      "en": "Gluteal tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "facies-poplitea-femoris",
+    "names": {
+      "pl": "Powierzchnia podkolanowa",
+      "la": "Facies poplitea",
+      "en": "Popliteal surface of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "linea-intercondylaris-femoris",
+    "names": {
+      "pl": "Kresa międzykłykciowa",
+      "la": "Linea intercondylaris",
+      "en": "Intercondylar line of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-adductorium",
+    "names": {
+      "pl": "Guzek przywodzicieli",
+      "la": "Tuberculum adductorium",
+      "en": "Adductor tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "condylus-medialis-femoris",
+    "names": {
+      "pl": "Kłykieć przyśrodkowy kości udowej",
+      "la": "Condylus medialis",
+      "en": "Medial condyle of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "condylus-lateralis-femoris",
+    "names": {
+      "pl": "Kłykieć boczny kości udowej",
+      "la": "Condylus lateralis",
+      "en": "Lateral condyle of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "fossa-intercondylaris-femoris",
+    "names": {
+      "pl": "Dół międzykłykciowy",
+      "la": "Fossa intercondylaris",
+      "en": "Intercondylar fossa of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "facies-patellaris-femoris",
+    "names": {
+      "pl": "Powierzchnia rzepkowa",
+      "la": "Facies patellaris",
+      "en": "Patellar surface of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "epicondylus-medialis-femoris",
+    "names": {
+      "pl": "Nadkłykieć przyśrodkowy kości udowej",
+      "la": "Epicondylus medialis",
+      "en": "Medial epicondyle of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "epicondylus-lateralis-femoris",
+    "names": {
+      "pl": "Nadkłykieć boczny kości udowej",
+      "la": "Epicondylus lateralis",
+      "en": "Lateral epicondyle of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  },
+  {
+    "id": "basis-patellae",
+    "names": {
+      "pl": "Podstawa rzepki",
+      "la": "Basis patellae",
+      "en": "Base of patella"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "patella",
+    "paired": true
+  },
+  {
+    "id": "apex-patellae",
+    "names": {
+      "pl": "Wierzchołek rzepki",
+      "la": "Apex patellae",
+      "en": "Apex of patella"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "patella",
+    "paired": true
+  },
+  {
+    "id": "facies-anterior-patellae",
+    "names": {
+      "pl": "Powierzchnia przednia rzepki",
+      "la": "Facies anterior patellae",
+      "en": "Anterior surface of patella"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "patella",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-patellae",
+    "names": {
+      "pl": "Powierzchnia stawowa rzepki",
+      "la": "Facies articularis patellae",
+      "en": "Articular surface of patella"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "patella",
+    "paired": true
+  },
+  {
+    "id": "condylus-medialis-tibiae",
+    "names": {
+      "pl": "Kłykieć przyśrodkowy kości piszczelowej",
+      "la": "Condylus medialis tibiae",
+      "en": "Medial condyle of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "condylus-lateralis-tibiae",
+    "names": {
+      "pl": "Kłykieć boczny kości piszczelowej",
+      "la": "Condylus lateralis tibiae",
+      "en": "Lateral condyle of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-articulares-superiores-tibiae",
+    "names": {
+      "pl": "Powierzchnie stawowe górne kości piszczelowej",
+      "la": "Facies articulares superiores tibiae",
+      "en": "Superior articular surfaces of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "eminentia-intercondylaris-tibiae",
+    "names": {
+      "pl": "Wyniosłość międzykłykciowa",
+      "la": "Eminentia intercondylaris",
+      "en": "Intercondylar eminence of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-intercondylare-mediale",
+    "names": {
+      "pl": "Guzek międzykłykciowy przyśrodkowy",
+      "la": "Tuberculum intercondylare mediale",
+      "en": "Medial intercondylar tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-intercondylare-laterale",
+    "names": {
+      "pl": "Guzek międzykłykciowy boczny",
+      "la": "Tuberculum intercondylare laterale",
+      "en": "Lateral intercondylar tubercle"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "area-intercondylaris-anterior",
+    "names": {
+      "pl": "Pole międzykłykciowe przednie",
+      "la": "Area intercondylaris anterior",
+      "en": "Anterior intercondylar area"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "area-intercondylaris-posterior",
+    "names": {
+      "pl": "Pole międzykłykciowe tylne",
+      "la": "Area intercondylaris posterior",
+      "en": "Posterior intercondylar area"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-tibiae",
+    "names": {
+      "pl": "Guzowatość piszczelowa",
+      "la": "Tuberositas tibiae",
+      "en": "Tibial tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-fibularis-tibiae",
+    "names": {
+      "pl": "Powierzchnia stawowa strzałkowa",
+      "la": "Facies articularis fibularis",
+      "en": "Fibular articular facet of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "corpus-tibiae",
+    "names": {
+      "pl": "Trzon kości piszczelowej",
+      "la": "Corpus tibiae",
+      "en": "Shaft of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-medialis-tibiae",
+    "names": {
+      "pl": "Powierzchnia przyśrodkowa kości piszczelowej",
+      "la": "Facies medialis tibiae",
+      "en": "Medial surface of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-lateralis-tibiae",
+    "names": {
+      "pl": "Powierzchnia boczna kości piszczelowej",
+      "la": "Facies lateralis tibiae",
+      "en": "Lateral surface of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-posterior-tibiae",
+    "names": {
+      "pl": "Powierzchnia tylna kości piszczelowej",
+      "la": "Facies posterior tibiae",
+      "en": "Posterior surface of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "margo-anterior-tibiae",
+    "names": {
+      "pl": "Brzeg przedni kości piszczelowej",
+      "la": "Margo anterior tibiae",
+      "en": "Anterior border of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "margo-medialis-tibiae",
+    "names": {
+      "pl": "Brzeg przyśrodkowy kości piszczelowej",
+      "la": "Margo medialis tibiae",
+      "en": "Medial border of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "margo-interosseus-tibiae",
+    "names": {
+      "pl": "Brzeg międzykostny kości piszczelowej",
+      "la": "Margo interosseus tibiae",
+      "en": "Interosseous border of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "linea-musculi-solei",
+    "names": {
+      "pl": "Kresa m. płaszczkowatego",
+      "la": "Linea musculi solei",
+      "en": "Soleal line"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "malleolus-medialis",
+    "names": {
+      "pl": "Kostka przyśrodkowa",
+      "la": "Malleolus medialis",
+      "en": "Medial malleolus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-malleoli-medialis",
+    "names": {
+      "pl": "Powierzchnia stawowa kostki przyśrodkowej",
+      "la": "Facies articularis malleoli medialis",
+      "en": "Articular facet of medial malleolus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "sulcus-malleolaris-tibiae",
+    "names": {
+      "pl": "Bruzda kostkowa",
+      "la": "Sulcus malleolaris",
+      "en": "Malleolar groove of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "incisura-fibularis-tibiae",
+    "names": {
+      "pl": "Wcięcie strzałkowe",
+      "la": "Incisura fibularis",
+      "en": "Fibular notch of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-inferior-tibiae",
+    "names": {
+      "pl": "Powierzchnia stawowa dolna kości piszczelowej",
+      "la": "Facies articularis inferior tibiae",
+      "en": "Inferior articular surface of tibia"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "tibia",
+    "paired": true
+  },
+  {
+    "id": "caput-fibulae",
+    "names": {
+      "pl": "Głowa strzałki",
+      "la": "Caput fibulae",
+      "en": "Head of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "apex-capitis-fibulae",
+    "names": {
+      "pl": "Wierzchołek głowy strzałki",
+      "la": "Apex capitis fibulae",
+      "en": "Apex of head of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-capitis-fibulae",
+    "names": {
+      "pl": "Powierzchnia stawowa głowy strzałki",
+      "la": "Facies articularis capitis fibulae",
+      "en": "Articular facet of head of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "collum-fibulae",
+    "names": {
+      "pl": "Szyjka strzałki",
+      "la": "Collum fibulae",
+      "en": "Neck of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "corpus-fibulae",
+    "names": {
+      "pl": "Trzon strzałki",
+      "la": "Corpus fibulae",
+      "en": "Shaft of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "facies-medialis-fibulae",
+    "names": {
+      "pl": "Powierzchnia przyśrodkowa strzałki",
+      "la": "Facies medialis fibulae",
+      "en": "Medial surface of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "facies-lateralis-fibulae",
+    "names": {
+      "pl": "Powierzchnia boczna strzałki",
+      "la": "Facies lateralis fibulae",
+      "en": "Lateral surface of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "facies-posterior-fibulae",
+    "names": {
+      "pl": "Powierzchnia tylna strzałki",
+      "la": "Facies posterior fibulae",
+      "en": "Posterior surface of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "margo-interosseus-fibulae",
+    "names": {
+      "pl": "Brzeg międzykostny strzałki",
+      "la": "Margo interosseus fibulae",
+      "en": "Interosseous border of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "crista-medialis-fibulae",
+    "names": {
+      "pl": "Grzebień przyśrodkowy strzałki",
+      "la": "Crista medialis fibulae",
+      "en": "Medial crest of fibula"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "malleolus-lateralis",
+    "names": {
+      "pl": "Kostka boczna",
+      "la": "Malleolus lateralis",
+      "en": "Lateral malleolus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-malleoli-lateralis",
+    "names": {
+      "pl": "Powierzchnia stawowa kostki bocznej",
+      "la": "Facies articularis malleoli lateralis",
+      "en": "Articular facet of lateral malleolus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "fossa-malleoli-lateralis",
+    "names": {
+      "pl": "Dół kostki bocznej",
+      "la": "Fossa malleoli lateralis",
+      "en": "Malleolar fossa"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "fibula",
+    "paired": true
+  },
+  {
+    "id": "caput-tali",
+    "names": {
+      "pl": "Głowa kości skokowej",
+      "la": "Caput tali",
+      "en": "Head of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-navicularis-tali",
+    "names": {
+      "pl": "Powierzchnia stawowa łódkowa",
+      "la": "Facies articularis navicularis",
+      "en": "Navicular articular surface"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-calcanea-anterior",
+    "names": {
+      "pl": "Powierzchnia stawowa piętowa przednia",
+      "la": "Facies articularis calcanea anterior",
+      "en": "Anterior facet for calcaneus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-ligamenti-calcaneonavicularis",
+    "names": {
+      "pl": "Powierzchnia dla więzadła piętowo-łódkowego podeszwowego",
+      "la": "Facies articularis ligamenti calcaneonavicularis plantaris",
+      "en": "Facet for plantar calcaneonavicular ligament"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "collum-tali",
+    "names": {
+      "pl": "Szyjka kości skokowej",
+      "la": "Collum tali",
+      "en": "Neck of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-tali",
+    "names": {
+      "pl": "Bruzda kości skokowej",
+      "la": "Sulcus tali",
+      "en": "Sulcus tali"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-calcanea-media",
+    "names": {
+      "pl": "Powierzchnia stawowa piętowa środkowa",
+      "la": "Facies articularis calcanea media",
+      "en": "Middle facet for calcaneus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "corpus-tali",
+    "names": {
+      "pl": "Trzon kości skokowej",
+      "la": "Corpus tali",
+      "en": "Body of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "trochlea-tali",
+    "names": {
+      "pl": "Bloczek kości skokowej",
+      "la": "Trochlea tali",
+      "en": "Trochlea of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-superior-trochleae-tali",
+    "names": {
+      "pl": "Powierzchnia stawowa górna bloczka",
+      "la": "Facies superior",
+      "en": "Superior facet of trochlea of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-malleolaris-lateralis-tali",
+    "names": {
+      "pl": "Powierzchnia kostkowa boczna",
+      "la": "Facies malleolaris lateralis",
+      "en": "Lateral malleolar facet of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-malleolaris-medialis-tali",
+    "names": {
+      "pl": "Powierzchnia kostkowa przyśrodkowa",
+      "la": "Facies malleolaris medialis",
+      "en": "Medial malleolar facet of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-calcanea-posterior",
+    "names": {
+      "pl": "Powierzchnia stawowa piętowa tylna",
+      "la": "Facies articularis calcanea posterior",
+      "en": "Posterior calcaneal articular facet"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "processus-posterior-tali",
+    "names": {
+      "pl": "Wyrostek tylny kości skokowej",
+      "la": "Processus posterior tali",
+      "en": "Posterior process of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-tendinis-flexoris-hallucis-longi-tali",
+    "names": {
+      "pl": "Bruzda ścięgna m. zginacza długiego palucha (kość skokowa)",
+      "la": "Sulcus tendinis musculi flexoris hallucis longi",
+      "en": "Groove for tendon of flexor hallucis longus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-mediale-tali",
+    "names": {
+      "pl": "Guzek przyśrodkowy wyrostka tylnego",
+      "la": "Tuberculum mediale",
+      "en": "Medial tubercle of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-laterale-tali",
+    "names": {
+      "pl": "Guzek boczny wyrostka tylnego",
+      "la": "Tuberculum laterale",
+      "en": "Lateral tubercle of talus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "talus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-talaris-anterior",
+    "names": {
+      "pl": "Powierzchnia stawowa skokowa przednia",
+      "la": "Facies articularis talaris anterior",
+      "en": "Anterior talar articular surface"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-talaris-media",
+    "names": {
+      "pl": "Powierzchnia stawowa skokowa środkowa",
+      "la": "Facies articularis talaris media",
+      "en": "Middle talar articular surface"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-talaris-posterior",
+    "names": {
+      "pl": "Powierzchnia stawowa skokowa tylna",
+      "la": "Facies articularis talaris posterior",
+      "en": "Posterior talar articular surface"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-calcanei",
+    "names": {
+      "pl": "Bruzda kości piętowej",
+      "la": "Sulcus calcanei",
+      "en": "Calcaneal sulcus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "sinus-tarsi",
+    "names": {
+      "pl": "Zatoka stępu",
+      "la": "Sinus tarsi",
+      "en": "Tarsal sinus"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-cuboidea",
+    "names": {
+      "pl": "Powierzchnia stawowa sześcienna",
+      "la": "Facies articularis cuboidea",
+      "en": "Articular surface for cuboid"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "tuber-calcanei",
+    "names": {
+      "pl": "Guz piętowy",
+      "la": "Tuber calcanei",
+      "en": "Calcaneal tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "processus-medialis-tuberis-calcanei",
+    "names": {
+      "pl": "Wyrostek przyśrodkowy guza piętowego",
+      "la": "Processus medialis tuberis calcanei",
+      "en": "Medial process of calcaneal tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "processus-lateralis-tuberis-calcanei",
+    "names": {
+      "pl": "Wyrostek boczny guza piętowego",
+      "la": "Processus lateralis tuberis calcanei",
+      "en": "Lateral process of calcaneal tuberosity"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "sustentaculum-tali",
+    "names": {
+      "pl": "Podpórka kości skokowej",
+      "la": "Sustentaculum tali",
+      "en": "Sustentaculum tali"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "trochlea-fibularis",
+    "names": {
+      "pl": "Bloczek strzałkowy",
+      "la": "Trochlea fibularis",
+      "en": "Fibular trochlea"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-tendinis-fibularis-longi-calcanei",
+    "names": {
+      "pl": "Bruzda ścięgna m. strzałkowego długiego (kość piętowa)",
+      "la": "Sulcus tendinis musculi fibularis longi",
+      "en": "Groove for tendon of fibularis longus (calcaneus)"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "calcaneus",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-posterior-navicularis",
+    "names": {
+      "pl": "Powierzchnia stawowa tylna kości łódkowatej",
+      "la": "Facies articularis posterior ossis navicularis",
+      "en": "Posterior articular surface of navicular"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-naviculare",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-anterior-navicularis",
+    "names": {
+      "pl": "Powierzchnia stawowa przednia kości łódkowatej",
+      "la": "Facies articularis anterior ossis navicularis",
+      "en": "Anterior articular surface of navicular"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-naviculare",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-ossis-navicularis",
+    "names": {
+      "pl": "Guzowatość kości łódkowatej",
+      "la": "Tuberositas ossis navicularis",
+      "en": "Tuberosity of navicular"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-naviculare",
+    "paired": true
+  },
+  {
+    "id": "os-cuneiforme-mediale",
+    "names": {
+      "pl": "Kość klinowata przyśrodkowa",
+      "la": "Os cuneiforme mediale",
+      "en": "Medial cuneiform"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24518"
+    }
+  },
+  {
+    "id": "os-cuneiforme-intermedium",
+    "names": {
+      "pl": "Kość klinowata pośrednia",
+      "la": "Os cuneiforme intermedium",
+      "en": "Intermediate cuneiform"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24519"
+    }
+  },
+  {
+    "id": "os-cuneiforme-laterale",
+    "names": {
+      "pl": "Kość klinowata boczna",
+      "la": "Os cuneiforme laterale",
+      "en": "Lateral cuneiform"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA24520"
+    }
+  },
+  {
+    "id": "sulcus-tendinis-fibularis-longi-cuboidei",
+    "names": {
+      "pl": "Bruzda ścięgna m. strzałkowego długiego (kość sześcienna)",
+      "la": "Sulcus tendinis musculi fibularis longi",
+      "en": "Groove for tendon of fibularis longus (cuboid)"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-cuboideum",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-ossis-cuboidei",
+    "names": {
+      "pl": "Guzowatość kości sześciennej",
+      "la": "Tuberositas ossis cuboidei",
+      "en": "Tuberosity of cuboid"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-cuboideum",
+    "paired": true
+  },
+  {
+    "id": "basis-ossis-metatarsi",
+    "names": {
+      "pl": "Podstawa kości śródstopia",
+      "la": "Basis ossis metatarsi",
+      "en": "Base of metatarsal"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-ossis-metatarsi",
+    "names": {
+      "pl": "Trzon kości śródstopia",
+      "la": "Corpus ossis metatarsi",
+      "en": "Shaft of metatarsal"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-ossis-metatarsi",
+    "names": {
+      "pl": "Głowa kości śródstopia",
+      "la": "Caput ossis metatarsi",
+      "en": "Head of metatarsal"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberositas-ossis-metatarsi-quinti",
+    "names": {
+      "pl": "Guzowatość V kości śródstopia",
+      "la": "Tuberositas ossis metatarsi quinti",
+      "en": "Tuberosity of fifth metatarsal"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "os-metatarsi-v",
+    "paired": true
+  },
+  {
+    "id": "phalanx-proximalis-pedis",
+    "names": {
+      "pl": "Paliczek bliższy",
+      "la": "Phalanx proximalis",
+      "en": "Proximal phalanx of toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "phalanx-media-pedis",
+    "names": {
+      "pl": "Paliczek środkowy",
+      "la": "Phalanx media",
+      "en": "Middle phalanx of toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "phalanx-distalis-pedis",
+    "names": {
+      "pl": "Paliczek dalszy",
+      "la": "Phalanx distalis",
+      "en": "Distal phalanx of toe"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "basis-phalangis-pedis",
+    "names": {
+      "pl": "Podstawa paliczka",
+      "la": "Basis phalangis",
+      "en": "Base of phalanx"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-phalangis-pedis",
+    "names": {
+      "pl": "Trzon paliczka",
+      "la": "Corpus phalangis",
+      "en": "Shaft of phalanx"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-phalangis-pedis",
+    "names": {
+      "pl": "Głowa paliczka",
+      "la": "Caput phalangis",
+      "en": "Head of phalanx"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberositas-phalangis-distalis-pedis",
+    "names": {
+      "pl": "Guzowatość paliczka dalszego",
+      "la": "Tuberositas phalangis distalis",
+      "en": "Tuberosity of distal phalanx"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "phalanx-distalis-pedis",
+    "paired": true
+  },
+  {
+    "id": "linea-spiralis-femoris",
+    "names": {
+      "pl": "Kresa spiralna",
+      "la": "Linea spiralis",
+      "en": "Spiral line of femur"
+    },
+    "sectionIds": [
+      "ll-osteo"
+    ],
+    "partOf": "femur",
+    "paired": true
+  }
+]

@@ -7,6 +7,7 @@
  * „Podgląd jak student” → Zapisz (walidacja jak content:check, zapis do content/pins/<dział>.json).
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { autoViewCandidates, viewDistanceFor, type Vec3 } from '@/core/camera';
 import type { Pin, Pin3D } from '@/core/content/schemas';
 import { resolveName } from '@/core/names';
@@ -19,6 +20,7 @@ import { Button } from '@/ui/Button';
 import { loadPins, savePins, type SaveIssue } from './editorApi';
 import {
   chooseVisibleView,
+  wholeBoneTargets,
   draftFromHit,
   draftFromPin,
   draftProblems,
@@ -52,7 +54,8 @@ const plName = (id: string | null) => {
 type Status = { kind: 'info' | 'ok' | 'error'; text: string; issues?: SaveIssue[] } | null;
 
 export function EditorPage() {
-  const section = sections[0];
+  const [params, setParams] = useSearchParams();
+  const section = sections.find((s) => s.id === params.get('section')) ?? sections[0];
   const model = useMemo(() => (section?.modelIds[0] ? getModel(section.modelIds[0]) : undefined), [section]);
   const api = useRef<ViewerApi>(null);
   const webgl = useMemo(() => isWebGLAvailable(), []);
@@ -204,6 +207,79 @@ export function EditorPage() {
     });
   }, [model, section, pins, openDraft, bestView]);
 
+  /**
+   * Szkice szpilek „na całej kości” dla kości bez takiej szpilki: punkt = pierwsze trafienie promienia
+   * z kilku kierunków (przód, bok, przyśrodkowo, tył, góra, dół) w środek kości, ujęcie automatyczne.
+   */
+  const wholeBones = useCallback(() => {
+    const a = api.current;
+    if (!model || !section || !a) return;
+    const dirs: Vec3[] = [
+      [0, 0, 1],
+      [-1, 0, 0],
+      [1, 0, 0],
+      [0, 0, -1],
+      [0, 1, 0],
+      [0, -1, 0],
+    ];
+    const drafts: PinDraft[] = [];
+    const missed: string[] = [];
+    for (const mesh of wholeBoneTargets(model, pins)) {
+      const ref = model.meshes[mesh];
+      const b = a.getMeshBounds(mesh);
+      if (!ref || !b) continue;
+      let hit: { mesh: string; point: Vec3; normal: Vec3 } | null = null;
+      for (const d of dirs) {
+        const origin: Vec3 = [
+          b.center[0] + d[0] * b.radius * 4,
+          b.center[1] + d[1] * b.radius * 4,
+          b.center[2] + d[2] * b.radius * 4,
+        ];
+        const h = a.raycastFrom(origin, b.center);
+        if (h?.mesh === mesh) {
+          hit = h;
+          break;
+        }
+      }
+      if (!hit) {
+        missed.push(mesh);
+        continue;
+      }
+      drafts.push({
+        structureId: ref.structureId,
+        modelId: model.id,
+        sectionId: section.id,
+        ...(ref.side ? { side: ref.side } : {}),
+        anchor: { mesh, point: hit.point, normal: hit.normal },
+        camera: bestView(hit.point, hit.normal, mesh)?.view ?? null,
+        origin: 'auto',
+      });
+    }
+    if (!drafts.length)
+      return setStatus({ kind: 'info', text: 'Wszystkie kości mają już szpilkę na całej kości.' });
+    const [first, ...rest] = drafts;
+    setQueue(rest);
+    openDraft(first!);
+    setStatus({
+      kind: missed.length ? 'error' : 'info',
+      text:
+        `Szkice „cała kość”: ${drafts.length}. Sprawdź (P) i zapisz pojedynczo albo „Zapisz wszystkie”.` +
+        (missed.length ? ` Bez punktu: ${missed.join(', ')} — postaw ręcznie.` : ''),
+    });
+  }, [model, section, pins, openDraft, bestView]);
+
+  /** Zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice). */
+  const saveAll = useCallback(async () => {
+    const all = [draft, ...queue].filter((d): d is PinDraft => !!d && draftProblems(d).length === 0);
+    if (!all.length) return;
+    let next = pins;
+    for (const d of all) next = upsertPin(next, finalizeDraft(d, next, today()));
+    if (await persist(next, `Zapisano ${all.length} szpilek naraz.`)) {
+      setQueue([]);
+      openDraft(null);
+    }
+  }, [draft, queue, pins, persist, openDraft]);
+
   // Skróty klawiszowe (poza polami tekstowymi): C — zapisz ujęcie, A — ujęcie automatyczne, P — podgląd, Esc — anuluj.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -229,6 +305,7 @@ export function EditorPage() {
       <div className="relative h-viewport md:h-dvh md:flex-1">
         {webgl ? (
           <ModelViewer
+            key={model.id}
             model={model}
             selectedMesh={preview ? null : (draft?.anchor.mesh ?? null)}
             onPick={handlePick}
@@ -255,11 +332,27 @@ export function EditorPage() {
       </div>
 
       <aside className="flex w-full flex-col gap-4 overflow-y-auto border-border bg-surface p-4 md:w-96 md:border-l">
-        <header className="flex items-baseline justify-between gap-2">
+        <header className="flex flex-col gap-2">
           <h1 className="text-xl font-semibold">Edytor szpilek (dev)</h1>
-          <span className="text-xs text-text-muted">
-            {section.id} · {pins3d.length} szp.
-          </span>
+          <label className="flex items-center justify-between gap-2 text-sm">
+            <select
+              value={section.id}
+              onChange={(e) => {
+                setDraft(null);
+                setQueue([]);
+                setPreview(false);
+                setParams({ section: e.target.value });
+              }}
+              className="min-h-touch flex-1 rounded-md border border-border bg-surface px-2 text-text"
+            >
+              {sections.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.names.pl}
+                </option>
+              ))}
+            </select>
+            <span className="text-xs text-text-muted">{pins3d.length} szp.</span>
+          </label>
         </header>
 
         {status && (
@@ -292,7 +385,11 @@ export function EditorPage() {
               <h2 className="font-semibold">{draft.id ?? 'Nowa szpilka'}</h2>
               <span className="text-xs text-text-muted">
                 {draft.anchor.mesh}
-                {draft.origin === 'hotspot' ? ' · z importu' : ''}
+                {draft.origin === 'hotspot'
+                  ? ' · z importu'
+                  : draft.origin === 'auto'
+                    ? ' · automatyczny'
+                    : ''}
               </span>
             </div>
 
@@ -341,7 +438,14 @@ export function EditorPage() {
                 Usuń szpilkę
               </Button>
             )}
-            {queue.length > 0 && <p className="text-xs text-text-muted">W kolejce importu: {queue.length}</p>}
+            {queue.length > 0 && (
+              <div className="flex items-center justify-between gap-2 text-xs text-text-muted">
+                <span>W kolejce: {queue.length}</span>
+                <Button variant="ghost" className="text-sm" onClick={saveAll} disabled={busy}>
+                  Zapisz wszystkie ({queue.length + 1})
+                </Button>
+              </div>
+            )}
           </section>
         )}
 
@@ -351,6 +455,9 @@ export function EditorPage() {
             <div className="flex gap-1">
               <Button variant="ghost" className="text-sm" onClick={importHotspots}>
                 Importuj hotspoty
+              </Button>
+              <Button variant="ghost" className="text-sm" onClick={wholeBones}>
+                Szkice: całe kości
               </Button>
               <Button
                 variant="ghost"

@@ -152,3 +152,15 @@ describe('nazwy własne', () => {
     expect(await s.names.listOverrides()).toHaveLength(1);
   });
 });
+
+describe('trening', () => {
+  it('każda odpowiedź od razu zmienia postęp i trafia do logu', async () => {
+    const r = repo();
+    const base = { sessionId: 'd1', pinId: 'p3d.ul-osteo.0001', structureId: 's1', msToReveal: 900 };
+    expect((await r.recordDrillAnswer({ ...base, grade: 'known', at: 1 })).box).toBe(1);
+    expect((await r.recordDrillAnswer({ ...base, grade: 'known', at: 2 })).box).toBe(2);
+    const p = await r.recordDrillAnswer({ ...base, grade: 'unknown', at: 3 });
+    expect(p).toMatchObject({ box: 1, seen: 3, known: 2, unknown: 1 });
+    expect(await r.getProgress()).toHaveLength(1);
+  });
+});

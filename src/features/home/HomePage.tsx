@@ -54,9 +54,15 @@ export function HomePage() {
               ) : (
                 <Button disabled>{t('home.startExam')}</Button>
               )}
-              <Button variant="secondary" disabled title={t('home.comingSoon')}>
-                {t('home.startDrill')} · {t('home.comingSoon')}
-              </Button>
+              {count > 0 ? (
+                <Link to={`/drill?section=${section.id}`} className={buttonClass('secondary')}>
+                  {t('home.startDrill')}
+                </Link>
+              ) : (
+                <Button variant="secondary" disabled>
+                  {t('home.startDrill')}
+                </Button>
+              )}
             </div>
           </Card>
         );

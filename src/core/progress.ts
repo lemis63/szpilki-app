@@ -110,3 +110,33 @@ export function examToRecords(
     progress,
   };
 }
+
+export interface DrillAnswer {
+  sessionId: string;
+  pinId: string;
+  structureId: string;
+  grade: Grade;
+  at: number;
+  msToReveal: number;
+}
+
+/** Odpowiedź w treningu: log (id unikalne w sesji dzięki czasowi) + nowy postęp szpilki. */
+export function drillAnswerRecords(
+  answer: DrillAnswer,
+  previous: PinProgress | undefined,
+): { review: ReviewLog; progress: PinProgress } {
+  return {
+    review: {
+      id: `${answer.sessionId}:${answer.pinId}:${answer.at}`,
+      pinId: answer.pinId,
+      structureId: answer.structureId,
+      result: answer.grade,
+      timedOut: false,
+      mode: 'drill',
+      sessionId: answer.sessionId,
+      at: answer.at,
+      msToReveal: answer.msToReveal,
+    },
+    progress: applyGrade(previous, answer.pinId, answer.grade, answer.at),
+  };
+}

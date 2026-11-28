@@ -74,6 +74,13 @@ export const en: Messages = {
   'exam.resultNotFound': 'This result was not found on this device.',
   'home.lastExam': 'Last exam: {pct}% · {status} · {date}',
 
+  'drill.title': 'Drill',
+  'drill.stats': '{known} known · {unknown} not known',
+  'drill.mastered': 'Mastered: {mastered} of {total}',
+  'drill.finish': 'Finish',
+  'drill.noPins': 'There are no pins in this section yet.',
+  'drill.saveFailed': 'Could not save progress on this device — the drill continues without saving.',
+
   'names.edit': 'Edit name',
   'names.dialog.title': 'Name for your university',
   'names.dialog.hint':

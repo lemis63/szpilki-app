@@ -79,6 +79,13 @@ export const pl = {
   'exam.resultNotFound': 'Nie znaleziono tego wyniku na tym urządzeniu.',
   'home.lastExam': 'Ostatni egzamin: {pct}% · {status} · {date}',
 
+  'drill.title': 'Trening',
+  'drill.stats': '{known} znam · {unknown} nie znam',
+  'drill.mastered': 'Opanowane: {mastered} z {total}',
+  'drill.finish': 'Zakończ',
+  'drill.noPins': 'W tym dziale nie ma jeszcze szpilek.',
+  'drill.saveFailed': 'Nie udało się zapisać postępu na tym urządzeniu — trening działa dalej bez zapisu.',
+
   'names.edit': 'Edytuj nazwę',
   'names.dialog.title': 'Nazwa pod Twoją uczelnię',
   'names.dialog.hint':

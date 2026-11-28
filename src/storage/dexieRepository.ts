@@ -4,7 +4,13 @@
  */
 import { Dexie, type EntityTable } from 'dexie';
 import type { NameOverride } from '@/core/names';
-import { examToRecords, type ExamRecord, type PinProgress, type ReviewLog } from '@/core/progress';
+import {
+  drillAnswerRecords,
+  examToRecords,
+  type ExamRecord,
+  type PinProgress,
+  type ReviewLog,
+} from '@/core/progress';
 import type { ExamState } from '@/core/session';
 import type { NamesRepository } from './NamesRepository';
 import type { ProgressRepository } from './ProgressRepository';
@@ -76,6 +82,15 @@ export function openDexieStorage(dbName = 'szpilki'): DexieStorage {
     },
 
     getProgress: () => db.progress.toArray(),
+
+    async recordDrillAnswer(answer) {
+      return db.transaction('rw', [db.reviews, db.progress], async () => {
+        const { review, progress } = drillAnswerRecords(answer, await db.progress.get(answer.pinId));
+        await db.reviews.put(review);
+        await db.progress.put(progress);
+        return progress;
+      });
+    },
 
     async saveActiveExam(exam) {
       if (exam && exam.phase !== 'finished') await db.kv.put({ key: ACTIVE_EXAM, value: exam });

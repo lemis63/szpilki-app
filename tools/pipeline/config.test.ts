@@ -82,3 +82,26 @@ describe('checkBuiltModel', () => {
     expect(out.join('\n')).toMatch(/rozmiar/);
   });
 });
+
+describe('kości nieparzyste', () => {
+  it('mesh bez strony: nazwa = struktura', () => {
+    const cfg = base();
+    cfg.meshes[0] = {
+      name: 'os-sacrum',
+      structureId: 'os-sacrum',
+      source: { file: 'bp3d/FJ3393.obj' },
+      targetTriangles: 5000,
+    } as never;
+    expect(issues(cfg)).toEqual([]);
+  });
+  it('przyrostek strony bez strony jest błędem', () => {
+    const cfg = base();
+    cfg.meshes[0] = {
+      name: 'os-sacrum_R',
+      structureId: 'os-sacrum',
+      source: { file: 'bp3d/FJ3393.obj' },
+      targetTriangles: 5000,
+    } as never;
+    expect(issues(cfg).join()).toMatch(/musi brzmieć „os-sacrum”/);
+  });
+});

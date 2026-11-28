@@ -1,6 +1,6 @@
 // Schemat konfiguracji pipeline modeli 3D (tools/pipeline/configs/<modelId>.json).
 import { z } from 'zod';
-import { MESH_NAME_RE, SLUG_RE } from '../../src/core/content/schemas';
+import { MESH_NAME_RE, meshNameFor, SLUG_RE } from '../../src/core/content/schemas';
 
 const axis = z.enum(['X', 'Y', 'Z', '-X', '-Y', '-Z']);
 
@@ -8,7 +8,8 @@ export const meshJob = z.strictObject({
   /** Nazwa mesha w wynikowym .glb: <structureId>_<L|R>. */
   name: z.string().regex(MESH_NAME_RE),
   structureId: z.string().regex(SLUG_RE),
-  side: z.enum(['L', 'R']),
+  /** Strona kości parzystej; brak = kość nieparzysta (kręg, kość krzyżowa). */
+  side: z.enum(['L', 'R']).optional(),
   source: z.strictObject({
     /** Ścieżka względem katalogu źródeł (PIPELINE_SOURCES, domyślnie tools/pipeline/sources/). */
     file: z.string().regex(/\.(stl|obj|glb|gltf|blend)$/i, 'obsługiwane: .stl .obj .glb .gltf .blend'),
@@ -61,11 +62,11 @@ export const pipelineConfig = z
           message: `powtórzona nazwa „${m.name}”`,
         });
       seen.add(m.name);
-      if (m.name !== `${m.structureId}_${m.side}`)
+      if (m.name !== meshNameFor(m.structureId, m.side))
         ctx.addIssue({
           code: 'custom',
           path: ['meshes', i, 'name'],
-          message: `nazwa musi brzmieć „${m.structureId}_${m.side}”`,
+          message: `nazwa musi brzmieć „${meshNameFor(m.structureId, m.side)}”`,
         });
     });
     const total = cfg.meshes.reduce((s, m) => s + m.targetTriangles, 0);

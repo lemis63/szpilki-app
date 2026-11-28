@@ -36,29 +36,43 @@ export function descendantsOf(structures: readonly Structure[], rootId: string):
   return out;
 }
 
+export interface RankOptions {
+  /** Dział edytowanego modelu — bez frazy pokazujemy też jego cechy ogólne (bez kości nadrzędnej). */
+  sectionId?: string;
+  /** Struktury mające własny mesh (całe kości) — nie są „cechami ogólnymi”. */
+  meshStructures?: ReadonlySet<string>;
+  limit?: number;
+}
+
 /**
- * Struktury do wyboru dla szpilki: pasujące do zapytania (wszystkie słowa w PL/LA/EN),
- * najpierw kość trafionego mesha i jej części (na każdym poziomie). Pusta fraza = tylko kość i jej części.
+ * Struktury do wyboru dla szpilki: pasujące do zapytania (wszystkie słowa w PL/LA/EN).
+ * Kolejność: kość trafionego mesha → jej części (wszystkie poziomy) → cechy ogólne działu (np. wyrostek kolczysty,
+ * wspólny dla wielu kręgów) → reszta. Pusta fraza = tylko trzy pierwsze grupy.
  */
 export function rankStructures(
   structures: readonly Structure[],
   query: string,
   boneId: string | null,
-  limit?: number,
+  opts: RankOptions = {},
 ): Structure[] {
   const words = normalizeSearch(query).split(/s+/).filter(Boolean);
   const onBoneIds = boneId ? descendantsOf(structures, boneId) : new Set<string>();
-  const onBone = (s: Structure) => onBoneIds.has(s.id);
+  const isGeneric = (s: Structure) =>
+    opts.sectionId !== undefined &&
+    s.sectionIds.includes(opts.sectionId) &&
+    !s.partOf &&
+    !opts.meshStructures?.has(s.id);
+  const rank = (s: Structure) => (s.id === boneId ? 0 : onBoneIds.has(s.id) ? 1 : isGeneric(s) ? 2 : 3);
   const matches = structures.filter((s) => {
     if (s.deprecated) return false;
-    if (!words.length) return onBone(s);
+    if (!words.length) return rank(s) < 3;
     const hay = normalizeSearch(`${s.names.pl} ${s.names.la} ${s.names.en ?? ''} ${s.id}`);
     return words.every((w) => hay.includes(w));
   });
   return matches
-    .map((s, i) => ({ s, i, rank: s.id === boneId ? 0 : onBone(s) ? 1 : 2 }))
-    .sort((a, b) => a.rank - b.rank || a.i - b.i)
-    .slice(0, limit ?? (words.length ? 15 : 80))
+    .map((s, i) => ({ s, i, r: rank(s) }))
+    .sort((a, b) => a.r - b.r || a.i - b.i)
+    .slice(0, opts.limit ?? (words.length ? 15 : 80))
     .map((x) => x.s);
 }
 

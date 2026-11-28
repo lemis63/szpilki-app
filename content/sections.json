@@ -22,5 +22,17 @@
     ],
     "plateIds": [],
     "order": 2
+  },
+  {
+    "id": "spine-osteo",
+    "names": {
+      "pl": "Osteologia kręgosłupa",
+      "en": "Vertebral column osteology"
+    },
+    "modelIds": [
+      "spine-osteo"
+    ],
+    "plateIds": [],
+    "order": 3
   }
 ]

@@ -2,9 +2,14 @@
 import type { ChapterMigration } from './migrateChapter';
 import { writeMigration } from './migrateChapter';
 import { llOsteo } from './chapters/ll-osteo';
+import { spineOsteo } from './chapters/spine-osteo';
 import { ulOsteo } from './chapters/ul-osteo';
 
-const CHAPTERS: Record<string, ChapterMigration> = { 'ul-osteo': ulOsteo, 'll-osteo': llOsteo };
+const CHAPTERS: Record<string, ChapterMigration> = {
+  'ul-osteo': ulOsteo,
+  'll-osteo': llOsteo,
+  'spine-osteo': spineOsteo,
+};
 
 const name = process.argv[2];
 const cfg = name ? CHAPTERS[name] : undefined;

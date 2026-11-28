@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "os-sacrum",
+    "names": {
+      "pl": "Kość krzyżowa",
+      "la": "Os sacrum",
+      "en": "Sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA16202"
+    }
+  },
+  {
+    "id": "vertebra-cervicalis-iii",
+    "names": {
+      "pl": "Kręg szyjny C3",
+      "la": "Vertebra cervicalis III",
+      "en": "Third cervical vertebra (C3)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12521"
+    }
+  },
+  {
+    "id": "vertebra-cervicalis-iv",
+    "names": {
+      "pl": "Kręg szyjny C4",
+      "la": "Vertebra cervicalis IV",
+      "en": "Fourth cervical vertebra (C4)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12522"
+    }
+  },
+  {
+    "id": "vertebra-cervicalis-v",
+    "names": {
+      "pl": "Kręg szyjny C5",
+      "la": "Vertebra cervicalis V",
+      "en": "Fifth cervical vertebra (C5)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12523"
+    }
+  },
+  {
+    "id": "vertebra-cervicalis-vi",
+    "names": {
+      "pl": "Kręg szyjny C6",
+      "la": "Vertebra cervicalis VI",
+      "en": "Sixth cervical vertebra (C6)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12524"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-i",
+    "names": {
+      "pl": "Kręg piersiowy Th1",
+      "la": "Vertebra thoracica I",
+      "en": "First thoracic vertebra (T1)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9165"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-ii",
+    "names": {
+      "pl": "Kręg piersiowy Th2",
+      "la": "Vertebra thoracica II",
+      "en": "Second thoracic vertebra (T2)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9187"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-iii",
+    "names": {
+      "pl": "Kręg piersiowy Th3",
+      "la": "Vertebra thoracica III",
+      "en": "Third thoracic vertebra (T3)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9209"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-iv",
+    "names": {
+      "pl": "Kręg piersiowy Th4",
+      "la": "Vertebra thoracica IV",
+      "en": "Fourth thoracic vertebra (T4)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9248"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-v",
+    "names": {
+      "pl": "Kręg piersiowy Th5",
+      "la": "Vertebra thoracica V",
+      "en": "Fifth thoracic vertebra (T5)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9922"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-vi",
+    "names": {
+      "pl": "Kręg piersiowy Th6",
+      "la": "Vertebra thoracica VI",
+      "en": "Sixth thoracic vertebra (T6)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9945"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-vii",
+    "names": {
+      "pl": "Kręg piersiowy Th7",
+      "la": "Vertebra thoracica VII",
+      "en": "Seventh thoracic vertebra (T7)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9968"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-viii",
+    "names": {
+      "pl": "Kręg piersiowy Th8",
+      "la": "Vertebra thoracica VIII",
+      "en": "Eighth thoracic vertebra (T8)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9991"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-ix",
+    "names": {
+      "pl": "Kręg piersiowy Th9",
+      "la": "Vertebra thoracica IX",
+      "en": "Ninth thoracic vertebra (T9)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA10014"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-x",
+    "names": {
+      "pl": "Kręg piersiowy Th10",
+      "la": "Vertebra thoracica X",
+      "en": "Tenth thoracic vertebra (T10)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA10037"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-xi",
+    "names": {
+      "pl": "Kręg piersiowy Th11",
+      "la": "Vertebra thoracica XI",
+      "en": "Eleventh thoracic vertebra (T11)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA10059"
+    }
+  },
+  {
+    "id": "vertebra-thoracica-xii",
+    "names": {
+      "pl": "Kręg piersiowy Th12",
+      "la": "Vertebra thoracica XII",
+      "en": "Twelfth thoracic vertebra (T12)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA10081"
+    }
+  },
+  {
+    "id": "vertebra-lumbalis-i",
+    "names": {
+      "pl": "Kręg lędźwiowy L1",
+      "la": "Vertebra lumbalis I",
+      "en": "First lumbar vertebra (L1)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13072"
+    }
+  },
+  {
+    "id": "vertebra-lumbalis-ii",
+    "names": {
+      "pl": "Kręg lędźwiowy L2",
+      "la": "Vertebra lumbalis II",
+      "en": "Second lumbar vertebra (L2)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13073"
+    }
+  },
+  {
+    "id": "vertebra-lumbalis-iii",
+    "names": {
+      "pl": "Kręg lędźwiowy L3",
+      "la": "Vertebra lumbalis III",
+      "en": "Third lumbar vertebra (L3)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13074"
+    }
+  },
+  {
+    "id": "vertebra-lumbalis-iv",
+    "names": {
+      "pl": "Kręg lędźwiowy L4",
+      "la": "Vertebra lumbalis IV",
+      "en": "Fourth lumbar vertebra (L4)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13075"
+    }
+  },
+  {
+    "id": "vertebra-lumbalis-v",
+    "names": {
+      "pl": "Kręg lędźwiowy L5",
+      "la": "Vertebra lumbalis V",
+      "en": "Fifth lumbar vertebra (L5)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13076"
+    }
+  },
+  {
+    "id": "atlas",
+    "names": {
+      "pl": "Atlas (C1)",
+      "la": "Atlas",
+      "en": "Atlas (C1)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12519"
+    }
+  },
+  {
+    "id": "axis",
+    "names": {
+      "pl": "Obrotnik (C2)",
+      "la": "Axis",
+      "en": "Axis (C2)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12520"
+    }
+  },
+  {
+    "id": "vertebra-prominens",
+    "names": {
+      "pl": "Kręg wystający (C7)",
+      "la": "Vertebra prominens",
+      "en": "Vertebra prominens (C7)"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA12525"
+    }
+  },
+  {
+    "id": "os-coccygis",
+    "names": {
+      "pl": "Kość guziczna",
+      "la": "Os coccygis",
+      "en": "Coccyx"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "promontorium",
+    "names": {
+      "pl": "Promontorium (przylądek)",
+      "la": "Promontorium",
+      "en": "Sacral promontory"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "foramen-intervertebrale",
+    "names": {
+      "pl": "Otwór międzykręgowy",
+      "la": "Foramen intervertebrale",
+      "en": "Intervertebral foramen"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "corpus-vertebrae",
+    "names": {
+      "pl": "Trzon kręgu",
+      "la": "Corpus vertebrae",
+      "en": "Vertebral body"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arcus-vertebrae",
+    "names": {
+      "pl": "Łuk kręgu",
+      "la": "Arcus vertebrae",
+      "en": "Vertebral arch"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "foramen-vertebrale",
+    "names": {
+      "pl": "Otwór kręgowy",
+      "la": "Foramen vertebrale",
+      "en": "Vertebral foramen"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "pediculus-arcus-vertebrae",
+    "names": {
+      "pl": "Nasada łuku kręgu",
+      "la": "Pediculus arcus vertebrae",
+      "en": "Pedicle of vertebral arch"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lamina-arcus-vertebrae",
+    "names": {
+      "pl": "Blaszka łuku kręgu",
+      "la": "Lamina arcus vertebrae",
+      "en": "Lamina of vertebral arch"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "incisura-vertebralis-superior",
+    "names": {
+      "pl": "Wcięcie kręgowe górne",
+      "la": "Incisura vertebralis superior",
+      "en": "Superior vertebral notch"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "incisura-vertebralis-inferior",
+    "names": {
+      "pl": "Wcięcie kręgowe dolne",
+      "la": "Incisura vertebralis inferior",
+      "en": "Inferior vertebral notch"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-spinosus",
+    "names": {
+      "pl": "Wyrostek kolczysty",
+      "la": "Processus spinosus",
+      "en": "Spinous process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-transversus",
+    "names": {
+      "pl": "Wyrostek poprzeczny",
+      "la": "Processus transversus",
+      "en": "Transverse process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-articularis-superior",
+    "names": {
+      "pl": "Wyrostek stawowy górny",
+      "la": "Processus articularis superior",
+      "en": "Superior articular process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-articularis-inferior",
+    "names": {
+      "pl": "Wyrostek stawowy dolny",
+      "la": "Processus articularis inferior",
+      "en": "Inferior articular process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "uncus-corporis-vertebrae-cervicalis",
+    "names": {
+      "pl": "Haki trzonu kręgu szyjnego",
+      "la": "Uncus corporis vertebrae cervicalis",
+      "en": "Uncus of body of cervical vertebra"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-spinosus-bifidus",
+    "names": {
+      "pl": "Rozdwojony wyrostek kolczysty",
+      "la": "Processus spinosus bifidus",
+      "en": "Bifid spinous process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "foramen-transversarium",
+    "names": {
+      "pl": "Otwór wyrostka poprzecznego",
+      "la": "Foramen transversarium",
+      "en": "Transverse foramen"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "tuberculum-anterius-processus-transversi",
+    "names": {
+      "pl": "Guzek przedni wyrostka poprzecznego",
+      "la": "Tuberculum anterius processus transversi",
+      "en": "Anterior tubercle of transverse process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "tuberculum-posterius-processus-transversi",
+    "names": {
+      "pl": "Guzek tylny wyrostka poprzecznego",
+      "la": "Tuberculum posterius processus transversi",
+      "en": "Posterior tubercle of transverse process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "sulcus-nervi-spinalis",
+    "names": {
+      "pl": "Bruzda nerwu rdzeniowego",
+      "la": "Sulcus nervi spinalis",
+      "en": "Groove for spinal nerve"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "tuberculum-caroticum",
+    "names": {
+      "pl": "Guzek tętnicy szyjnej",
+      "la": "Tuberculum caroticum",
+      "en": "Carotid tubercle"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arcus-anterior-atlantis",
+    "names": {
+      "pl": "Łuk przedni atlasu",
+      "la": "Arcus anterior atlantis",
+      "en": "Anterior arch of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "arcus-posterior-atlantis",
+    "names": {
+      "pl": "Łuk tylny atlasu",
+      "la": "Arcus posterior atlantis",
+      "en": "Posterior arch of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "tuberculum-anterius-atlantis",
+    "names": {
+      "pl": "Guzek przedni atlasu",
+      "la": "Tuberculum anterius atlantis",
+      "en": "Anterior tubercle of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "tuberculum-posterius-atlantis",
+    "names": {
+      "pl": "Guzek tylny atlasu",
+      "la": "Tuberculum posterius atlantis",
+      "en": "Posterior tubercle of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "fovea-dentis",
+    "names": {
+      "pl": "Dołek zęba",
+      "la": "Fovea dentis",
+      "en": "Facet for dens"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "sulcus-arteriae-vertebralis",
+    "names": {
+      "pl": "Bruzda tętnicy kręgowej",
+      "la": "Sulcus arteriae vertebralis",
+      "en": "Groove for vertebral artery"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "massae-laterales-atlantis",
+    "names": {
+      "pl": "Części boczne atlasu",
+      "la": "Massae laterales atlantis",
+      "en": "Lateral masses of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "fovea-articularis-superior-atlantis",
+    "names": {
+      "pl": "Dołek stawowy górny atlasu",
+      "la": "Fovea articularis superior atlantis",
+      "en": "Superior articular facet of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "fovea-articularis-inferior-atlantis",
+    "names": {
+      "pl": "Dołek stawowy dolny atlasu",
+      "la": "Fovea articularis inferior atlantis",
+      "en": "Inferior articular facet of atlas"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "atlas",
+    "paired": false
+  },
+  {
+    "id": "dens-axis",
+    "names": {
+      "pl": "Ząb obrotnika",
+      "la": "Dens axis",
+      "en": "Dens of axis"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "axis",
+    "paired": false
+  },
+  {
+    "id": "apex-dentis",
+    "names": {
+      "pl": "Wierzchołek zęba",
+      "la": "Apex dentis",
+      "en": "Apex of dens"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "axis",
+    "paired": false
+  },
+  {
+    "id": "facies-articularis-anterior-dentis",
+    "names": {
+      "pl": "Powierzchnia stawowa przednia zęba",
+      "la": "Facies articularis anterior dentis",
+      "en": "Anterior articular facet of dens"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "axis",
+    "paired": false
+  },
+  {
+    "id": "facies-articularis-posterior-dentis",
+    "names": {
+      "pl": "Powierzchnia stawowa tylna zęba",
+      "la": "Facies articularis posterior dentis",
+      "en": "Posterior articular facet of dens"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "axis",
+    "paired": false
+  },
+  {
+    "id": "facies-articularis-superior-axis",
+    "names": {
+      "pl": "Powierzchnia stawowa górna obrotnika",
+      "la": "Facies articularis superior axis",
+      "en": "Superior articular facet of axis"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "axis",
+    "paired": false
+  },
+  {
+    "id": "fovea-costalis-superior",
+    "names": {
+      "pl": "Dołek żebrowy górny",
+      "la": "Fovea costalis superior",
+      "en": "Superior costal facet"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "fovea-costalis-inferior",
+    "names": {
+      "pl": "Dołek żebrowy dolny",
+      "la": "Fovea costalis inferior",
+      "en": "Inferior costal facet"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "fovea-costalis-processus-transversi",
+    "names": {
+      "pl": "Dołek żebrowy wyrostka poprzecznego",
+      "la": "Fovea costalis processus transversi",
+      "en": "Costal facet of transverse process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-accessorius",
+    "names": {
+      "pl": "Wyrostek dodatkowy",
+      "la": "Processus accessorius",
+      "en": "Accessory process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-costalis",
+    "names": {
+      "pl": "Wyrostek żebrowy",
+      "la": "Processus costalis",
+      "en": "Costal process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "processus-mammillaris",
+    "names": {
+      "pl": "Wyrostek suteczkowaty",
+      "la": "Processus mammillaris",
+      "en": "Mammillary process"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "basis-ossis-sacri",
+    "names": {
+      "pl": "Podstawa kości krzyżowej",
+      "la": "Basis ossis sacri",
+      "en": "Base of sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "apex-ossis-sacri",
+    "names": {
+      "pl": "Wierzchołek kości krzyżowej",
+      "la": "Apex ossis sacri",
+      "en": "Apex of sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "facies-auricularis-ossis-sacri",
+    "names": {
+      "pl": "Powierzchnia uchowata kości krzyżowej",
+      "la": "Facies auricularis ossis sacri",
+      "en": "Auricular surface of sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "tuberositas-sacralis",
+    "names": {
+      "pl": "Guzowatość krzyżowa",
+      "la": "Tuberositas sacralis",
+      "en": "Sacral tuberosity"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "facies-pelvina-ossis-sacri",
+    "names": {
+      "pl": "Powierzchnia miedniczna kości krzyżowej",
+      "la": "Facies pelvina ossis sacri",
+      "en": "Pelvic surface of sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "foramina-sacralia-pelvina",
+    "names": {
+      "pl": "Otwory krzyżowe miedniczne",
+      "la": "Foramina sacralia pelvina",
+      "en": "Anterior sacral foramina"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "canalis-sacralis",
+    "names": {
+      "pl": "Kanał kości krzyżowej",
+      "la": "Canalis sacralis",
+      "en": "Sacral canal"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "facies-dorsalis-ossis-sacri",
+    "names": {
+      "pl": "Powierzchnia grzbietowa kości krzyżowej",
+      "la": "Facies dorsalis ossis sacri",
+      "en": "Dorsal surface of sacrum"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "crista-sacralis-mediana",
+    "names": {
+      "pl": "Grzebień krzyżowy pośrodkowy",
+      "la": "Crista sacralis mediana",
+      "en": "Median sacral crest"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "crista-sacralis-intermedia",
+    "names": {
+      "pl": "Grzebień krzyżowy pośredni",
+      "la": "Crista sacralis intermedia",
+      "en": "Intermediate sacral crest"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "cornu-sacrale",
+    "names": {
+      "pl": "Róg krzyżowy",
+      "la": "Cornu sacrale",
+      "en": "Sacral horn"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "crista-sacralis-lateralis",
+    "names": {
+      "pl": "Grzebień krzyżowy boczny",
+      "la": "Crista sacralis lateralis",
+      "en": "Lateral sacral crest"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "foramina-sacralia-dorsalia",
+    "names": {
+      "pl": "Otwory krzyżowe grzbietowe",
+      "la": "Foramina sacralia dorsalia",
+      "en": "Dorsal sacral foramina"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "hiatus-sacralis",
+    "names": {
+      "pl": "Rozwór krzyżowy",
+      "la": "Hiatus sacralis",
+      "en": "Sacral hiatus"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-sacrum",
+    "paired": false
+  },
+  {
+    "id": "basis-ossis-coccygis",
+    "names": {
+      "pl": "Podstawa kości guzicznej",
+      "la": "Basis ossis coccygis",
+      "en": "Base of coccyx"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-coccygis",
+    "paired": false
+  },
+  {
+    "id": "cornua-coccygea",
+    "names": {
+      "pl": "Rogi guziczne",
+      "la": "Cornua coccygea",
+      "en": "Coccygeal cornua"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "partOf": "os-coccygis",
+    "paired": false
+  },
+  {
+    "id": "condylus-occipitalis",
+    "names": {
+      "pl": "Kłykieć potyliczny",
+      "la": "Condylus occipitalis",
+      "en": "Occipital condyle"
+    },
+    "sectionIds": [
+      "spine-osteo"
+    ],
+    "paired": false
+  }
+]

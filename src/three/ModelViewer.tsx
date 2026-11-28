@@ -52,7 +52,12 @@ export interface ViewerApi {
   /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
   getMeshBounds(name: string): { center: Vec3; radius: number } | null;
   /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu). */
-  raycastFrom(origin: Vec3, target: Vec3): { mesh: string; point: Vec3; normal: Vec3 } | null;
+  /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu albo tylko `onlyMesh`). */
+  raycastFrom(
+    origin: Vec3,
+    target: Vec3,
+    onlyMesh?: string,
+  ): { mesh: string; point: Vec3; normal: Vec3 } | null;
 }
 
 export interface ModelViewerLabels {
@@ -286,14 +291,14 @@ function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
         const center = sphere.center.clone().applyMatrix4(obj.matrixWorld);
         return { center: roundVec(center.toArray()), radius: sphere.radius };
       },
-      raycastFrom: (origin, target) => {
+      raycastFrom: (origin, target, onlyMesh) => {
         const o = new Vector3(...origin);
         const dir = new Vector3(...target).sub(o).normalize();
         visibilityRay.set(o, dir);
         visibilityRay.far = Infinity;
-        const hit = visibilityRay
-          .intersectObject(get().scene, true)
-          .find((h) => h.object instanceof Mesh && h.face);
+        const root = onlyMesh ? get().scene.getObjectByName(onlyMesh) : get().scene;
+        if (!root) return null;
+        const hit = visibilityRay.intersectObject(root, true).find((h) => h.object instanceof Mesh && h.face);
         if (!hit || !hit.face) return null;
         const normal = hit.face.normal.clone().transformDirection(hit.object.matrixWorld);
         return {

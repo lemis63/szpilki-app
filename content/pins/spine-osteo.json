@@ -1,0 +1,852 @@
+[
+  {
+    "id": "p3d.spine-osteo.0001",
+    "kind": "3d",
+    "structureId": "atlas",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "atlas",
+      "point": [
+        0.0001,
+        0.3397,
+        0.033
+      ],
+      "normal": [
+        0.224,
+        0.3111,
+        0.9236
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0324,
+        0.3846,
+        0.1662
+      ],
+      "target": [
+        0.0001,
+        0.3397,
+        0.033
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0002",
+    "kind": "3d",
+    "structureId": "axis",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "axis",
+      "point": [
+        0,
+        0.3236,
+        0.0308
+      ],
+      "normal": [
+        -0.3577,
+        0.3849,
+        0.8508
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0452,
+        0.3722,
+        0.1382
+      ],
+      "target": [
+        0,
+        0.3236,
+        0.0308
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0003",
+    "kind": "3d",
+    "structureId": "vertebra-cervicalis-iii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-cervicalis-iii",
+      "point": [
+        0,
+        0.2992,
+        0.0328
+      ],
+      "normal": [
+        -0.0132,
+        -0.9796,
+        0.2004
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0014,
+        0.1945,
+        0.097
+      ],
+      "target": [
+        0,
+        0.2992,
+        0.0328
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0004",
+    "kind": "3d",
+    "structureId": "vertebra-cervicalis-iv",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-cervicalis-iv",
+      "point": [
+        0,
+        0.2862,
+        0.0348
+      ],
+      "normal": [
+        -0.0294,
+        0.1273,
+        0.9914
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0034,
+        0.301,
+        0.1503
+      ],
+      "target": [
+        0,
+        0.2862,
+        0.0348
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0005",
+    "kind": "3d",
+    "structureId": "vertebra-cervicalis-v",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-cervicalis-v",
+      "point": [
+        0,
+        0.2738,
+        0.0366
+      ],
+      "normal": [
+        -0.0746,
+        -0.0613,
+        0.9953
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0093,
+        0.2661,
+        0.161
+      ],
+      "target": [
+        0,
+        0.2738,
+        0.0366
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0006",
+    "kind": "3d",
+    "structureId": "vertebra-cervicalis-vi",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-cervicalis-vi",
+      "point": [
+        0,
+        0.261,
+        0.0371
+      ],
+      "normal": [
+        0.0071,
+        0.9206,
+        0.3903
+      ]
+    },
+    "camera": {
+      "position": [
+        0.001,
+        0.386,
+        0.0901
+      ],
+      "target": [
+        0,
+        0.261,
+        0.0371
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0007",
+    "kind": "3d",
+    "structureId": "vertebra-prominens",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-prominens",
+      "point": [
+        0,
+        0.2462,
+        0.0328
+      ],
+      "normal": [
+        -0.0348,
+        0.9869,
+        0.1572
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0045,
+        0.3749,
+        0.1054
+      ],
+      "target": [
+        0,
+        0.2462,
+        0.0328
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0008",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-i",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-i",
+      "point": [
+        -0.0001,
+        0.2299,
+        0.0291
+      ],
+      "normal": [
+        -0.0151,
+        0.9214,
+        0.3882
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0016,
+        0.3219,
+        0.1578
+      ],
+      "target": [
+        -0.0001,
+        0.2299,
+        0.0291
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0009",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-ii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-ii",
+      "point": [
+        0,
+        0.2114,
+        0.027
+      ],
+      "normal": [
+        0.0657,
+        0.9385,
+        0.3389
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0067,
+        0.3067,
+        0.1528
+      ],
+      "target": [
+        0,
+        0.2114,
+        0.027
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0010",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-iii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-iii",
+      "point": [
+        0.0001,
+        0.1899,
+        0.0216
+      ],
+      "normal": [
+        -0.0486,
+        0.7859,
+        0.6165
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0077,
+        0.316,
+        0.1206
+      ],
+      "target": [
+        0.0001,
+        0.1899,
+        0.0216
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0011",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-iv",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-iv",
+      "point": [
+        0.0001,
+        0.1675,
+        0.0154
+      ],
+      "normal": [
+        -0.0273,
+        -0.1956,
+        0.9803
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0043,
+        0.1359,
+        0.1737
+      ],
+      "target": [
+        0.0001,
+        0.1675,
+        0.0154
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0012",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-v",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-v",
+      "point": [
+        0,
+        0.1364,
+        0.0098
+      ],
+      "normal": [
+        0.0363,
+        -0.1557,
+        0.9871
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0061,
+        0.1101,
+        0.1768
+      ],
+      "target": [
+        0,
+        0.1364,
+        0.0098
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0013",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-vi",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-vi",
+      "point": [
+        0,
+        0.1071,
+        0.0112
+      ],
+      "normal": [
+        0.2407,
+        -0.0868,
+        0.9667
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0408,
+        0.0924,
+        0.1751
+      ],
+      "target": [
+        0,
+        0.1071,
+        0.0112
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0014",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-vii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-vii",
+      "point": [
+        0.0002,
+        0.0784,
+        -0.0037
+      ],
+      "normal": [
+        -0.0626,
+        -0.9812,
+        0.1824
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0002,
+        0.0784,
+        0.1719
+      ],
+      "target": [
+        0.0002,
+        0.0784,
+        -0.0037
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0015",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-viii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-viii",
+      "point": [
+        -0.0001,
+        0.0513,
+        -0.0048
+      ],
+      "normal": [
+        0.1107,
+        -0.9124,
+        0.3939
+      ]
+    },
+    "camera": {
+      "position": [
+        0.046,
+        0.0461,
+        0.1592
+      ],
+      "target": [
+        -0.0001,
+        0.0513,
+        -0.0048
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0016",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-ix",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-ix",
+      "point": [
+        0,
+        0.0236,
+        -0.0029
+      ],
+      "normal": [
+        -0.022,
+        -0.9819,
+        0.1881
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        0.0236,
+        0.1684
+      ],
+      "target": [
+        0,
+        0.0236,
+        -0.0029
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0017",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-x",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-x",
+      "point": [
+        0,
+        -0.0037,
+        -0.0311
+      ],
+      "normal": [
+        -0.2359,
+        0.7703,
+        -0.5924
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.041,
+        0.1303,
+        -0.1341
+      ],
+      "target": [
+        0,
+        -0.0037,
+        -0.0311
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0018",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-xi",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-xi",
+      "point": [
+        0.0001,
+        -0.0296,
+        0.025
+      ],
+      "normal": [
+        -0.0158,
+        -0.9927,
+        0.1194
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0001,
+        -0.0296,
+        0.1888
+      ],
+      "target": [
+        0.0001,
+        -0.0296,
+        0.025
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0019",
+    "kind": "3d",
+    "structureId": "vertebra-thoracica-xii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-thoracica-xii",
+      "point": [
+        0,
+        -0.0563,
+        0.0417
+      ],
+      "normal": [
+        0.0395,
+        -0.9833,
+        0.1777
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        -0.0563,
+        0.1973
+      ],
+      "target": [
+        0,
+        -0.0563,
+        0.0417
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0020",
+    "kind": "3d",
+    "structureId": "vertebra-lumbalis-i",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-lumbalis-i",
+      "point": [
+        0,
+        -0.0885,
+        0.0431
+      ],
+      "normal": [
+        -0.0323,
+        -0.9789,
+        0.2017
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        -0.0885,
+        0.2243
+      ],
+      "target": [
+        0,
+        -0.0885,
+        0.0431
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0021",
+    "kind": "3d",
+    "structureId": "vertebra-lumbalis-ii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-lumbalis-ii",
+      "point": [
+        0,
+        -0.1161,
+        0.0597
+      ],
+      "normal": [
+        -0.1688,
+        0.3221,
+        0.9315
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.031,
+        -0.0569,
+        0.2309
+      ],
+      "target": [
+        0,
+        -0.1161,
+        0.0597
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0022",
+    "kind": "3d",
+    "structureId": "vertebra-lumbalis-iii",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-lumbalis-iii",
+      "point": [
+        0,
+        -0.1434,
+        0.059
+      ],
+      "normal": [
+        -0.0315,
+        -0.19,
+        0.9813
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0059,
+        -0.1787,
+        0.2416
+      ],
+      "target": [
+        0,
+        -0.1434,
+        0.059
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0023",
+    "kind": "3d",
+    "structureId": "vertebra-lumbalis-iv",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-lumbalis-iv",
+      "point": [
+        0,
+        -0.1711,
+        0.0553
+      ],
+      "normal": [
+        0.1654,
+        -0.4389,
+        0.8832
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0316,
+        -0.2549,
+        0.2238
+      ],
+      "target": [
+        0,
+        -0.1711,
+        0.0553
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0024",
+    "kind": "3d",
+    "structureId": "vertebra-lumbalis-v",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "vertebra-lumbalis-v",
+      "point": [
+        0,
+        -0.2024,
+        0.0443
+      ],
+      "normal": [
+        -0.0011,
+        -0.4874,
+        0.8732
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0002,
+        -0.3036,
+        0.2257
+      ],
+      "target": [
+        0,
+        -0.2024,
+        0.0443
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.spine-osteo.0025",
+    "kind": "3d",
+    "structureId": "os-sacrum",
+    "sectionId": "spine-osteo",
+    "createdAt": "2026-11-28",
+    "modelId": "spine-osteo",
+    "anchor": {
+      "mesh": "os-sacrum",
+      "point": [
+        0,
+        -0.2771,
+        -0.0371
+      ],
+      "normal": [
+        0.1463,
+        -0.0821,
+        0.9858
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0453,
+        -0.3025,
+        0.268
+      ],
+      "target": [
+        0,
+        -0.2771,
+        -0.0371
+      ],
+      "fov": 35
+    }
+  }
+]

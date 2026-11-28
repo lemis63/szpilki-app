@@ -6,16 +6,23 @@ import { rankStructures } from './pinLogic';
 export function StructurePicker({
   structures,
   boneId,
+  sectionId,
+  meshStructures,
   value,
   onChange,
 }: {
   structures: readonly Structure[];
   boneId: string | null;
+  sectionId: string;
+  meshStructures: ReadonlySet<string>;
   value: string | null;
   onChange: (id: string) => void;
 }) {
   const [query, setQuery] = useState('');
-  const results = useMemo(() => rankStructures(structures, query, boneId), [structures, query, boneId]);
+  const results = useMemo(
+    () => rankStructures(structures, query, boneId, { sectionId, meshStructures }),
+    [structures, query, boneId, sectionId, meshStructures],
+  );
 
   return (
     <div className="flex flex-col gap-2">

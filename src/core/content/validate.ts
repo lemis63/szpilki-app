@@ -4,6 +4,7 @@
  */
 import type { z } from 'zod';
 import {
+  meshNameFor,
   model3d,
   pinsFile,
   plate2d,
@@ -162,8 +163,8 @@ export function validateContent(
     for (const [mesh, ref] of Object.entries(m.meshes)) {
       if (!structureIds.has(ref.structureId))
         add(file, `meshes.${mesh}`, `nieznana struktura „${ref.structureId}”`);
-      const expected = `${ref.structureId}_${ref.side ?? ''}`;
-      if (ref.side && mesh !== expected)
+      const expected = meshNameFor(ref.structureId, ref.side);
+      if (mesh !== expected)
         add(file, `meshes.${mesh}`, `nazwa mesha powinna brzmieć „${expected}”`);
     }
     const hash = assets.hashOf(m.src);

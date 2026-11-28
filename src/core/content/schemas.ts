@@ -7,8 +7,13 @@ import { z } from 'zod';
 
 /** kebab-case ASCII, np. "tuberculum-majus-humeri". Stały na zawsze. */
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-/** Nazwa mesha w .glb: <structureId>_<L|R>, np. "humerus_R". */
-export const MESH_NAME_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*_(L|R)$/;
+/** Nazwa mesha w .glb: <structureId>_<L|R> dla kości parzystych (np. "humerus_R"), samo <structureId> dla nieparzystych (np. "os-sacrum"). */
+export const MESH_NAME_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*(?:_(L|R))?$/;
+
+/** Oczekiwana nazwa mesha dla struktury i strony. */
+export function meshNameFor(structureId: string, side?: 'L' | 'R'): string {
+  return side ? `${structureId}_${side}` : structureId;
+}
 /** Id szpilki: p3d.<sekcja>.<numer> / p2d.<sekcja>.<numer>, np. "p3d.ul-osteo.0001". */
 export const PIN_ID_RE = /^p(2d|3d)\.[a-z0-9-]+\.\d{4,}$/;
 

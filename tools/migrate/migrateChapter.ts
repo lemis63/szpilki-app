@@ -14,7 +14,7 @@ interface LegacyStructure {
 }
 interface LegacyEntity {
   id: string;
-  facts: { landmarks: string[] };
+  facts?: { landmarks?: string[] };
 }
 
 export interface ChapterMigration {
@@ -41,6 +41,10 @@ export interface ChapterMigration {
   fma?: Record<string, string>;
   /** Struktury dodane od zera (brakujące w starym słowniku), wstawiane na początek. */
   extra?: { id: string; names: StructureNames; partOf?: string; fma?: string }[];
+  /** Cechy ogólne (stare id) występujące na wielu kościach — nie dostają partOf z encji (np. wyrostek kolczysty). */
+  generic?: string[];
+  /** Czy struktury działu są parzyste (mają stronę L/P). Kręgosłup: false. Domyślnie true. */
+  paired?: boolean;
 }
 
 export interface MigrationResult {
@@ -58,9 +62,9 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
   for (const e of entities) {
     if (!(e.id in cfg.entityBone)) throw new Error(`Nieznana encja „${e.id}” — dopisz ją do entityBone`);
     const bone = cfg.entityBone[e.id];
-    for (const id of e.facts.landmarks) {
+    for (const id of e.facts?.landmarks ?? []) {
       if (!order.includes(id)) order.push(id);
-      if (bone && !partOf.has(id)) partOf.set(id, bone);
+      if (bone && !partOf.has(id) && !cfg.generic?.includes(id)) partOf.set(id, bone);
     }
   }
   for (const s of legacy) if (!order.includes(s.id) && !(s.id in cfg.drop)) order.push(s.id);
@@ -73,7 +77,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
       names: x.names,
       sectionIds: [cfg.section],
       ...(x.partOf ? { partOf: x.partOf } : {}),
-      paired: true,
+      paired: cfg.paired ?? true,
       ...(x.fma ? { refs: { fma: x.fma } } : {}),
     };
   });
@@ -97,7 +101,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
       names: { pl: src.names.pl, la, ...(en ? { en } : {}) },
       sectionIds: [cfg.section],
       ...(parent ? { partOf: parent } : {}),
-      paired: true,
+      paired: cfg.paired ?? true,
       ...(cfg.fma?.[id] ? { refs: { fma: cfg.fma[id] } } : {}),
     });
   }

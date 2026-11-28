@@ -219,3 +219,34 @@ describe('wholeBoneTargets', () => {
     ]);
   });
 });
+
+describe('cechy ogólne działu', () => {
+  const spine: Structure[] = [
+    {
+      id: 'vertebra-cervicalis-v',
+      names: { pl: 'Kręg szyjny C5', la: 'Vertebra cervicalis V' },
+      sectionIds: ['spine'],
+    },
+    { id: 'atlas', names: { pl: 'Atlas (C1)', la: 'Atlas' }, sectionIds: ['spine'] },
+    {
+      id: 'processus-spinosus',
+      names: { pl: 'Wyrostek kolczysty', la: 'Processus spinosus' },
+      sectionIds: ['spine'],
+    },
+    {
+      id: 'dens-axis',
+      names: { pl: 'Ząb obrotnika', la: 'Dens axis' },
+      sectionIds: ['spine'],
+      partOf: 'axis',
+    },
+    { id: 'femur', names: { pl: 'Kość udowa', la: 'Femur' }, sectionIds: ['ll'] },
+  ];
+  const meshStructures = new Set(['vertebra-cervicalis-v', 'atlas', 'axis']);
+  it('kręg bez własnych części: kręg, potem cechy ogólne działu (bez innych kręgów i obcych działów)', () => {
+    expect(
+      rankStructures(spine, '', 'vertebra-cervicalis-v', { sectionId: 'spine', meshStructures }).map(
+        (x) => x.id,
+      ),
+    ).toEqual(['vertebra-cervicalis-v', 'processus-spinosus']);
+  });
+});

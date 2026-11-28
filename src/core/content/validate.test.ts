@@ -179,3 +179,27 @@ describe('validateContent', () => {
     expect(messages(input).join()).toMatch(/nieznany model „nie-ma”/);
   });
 });
+
+describe('kości nieparzyste', () => {
+  function withSacrum(meshes: Record<string, unknown>) {
+    const input = fixture();
+    (input.structures[0]!.data as Record<string, unknown>[]).push({
+      id: 'os-sacrum',
+      names: { pl: 'Kość krzyżowa', la: 'Os sacrum' },
+      sectionIds: ['ul-osteo'],
+      paired: false,
+    });
+    (input.models[0]!.data as Record<string, unknown>).meshes = { humerus_R: { structureId: 'humerus', side: 'R' }, ...meshes };
+    return input;
+  }
+
+  it('mesh bez strony nazywa się jak struktura', () => {
+    expect(messages(withSacrum({ 'os-sacrum': { structureId: 'os-sacrum' } }))).toEqual([]);
+  });
+
+  it('mesh z przyrostkiem strony bez strony w opisie jest błędem', () => {
+    expect(messages(withSacrum({ 'os-sacrum_R': { structureId: 'os-sacrum' } })).join()).toMatch(
+      /powinna brzmieć „os-sacrum”/,
+    );
+  });
+});

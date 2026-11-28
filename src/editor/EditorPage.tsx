@@ -241,6 +241,20 @@ export function EditorPage() {
           break;
         }
       }
+      // Zapas: środek bryły otaczającej bywa poza kością (np. kręg z długim wyrostkiem kolczystym) i promień
+      // trafia najpierw sąsiada — wtedy szukamy punktu tylko na tej kości, z ujęciem, z którego punkt widać.
+      for (const d of hit ? [] : dirs) {
+        const origin: Vec3 = [
+          b.center[0] + d[0] * b.radius * 4,
+          b.center[1] + d[1] * b.radius * 4,
+          b.center[2] + d[2] * b.radius * 4,
+        ];
+        const h = a.raycastFrom(origin, b.center, mesh);
+        if (h && bestView(h.point, h.normal, mesh)?.visible) {
+          hit = h;
+          break;
+        }
+      }
       if (!hit) {
         missed.push(mesh);
         continue;
@@ -296,6 +310,7 @@ export function EditorPage() {
 
   if (!section || !model) return <p className="p-6">Brak działu lub modelu w content/.</p>;
 
+  const meshStructures = new Set(Object.values(model.meshes).map((m) => m.structureId));
   const pins3d = pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id);
   const boneId = draft ? (model.meshes[draft.anchor.mesh]?.structureId ?? null) : null;
   const problems = draft ? draftProblems(draft) : [];
@@ -399,6 +414,8 @@ export function EditorPage() {
             <StructurePicker
               structures={structures}
               boneId={boneId}
+              sectionId={section.id}
+              meshStructures={meshStructures}
               value={draft.structureId}
               onChange={(id) => setDraft((d) => (d ? { ...d, structureId: id } : d))}
             />

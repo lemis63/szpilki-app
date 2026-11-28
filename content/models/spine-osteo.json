@@ -1,0 +1,85 @@
+{
+  "id": "spine-osteo",
+  "src": "/models/spine-osteo.glb",
+  "contentHash": "sha256-d6d5627084ef9f2919c540ae26dbacb958f7da1e8dcf90c3b69f726fa2a21434",
+  "meshes": {
+    "atlas": {
+      "structureId": "atlas"
+    },
+    "axis": {
+      "structureId": "axis"
+    },
+    "vertebra-cervicalis-iii": {
+      "structureId": "vertebra-cervicalis-iii"
+    },
+    "vertebra-cervicalis-iv": {
+      "structureId": "vertebra-cervicalis-iv"
+    },
+    "vertebra-cervicalis-v": {
+      "structureId": "vertebra-cervicalis-v"
+    },
+    "vertebra-cervicalis-vi": {
+      "structureId": "vertebra-cervicalis-vi"
+    },
+    "vertebra-prominens": {
+      "structureId": "vertebra-prominens"
+    },
+    "vertebra-thoracica-i": {
+      "structureId": "vertebra-thoracica-i"
+    },
+    "vertebra-thoracica-ii": {
+      "structureId": "vertebra-thoracica-ii"
+    },
+    "vertebra-thoracica-iii": {
+      "structureId": "vertebra-thoracica-iii"
+    },
+    "vertebra-thoracica-iv": {
+      "structureId": "vertebra-thoracica-iv"
+    },
+    "vertebra-thoracica-v": {
+      "structureId": "vertebra-thoracica-v"
+    },
+    "vertebra-thoracica-vi": {
+      "structureId": "vertebra-thoracica-vi"
+    },
+    "vertebra-thoracica-vii": {
+      "structureId": "vertebra-thoracica-vii"
+    },
+    "vertebra-thoracica-viii": {
+      "structureId": "vertebra-thoracica-viii"
+    },
+    "vertebra-thoracica-ix": {
+      "structureId": "vertebra-thoracica-ix"
+    },
+    "vertebra-thoracica-x": {
+      "structureId": "vertebra-thoracica-x"
+    },
+    "vertebra-thoracica-xi": {
+      "structureId": "vertebra-thoracica-xi"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    },
+    "vertebra-lumbalis-i": {
+      "structureId": "vertebra-lumbalis-i"
+    },
+    "vertebra-lumbalis-ii": {
+      "structureId": "vertebra-lumbalis-ii"
+    },
+    "vertebra-lumbalis-iii": {
+      "structureId": "vertebra-lumbalis-iii"
+    },
+    "vertebra-lumbalis-iv": {
+      "structureId": "vertebra-lumbalis-iv"
+    },
+    "vertebra-lumbalis-v": {
+      "structureId": "vertebra-lumbalis-v"
+    },
+    "os-sacrum": {
+      "structureId": "os-sacrum"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

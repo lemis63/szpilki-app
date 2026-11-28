@@ -74,10 +74,17 @@ const meshes = table.bones.map(([structureId, fmaName, targetTriangles]) => {
   if (!files?.length) die(`Brak pojęcia „${fmaName}” w isa_element_parts.txt`);
   extract(files);
   let file: string;
+  let side: 'R' | undefined = 'R';
   if (/\bright\b/.test(fmaName)) {
     if (files.length !== 1) die(`„${fmaName}”: oczekiwano 1 pliku, jest ${files.length}`);
     file = files[0]!;
     if (centroidX(file) >= 0) die(`„${fmaName}” (${file}) leży po +X — sprzeczne z konwencją (prawa = −X)`);
+  } else if (files.length === 1) {
+    // Kość nieparzysta (kręg, kość krzyżowa): jeden plik, środek przy płaszczyźnie pośrodkowej, bez strony.
+    file = files[0]!;
+    side = undefined;
+    if (Math.abs(centroidX(file)) > 15)
+      die(`„${fmaName}” (${file}) leży z dala od linii pośrodkowej — to na pewno kość nieparzysta?`);
   } else {
     const right = files.filter((f) => centroidX(f) < 0);
     if (files.length !== 2 || right.length !== 1)
@@ -85,9 +92,9 @@ const meshes = table.bones.map(([structureId, fmaName, targetTriangles]) => {
     file = right[0]!;
   }
   return {
-    name: `${structureId}_R`,
+    name: side ? `${structureId}_${side}` : structureId,
     structureId,
-    side: 'R',
+    ...(side ? { side } : {}),
     source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
     targetTriangles,
   };

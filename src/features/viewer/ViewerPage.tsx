@@ -5,7 +5,6 @@ import { useT } from '@/i18n/useT';
 import { ModelViewer, type ModelViewerLabels } from '@/three/ModelViewer';
 import { isWebGLAvailable } from '@/three/webgl';
 import { Button } from '@/ui/Button';
-import { ChoiceChips } from '@/ui/ChoiceChips';
 import { Card, Page } from '@/ui/Page';
 import { ReportButton } from '@/features/feedback/ReportButton';
 import { NameEditDialog } from '@/features/names/NameEditDialog';
@@ -41,15 +40,23 @@ export function ViewerPage() {
   return (
     <Page title={t('viewer.title')}>
       {sections.length > 1 && section && (
-        <ChoiceChips
-          legend={t('viewer.section')}
-          choices={sections.map((s) => ({ value: s.id, label: s.names[lang] }))}
-          selected={[section.id]}
-          onToggle={(id) => {
-            setSelectedMesh(null);
-            setParams({ section: id }, { replace: true });
-          }}
-        />
+        <label className="flex flex-col gap-1">
+          <span className="text-sm font-medium">{t('viewer.section')}</span>
+          <select
+            value={section.id}
+            onChange={(e) => {
+              setSelectedMesh(null);
+              setParams({ section: e.target.value }, { replace: true });
+            }}
+            className="min-h-touch rounded-md border border-border bg-surface px-3 text-base text-text"
+          >
+            {sections.map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.names[lang]}
+              </option>
+            ))}
+          </select>
+        </label>
       )}
       <p className="text-sm text-text-muted">{t('viewer.hint')}</p>
 

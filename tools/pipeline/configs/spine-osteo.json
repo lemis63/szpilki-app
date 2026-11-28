@@ -1,0 +1,219 @@
+{
+  "modelId": "spine-osteo",
+  "sourceIds": [
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 0.001,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "atlas",
+      "structureId": "atlas",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3176.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "axis",
+      "structureId": "axis",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3177.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "vertebra-cervicalis-iii",
+      "structureId": "vertebra-cervicalis-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3161.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-cervicalis-iv",
+      "structureId": "vertebra-cervicalis-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3164.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-cervicalis-v",
+      "structureId": "vertebra-cervicalis-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3167.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-cervicalis-vi",
+      "structureId": "vertebra-cervicalis-vi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3170.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-prominens",
+      "structureId": "vertebra-prominens",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3172.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-thoracica-i",
+      "structureId": "vertebra-thoracica-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3158.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-ii",
+      "structureId": "vertebra-thoracica-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3160.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-iii",
+      "structureId": "vertebra-thoracica-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3163.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-iv",
+      "structureId": "vertebra-thoracica-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3166.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-v",
+      "structureId": "vertebra-thoracica-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3169.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-vi",
+      "structureId": "vertebra-thoracica-vi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3171.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-vii",
+      "structureId": "vertebra-thoracica-vii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3173.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-viii",
+      "structureId": "vertebra-thoracica-viii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3174.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-ix",
+      "structureId": "vertebra-thoracica-ix",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3175.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-x",
+      "structureId": "vertebra-thoracica-x",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3154.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-xi",
+      "structureId": "vertebra-thoracica-xi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3155.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-thoracica-xii",
+      "structureId": "vertebra-thoracica-xii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3156.obj"
+      },
+      "targetTriangles": 3500
+    },
+    {
+      "name": "vertebra-lumbalis-i",
+      "structureId": "vertebra-lumbalis-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3157.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "vertebra-lumbalis-ii",
+      "structureId": "vertebra-lumbalis-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3159.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "vertebra-lumbalis-iii",
+      "structureId": "vertebra-lumbalis-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3162.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "vertebra-lumbalis-iv",
+      "structureId": "vertebra-lumbalis-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3165.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "vertebra-lumbalis-v",
+      "structureId": "vertebra-lumbalis-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3168.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "os-sacrum",
+      "structureId": "os-sacrum",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3393.obj"
+      },
+      "targetTriangles": 6000
+    }
+  ]
+}

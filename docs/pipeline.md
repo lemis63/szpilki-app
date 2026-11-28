@@ -44,11 +44,12 @@ npm run content:check
 | `import.upAxis`, `forwardAxis` | osie źródła dla `.stl`/`.obj` (BodyParts3D: `Z`, `Y`) |
 | `center` | `bounds` — środek całego modelu w (0,0,0) |
 | `budget` | `maxTriangles` (300k), `maxBytes` (10 MB) |
-| `meshes[].name` | `<structureId>_<L|R>` |
+| `meshes[].name` | `<structureId>_<L|R>`; kość nieparzysta (kręg, kość krzyżowa): samo `<structureId>` |
 | `meshes[].source.file` | `.stl` `.obj` `.glb` `.gltf` `.blend` |
 | `meshes[].source.objects` | dla `.blend`/`.glb`: nazwy obiektów (łączone w jeden mesh) |
 | `meshes[].source.half` | `-X` / `+X` — zostaw części siatki po tej stronie X=0 (plik z parą kości) |
 | `meshes[].targetTriangles` | cel decymacji (gdy źródło ma mniej — bez zmian) |
+| `meshes[].side` | `L`/`R`; brak = kość nieparzysta |
 | `meshes[].mirrorX` | odbicie lustrzane (lewa z prawej); normalne są poprawiane |
 
 ## Konwencje układu współrzędnych

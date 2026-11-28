@@ -36,25 +36,26 @@ a lokalnie pokazuje placeholder. CI jest zielone.
 - `tools/pipeline/`: `configs/*.json` → `blender_build.py` (Blender 5.2 headless) → `optimize.ts` (gltf-transform,
   Draco/Meshopt) → walidacja (`config.ts`) → `public/models` + `content/models`. Jedno polecenie: `npm run pipeline -- ul-osteo`.
 - Obsługa `.stl .obj .glb .gltf .blend`, wybór połowy pary kości (`half`), lustro (`mirrorX`), decymacja, wyśrodkowanie.
-- `ul-osteo` na razie z jedną kością (prawa ramienna, 3 710 trójkątów, 12 KB) — zastąpił testowy `humerus-test`.
+- `ul-osteo`: **32 kości prawej kończyny górnej z BodyParts3D 4.0** (obojczyk, łopatka, ramienna, promieniowa, łokciowa,
+  8 nadgarstka, śródręcze I–V, 14 paliczków) — 28 tys. trójkątów, 113 KB. Konfigurację generuje `tools/pipeline/bp3d-ul-osteo.ts`.
 
-**Otwarte:** źródła pozostałych kości (łopatka, obojczyk, przedramię, ręka) — brak na dysku, trzeba pobrać
-pełny zestaw BodyParts3D lub Z-Anatomy, dopisać kości do `configs/ul-osteo.json` i przebudować.
-Dekoder Draco do `public/draco/` dochodzi w M1.4 (razem z three.js).
+## M1.4 Viewer 3D ✅ *(2026-11-28 — przeglądarka 375 px + iPhone autora: OK dla samej kości ramiennej)*
 
-## M1.4 Viewer 3D ✅ *(2026-11-28 — sprawdzone w przeglądarce desktop/mobile 375 px; iPhone: do sprawdzenia przez autora)*
-
-- `src/three/ModelViewer.tsx`: Canvas R3F, `dpr={[1,2]}`, `frameloop="demand"`, OrbitControls (obrót, pinch-zoom; bez przesuwania).
+- `src/three/ModelViewer.tsx`: Canvas R3F, `dpr={[1,2]}`, `frameloop="demand"`, OrbitControls (obrót, szczypanie
+  z `zoomToCursor`, przesuwanie dwoma palcami).
+- Wybór stuknięciem z tolerancją palca (`src/three/tapPick.ts`: punkt, potem pierścienie 7 i 14 px) — cienkie kości
+  przedramienia i ręki mają na telefonie kilka pikseli szerokości.
   Kamera dopasowana do modelu (widok przedni), „Wyśrodkuj widok”; bez resetu przy zmianie rozmiaru (pasek adresu iOS).
 - Draco z `public/draco/` (kopiowany z `three` przez `tools/sync-draco.mjs` przed `dev`/`build`, poza gitem).
 - Kolory z tokenów (`--color-viewport-bg`, `--color-bone`, `--color-bone-highlight`) przez `readToken()`.
-- Picking: drei `<Bvh firstHitOnly>` (three-mesh-bvh). Stuknięcie (≤ 6 px ruchu) zaznacza kość, w tło — odznacza; obrót nie zaznacza.
+- Picking: drei `<Bvh firstHitOnly>` (three-mesh-bvh). Stuknięcie (≤ 6 px ruchu, jeden palec) zaznacza kość, w tło — odznacza;
+  obrót i szczypanie nie zaznaczają.
 - Panel nazw PL/LA/EN przez `resolveName` (`src/core/names.ts`: override → paczka → kanoniczna, brak EN → LA) + strona ciała.
 - Utrata kontekstu WebGL → komunikat + „Wczytaj ponownie”; brak WebGL → komunikat.
 - Treść w aplikacji: `src/content/bundle.ts` (`import.meta.glob` z `/content`, bez Zoda w bundlu).
 - Podgląd ładowany leniwie: start 104 KB gzip, viewer (three + drei) 287 KB gzip osobno.
 
-**Do zrobienia przez autora:** otworzyć `/viewer` na iPhonie — płynność obrotu, trafianie palcem w kość.
+**Do zrobienia przez autora:** ponowny test na iPhonie z całą kończyną (32 kości) — płynność, trafianie w kości ręki.
 
 ## M1.5 Ekran „Źródła / Atrybucja”
 

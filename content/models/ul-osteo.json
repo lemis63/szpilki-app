@@ -1,10 +1,134 @@
 {
   "id": "ul-osteo",
   "src": "/models/ul-osteo.glb",
-  "contentHash": "sha256-0c4bd32ab078105e39085acd6b948f8c24ae9a16614ea8b6993e9e0888698f9d",
+  "contentHash": "sha256-ca8db78ee383a1a06e1a0f4093b6c1ddfaf15bb2da3e253d5654510e1c7432ec",
   "meshes": {
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
     "humerus_R": {
       "structureId": "humerus",
+      "side": "R"
+    },
+    "radius_R": {
+      "structureId": "radius",
+      "side": "R"
+    },
+    "ulna_R": {
+      "structureId": "ulna",
+      "side": "R"
+    },
+    "os-scaphoideum_R": {
+      "structureId": "os-scaphoideum",
+      "side": "R"
+    },
+    "os-lunatum_R": {
+      "structureId": "os-lunatum",
+      "side": "R"
+    },
+    "os-triquetrum_R": {
+      "structureId": "os-triquetrum",
+      "side": "R"
+    },
+    "os-pisiforme_R": {
+      "structureId": "os-pisiforme",
+      "side": "R"
+    },
+    "os-trapezium_R": {
+      "structureId": "os-trapezium",
+      "side": "R"
+    },
+    "os-trapezoideum_R": {
+      "structureId": "os-trapezoideum",
+      "side": "R"
+    },
+    "os-capitatum_R": {
+      "structureId": "os-capitatum",
+      "side": "R"
+    },
+    "os-hamatum_R": {
+      "structureId": "os-hamatum",
+      "side": "R"
+    },
+    "os-metacarpi-i_R": {
+      "structureId": "os-metacarpi-i",
+      "side": "R"
+    },
+    "os-metacarpi-ii_R": {
+      "structureId": "os-metacarpi-ii",
+      "side": "R"
+    },
+    "os-metacarpi-iii_R": {
+      "structureId": "os-metacarpi-iii",
+      "side": "R"
+    },
+    "os-metacarpi-iv_R": {
+      "structureId": "os-metacarpi-iv",
+      "side": "R"
+    },
+    "os-metacarpi-v_R": {
+      "structureId": "os-metacarpi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-pollicis_R": {
+      "structureId": "phalanx-proximalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-manus_R": {
+      "structureId": "phalanx-media-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-manus_R": {
+      "structureId": "phalanx-media-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-manus_R": {
+      "structureId": "phalanx-media-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-manus_R": {
+      "structureId": "phalanx-media-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-pollicis_R": {
+      "structureId": "phalanx-distalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-manus_R": {
+      "structureId": "phalanx-distalis-digiti-v-manus",
       "side": "R"
     }
   },

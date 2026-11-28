@@ -122,6 +122,7 @@ Reguły: `resolveName` = override → paczka → kanoniczna; brak `en` → fallb
 
 ## Dziennik decyzji
 
+- 2026-11-28 — Źródło kości: **BodyParts3D 4.0** (CC BY 4.0) zamiast STL z Wikimedii; Z-Anatomy na później (`docs/zrodla-3d.md`). Model `ul-osteo` = 32 kości prawej kończyny górnej (28 tys. trójkątów, 113 KB). Dodano 19 atomowych struktur kości ręki (śródręcze I–V, paliczki poszczególnych palców) z `refs.fma`; ogólne cechy (`basis-ossis-metacarpi`, `phalanx-proximalis-manus`…) zostają. Wybór w viewerze z tolerancją palca (pierścienie 7/14 px) + `zoomToCursor`.
 - 2026-11-28 — M1.3: pipeline modeli (`docs/pipeline.md`). Konwencja układu modelu: metry, Y w górę, przód → +Z, prawa strona ciała = −X. Model działu `ul-osteo` zastępuje testowy `humerus-test` (który był lustrzanym odbiciem lewej kości z BodyParts3D); hotspoty przeliczone. Draco: 66 KB → 12 KB dla kości ramiennej; Meshopt dostępny przełącznikiem `--compression=meshopt`.
 - 2026-11-28 — M1.2: dodane `Structure.partOf` (cecha → kość) i `Model3D.approximate`. Id: kebab-case ASCII; mesh: `<structureId>_<L|R>`; szpilka: `p3d|p2d.<dział>.<NNNN>`. Pliki `content/` są poza Prettierem (format kanoniczny = `JSON.stringify(…, 2)`). Migracja słownika: `docs/migracja-ul-osteo.md`.
 - 2026-11-28 — zamknięcie architektury (powyżej). Draco wybrane zamiast Meshopt na życzenie autora; do weryfikacji pomiarem w M1.

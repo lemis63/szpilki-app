@@ -129,6 +129,7 @@ npm run check:tokens     # zakaz surowych kolorów i arbitralnych wartości Tail
 npm run check:no-editor  # po buildzie: dist/ bez kodu edytora
 npm run content:check    # walidacja content/ (Zod + referencje + hashe modeli)
 npm run glb:inspect -- <plik.glb>   # węzły, meshe, trójkąty, wymiary
+npx tsx tools/pipeline/bp3d-ul-osteo.ts   # BodyParts3D 4.0 → configs/ul-osteo.json (32 kości prawej kończyny górnej)
 npm run pipeline -- <modelId>      # model 3D: configs/<modelId>.json → Blender → Draco → public/models + content/models
 npx tsx tools/pipeline/name-single-mesh.ts <in.glb> <out.glb> <mesh_R>  # nazwanie gotowego modelu (bez pipeline)
 # później: e2e

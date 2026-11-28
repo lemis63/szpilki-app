@@ -57,11 +57,25 @@ npm run content:check
 widok przedni), **prawa strona ciała = −X** (jak u pacjenta stojącego twarzą do nas).
 
 **BodyParts3D (źródło):** milimetry, Z w górę, przód ciała w stronę −Y, **prawa strona ciała = −X**.
-Pliki BodyParts3D zawierają często **obie kości pary** — wybieraj stronę przez `half` (`-X` = prawa).
-Ustalone 2026-11-28 na kości ramiennej: połowa −X po obrocie pokrywa się (±1,2 mm) z prawą kością ze starego
-projektu, której punkty orientacyjne (głowa przyśrodkowo, dół wyrostka łokciowego z tyłu) potwierdzają stronę.
+Ustalone 2026-11-28 na kości ramiennej (punkty orientacyjne: głowa przyśrodkowo, dół wyrostka łokciowego z tyłu)
+i potwierdzone w BodyParts3D 4.0: plik „Right humerus” (FJ3368) leży po −X. Pliki z parą kości (np. STL z Wikimedii)
+dzielisz przez `half` (`-X` = prawa); w wydaniu 4.0 każda strona jest osobnym plikiem.
 
 ## Źródła danych
 
-Dostępne lokalnie: `bodyparts3d/BodyParts3D_Humerus.stl` (obie kości ramienne; z Wikimedia Commons, CC BY-SA 2.1 JP).
-Pozostałe kości kończyny górnej wymagają pobrania pełnego zestawu (BodyParts3D lub Z-Anatomy) — patrz `plan-M1.md`.
+**BodyParts3D 4.0** (CC BY 4.0, porównanie źródeł: `docs/zrodla-3d.md`) w `<źródła>/bodyparts3d/4.0/`:
+
+```powershell
+# pobranie (≈137 MB) — raz, do katalogu poza gitem
+$B = "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST"
+New-Item -ItemType Directory -Force tools/pipeline/sources/bodyparts3d/4.0
+foreach ($f in "isa_parts_list_e.txt","isa_element_parts.txt","isa_BP3D_4.0_obj_99.zip") { curl.exe -L -o "tools/pipeline/sources/bodyparts3d/4.0/$f" "$B/$f" }
+```
+
+Konfigurację `ul-osteo` generuje `npx tsx tools/pipeline/bp3d-ul-osteo.ts`: tabela kość → pojęcie FMA
+(„right …”; dla paliczków pojęcie ogólne + wybór pliku po −X), wypakowanie potrzebnych `FJ*.obj` do `4.0/obj/`,
+zapis `configs/ul-osteo.json`. Potem `npm run pipeline -- ul-osteo`.
+
+Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0). Kości ręki mają 110–750 trójkątów,
+promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy
+(np. wyrostki rylcowate) mogą być mało wyraźne — do oceny przy stawianiu szpilek w M2.

@@ -1,17 +1,307 @@
 {
   "modelId": "ul-osteo",
-  "sourceIds": ["bodyparts3d"],
+  "sourceIds": [
+    "bodyparts3d"
+  ],
   "compression": "draco",
-  "import": { "scale": 0.001, "upAxis": "Z", "forwardAxis": "Y" },
+  "import": {
+    "scale": 0.001,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
   "center": "bounds",
-  "budget": { "maxTriangles": 300000, "maxBytes": 10485760 },
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
   "meshes": [
+    {
+      "name": "clavicula_R",
+      "structureId": "clavicula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3362.obj"
+      },
+      "targetTriangles": 6000
+    },
+    {
+      "name": "scapula_R",
+      "structureId": "scapula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3384.obj"
+      },
+      "targetTriangles": 12000
+    },
     {
       "name": "humerus_R",
       "structureId": "humerus",
       "side": "R",
-      "source": { "file": "bodyparts3d/BodyParts3D_Humerus.stl", "half": "-X" },
-      "targetTriangles": 15000
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3368.obj"
+      },
+      "targetTriangles": 12000
+    },
+    {
+      "name": "radius_R",
+      "structureId": "radius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3349.obj"
+      },
+      "targetTriangles": 8000
+    },
+    {
+      "name": "ulna_R",
+      "structureId": "ulna",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3391.obj"
+      },
+      "targetTriangles": 8000
+    },
+    {
+      "name": "os-scaphoideum_R",
+      "structureId": "os-scaphoideum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3383.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-lunatum_R",
+      "structureId": "os-lunatum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3374.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-triquetrum_R",
+      "structureId": "os-triquetrum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3390.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-pisiforme_R",
+      "structureId": "os-pisiforme",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3382.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-trapezium_R",
+      "structureId": "os-trapezium",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3388.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-trapezoideum_R",
+      "structureId": "os-trapezoideum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3389.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-capitatum_R",
+      "structureId": "os-capitatum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3361.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-hamatum_R",
+      "structureId": "os-hamatum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3367.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-metacarpi-i_R",
+      "structureId": "os-metacarpi-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3350.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-metacarpi-ii_R",
+      "structureId": "os-metacarpi-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3352.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-metacarpi-iii_R",
+      "structureId": "os-metacarpi-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3354.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-metacarpi-iv_R",
+      "structureId": "os-metacarpi-iv",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3356.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-metacarpi-v_R",
+      "structureId": "os-metacarpi-v",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3358.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "phalanx-proximalis-pollicis_R",
+      "structureId": "phalanx-proximalis-pollicis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3327.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-ii-manus_R",
+      "structureId": "phalanx-proximalis-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3322.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iii-manus_R",
+      "structureId": "phalanx-proximalis-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3325.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iv-manus_R",
+      "structureId": "phalanx-proximalis-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3326.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-v-manus_R",
+      "structureId": "phalanx-proximalis-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3323.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-media-digiti-ii-manus_R",
+      "structureId": "phalanx-media-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3303.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-media-digiti-iii-manus_R",
+      "structureId": "phalanx-media-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3306.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-media-digiti-iv-manus_R",
+      "structureId": "phalanx-media-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3292.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-media-digiti-v-manus_R",
+      "structureId": "phalanx-media-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3304.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-distalis-pollicis_R",
+      "structureId": "phalanx-distalis-pollicis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3198.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-distalis-digiti-ii-manus_R",
+      "structureId": "phalanx-distalis-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3193.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-distalis-digiti-iii-manus_R",
+      "structureId": "phalanx-distalis-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3196.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-distalis-digiti-iv-manus_R",
+      "structureId": "phalanx-distalis-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3197.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "phalanx-distalis-digiti-v-manus_R",
+      "structureId": "phalanx-distalis-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3194.obj"
+      },
+      "targetTriangles": 2000
     }
   ]
 }

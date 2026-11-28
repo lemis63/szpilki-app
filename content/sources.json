@@ -3,13 +3,13 @@
     "id": "bodyparts3d",
     "title": "BodyParts3D",
     "author": "The Database Center for Life Science (DBCLS)",
-    "license": "CC BY-SA 2.1 JP",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Humerus.stl",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "modified": true,
     "note": {
-      "pl": "Kości wybrane ze zbioru (strona prawa), przeskalowane do metrów, zdecymowane i skompresowane (Draco) w pipeline szpilki-app.",
-      "en": "Bones selected from the dataset (right side), scaled to metres, decimated and compressed (Draco) by the szpilki-app pipeline."
+      "pl": "BodyParts3D, © The Database Center for Life Science, licencja CC Attribution 4.0 International. Wydanie 4.0: kości prawej kończyny górnej, przeskalowane do metrów, wyśrodkowane, częściowo zdecymowane i skompresowane (Draco).",
+      "en": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Release 4.0: right upper limb bones, scaled to metres, centred, partly decimated and compressed (Draco)."
     }
   }
 ]

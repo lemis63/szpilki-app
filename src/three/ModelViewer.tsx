@@ -3,13 +3,14 @@
  * Kolory wyłącznie z tokenów (readToken). Render na żądanie (frameloop="demand") — oszczędza baterię.
  */
 import { Bvh, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
-import { Canvas, useThree, type ThreeEvent } from '@react-three/fiber';
-import { Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Canvas, useThree } from '@react-three/fiber';
+import { Suspense, useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { Box3, Color, Mesh, MeshStandardMaterial, Sphere, type PerspectiveCamera } from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import type { Model3D } from '@/core/content/schemas';
 import { readToken } from '@/styles/readToken';
 import { buttonClass } from '@/ui/buttonClass';
+import { pickMeshAt } from './tapPick';
 import { DRACO_DECODER_PATH } from './webgl';
 
 const FOV = 35;
@@ -49,22 +50,9 @@ export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal
   const colors = useMemo(() => readColors(), []);
   const [canvasKey, setCanvasKey] = useState(0);
   const [contextLost, setContextLost] = useState(false);
-  const pointerDown = useRef<{ x: number; y: number } | null>(null);
-
-  const handleMissed = useCallback(
-    (e: MouseEvent) => {
-      const start = pointerDown.current;
-      const moved = start ? Math.hypot(e.clientX - start.x, e.clientY - start.y) : 0;
-      if (e.type === 'click' && moved <= TAP_TOLERANCE_PX) onSelect(null);
-    },
-    [onSelect],
-  );
 
   return (
-    <div
-      className="relative h-full w-full overflow-hidden bg-viewport-bg"
-      onPointerDown={(e) => (pointerDown.current = { x: e.clientX, y: e.clientY })}
-    >
+    <div className="relative h-full w-full overflow-hidden bg-viewport-bg">
       {!contextLost && (
         <Canvas
           key={canvasKey}
@@ -72,7 +60,6 @@ export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal
           dpr={[1, 2]}
           camera={{ fov: FOV, near: 0.005, far: 20, position: [0, 0, 1] }}
           gl={{ antialias: true, powerPreference: 'high-performance' }}
-          onPointerMissed={handleMissed}
           onCreated={({ gl }) => {
             gl.domElement.addEventListener('webglcontextlost', (event) => {
               event.preventDefault();
@@ -86,11 +73,13 @@ export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal
           <directionalLight position={[-0.8, -0.4, -1]} intensity={0.5} />
           <Suspense fallback={null}>
             <Bvh firstHitOnly>
-              <LoadedModel model={model} selectedMesh={selectedMesh} onSelect={onSelect} colors={colors} />
+              <LoadedModel model={model} selectedMesh={selectedMesh} colors={colors} />
             </Bvh>
             <CameraFit resetSignal={resetSignal} />
+            <TapPicker meshes={model.meshes} onSelect={onSelect} />
           </Suspense>
-          <OrbitControls makeDefault enableDamping={false} enablePan={false} rotateSpeed={0.8} />
+          {/* zoomToCursor: szczypanie przybliża tam, gdzie są palce (np. do ręki), a nie do środka modelu. */}
+          <OrbitControls makeDefault enableDamping={false} zoomToCursor rotateSpeed={0.8} />
         </Canvas>
       )}
 
@@ -118,12 +107,10 @@ export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal
 function LoadedModel({
   model,
   selectedMesh,
-  onSelect,
   colors,
 }: {
   model: Model3D;
   selectedMesh: string | null;
-  onSelect: (mesh: string | null) => void;
   colors: ViewerColors;
 }) {
   const { scene } = useGLTF(model.src, DRACO_DECODER_PATH);
@@ -151,17 +138,7 @@ function LoadedModel({
     invalidate();
   }, [scene, selectedMesh, materials, invalidate]);
 
-  const handleClick = useCallback(
-    (e: ThreeEvent<MouseEvent>) => {
-      if (e.delta > TAP_TOLERANCE_PX) return; // to był obrót, nie stuknięcie
-      e.stopPropagation();
-      const name = e.object.name;
-      onSelect(name in model.meshes ? name : null);
-    },
-    [model.meshes, onSelect],
-  );
-
-  return <primitive object={scene} onClick={handleClick} />;
+  return <primitive object={scene} />;
 }
 
 /**
@@ -191,12 +168,54 @@ function CameraFit({ resetSignal }: { resetSignal: number }) {
     camera.updateProjectionMatrix();
     if (controls) {
       controls.target.copy(sphere.center);
-      controls.minDistance = sphere.radius * 0.6;
+      controls.minDistance = sphere.radius * 0.05; // pozwala podejść do paliczków
       controls.maxDistance = distance * 2.5;
       controls.update();
     }
     invalidate();
   }, [get, hasControls, resetSignal]);
+
+  return null;
+}
+
+/**
+ * Stuknięcie (ruch ≤ TAP_TOLERANCE_PX) wybiera mesh z tolerancją palca (tapPick.ts);
+ * stuknięcie w puste tło odznacza. Przeciągnięcie (obrót) niczego nie zmienia.
+ */
+function TapPicker({
+  meshes,
+  onSelect,
+}: {
+  meshes: Model3D['meshes'];
+  onSelect: (mesh: string | null) => void;
+}) {
+  const get = useThree((s) => s.get);
+  const element = useThree((s) => s.gl.domElement);
+
+  useEffect(() => {
+    let start: { x: number; y: number; id: number } | null = null;
+    let multiTouch = false;
+    const down = (e: PointerEvent) => {
+      multiTouch = start !== null; // drugi palec = szczypanie, nie stuknięcie
+      start = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    };
+    const up = (e: PointerEvent) => {
+      const s = start;
+      start = null;
+      if (!s || s.id !== e.pointerId || multiTouch) return;
+      if (Math.hypot(e.clientX - s.x, e.clientY - s.y) > TAP_TOLERANCE_PX) return;
+      const { scene, camera } = get();
+      onSelect(
+        pickMeshAt(scene, camera, element.getBoundingClientRect(), e.clientX, e.clientY, (n) => n in meshes),
+      );
+    };
+    element.addEventListener('pointerdown', down);
+    element.addEventListener('pointerup', up);
+    return () => {
+      element.removeEventListener('pointerdown', down);
+      element.removeEventListener('pointerup', up);
+    };
+  }, [element, get, meshes, onSelect]);
 
   return null;
 }

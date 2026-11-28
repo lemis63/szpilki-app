@@ -9,7 +9,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA13321"
+    }
   },
   {
     "id": "scapula",
@@ -21,7 +24,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA13394"
+    }
   },
   {
     "id": "humerus",
@@ -33,7 +39,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA13303"
+    }
   },
   {
     "id": "radius",
@@ -45,7 +54,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23463"
+    }
   },
   {
     "id": "ulna",
@@ -57,7 +69,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23466"
+    }
   },
   {
     "id": "extremitas-sternalis-claviculae",
@@ -992,7 +1007,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23709"
+    }
   },
   {
     "id": "tuberculum-ossis-scaphoidei",
@@ -1017,7 +1035,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23712"
+    }
   },
   {
     "id": "os-triquetrum",
@@ -1029,7 +1050,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23715"
+    }
   },
   {
     "id": "os-pisiforme",
@@ -1041,7 +1065,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23718"
+    }
   },
   {
     "id": "os-trapezium",
@@ -1053,7 +1080,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23721"
+    }
   },
   {
     "id": "tuberculum-ossis-trapezii",
@@ -1078,7 +1108,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23724"
+    }
   },
   {
     "id": "os-capitatum",
@@ -1090,7 +1123,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23727"
+    }
   },
   {
     "id": "os-hamatum",
@@ -1102,7 +1138,10 @@
     "sectionIds": [
       "ul-osteo"
     ],
-    "paired": true
+    "paired": true,
+    "refs": {
+      "fma": "FMA23730"
+    }
   },
   {
     "id": "hamulus-ossis-hamati",

@@ -177,7 +177,7 @@ async function main() {
   for (const m of built.meshes) {
     const src = report.meshes.find((r) => r.name === m.name)?.trianglesSource;
     console.log(
-      `  ${m.name.padEnd(28)} ${String(src ?? '?').padStart(8)} → ${String(m.triangles).padStart(7)} trójkątów`,
+      `  ${m.name.padEnd(40)} ${String(src ?? '?').padStart(8)} → ${String(m.triangles).padStart(7)} trójkątów`,
     );
   }
   const tris = built.meshes.reduce((s, m) => s + m.triangles, 0);

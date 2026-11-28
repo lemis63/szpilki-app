@@ -63,6 +63,26 @@ const PART_OF_EXTRA: Record<string, string> = {
   'tuberositas-phalangis-distalis-manus': 'phalanx-distalis-manus',
 };
 
+/**
+ * Identyfikatory FMA (pojęcia niezależne od strony) z BodyParts3D 4.0 isa_parts_list_e.txt.
+ * Kości ręki I–V i paliczki poszczególnych palców są w content/structures/ul-osteo-hand-bones.json.
+ */
+const FMA: Record<string, string> = {
+  clavicula: 'FMA13321',
+  scapula: 'FMA13394',
+  humerus: 'FMA13303',
+  radius: 'FMA23463',
+  ulna: 'FMA23466',
+  'os-scaphoideum': 'FMA23709',
+  'os-lunatum': 'FMA23712',
+  'os-triquetrum': 'FMA23715',
+  'os-pisiforme': 'FMA23718',
+  'os-trapezium': 'FMA23721',
+  'os-trapezoideum': 'FMA23724',
+  'os-capitatum': 'FMA23727',
+  'os-hamatum': 'FMA23730',
+};
+
 /** Poprawki łaciny (błędy w źródle). */
 const LA_FIX: Record<string, string> = {
   'crista-musculi-supinatoris': 'Crista musculi supinatoris', // było „supinatorii” (supinator → supinatoris)
@@ -134,6 +154,7 @@ for (const legacyId of order) {
     sectionIds: [SECTION],
     ...(parent ? { partOf: parent } : {}),
     paired: true,
+    ...(FMA[id] ? { refs: { fma: FMA[id] } } : {}),
   });
 }
 

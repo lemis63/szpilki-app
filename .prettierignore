@@ -6,3 +6,5 @@ public/draco
 *.md
 # content/ zapisują skrypty (migracja, /editor) przez JSON.stringify(…, 2) — to jest format kanoniczny
 content
+# generowane przez tools/pipeline/bp3d-*.ts
+tools/pipeline/configs

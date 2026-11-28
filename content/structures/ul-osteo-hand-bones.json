@@ -1,0 +1,287 @@
+[
+  {
+    "id": "os-metacarpi-i",
+    "names": {
+      "pl": "Kość śródręcza I",
+      "la": "Os metacarpi I",
+      "en": "First metacarpal bone"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23899"
+    }
+  },
+  {
+    "id": "os-metacarpi-ii",
+    "names": {
+      "pl": "Kość śródręcza II",
+      "la": "Os metacarpi II",
+      "en": "Second metacarpal bone"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23900"
+    }
+  },
+  {
+    "id": "os-metacarpi-iii",
+    "names": {
+      "pl": "Kość śródręcza III",
+      "la": "Os metacarpi III",
+      "en": "Third metacarpal bone"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23901"
+    }
+  },
+  {
+    "id": "os-metacarpi-iv",
+    "names": {
+      "pl": "Kość śródręcza IV",
+      "la": "Os metacarpi IV",
+      "en": "Fourth metacarpal bone"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23902"
+    }
+  },
+  {
+    "id": "os-metacarpi-v",
+    "names": {
+      "pl": "Kość śródręcza V",
+      "la": "Os metacarpi V",
+      "en": "Fifth metacarpal bone"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23903"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-pollicis",
+    "names": {
+      "pl": "Paliczek bliższy kciuka",
+      "la": "Phalanx proximalis pollicis",
+      "en": "Proximal phalanx of thumb"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23918"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-ii-manus",
+    "names": {
+      "pl": "Paliczek bliższy palca II",
+      "la": "Phalanx proximalis digiti II manus",
+      "en": "Proximal phalanx of index finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23919"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-iii-manus",
+    "names": {
+      "pl": "Paliczek bliższy palca III",
+      "la": "Phalanx proximalis digiti III manus",
+      "en": "Proximal phalanx of middle finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23920"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-iv-manus",
+    "names": {
+      "pl": "Paliczek bliższy palca IV",
+      "la": "Phalanx proximalis digiti IV manus",
+      "en": "Proximal phalanx of ring finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23921"
+    }
+  },
+  {
+    "id": "phalanx-proximalis-digiti-v-manus",
+    "names": {
+      "pl": "Paliczek bliższy palca V",
+      "la": "Phalanx proximalis digiti V manus",
+      "en": "Proximal phalanx of little finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23922"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-ii-manus",
+    "names": {
+      "pl": "Paliczek środkowy palca II",
+      "la": "Phalanx media digiti II manus",
+      "en": "Middle phalanx of index finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23933"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-iii-manus",
+    "names": {
+      "pl": "Paliczek środkowy palca III",
+      "la": "Phalanx media digiti III manus",
+      "en": "Middle phalanx of middle finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23934"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-iv-manus",
+    "names": {
+      "pl": "Paliczek środkowy palca IV",
+      "la": "Phalanx media digiti IV manus",
+      "en": "Middle phalanx of ring finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23935"
+    }
+  },
+  {
+    "id": "phalanx-media-digiti-v-manus",
+    "names": {
+      "pl": "Paliczek środkowy palca V",
+      "la": "Phalanx media digiti V manus",
+      "en": "Middle phalanx of little finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23936"
+    }
+  },
+  {
+    "id": "phalanx-distalis-pollicis",
+    "names": {
+      "pl": "Paliczek dalszy kciuka",
+      "la": "Phalanx distalis pollicis",
+      "en": "Distal phalanx of thumb"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23945"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-ii-manus",
+    "names": {
+      "pl": "Paliczek dalszy palca II",
+      "la": "Phalanx distalis digiti II manus",
+      "en": "Distal phalanx of index finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23946"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-iii-manus",
+    "names": {
+      "pl": "Paliczek dalszy palca III",
+      "la": "Phalanx distalis digiti III manus",
+      "en": "Distal phalanx of middle finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23947"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-iv-manus",
+    "names": {
+      "pl": "Paliczek dalszy palca IV",
+      "la": "Phalanx distalis digiti IV manus",
+      "en": "Distal phalanx of ring finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23948"
+    }
+  },
+  {
+    "id": "phalanx-distalis-digiti-v-manus",
+    "names": {
+      "pl": "Paliczek dalszy palca V",
+      "la": "Phalanx distalis digiti V manus",
+      "en": "Distal phalanx of little finger"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23949"
+    }
+  }
+]

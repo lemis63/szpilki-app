@@ -40,7 +40,7 @@ To były też jedyne 3 wpisy bez łaciny — po migracji braków LA nie ma.
 ## Do decyzji / przeglądu (nic nie zmieniałem)
 
 1. **Niespójna łacina — dopełniacz kości.** Część nazw ma kość (`Tuberculum majus humeri`, `Caput radii`), część nie (`Collum anatomicum`, `Epicondylus lateralis`, `Margo medialis`, `Incisura radialis`, `Margo anterior`…). Na szpilce odpowiedź stoi bez kontekstu, więc `Margo medialis` jest niejednoznaczne. Propozycja: dopisać dopełniacz wszędzie, gdzie TA podaje termin w kontekście kości (np. `Margo medialis humeri`). To samo dotyczy PL (`Szyjka anatomiczna`, `Wcięcie promieniowe`).
-2. **Cechy ogólne śródręcza i paliczków** (`Basis ossis metacarpi`, `Phalanx proximalis`…) nie wskazują konkretnej kości (I–V, palec). Wystarczą na start, ale jeśli uczelnie pytają „podstawa III kości śródręcza”, trzeba będzie dodać kości I–V jako osobne struktury.
+2. ✅ *(2026-11-28: dodano kości I–V i paliczki poszczególnych palców jako osobne struktury — `content/structures/ul-osteo-hand-bones.json`; cechy ogólne zostały)* **Cechy ogólne śródręcza i paliczków** (`Basis ossis metacarpi`, `Phalanx proximalis`…) nie wskazują konkretnej kości (I–V, palec). Wystarczą na start, ale jeśli uczelnie pytają „podstawa III kości śródręcza”, trzeba będzie dodać kości I–V jako osobne struktury.
 3. **`ossa-sesamoidea-manus` (Trzeszczki ręki)** to liczba mnoga — pojedyncza szpilka wskaże jedną trzeszczkę. Rozważyć `Os sesamoideum` / „Trzeszczka”.
 4. **`tuberositas-pronatoria`** nie jest terminem TA (nazwa zwyczajowa) — zostaje, ale bez odwołania do TA2.
 5. **`refs.ta2` / `refs.fma` nie są wypełnione** — nie wpisuję numerów identyfikatorów TA2/FMA z pamięci; do uzupełnienia z oficjalnej listy, gdy będzie potrzebne (np. do mapowania meshy Z-Anatomy).

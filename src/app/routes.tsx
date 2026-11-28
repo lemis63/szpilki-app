@@ -1,0 +1,43 @@
+import type { RouteObject } from 'react-router';
+import { HomePage } from '@/features/home/HomePage';
+import { ProfilePage } from '@/features/profile/ProfilePage';
+import { SettingsPage } from '@/features/settings/SettingsPage';
+import { SourcesPage } from '@/features/sources/SourcesPage';
+import { ViewerPage } from '@/features/viewer/ViewerPage';
+import { AppShell } from './AppShell';
+import { NotFoundPage } from './NotFoundPage';
+import { RouteError } from './RouteError';
+
+/**
+ * Ukryty edytor — TYLKO w trybie dev (zob. CLAUDE.md).
+ * W buildzie produkcyjnym import.meta.env.DEV === false, więc gałąź i dynamiczny import()
+ * są usuwane przez bundler; `npm run check:no-editor` pilnuje, że tak zostaje.
+ */
+const devOnlyRoutes: RouteObject[] = import.meta.env.DEV
+  ? [
+      {
+        path: '/editor/*',
+        lazy: async () => {
+          const { EditorPage } = await import('@/editor/EditorPage');
+          return { Component: EditorPage };
+        },
+      },
+    ]
+  : [];
+
+export const routes: RouteObject[] = [
+  ...devOnlyRoutes,
+  {
+    path: '/',
+    Component: AppShell,
+    errorElement: <RouteError />,
+    children: [
+      { index: true, Component: HomePage },
+      { path: 'viewer', Component: ViewerPage },
+      { path: 'profile', Component: ProfilePage },
+      { path: 'settings', Component: SettingsPage },
+      { path: 'sources', Component: SourcesPage },
+      { path: '*', Component: NotFoundPage },
+    ],
+  },
+];

@@ -1,0 +1,19 @@
+import { Analytics } from '@vercel/analytics/react';
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { RouterProvider } from 'react-router/dom';
+import { router } from '@/app/router';
+import { I18nProvider } from '@/i18n/I18nProvider';
+import './styles/index.css';
+
+const root = document.getElementById('root');
+if (!root) throw new Error('Brak elementu #root');
+
+createRoot(root).render(
+  <StrictMode>
+    <I18nProvider>
+      <RouterProvider router={router} />
+    </I18nProvider>
+    {import.meta.env.PROD && <Analytics />}
+  </StrictMode>,
+);

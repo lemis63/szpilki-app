@@ -1,0 +1,121 @@
+# Architektura szpilki-app — decyzje zamknięte
+
+Stan na 2026-11-28. Zmiana którejkolwiek decyzji = nowy wpis w sekcji „Dziennik decyzji” na dole.
+
+## Decyzje
+
+| Obszar | Decyzja | Odrzucone alternatywy |
+|---|---|---|
+| Stack | Vite + React + TS + R3F + Capacitor (iOS) | Babylon.js; Expo/React Native; natywny Swift (zostaje jako awaryjna droga, ułatwiona przez czysty `src/core`) |
+| 3D kompresja | Draco (gltf-transform), dekoder lokalnie w `public/draco/` | Meshopt (szybszy dekod — do ponownej oceny, jeśli parsowanie na iPhonie będzie wolne; pipeline obsługuje oba) |
+| Storage | Dexie (IndexedDB) za interfejsem repozytorium; backup = eksport JSON | localStorage; SQLite (możliwy adapter na iOS, jeśli zajdzie potrzeba) |
+| Powtórki | Pudełka Leitnera 0–4 + losowanie ważone + surowy `ReviewLog` | FSRS (możliwy później — przeliczenie z logu) |
+| i18n UI | Własny lekki, typowany (PL + EN) | i18next |
+| Design | Tokeny CSS (prymitywy → semantyczne), motyw przez `data-theme` | — |
+| Hosting | Vercel + Vercel Analytics | — |
+| Feedback | Zewnętrzny formularz (Tally/Google Forms) z `pinId` w URL | własny backend |
+| iOS build | Capacitor + Xcode na Macu (bez cloud buildów) | Codemagic |
+| Pierwszy dział | Osteologia kończyny górnej, bez warstw | — |
+
+## Schemat danych
+
+```ts
+type StructureId = string;          // własny stały slug, np. "humerus.tuberculum-majus"
+type PinId = string;                // np. "p3d.ul-osteo.0001"
+type AnswerLang = 'pl' | 'la' | 'en';
+type UiLang = 'pl' | 'en';
+type Side = 'L' | 'R';
+
+interface StructureNames { pl: string; la: string; en?: string }
+
+interface Structure {
+  id: StructureId;
+  names: StructureNames;
+  synonyms?: Partial<Record<AnswerLang, string[]>>; // pod przyszły fuzzy matching
+  sectionIds: string[];
+  paired?: boolean;                                 // czy ma stronę L/P
+  refs?: { fma?: string; ta2?: string };            // BodyParts3D (FMA) / Z-Anatomy (TA2)
+  deprecated?: { replacedBy: StructureId };
+}
+
+interface Section {
+  id: string;                                       // "ul-osteo"
+  names: { pl: string; en: string };                // nazwa działu = tekst UI
+  modelIds: string[]; plateIds: string[]; order: number;
+}
+
+interface Model3D {
+  id: string; src: string; contentHash: string;
+  meshes: Record<string, { structureId: StructureId; side?: Side }>; // "humerus_R" → kość
+  sourceIds: string[];                              // → content/sources.json
+}
+
+interface Plate2D { id: string; src: string; width: number; height: number; sectionIds: string[]; sourceIds: string[] }
+
+interface PinBase {
+  id: PinId; structureId: StructureId; sectionId: string;
+  side?: Side;                                      // opcjonalnie dopisywane do odpowiedzi
+  createdAt: string;
+}
+interface Pin3D extends PinBase {
+  kind: '3d'; modelId: string;
+  anchor: { mesh: string; point: [number, number, number]; normal: [number, number, number] }; // przestrzeń modelu
+  camera: { position: [number, number, number]; target: [number, number, number]; fov: number };
+  hiddenMeshes?: string[];                          // na później (warstwy/odsłanianie)
+}
+interface Pin2D extends PinBase {
+  kind: '2d'; plateId: string;
+  point: { x: number; y: number };                  // 0–1
+  zoom?: { x: number; y: number; w: number; h: number };
+}
+type Pin = Pin3D | Pin2D;
+
+interface Source { id: string; title: string; author?: string; license: string; url: string; modified: boolean; derivativeUrl?: string }
+
+// ── stan użytkownika (Dexie) ──
+interface PinProgress { pinId: PinId; box: 0|1|2|3|4; seen: number; known: number; unknown: number; lastSeenAt?: number; lastResult?: 'known'|'unknown' }
+interface ReviewLog { id: string; pinId: PinId; structureId: StructureId; result: 'known'|'unknown'|'timeout'; mode: 'exam'|'drill'; sessionId: string; at: number; msToReveal?: number }
+interface ExamSession {
+  id: string; startedAt: number; finishedAt?: number;
+  config: { sectionIds: string[]; source: '3d'|'2d'|'mixed'; count: number; answerLangs: AnswerLang[]; secondsPerPin: number|null; passThresholdPct: number };
+  pinIds: PinId[]; results: Record<PinId, 'known'|'unknown'|'timeout'>; scorePct?: number; passed?: boolean;
+}
+interface NameOverride { structureId: StructureId; lang: AnswerLang; value: string; updatedAt: number }
+interface Settings { uiLang: UiLang; answerLangs: AnswerLang[]; passThresholdPct: number /* 60 */; activePackId: string|null; theme: string }
+
+// ── pliki wymiany ──
+interface NamePack {
+  format: 'szpilki.namepack'; schemaVersion: 1;
+  id: string; title: string; university?: string; author?: string;
+  contentVersion: string; createdAt: string;
+  names: Record<StructureId, Partial<StructureNames>>;
+}
+interface Backup {
+  format: 'szpilki.backup'; schemaVersion: 1; exportedAt: string; appVersion: string;
+  settings: Settings; overrides: NameOverride[]; progress: PinProgress[]; reviews: ReviewLog[]; exams: ExamSession[];
+}
+```
+
+Reguły: `resolveName` = override → paczka → kanoniczna; brak `en` → fallback `la`.
+„Opanowana” szpilka = `box ≥ 3`. Wynik egzaminu: `timeout` liczy się jak „Nie znam”.
+
+## Kamienie milowe
+
+| # | Etap |
+|---|---|
+| M1 | Szkielet + Vercel + tokeny + i18n + pipeline modelu + viewer 3D z pickingiem (szczegóły: `plan-M1.md`) |
+| M2 | `/editor` 3D (klik → punkt, ujęcie kamery, zapis do repo, „Testuj jak student”) |
+| M3 | Treść działu: struktury PL/LA(/EN) z migracji słowników + 40–80 szpilek; `content:check` |
+| M4 | Silnik sesji (`src/core`) + ekran szpilki: animacja kamery, timer, odpowiedź, samoocena |
+| M5 | Podsumowanie, próg zaliczenia, „Powtórz błędne”, zapis w Dexie |
+| M6 | Nazwy własne: overrides, `resolveName`, szybka edycja; „Zgłoś błąd” |
+| 🧪 | Test z 3–5 studentami (Egzamin 3D) |
+| M7 | Trening (Leitner) |
+| M8 | Plansze 2D (Sobotta 1909), editor 2D, tryb mieszany |
+| M9 | Profil, Ustawienia, eksport/import paczek i backupu, reset |
+| M10 | PWA offline, testy wydajności na starszym iPhonie, ekran Źródła/Atrybucja dopracowany |
+| M11 | Capacitor iOS → TestFlight |
+
+## Dziennik decyzji
+
+- 2026-11-28 — zamknięcie architektury (powyżej). Draco wybrane zamiast Meshopt na życzenie autora; do weryfikacji pomiarem w M1.

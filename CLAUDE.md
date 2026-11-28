@@ -1,0 +1,130 @@
+# szpilki-app — CLAUDE.md
+
+Aplikacja do **sprawdzania** wiedzy z anatomii pod egzamin praktyczny „szpilki”
+(model 3D / plansza 2D → „Pokaż odpowiedź” → „Znam / Nie znam”).
+To NIE jest kurs: żadnych lekcji, opisów ani teorii w aplikacji.
+
+- Etap 1: Web Beta (mobile-first) na Vercel. Etap 2: iOS przez Capacitor + Xcode.
+- Brak logowania i backendu. Wszystko lokalnie (offline-first).
+- Pierwszy dział: **osteologia kończyny górnej** (same kości, bez warstw/odsłaniania).
+- Odpowiadaj i pisz dokumentację po polsku. Kod, nazwy plików, identyfikatory i commity po angielsku.
+
+Szczegóły decyzji i pełny schemat danych: `docs/ARCHITEKTURA.md`. Bieżący plan: `docs/plan-M1.md`.
+
+## Stack
+
+Vite + React + TypeScript (strict) · React Three Fiber + drei + three-mesh-bvh · Tailwind v4
+(tylko jako warstwa nad tokenami) · React Router · Zustand (stan UI) · Zod (schematy treści)
+· Dexie (IndexedDB) · Vitest + Playwright · vite-plugin-pwa · @vercel/analytics · Capacitor (później).
+
+## Architektura — zasady nienaruszalne
+
+```
+src/core/       czysty TS: schemas, session-engine, scheduler, names. ZERO importów z React/three/dexie.
+src/storage/    adaptery za interfejsami (ProgressRepository, NamesRepository). Dexie na start.
+src/three/      viewer R3F, picking, kamera, renderowanie szpilki.
+src/features/   ekrany (exam, drill, viewer, profile, settings, sources).
+src/editor/     ukryty edytor szpilek — TYLKO DEV (patrz niżej).
+src/i18n/       słowniki UI pl/en.
+src/styles/     tokens.css (jedyne źródło kolorów, typografii, odstępów).
+content/        dane treści: structures, sections, pins, models (.glb), plates — walidowane Zodem.
+tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidacja treści.
+```
+
+1. **ID są niezmienne.** `StructureId` i `PinId` nigdy się nie zmieniają ani nie są używane ponownie.
+   Zamiast usuwać, oznacz `deprecated: { replacedBy }`. Postęp i nazwy własne odwołują się tylko do ID.
+2. **Struktury są atomowe** — brak struktur grupowych. Dział to tag (`sectionIds`), nie struktura.
+3. **Mesh ≠ struktura.** Mesh to kość (np. `humerus_R`). Szpilka wskazuje *punkt* na meshu
+   i odpowiada strukturze (np. guzek większy). Nazwy meshy: `<structureId kości>_<L|R>`, bez spacji.
+4. **Nazwa wyświetlana** zawsze przez `resolveName(structureId, lang)`:
+   override użytkownika → aktywna paczka uczelniana → kanoniczna. Nigdy nie czytaj `names` bezpośrednio w UI.
+   `en` jest opcjonalne — brak EN = fallback na LA i ciche oznaczenie braku.
+5. **Strona L/P** to opcjonalne pole szpilki (`side`), dopisywane do treści odpowiedzi. Nie zmienia mechaniki.
+6. **UI nie zna bazy.** Komponenty używają repozytoriów/hooków, nigdy Dexie bezpośrednio.
+7. **Logika sesji i powtórek tylko w `src/core`** + testy jednostkowe. Komponenty jej nie duplikują.
+
+## i18n (UI PL + EN)
+
+- **Zero hardcodowanych stringów w komponentach** — każdy tekst widoczny dla użytkownika idzie przez `t('klucz')`.
+  Wyjątki: nazwy anatomiczne (idą przez `resolveName`) i treści techniczne w `/editor` (tylko dev, może być po polsku).
+- Słowniki: `src/i18n/pl.ts` (źródło prawdy, `as const`) i `src/i18n/en.ts` typowany jako `Messages`
+  — brakujący klucz w EN to błąd kompilacji.
+- Klucze płaskie, kropkowane, wg ekranu: `exam.reveal`, `summary.retryWrong`, `settings.export`.
+- Interpolacja `{nazwa}`, liczba mnoga przez `Intl.PluralRules` (PL ma 3 formy: one/few/many).
+  Liczby, procenty, daty przez `Intl.*` z aktywnym locale.
+- **Rozróżniaj dwa języki:** *język UI* (`pl | en`) ≠ *języki odpowiedzi* (`pl | la | en`, kombinacje).
+  Nigdy ich nie łącz w jednym ustawieniu.
+- Lekka implementacja własna (provider + `useT()`), bez i18next, chyba że potrzeby urosną.
+
+## Design tokeny
+
+- Jedyne źródło wartości wizualnych: `src/styles/tokens.css`.
+  Dwie warstwy: **prymitywy** `--p-*` (np. `--p-ink-900`, `--p-bone-100`; komponenty ich nie używają) →
+  **semantyczne** w `@theme static` (`--color-bg`, `--color-surface`, `--color-text`, `--color-text-muted`,
+  `--color-accent`, `--color-success`, `--color-danger`, `--color-border`, `--color-viewport-bg`, `--color-bone`,
+  `--color-bone-highlight`, `--color-pin`, `--font-body`, `--text-*`, `--radius-*`, `--spacing`, `--spacing-touch`).
+- Semantyczne tokeny **są** klasami Tailwinda: `bg-surface`, `text-text-muted`, `bg-viewport-bg`, `min-h-touch`, `rounded-md`.
+  Domyślne palety/skale Tailwinda są wyłączone (`--color-*: initial` itd.), więc `bg-red-500` nie istnieje.
+- **Komponenty używają wyłącznie tokenów semantycznych.** Zakaz surowych hexów/rgb i
+  arbitralnych wartości Tailwinda (`bg-[#…]`, `p-[13px]`) — pilnuje tego `npm run check:tokens`.
+  Brakuje wartości? Dodaj token w `tokens.css`, nie obchodź reguły.
+- Wspólne prymitywy UI w `src/ui/` (Button, Page, Card…) — zanim dodasz nowy styl przycisku/karty, rozbuduj je.
+- Motyw = nadpisanie zmiennych semantycznych na `[data-theme="…"]`. Zmiana motywu nie może wymagać zmian w komponentach.
+- **3D też bierze kolory z tokenów** (tło viewportu, kolor kości, szpilki, podświetlenia) — odczyt przez helper
+  `readToken('--color-viewport-bg')` (`src/styles/readToken.ts`), nigdy stałe w kodzie three.
+- Viewport 3D: ciemne, kontrastowe tło (granat/grafit) eksponujące jasne kości; szpilka w kolorze akcentu widocznym na jasnej kości.
+- Mobile-first, cele dotykowe ≥ 44 px, kontrast WCAG AA.
+
+## Ukryty `/editor`
+
+- Trasa rejestrowana **wyłącznie** gdy `import.meta.env.DEV` i ładowana przez dynamiczny `import()`,
+  żeby kod edytora nie trafił do bundla produkcyjnego.
+- Zapis do repo przez plugin Vite z `apply: 'serve'` (endpoint `POST /__editor/save`) — w buildzie nie istnieje.
+  Zapisuje do `content/pins/<sectionId>.json` posortowane po `id`, 2 spacje wcięcia (czytelne diffy).
+- Fallback: „Kopiuj JSON” do schowka.
+- Po buildzie test `npm run check:no-editor` sprawdza, że `dist/` nie zawiera kodu edytora. Musi przechodzić w CI.
+- Nigdy nie linkuj `/editor` z UI ani nie dodawaj go do sitemap/PWA.
+
+## Treść i modele 3D
+
+- Każda zmiana w `content/` musi przejść `npm run content:check` (Zod + spójność: szpilka → struktura/mesh/model istnieją,
+  unikalne ID, zgodny `contentHash` modelu).
+- Modele: `tools/pipeline` (Blender headless → `.glb`, potem gltf-transform: weld, simplify, **Draco**, walidacja nazw).
+  Dekoder Draco hostowany lokalnie w `public/draco/` (działa offline i w Capacitorze — nie z CDN).
+- Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
+  `dpr={[1, 2]}`, `frameloop="demand"`, obsługa `webglcontextlost`.
+- Źródła: BodyParts3D, Z-Anatomy (CC BY-SA), plansze Sobotta 1909 (domena publiczna).
+  Każde nowe źródło **musi** trafić do `content/sources.json` → ekran „Źródła / Atrybucja”.
+  Zmodyfikowane `.glb` są publikowane w osobnym repo (CC BY-SA).
+
+## Dane użytkownika i prywatność
+
+- Dexie za interfejsem; `navigator.storage.persist()` przy starcie; pełny backup = eksport JSON (`szpilki.backup`).
+- Formaty eksportu (`szpilki.namepack`, `szpilki.backup`) mają `schemaVersion` — zmiana formatu = migracja, nigdy cichy break.
+- Zgłoś błąd: zewnętrzny formularz z `VITE_FEEDBACK_URL`, w parametrach wyłącznie `pinId`, `structureId`, `appVersion`,
+  `uiLang`. Żadnych danych o postępach ani nazwach własnych w URL.
+- Vercel Analytics (bez cookies). Bez innych trackerów.
+
+## Komendy
+
+```
+npm run dev              # dev server (z /editor), http://localhost:5173
+npm run ci               # wszystko co CI: typecheck, lint, check:tokens, format:check, test, build, check:no-editor
+npm run build            # build produkcyjny
+npm run test             # Vitest
+npm run lint / format    # ESLint / Prettier
+npm run check:tokens     # zakaz surowych kolorów i arbitralnych wartości Tailwinda
+npm run check:no-editor  # po buildzie: dist/ bez kodu edytora
+# później: content:check (M1.2), pipeline (M1.3), e2e
+```
+
+Routing: React Router 8 (`createBrowserRouter` z `react-router`, `RouterProvider` z `react-router/dom`).
+Trasy w `src/app/routes.tsx`. Ścieżki importu przez alias `@/` → `src/`.
+ESLint wymusza: brak statycznych importów `@/editor` poza edytorem oraz czystość `src/core`.
+
+## Styl pracy
+
+- Małe, testowalne kroki zgodne z `docs/plan-M1.md`; po każdym kroku działający build na Vercel.
+- Każdy nowy kod w `src/core` ma testy. Przed zakończeniem zadania: `typecheck`, `test`, `content:check`.
+- Nie dodawaj funkcji spoza MVP (wpisywanie odpowiedzi, tryb odwrócony, konta, lekcje, grywalizacja),
+  ale nie blokuj ich architekturą (np. `synonyms` w strukturach).

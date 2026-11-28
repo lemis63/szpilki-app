@@ -27,6 +27,16 @@ const devOnlyRoutes: RouteObject[] = import.meta.env.DEV
 export const routes: RouteObject[] = [
   ...devOnlyRoutes,
   {
+    // Egzamin: pełny ekran (bez dolnej nawigacji), three.js ładowany leniwie.
+    path: '/exam',
+    errorElement: <RouteError />,
+    HydrateFallback: () => null,
+    lazy: async () => {
+      const { ExamPage } = await import('@/features/exam/ExamPage');
+      return { Component: ExamPage };
+    },
+  },
+  {
     path: '/',
     Component: AppShell,
     errorElement: <RouteError />,

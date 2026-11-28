@@ -68,6 +68,11 @@ export interface ModelViewerProps {
   pickTolerance?: boolean;
   /** Zmiana wartości = powrót kamery do widoku początkowego. */
   resetSignal?: number;
+  /**
+   * Widok początkowy zamiast „cały model w kadrze” (np. ujęcie szpilki w egzaminie). Używany przy załadowaniu
+   * i przy resetSignal; jego zmiana sama nie rusza kamery (do płynnych przejść służy apiRef.flyTo).
+   */
+  homeView?: CameraView | undefined;
   /** Dodatkowe obiekty sceny (np. szpilki) — w układzie modelu. */
   children?: ReactNode;
   apiRef?: Ref<ViewerApi>;
@@ -94,6 +99,7 @@ export function ModelViewer({
   labels,
   pickTolerance = true,
   resetSignal = 0,
+  homeView,
   children,
   apiRef,
 }: ModelViewerProps) {
@@ -125,7 +131,7 @@ export function ModelViewer({
             <Bvh firstHitOnly>
               <LoadedModel model={model} selectedMesh={selectedMesh} colors={colors} />
             </Bvh>
-            <CameraFit resetSignal={resetSignal} />
+            <CameraFit resetSignal={resetSignal} homeView={homeView} />
             <TapPicker meshes={model.meshes} onPick={onPick} tolerance={pickTolerance} />
             {children}
           </Suspense>
@@ -198,9 +204,13 @@ function LoadedModel({
  * Celowo NIE reaguje na zmianę rozmiaru (pasek adresu na iOS zmienia wysokość przy przewijaniu —
  * nie chcemy wtedy resetować obrotu); tylko po załadowaniu, pojawieniu się kontrolek i na „Wyśrodkuj widok”.
  */
-function CameraFit({ resetSignal }: { resetSignal: number }) {
+function CameraFit({ resetSignal, homeView }: { resetSignal: number; homeView: CameraView | undefined }) {
   const get = useThree((s) => s.get);
   const hasControls = useThree((s) => s.controls !== null);
+  const home = useRef(homeView);
+  useLayoutEffect(() => {
+    home.current = homeView;
+  }, [homeView]);
 
   useLayoutEffect(() => {
     const { scene, size, invalidate } = get();
@@ -224,6 +234,7 @@ function CameraFit({ resetSignal }: { resetSignal: number }) {
       controls.maxDistance = distance * 2.5;
       controls.update();
     }
+    if (home.current) applyView(get, home.current);
     invalidate();
   }, [get, hasControls, resetSignal]);
 

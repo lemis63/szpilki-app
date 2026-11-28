@@ -42,6 +42,7 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 5. **Strona L/P** to opcjonalne pole szpilki (`side`), dopisywane do treści odpowiedzi. Nie zmienia mechaniki.
 6. **UI nie zna bazy.** Komponenty używają repozytoriów/hooków, nigdy Dexie bezpośrednio.
 7. **Logika sesji i powtórek tylko w `src/core`** + testy jednostkowe. Komponenty jej nie duplikują.
+   Egzamin: `src/core/session.ts` (reducer `examReducer`, `createExam`, `scoreExam`, `retryWrong`; `now` i `rng` z zewnątrz).
 
 ## i18n (UI PL + EN)
 

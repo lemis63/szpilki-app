@@ -75,6 +75,7 @@
   --color-bone: var(--p-bone-100);
   --color-bone-highlight: var(--p-amber-400);
   --color-pin: var(--p-pin-500);
+  --color-pin-muted: var(--p-ink-400); /* pozostałe szpilki (edytor) */
 
   /* Typografia */
   --font-body: var(--p-font-sans);

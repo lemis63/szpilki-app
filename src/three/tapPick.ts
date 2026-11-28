@@ -3,11 +3,23 @@
  * potem kolejne pierścienie punktów wokół (cienkie kości mają na telefonie kilka pikseli szerokości,
  * a opuszek palca ~40 px). Wygrywa pierwszy pierścień z trafieniem, w nim — najbliższe kamerze.
  */
-import { Raycaster, Vector2, type Camera, type Object3D } from 'three';
+import { Mesh, Raycaster, Sphere, Vector2, type Camera, type Intersection, type Object3D } from 'three';
+import { roundVec, type Vec3 } from '@/core/camera';
 
 /** Promienie pierścieni w pikselach CSS (0 = sam punkt stuknięcia). */
 export const TAP_RINGS_PX = [0, 7, 14] as const;
 const DIRECTIONS = 8;
+
+export interface PickHit {
+  /** Nazwa mesha (np. "humerus_R"). */
+  mesh: string;
+  /** Punkt trafienia w układzie modelu (= świat; scena modelu nie ma transformacji). */
+  point: Vec3;
+  /** Normalna powierzchni w punkcie (świat, jednostkowa). */
+  normal: Vec3;
+  /** Promień sfery otaczającej trafiony mesh — do doboru odległości ujęcia. */
+  objectRadius: number;
+}
 
 /** Przesunięcia (px) do sprawdzenia, pogrupowane w pierścienie od środka. */
 export function tapSampleRings(
@@ -27,16 +39,35 @@ export function tapSampleRings(
 const raycaster = new Raycaster();
 const ndc = new Vector2();
 
-export function pickMeshAt(
+function toHit(hit: Intersection): PickHit {
+  const obj = hit.object;
+  const normal = hit.face ? hit.face.normal.clone().transformDirection(obj.matrixWorld) : null;
+  let radius = 0;
+  if (obj instanceof Mesh) {
+    if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
+    radius = (obj.geometry.boundingSphere ?? new Sphere()).radius;
+  }
+  return {
+    mesh: obj.name,
+    point: roundVec(hit.point.toArray()),
+    normal: roundVec(normal ? normal.toArray() : [0, 0, 1]),
+    objectRadius: radius,
+  };
+}
+
+export function pickAt(
   root: Object3D,
   camera: Camera,
   rect: { left: number; top: number; width: number; height: number },
   clientX: number,
   clientY: number,
   accept: (name: string) => boolean,
-): string | null {
-  for (const ring of tapSampleRings()) {
-    let best: { name: string; distance: number } | null = null;
+  /** false = tylko dokładny punkt (edytor: punkt szpilki musi być tam, gdzie kliknięto). */
+  tolerance = true,
+): PickHit | null {
+  const rings = tolerance ? tapSampleRings() : tapSampleRings([0]);
+  for (const ring of rings) {
+    let best: Intersection | null = null;
     for (const [dx, dy] of ring) {
       ndc.set(
         ((clientX + dx - rect.left) / rect.width) * 2 - 1,
@@ -44,10 +75,14 @@ export function pickMeshAt(
       );
       raycaster.setFromCamera(ndc, camera);
       const hit = raycaster.intersectObject(root, true).find((h) => accept(h.object.name));
-      if (hit && (!best || hit.distance < best.distance))
-        best = { name: hit.object.name, distance: hit.distance };
+      if (hit && (!best || hit.distance < best.distance)) best = hit;
     }
-    if (best) return best.name;
+    if (best) return toHit(best);
   }
   return null;
+}
+
+/** Skrót dla viewera: tylko nazwa mesha. */
+export function pickMeshAt(...args: Parameters<typeof pickAt>): string | null {
+  return pickAt(...args)?.mesh ?? null;
 }

@@ -1,0 +1,186 @@
+import { describe, expect, it } from 'vitest';
+import { autoView } from '@/core/camera';
+import type { Model3D, Pin, Pin3D, Structure } from '@/core/content/schemas';
+import {
+  chooseVisibleView,
+  draftFromHit,
+  draftProblems,
+  draftsFromHotspots,
+  finalizeDraft,
+  nextPinId,
+  normalizeSearch,
+  rankStructures,
+  upsertPin,
+} from './pinLogic';
+
+const model: Model3D = {
+  id: 'ul-osteo',
+  src: '/models/ul-osteo.glb',
+  contentHash: 'sha256-' + 'a'.repeat(64),
+  meshes: {
+    humerus_R: { structureId: 'humerus', side: 'R' },
+    radius_R: { structureId: 'radius', side: 'R' },
+  },
+  sourceIds: ['bodyparts3d'],
+};
+
+const s = (id: string, pl: string, la: string, partOf?: string): Structure => ({
+  id,
+  names: { pl, la },
+  sectionIds: ['ul-osteo'],
+  ...(partOf ? { partOf } : {}),
+});
+const structures = [
+  s('radius', 'Kość promieniowa', 'Radius'),
+  s('caput-radii', 'Głowa kości promieniowej', 'Caput radii', 'radius'),
+  s('humerus', 'Kość ramienna', 'Humerus'),
+  s('caput-humeri', 'Głowa kości ramiennej', 'Caput humeri', 'humerus'),
+  s('tuberculum-majus-humeri', 'Guzek większy kości ramiennej', 'Tuberculum majus humeri', 'humerus'),
+];
+
+const pin = (id: string, structureId = 'caput-humeri'): Pin3D => ({
+  id,
+  kind: '3d',
+  structureId,
+  sectionId: 'ul-osteo',
+  side: 'R',
+  createdAt: '2026-11-28',
+  modelId: 'ul-osteo',
+  anchor: { mesh: 'humerus_R', point: [0, 0, 0], normal: [0, 0, 1] },
+  camera: { position: [0, 0, 1], target: [0, 0, 0], fov: 35 },
+});
+
+describe('nextPinId', () => {
+  it('zaczyna od 0001 i bierze najwyższy numer + 1', () => {
+    expect(nextPinId([], 'ul-osteo')).toBe('p3d.ul-osteo.0001');
+    expect(nextPinId([pin('p3d.ul-osteo.0001'), pin('p3d.ul-osteo.0007')], 'ul-osteo')).toBe(
+      'p3d.ul-osteo.0008',
+    );
+  });
+  it('nie miesza działów ani rodzajów szpilek', () => {
+    const pins: Pin[] = [pin('p3d.inny.0042')];
+    expect(nextPinId(pins, 'ul-osteo')).toBe('p3d.ul-osteo.0001');
+    expect(nextPinId([pin('p3d.ul-osteo.0005')], 'ul-osteo', '2d')).toBe('p2d.ul-osteo.0001');
+  });
+});
+
+describe('wyszukiwanie struktur', () => {
+  it('normalizuje polskie znaki', () => {
+    expect(normalizeSearch('Głowa KOŚCI ramiennej')).toBe('glowa kosci ramiennej');
+  });
+  it('bez frazy pokazuje kość trafionego mesha i jej części, kość pierwsza', () => {
+    expect(rankStructures(structures, '', 'humerus').map((x) => x.id)).toEqual([
+      'humerus',
+      'caput-humeri',
+      'tuberculum-majus-humeri',
+    ]);
+  });
+  it('szuka po PL i LA bez polskich znaków, z preferencją bieżącej kości', () => {
+    expect(rankStructures(structures, 'glowa', 'humerus').map((x) => x.id)).toEqual([
+      'caput-humeri',
+      'caput-radii',
+    ]);
+    expect(rankStructures(structures, 'tuberculum maj', null).map((x) => x.id)).toEqual([
+      'tuberculum-majus-humeri',
+    ]);
+  });
+});
+
+describe('szkic szpilki', () => {
+  const hit = {
+    mesh: 'humerus_R',
+    point: [0.1, 0.2, 0.3] as [number, number, number],
+    normal: [0, 0, 1] as [number, number, number],
+  };
+
+  it('z kliknięcia bierze stronę z mesha i wymaga struktury oraz ujęcia', () => {
+    const d = draftFromHit(hit, model, 'ul-osteo');
+    expect(d.side).toBe('R');
+    expect(draftProblems(d)).toEqual(['structure', 'camera']);
+  });
+
+  it('po uzupełnieniu daje szpilkę z nowym id i dzisiejszą datą', () => {
+    const d = {
+      ...draftFromHit(hit, model, 'ul-osteo'),
+      structureId: 'caput-humeri',
+      camera: {
+        position: [0, 0, 1] as [number, number, number],
+        target: [0, 0, 0] as [number, number, number],
+        fov: 35,
+      },
+    };
+    const p = finalizeDraft(d, [pin('p3d.ul-osteo.0003')], '2026-11-29');
+    expect(p.id).toBe('p3d.ul-osteo.0004');
+    expect(p.createdAt).toBe('2026-11-29');
+    expect(p.anchor.mesh).toBe('humerus_R');
+  });
+
+  it('upsertPin podmienia istniejącą szpilkę po id', () => {
+    const pins = [pin('p3d.ul-osteo.0001'), pin('p3d.ul-osteo.0002')];
+    const changed = { ...pin('p3d.ul-osteo.0002'), structureId: 'humerus' };
+    expect(upsertPin(pins, changed).map((p) => p.structureId)).toEqual(['caput-humeri', 'humerus']);
+    expect(upsertPin(pins, pin('p3d.ul-osteo.0003'))).toHaveLength(3);
+  });
+});
+
+describe('import hotspotów', () => {
+  const legacy = {
+    modelId: 'ul-osteo',
+    mesh: 'humerus_R',
+    hotspots: {
+      'caput-humeri': {
+        position: [0, 0.3, 0] as [number, number, number],
+        normal: [-1, 0, 0] as [number, number, number],
+      },
+      'tuberculum-majus-humeri': {
+        position: [0.02, 0.28, 0] as [number, number, number],
+        normal: [1, 0, 0] as [number, number, number],
+      },
+      'nieznana-struktura': {
+        position: [0, 0, 0] as [number, number, number],
+        normal: [0, 0, 1] as [number, number, number],
+      },
+    },
+  };
+  const known = (id: string) => structures.some((x) => x.id === id);
+  const viewFor = (p: [number, number, number], n: [number, number, number]) => autoView(p, n, 0.45, 35);
+
+  it('tworzy szkice z automatycznym ujęciem i pomija zajęte oraz nieznane struktury', () => {
+    const drafts = draftsFromHotspots(
+      legacy,
+      model,
+      'ul-osteo',
+      [pin('p3d.ul-osteo.0001', 'caput-humeri')],
+      known,
+      viewFor,
+    );
+    expect(drafts.map((d) => d.structureId)).toEqual(['tuberculum-majus-humeri']);
+    expect(drafts[0]!.camera!.target).toEqual([0.02, 0.28, 0]);
+    expect(drafts[0]!.camera!.position[0]).toBeGreaterThan(0.02); // kamera po stronie normalnej (+X)
+    expect(drafts[0]!.side).toBe('R');
+  });
+
+  it('ignoruje hotspoty innego modelu', () => {
+    expect(draftsFromHotspots({ ...legacy, modelId: 'inny' }, model, 'ul-osteo', [], known, viewFor)).toEqual(
+      [],
+    );
+  });
+});
+
+describe('chooseVisibleView', () => {
+  const v = (z: number) => ({
+    position: [0, 0, z] as [number, number, number],
+    target: [0, 0, 0] as [number, number, number],
+    fov: 35,
+  });
+  it('bierze pierwsze widoczne ujęcie', () => {
+    expect(chooseVisibleView([v(1), v(2), v(3)], (x) => x.position[2] >= 2)).toEqual({
+      view: v(2),
+      visible: true,
+    });
+  });
+  it('gdy żadne nie jest widoczne — pierwszy kandydat z flagą', () => {
+    expect(chooseVisibleView([v(1), v(2)], () => false)).toEqual({ view: v(1), visible: false });
+    expect(chooseVisibleView([], () => true)).toBeNull();
+  });
+});

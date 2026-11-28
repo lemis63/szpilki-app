@@ -1,21 +1,55 @@
 /**
- * Viewer modelu 3D: ładowanie .glb (Draco z /draco/), dopasowanie kamery, obrót dotykiem, wybór mesha stuknięciem.
+ * Viewer modelu 3D: ładowanie .glb (Draco z /draco/), dopasowanie kamery, obrót dotykiem, wybór stuknięciem,
+ * API kamery (odczyt ujęcia, animowany przelot). Używany w Podglądzie, edytorze i (później) w sesji szpilek.
  * Kolory wyłącznie z tokenów (readToken). Render na żądanie (frameloop="demand") — oszczędza baterię.
  */
 import { Bvh, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
-import { Canvas, useThree } from '@react-three/fiber';
-import { Suspense, useEffect, useLayoutEffect, useMemo, useState } from 'react';
-import { Box3, Color, Mesh, MeshStandardMaterial, Sphere, type PerspectiveCamera } from 'three';
+import { Canvas, useFrame, useThree, type RootState } from '@react-three/fiber';
+import {
+  Suspense,
+  useEffect,
+  useImperativeHandle,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+  type Ref,
+} from 'react';
+import {
+  Box3,
+  Color,
+  Mesh,
+  MeshStandardMaterial,
+  Raycaster,
+  Sphere,
+  Vector3,
+  type PerspectiveCamera,
+} from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
+import { lerpView, roundVec, type CameraView, type Vec3 } from '@/core/camera';
 import type { Model3D } from '@/core/content/schemas';
 import { readToken } from '@/styles/readToken';
 import { buttonClass } from '@/ui/buttonClass';
-import { pickMeshAt } from './tapPick';
+import { pickAt, type PickHit } from './tapPick';
 import { DRACO_DECODER_PATH } from './webgl';
 
 const FOV = 35;
 /** Maksymalne przesunięcie palca (px), przy którym gest to „stuknięcie”, a nie obrót. */
 const TAP_TOLERANCE_PX = 6;
+const FLY_MS = 700;
+const visibilityRay = new Raycaster();
+
+export interface ViewerApi {
+  /** Aktualne ujęcie kamery (do zapisania w szpilce). */
+  getView(): CameraView;
+  /** Animowany przelot kamery do ujęcia (instant = bez animacji). */
+  flyTo(view: CameraView, instant?: boolean): void;
+  /** Promień sfery otaczającej mesh o danej nazwie (0, gdy brak / model niezaładowany). */
+  getMeshRadius(name: string): number;
+  /** Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inna kość). */
+  isPointVisible(view: CameraView, point: Vec3, mesh: string): boolean;
+}
 
 export interface ModelViewerLabels {
   loading: (percent: number) => string;
@@ -25,11 +59,18 @@ export interface ModelViewerLabels {
 
 export interface ModelViewerProps {
   model: Model3D;
+  /** Mesh podświetlony jako wybrany. */
   selectedMesh: string | null;
-  onSelect: (mesh: string | null) => void;
+  /** Stuknięcie: trafienie w mesh modelu albo null (tło). */
+  onPick: (hit: PickHit | null) => void;
   labels: ModelViewerLabels;
+  /** Tolerancja palca przy wyborze (domyślnie tak; edytor: nie — punkt musi być dokładny). */
+  pickTolerance?: boolean;
   /** Zmiana wartości = powrót kamery do widoku początkowego. */
   resetSignal?: number;
+  /** Dodatkowe obiekty sceny (np. szpilki) — w układzie modelu. */
+  children?: ReactNode;
+  apiRef?: Ref<ViewerApi>;
 }
 
 interface ViewerColors {
@@ -46,7 +87,16 @@ function readColors(): ViewerColors {
   };
 }
 
-export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal = 0 }: ModelViewerProps) {
+export function ModelViewer({
+  model,
+  selectedMesh,
+  onPick,
+  labels,
+  pickTolerance = true,
+  resetSignal = 0,
+  children,
+  apiRef,
+}: ModelViewerProps) {
   const colors = useMemo(() => readColors(), []);
   const [canvasKey, setCanvasKey] = useState(0);
   const [contextLost, setContextLost] = useState(false);
@@ -76,8 +126,10 @@ export function ModelViewer({ model, selectedMesh, onSelect, labels, resetSignal
               <LoadedModel model={model} selectedMesh={selectedMesh} colors={colors} />
             </Bvh>
             <CameraFit resetSignal={resetSignal} />
-            <TapPicker meshes={model.meshes} onSelect={onSelect} />
+            <TapPicker meshes={model.meshes} onPick={onPick} tolerance={pickTolerance} />
+            {children}
           </Suspense>
+          <CameraRig apiRef={apiRef} />
           {/* zoomToCursor: szczypanie przybliża tam, gdzie są palce (np. do ręki), a nie do środka modelu. */}
           <OrbitControls makeDefault enableDamping={false} zoomToCursor rotateSpeed={0.8} />
         </Canvas>
@@ -163,7 +215,7 @@ function CameraFit({ resetSignal }: { resetSignal: number }) {
     const distance = (sphere.radius / Math.sin(Math.min(vFov, hFov) / 2)) * 1.05;
 
     camera.position.set(sphere.center.x, sphere.center.y, sphere.center.z + distance);
-    camera.near = distance / 100;
+    camera.near = distance / 200;
     camera.far = distance * 10;
     camera.updateProjectionMatrix();
     if (controls) {
@@ -178,16 +230,89 @@ function CameraFit({ resetSignal }: { resetSignal: number }) {
   return null;
 }
 
+/** API kamery dla rodzica (getView / flyTo) + animacja przelotu. */
+function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
+  const get = useThree((s) => s.get);
+  const tween = useRef<{ from: CameraView; to: CameraView; start: number } | null>(null);
+
+  useImperativeHandle(apiRef, () => {
+    const readView = (): CameraView => {
+      const camera = get().camera as PerspectiveCamera;
+      const controls = get().controls as OrbitControlsImpl | null;
+      return {
+        position: roundVec(camera.position.toArray()),
+        target: roundVec(controls ? controls.target.toArray() : [0, 0, 0]),
+        fov: Math.round(camera.fov * 10) / 10,
+      };
+    };
+    return {
+      getView: readView,
+      flyTo: (view, instant = false) => {
+        if (instant) {
+          tween.current = null;
+          applyView(get, view);
+        } else {
+          tween.current = { from: readView(), to: view, start: performance.now() };
+        }
+        get().invalidate();
+      },
+      getMeshRadius: (name) => {
+        const obj = get().scene.getObjectByName(name);
+        if (!(obj instanceof Mesh)) return 0;
+        if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
+        return obj.geometry.boundingSphere?.radius ?? 0;
+      },
+      isPointVisible: (view, point, mesh) => {
+        const origin = new Vector3(...view.position);
+        const target = new Vector3(...point);
+        const dist = origin.distanceTo(target);
+        visibilityRay.set(origin, target.sub(origin).normalize());
+        visibilityRay.far = dist + 0.01;
+        const first = visibilityRay.intersectObject(get().scene, true)[0];
+        // Pierwsze trafienie: ten mesh, w punkcie szpilki (±3 mm na niedokładność zapisanych współrzędnych).
+        return Boolean(first && first.object.name === mesh && first.distance >= dist - 0.003);
+      },
+    };
+  }, [get]);
+
+  useFrame(() => {
+    const t = tween.current;
+    if (!t) return;
+    const k = Math.min(1, (performance.now() - t.start) / FLY_MS);
+    applyView(get, lerpView(t.from, t.to, k));
+    if (k < 1) get().invalidate();
+    else tween.current = null;
+  });
+
+  return null;
+}
+
+function applyView(get: () => RootState, view: CameraView) {
+  const camera = get().camera as PerspectiveCamera;
+  const controls = get().controls as OrbitControlsImpl | null;
+  camera.position.set(...view.position);
+  camera.fov = view.fov;
+  camera.updateProjectionMatrix();
+  if (controls) {
+    controls.target.set(...view.target);
+    controls.update();
+  } else {
+    camera.lookAt(...view.target);
+  }
+}
+
 /**
- * Stuknięcie (ruch ≤ TAP_TOLERANCE_PX) wybiera mesh z tolerancją palca (tapPick.ts);
- * stuknięcie w puste tło odznacza. Przeciągnięcie (obrót) niczego nie zmienia.
+ * Stuknięcie (ruch ≤ TAP_TOLERANCE_PX, jeden palec) wybiera mesh (tapPick.ts);
+ * stuknięcie w puste tło → null. Przeciągnięcie (obrót) i szczypanie niczego nie zmieniają.
  */
 function TapPicker({
   meshes,
-  onSelect,
+  onPick,
+  tolerance,
 }: {
   meshes: Model3D['meshes'];
-  onSelect: (mesh: string | null) => void;
+  onPick: (hit: PickHit | null) => void;
+  tolerance: boolean;
 }) {
   const get = useThree((s) => s.get);
   const element = useThree((s) => s.gl.domElement);
@@ -205,9 +330,8 @@ function TapPicker({
       if (!s || s.id !== e.pointerId || multiTouch) return;
       if (Math.hypot(e.clientX - s.x, e.clientY - s.y) > TAP_TOLERANCE_PX) return;
       const { scene, camera } = get();
-      onSelect(
-        pickMeshAt(scene, camera, element.getBoundingClientRect(), e.clientX, e.clientY, (n) => n in meshes),
-      );
+      const rect = element.getBoundingClientRect();
+      onPick(pickAt(scene, camera, rect, e.clientX, e.clientY, (n) => n in meshes, tolerance));
     };
     element.addEventListener('pointerdown', down);
     element.addEventListener('pointerup', up);
@@ -215,7 +339,7 @@ function TapPicker({
       element.removeEventListener('pointerdown', down);
       element.removeEventListener('pointerup', up);
     };
-  }, [element, get, meshes, onSelect]);
+  }, [element, get, meshes, onPick, tolerance]);
 
   return null;
 }

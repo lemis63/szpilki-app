@@ -45,7 +45,7 @@ export function ViewerPage() {
             <ModelViewer
               model={model}
               selectedMesh={selectedMesh}
-              onSelect={setSelectedMesh}
+              onPick={(hit) => setSelectedMesh(hit?.mesh ?? null)}
               labels={labels}
               resetSignal={resetSignal}
             />

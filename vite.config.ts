@@ -2,9 +2,11 @@ import { fileURLToPath, URL } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
+import { editorPlugin } from './tools/editor-plugin';
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  // editorPlugin: apply 'serve' — zapis szpilek z /editor istnieje tylko na serwerze deweloperskim.
+  plugins: [react(), tailwindcss(), editorPlugin()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },

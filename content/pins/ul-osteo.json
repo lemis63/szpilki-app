@@ -1,1 +1,387 @@
-[]
+[
+  {
+    "id": "p3d.ul-osteo.0001",
+    "kind": "3d",
+    "structureId": "caput-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        0.0207,
+        0.3254,
+        -0.0201
+      ],
+      "normal": [
+        0.7315,
+        0.6796,
+        -0.0552
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2952,
+        0.5804,
+        0.2969
+      ],
+      "target": [
+        0.0207,
+        0.3254,
+        -0.0201
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0002",
+    "kind": "3d",
+    "structureId": "tuberculum-majus-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.0221,
+        0.3079,
+        -0.015
+      ],
+      "normal": [
+        -0.997,
+        0.0679,
+        -0.0375
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.5113,
+        0.3412,
+        -0.0334
+      ],
+      "target": [
+        -0.0221,
+        0.3079,
+        -0.015
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0003",
+    "kind": "3d",
+    "structureId": "tuberculum-minus-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        0.0031,
+        0.3055,
+        0.0042
+      ],
+      "normal": [
+        0.0063,
+        -0.2076,
+        0.9782
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0062,
+        0.2036,
+        0.4842
+      ],
+      "target": [
+        0.0031,
+        0.3055,
+        0.0042
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0004",
+    "kind": "3d",
+    "structureId": "collum-chirurgicum-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.0204,
+        0.2667,
+        -0.0083
+      ],
+      "normal": [
+        -0.3553,
+        0.0331,
+        0.9342
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1947,
+        0.2829,
+        0.4501
+      ],
+      "target": [
+        -0.0204,
+        0.2667,
+        -0.0083
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0005",
+    "kind": "3d",
+    "structureId": "tuberositas-deltoidea",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.04,
+        0.1741,
+        -0.0191
+      ],
+      "normal": [
+        -0.9277,
+        -0.0038,
+        0.3732
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4953,
+        0.1722,
+        0.164
+      ],
+      "target": [
+        -0.04,
+        0.1741,
+        -0.0191
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0006",
+    "kind": "3d",
+    "structureId": "epicondylus-lateralis-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.074,
+        0.0491,
+        -0.0337
+      ],
+      "normal": [
+        -0.9846,
+        -0.1143,
+        0.1322
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.5572,
+        -0.007,
+        0.0312
+      ],
+      "target": [
+        -0.074,
+        0.0491,
+        -0.0337
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0007",
+    "kind": "3d",
+    "structureId": "epicondylus-medialis-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.011,
+        0.0441,
+        -0.0268
+      ],
+      "normal": [
+        0.983,
+        -0.1468,
+        0.1101
+      ]
+    },
+    "camera": {
+      "position": [
+        0.4714,
+        -0.0279,
+        0.0272
+      ],
+      "target": [
+        -0.011,
+        0.0441,
+        -0.0268
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0008",
+    "kind": "3d",
+    "structureId": "capitulum-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.051,
+        0.0417,
+        -0.0166
+      ],
+      "normal": [
+        -0.0313,
+        -0.0009,
+        0.9995
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0664,
+        0.0413,
+        0.4739
+      ],
+      "target": [
+        -0.051,
+        0.0417,
+        -0.0166
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0009",
+    "kind": "3d",
+    "structureId": "trochlea-humeri",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.0331,
+        0.025,
+        -0.0231
+      ],
+      "normal": [
+        0.0471,
+        -0.9957,
+        0.0792
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0122,
+        -0.4168,
+        0.1895
+      ],
+      "target": [
+        -0.0331,
+        0.025,
+        -0.0231
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0010",
+    "kind": "3d",
+    "structureId": "fossa-olecrani",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.039,
+        0.0491,
+        -0.0295
+      ],
+      "normal": [
+        0.0353,
+        -0.0136,
+        -0.9993
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0217,
+        0.0424,
+        -0.5199
+      ],
+      "target": [
+        -0.039,
+        0.0491,
+        -0.0295
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-osteo.0011",
+    "kind": "3d",
+    "structureId": "fossa-coronoidea",
+    "sectionId": "ul-osteo",
+    "side": "R",
+    "createdAt": "2026-11-28",
+    "modelId": "ul-osteo",
+    "anchor": {
+      "mesh": "humerus_R",
+      "point": [
+        -0.0292,
+        0.0675,
+        -0.0279
+      ],
+      "normal": [
+        0.4575,
+        0.2977,
+        0.8379
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1953,
+        0.2136,
+        0.3833
+      ],
+      "target": [
+        -0.0292,
+        0.0675,
+        -0.0279
+      ],
+      "fov": 35
+    }
+  }
+]

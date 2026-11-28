@@ -43,6 +43,9 @@ describe('routing', () => {
   it('w trybie dev udostępnia /editor', async () => {
     expect(import.meta.env.DEV).toBe(true);
     renderAt('/editor');
-    expect(await screen.findByRole('heading', { name: 'Edytor szpilek (dev)' })).toBeInTheDocument();
+    // Edytor ładuje leniwie three.js — w jsdom trwa to dłużej niż domyślna 1 s.
+    expect(
+      await screen.findByRole('heading', { name: 'Edytor szpilek (dev)' }, { timeout: 10_000 }),
+    ).toBeInTheDocument();
   });
 });

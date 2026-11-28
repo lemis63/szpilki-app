@@ -1,48 +1,22 @@
 // `npm run content:check` — walidacja całego content/ (schematy Zod + spójność referencji + hashe modeli).
-// Logika: src/core/content/validate.ts. Ten plik tylko czyta dysk.
-import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
-import { validateContent, type RawFile } from '../src/core/content/validate';
+// Logika: src/core/content/validate.ts, odczyt dysku: tools/content-io.ts.
+import { validateContent } from '../src/core/content/validate';
+import { ContentReadError, diskAssets, readContentInput } from './content-io';
 
-const CONTENT = 'content';
-const PUBLIC = 'public';
+const ROOT = process.cwd();
 
-function readJson(file: string): RawFile {
-  try {
-    return { file, data: JSON.parse(readFileSync(file, 'utf8')) };
-  } catch (err) {
-    console.error(`✗ ${file}: niepoprawny JSON — ${(err as Error).message}`);
+let input;
+try {
+  input = readContentInput(ROOT);
+} catch (err) {
+  if (err instanceof ContentReadError) {
+    console.error(`✗ ${err.message}`);
     process.exit(1);
   }
+  throw err;
 }
 
-function readDir(dir: string): RawFile[] {
-  const path = join(CONTENT, dir);
-  if (!existsSync(path)) return [];
-  return readdirSync(path)
-    .filter((f) => f.endsWith('.json'))
-    .sort()
-    .map((f) => readJson(`${CONTENT}/${dir}/${f}`));
-}
-
-const { issues, bundle } = validateContent(
-  {
-    structures: readDir('structures'),
-    sections: readJson(`${CONTENT}/sections.json`),
-    sources: readJson(`${CONTENT}/sources.json`),
-    models: readDir('models'),
-    plates: readDir('plates'),
-    pins: readDir('pins'),
-  },
-  {
-    hashOf: (publicPath) => {
-      const file = join(PUBLIC, publicPath);
-      if (!existsSync(file)) return null;
-      return `sha256-${createHash('sha256').update(readFileSync(file)).digest('hex')}`;
-    },
-  },
-);
+const { issues, bundle } = validateContent(input, diskAssets(ROOT));
 
 if (issues.length > 0) {
   console.error(`✗ content:check — ${issues.length} problem(ów):`);

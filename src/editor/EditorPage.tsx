@@ -2,17 +2,385 @@
  * Ukryty edytor szpilek — TYLKO DEV (zob. CLAUDE.md, sekcja „Ukryty /editor”).
  * Teksty edytora mogą być po polsku bez i18n (narzędzie autora, nie trafia na produkcję).
  * Znacznik poniżej służy `npm run check:no-editor` do wykrycia wycieku do bundla.
+ *
+ * Przepływ: klik w kość → punkt + normalna → wybór struktury → ujęcie kamery (C / automatyczne) →
+ * „Podgląd jak student” → Zapisz (walidacja jak content:check, zapis do content/pins/<dział>.json).
  */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { autoViewCandidates, viewDistanceFor, type Vec3 } from '@/core/camera';
+import type { Pin, Pin3D } from '@/core/content/schemas';
+import { resolveName } from '@/core/names';
+import { getModel, getStructure, sections, structures } from '@/content/bundle';
+import { ModelViewer, type ViewerApi } from '@/three/ModelViewer';
+import { PinMarker } from '@/three/PinMarker';
+import { isWebGLAvailable } from '@/three/webgl';
+import type { PickHit } from '@/three/tapPick';
+import { Button } from '@/ui/Button';
+import { loadPins, savePins, type SaveIssue } from './editorApi';
+import {
+  chooseVisibleView,
+  draftFromHit,
+  draftFromPin,
+  draftProblems,
+  draftsFromHotspots,
+  finalizeDraft,
+  upsertPin,
+  type LegacyHotspots,
+  type PinDraft,
+} from './pinLogic';
+import { StructurePicker } from './StructurePicker';
+
 export const EDITOR_BUILD_MARKER = '__SZPILKI_EDITOR__';
 
+const legacyFiles = import.meta.glob<LegacyHotspots>('/content/legacy/*.hotspots.json', {
+  eager: true,
+  import: 'default',
+});
+
+const viewerLabels = {
+  loading: (p: number) => `Ładowanie modelu… ${p}%`,
+  contextLost: 'Utracono kontekst WebGL.',
+  reload: 'Wczytaj ponownie',
+};
+
+const today = () => new Date().toISOString().slice(0, 10);
+const plName = (id: string | null) => {
+  const s = id ? getStructure(id) : undefined;
+  return s ? resolveName(s, 'pl').text : '—';
+};
+
+type Status = { kind: 'info' | 'ok' | 'error'; text: string; issues?: SaveIssue[] } | null;
+
 export function EditorPage() {
+  const section = sections[0];
+  const model = useMemo(() => (section?.modelIds[0] ? getModel(section.modelIds[0]) : undefined), [section]);
+  const api = useRef<ViewerApi>(null);
+  const webgl = useMemo(() => isWebGLAvailable(), []);
+
+  const [pins, setPins] = useState<Pin[]>([]);
+  const [draft, setDraft] = useState<PinDraft | null>(null);
+  const [queue, setQueue] = useState<PinDraft[]>([]);
+  const [preview, setPreview] = useState(false);
+  const [status, setStatus] = useState<Status>(null);
+  const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    if (!section) return;
+    loadPins(section.id)
+      .then(setPins)
+      .catch((e: Error) => setStatus({ kind: 'error', text: e.message }));
+  }, [section]);
+
+  const openDraft = useCallback((d: PinDraft | null) => {
+    setDraft(d);
+    setPreview(false);
+    if (d?.camera) api.current?.flyTo(d.camera);
+  }, []);
+
+  const handlePick = useCallback(
+    (hit: PickHit | null) => {
+      if (!hit || !model || !section || preview) return;
+      setDraft((d) => {
+        if (!d) return draftFromHit(hit, model, section.id);
+        // Przesunięcie punktu istniejącego szkicu (struktura i ujęcie zostają).
+        const side = model.meshes[hit.mesh]?.side ?? d.side;
+        return {
+          ...d,
+          anchor: { mesh: hit.mesh, point: hit.point, normal: hit.normal },
+          ...(side ? { side } : {}),
+        };
+      });
+      setStatus({ kind: 'info', text: `Punkt na ${hit.mesh}. Wybierz strukturę i ujęcie.` });
+    },
+    [model, section, preview],
+  );
+
+  const captureView = useCallback(() => {
+    const view = api.current?.getView();
+    if (view) setDraft((d) => (d ? { ...d, camera: view } : d));
+  }, []);
+
+  /** Najlepsze ujęcie automatyczne: pierwszy kandydat, z którego punkt nie jest zasłonięty przez inną kość. */
+  const bestView = useCallback((point: Vec3, normal: Vec3, mesh: string) => {
+    const a = api.current;
+    if (!a) return null;
+    const candidates = autoViewCandidates(
+      point,
+      normal,
+      viewDistanceFor(a.getMeshRadius(mesh)),
+      a.getView().fov,
+    );
+    return chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh));
+  }, []);
+
+  const autoCapture = useCallback(() => {
+    if (!draft) return;
+    const best = bestView(draft.anchor.point, draft.anchor.normal, draft.anchor.mesh);
+    if (!best) return;
+    setDraft({ ...draft, camera: best.view });
+    api.current?.flyTo(best.view);
+    if (!best.visible)
+      setStatus({
+        kind: 'error',
+        text: 'Żadne ujęcie automatyczne nie pokazuje punktu — ustaw kamerę ręcznie (C).',
+      });
+  }, [draft, bestView]);
+
+  const togglePreview = useCallback(() => {
+    if (!draft?.camera) return;
+    setPreview((p) => {
+      if (!p) api.current?.flyTo(draft.camera!);
+      return !p;
+    });
+  }, [draft]);
+
+  const persist = useCallback(
+    async (next: Pin[], okText: string) => {
+      if (!section) return false;
+      setBusy(true);
+      const res = await savePins(section.id, next);
+      setBusy(false);
+      if (!res.ok) {
+        setStatus({ kind: 'error', text: res.error, issues: res.issues });
+        return false;
+      }
+      setPins(next);
+      setStatus({ kind: 'ok', text: okText });
+      return true;
+    },
+    [section],
+  );
+
+  const saveDraft = useCallback(async () => {
+    if (!draft || draftProblems(draft).length) return;
+    const pin = finalizeDraft(draft, pins, today());
+    const ok = await persist(upsertPin(pins, pin), `Zapisano ${pin.id} — ${plName(pin.structureId)}`);
+    if (!ok) return;
+    const [next, ...rest] = queue;
+    setQueue(rest);
+    openDraft(next ?? null);
+  }, [draft, pins, persist, queue, openDraft]);
+
+  const deletePin = useCallback(
+    async (id: string) => {
+      if (!window.confirm(`Usunąć szpilkę ${id}?`)) return;
+      if (
+        await persist(
+          pins.filter((p) => p.id !== id),
+          `Usunięto ${id}`,
+        )
+      )
+        openDraft(null);
+    },
+    [pins, persist, openDraft],
+  );
+
+  const importHotspots = useCallback(() => {
+    if (!model || !section || !api.current) return;
+    let hidden = 0;
+    const drafts = Object.values(legacyFiles).flatMap((legacy) =>
+      draftsFromHotspots(
+        legacy,
+        model,
+        section.id,
+        pins,
+        (id) => Boolean(getStructure(id)),
+        (point, normal, mesh) => {
+          const best = bestView(point, normal, mesh);
+          if (best && !best.visible) hidden++;
+          return best?.view ?? null;
+        },
+      ),
+    );
+    if (!drafts.length) return setStatus({ kind: 'info', text: 'Brak nowych hotspotów do importu.' });
+    const [first, ...rest] = drafts;
+    setQueue(rest);
+    openDraft(first!);
+    setStatus({
+      kind: hidden ? 'error' : 'info',
+      text:
+        `Import: ${drafts.length} szkiców. Sprawdź punkt i ujęcie, potem Zapisz.` +
+        (hidden ? ` ${hidden} bez widocznego ujęcia automatycznego — ustaw kamerę ręcznie (C).` : ''),
+    });
+  }, [model, section, pins, openDraft, bestView]);
+
+  // Skróty klawiszowe (poza polami tekstowymi): C — zapisz ujęcie, A — ujęcie automatyczne, P — podgląd, Esc — anuluj.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey) return;
+      const k = e.key.toLowerCase();
+      if (k === 'c') captureView();
+      else if (k === 'a') autoCapture();
+      else if (k === 'p') togglePreview();
+      else if (k === 'escape') openDraft(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [captureView, autoCapture, togglePreview, openDraft]);
+
+  if (!section || !model) return <p className="p-6">Brak działu lub modelu w content/.</p>;
+
+  const pins3d = pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id);
+  const boneId = draft ? (model.meshes[draft.anchor.mesh]?.structureId ?? null) : null;
+  const problems = draft ? draftProblems(draft) : [];
+
   return (
-    <div
-      data-marker={EDITOR_BUILD_MARKER}
-      className="flex min-h-dvh flex-col gap-4 bg-viewport-bg p-6 text-viewport-text"
-    >
-      <h1 className="text-2xl font-semibold">Edytor szpilek (dev)</h1>
-      <p className="text-sm">Placeholder — stawianie szpilek 3D/2D powstanie w M2.</p>
+    <div data-marker={EDITOR_BUILD_MARKER} className="flex min-h-dvh flex-col bg-bg md:h-dvh md:flex-row">
+      <div className="relative h-viewport md:h-dvh md:flex-1">
+        {webgl ? (
+          <ModelViewer
+            model={model}
+            selectedMesh={preview ? null : (draft?.anchor.mesh ?? null)}
+            onPick={handlePick}
+            labels={viewerLabels}
+            pickTolerance={false}
+            apiRef={api}
+          >
+            {!preview &&
+              pins3d
+                .filter((p) => p.id !== draft?.id)
+                .map((p) => (
+                  <PinMarker key={p.id} point={p.anchor.point} normal={p.anchor.normal} variant="muted" />
+                ))}
+            {draft && <PinMarker point={draft.anchor.point} normal={draft.anchor.normal} />}
+          </ModelViewer>
+        ) : (
+          <p className="p-6 text-viewport-text">Brak WebGL w tej przeglądarce.</p>
+        )}
+        <div className="pointer-events-none absolute top-2 left-2 rounded-sm bg-surface/90 px-2 py-1 text-xs text-text">
+          {preview
+            ? 'Podgląd jak student — P, aby wrócić'
+            : 'Klik w kość = punkt szpilki · C ujęcie · A auto · P podgląd · Esc'}
+        </div>
+      </div>
+
+      <aside className="flex w-full flex-col gap-4 overflow-y-auto border-border bg-surface p-4 md:w-96 md:border-l">
+        <header className="flex items-baseline justify-between gap-2">
+          <h1 className="text-xl font-semibold">Edytor szpilek (dev)</h1>
+          <span className="text-xs text-text-muted">
+            {section.id} · {pins3d.length} szp.
+          </span>
+        </header>
+
+        {status && (
+          <div
+            className={
+              'rounded-md p-2 text-sm ' +
+              (status.kind === 'error'
+                ? 'bg-danger-soft text-danger'
+                : status.kind === 'ok'
+                  ? 'bg-success-soft text-success'
+                  : 'bg-surface-muted text-text')
+            }
+          >
+            {status.text}
+            {status.issues?.map((i) => (
+              <div key={`${i.file}${i.path}${i.message}`} className="mt-1 font-mono text-xs">
+                {i.path}: {i.message}
+              </div>
+            ))}
+          </div>
+        )}
+
+        {!draft ? (
+          <p className="text-sm text-text-muted">
+            Kliknij punkt na kości, aby postawić nową szpilkę, albo wybierz istniejącą z listy.
+          </p>
+        ) : (
+          <section className="flex flex-col gap-3 rounded-md border border-border p-3">
+            <div className="flex items-baseline justify-between gap-2">
+              <h2 className="font-semibold">{draft.id ?? 'Nowa szpilka'}</h2>
+              <span className="text-xs text-text-muted">
+                {draft.anchor.mesh}
+                {draft.origin === 'hotspot' ? ' · z importu' : ''}
+              </span>
+            </div>
+
+            <div className="text-sm">
+              Struktura: <strong>{plName(draft.structureId)}</strong>
+            </div>
+            <StructurePicker
+              structures={structures}
+              boneId={boneId}
+              value={draft.structureId}
+              onChange={(id) => setDraft((d) => (d ? { ...d, structureId: id } : d))}
+            />
+
+            <div className="flex flex-col gap-2">
+              <div className="text-sm">
+                Ujęcie: {draft.camera ? <strong>zapisane</strong> : <span className="text-danger">brak</span>}
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <Button variant="secondary" onClick={captureView}>
+                  Zapisz ujęcie (C)
+                </Button>
+                <Button variant="secondary" onClick={autoCapture}>
+                  Automatyczne (A)
+                </Button>
+                <Button
+                  variant="secondary"
+                  onClick={togglePreview}
+                  disabled={!draft.camera}
+                  className="col-span-2"
+                >
+                  {preview ? 'Zakończ podgląd (P)' : 'Podgląd jak student (P)'}
+                </Button>
+              </div>
+            </div>
+
+            <div className="flex gap-2">
+              <Button onClick={saveDraft} disabled={busy || problems.length > 0} className="flex-1">
+                Zapisz szpilkę
+              </Button>
+              <Button variant="ghost" onClick={() => openDraft(null)}>
+                Anuluj
+              </Button>
+            </div>
+            {draft.id && (
+              <Button variant="ghost" className="text-danger" onClick={() => deletePin(draft.id!)}>
+                Usuń szpilkę
+              </Button>
+            )}
+            {queue.length > 0 && <p className="text-xs text-text-muted">W kolejce importu: {queue.length}</p>}
+          </section>
+        )}
+
+        <section className="flex flex-col gap-2">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="font-semibold">Szpilki działu</h2>
+            <div className="flex gap-1">
+              <Button variant="ghost" className="text-sm" onClick={importHotspots}>
+                Importuj hotspoty
+              </Button>
+              <Button
+                variant="ghost"
+                className="text-sm"
+                onClick={() => navigator.clipboard.writeText(JSON.stringify(pins, null, 2))}
+              >
+                Kopiuj JSON
+              </Button>
+            </div>
+          </div>
+          <ul className="flex flex-col gap-1">
+            {pins3d.map((p) => (
+              <li key={p.id}>
+                <button
+                  type="button"
+                  onClick={() => openDraft(draftFromPin(p))}
+                  className={
+                    'flex w-full items-baseline justify-between gap-2 rounded-sm px-2 py-1 text-left text-sm ' +
+                    (draft?.id === p.id ? 'bg-accent-soft text-accent' : 'hover:bg-surface-muted')
+                  }
+                >
+                  <span>{plName(p.structureId)}</span>
+                  <span className="font-mono text-xs text-text-muted">{p.id.split('.').pop()}</span>
+                </button>
+              </li>
+            ))}
+            {!pins3d.length && <li className="text-sm text-text-muted">Jeszcze brak szpilek.</li>}
+          </ul>
+        </section>
+      </aside>
     </div>
   );
 }

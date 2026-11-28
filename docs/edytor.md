@@ -1,0 +1,36 @@
+# Edytor szpilek (`/editor`, tylko lokalnie)
+
+```powershell
+npm run dev
+```
+Otwórz http://localhost:5173/editor (na produkcji ta trasa nie istnieje).
+
+## Stawianie szpilki
+
+1. **Klik w kość** — punkt szpilki (dokładnie tam, gdzie kliknięto; bez tolerancji palca). Kolejny klik przesuwa punkt.
+2. **Struktura** — lista pokazuje najpierw trafioną kość i jej części; wyszukiwarka działa po PL/LA/EN, bez polskich znaków.
+3. **Ujęcie**:
+   - **C** — zapisz bieżący widok kamery (ustaw go myszą: obrót, kółko = przybliżenie do kursora, prawy przycisk = przesunięcie),
+   - **A** — ujęcie automatyczne: wzdłuż normalnej powierzchni, a gdy punkt zasłania inna kość — pierwszy widoczny z kilku kierunków.
+4. **P** — „Podgląd jak student”: przelot do ujęcia, tylko ta szpilka, bez podświetlenia kości. P ponownie = powrót.
+5. **Zapisz szpilkę** — walidacja jak `npm run content:check` (cała treść), zapis do `content/pins/<dział>.json`
+   (posortowane po id). Błędy walidacji widać w panelu; plik nie jest wtedy zmieniany.
+
+**Esc** zamyka szkic. Istniejącą szpilkę otwierasz z listy „Szpilki działu” (przelot do jej ujęcia); można ją przesunąć,
+zmienić strukturę/ujęcie albo usunąć.
+
+## Import hotspotów
+
+„Importuj hotspoty” tworzy szkice z `content/legacy/*.hotspots.json` (punkty ze starego projektu) z ujęciem automatycznym
+i pomija struktury, które mają już szpilkę na tej kości. Po każdym „Zapisz” wczytuje się następny szkic z kolejki.
+
+## Po pracy
+
+`content/pins/*.json` to zwykłe pliki w repo — przejrzyj diff i zrób commit. Model ma się nie zmieniać pod szpilkami:
+pipeline ostrzega, gdy przebudowany model wskazują istniejące szpilki.
+
+## Pod spodem
+
+- UI: `src/editor/` (logika z testami: `pinLogic.ts`), zapis: `tools/editor-plugin.ts` (plugin Vite, `apply: 'serve'`).
+- Szpilka 3D: `src/three/PinMarker.tsx` (stały rozmiar na ekranie), ujęcia: `src/core/camera.ts`.
+- Współrzędne punktu i kamery są w układzie modelu (metry, Y w górę, przód → +Z, prawa strona ciała → −X).

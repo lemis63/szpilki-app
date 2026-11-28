@@ -82,6 +82,9 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Zapis do repo przez plugin Vite z `apply: 'serve'` (endpoint `POST /__editor/save`) — w buildzie nie istnieje.
   Zapisuje do `content/pins/<sectionId>.json` posortowane po `id`, 2 spacje wcięcia (czytelne diffy).
 - Fallback: „Kopiuj JSON” do schowka.
+- Plugin (`tools/editor-plugin.ts`) przed zapisem robi pełną walidację treści (jak `content:check`) — zapis z błędem jest odrzucany.
+- Instrukcja dla autora: `docs/edytor.md`. Logika edytora w `src/editor/pinLogic.ts` (testy obok), wspólne z sesją:
+  `src/three/PinMarker.tsx`, `src/core/camera.ts`, API kamery `ViewerApi` w `ModelViewer`.
 - Po buildzie test `npm run check:no-editor` sprawdza, że `dist/` nie zawiera kodu edytora. Musi przechodzić w CI.
 - Nigdy nie linkuj `/editor` z UI ani nie dodawaj go do sitemap/PWA.
 

@@ -70,6 +70,15 @@ export const pl = {
   'exam.summary.newExam': 'Nowy egzamin',
   'exam.summary.home': 'Wróć na start',
 
+  'exam.resume.title': 'Niedokończony egzamin',
+  'exam.resume.text': 'Szpilka {current} z {total} · rozpoczęty {date}',
+  'exam.resume.continue': 'Wznów',
+  'exam.resume.discard': 'Porzuć',
+  'exam.saveFailed': 'Nie udało się zapisać wyniku na tym urządzeniu.',
+  'exam.loadingResult': 'Wczytywanie wyniku…',
+  'exam.resultNotFound': 'Nie znaleziono tego wyniku na tym urządzeniu.',
+  'home.lastExam': 'Ostatni egzamin: {pct}% · {status} · {date}',
+
   'answerLang.pl': 'PL',
   'answerLang.la': 'LA',
   'answerLang.en': 'EN',

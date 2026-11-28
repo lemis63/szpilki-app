@@ -204,3 +204,12 @@ export function seededRng(seed: number): Rng {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
+
+/**
+ * Wznowienie przerwanego egzaminu (odświeżenie / zamknięcie karty): bieżąca szpilka dostaje pełny czas od nowa —
+ * czas spędzony poza aplikacją się nie liczy. Odsłonięta odpowiedź zostaje odsłonięta.
+ */
+export function resumeExam(state: ExamState, now: number): ExamState {
+  if (state.phase !== 'question') return state;
+  return { ...state, questionStartedAt: now };
+}

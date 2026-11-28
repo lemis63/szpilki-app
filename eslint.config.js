@@ -29,6 +29,12 @@ const corePurity = {
   message: 'src/core musi być czystym TS (zob. CLAUDE.md).',
 };
 
+// Zasada z CLAUDE.md: UI nie zna bazy — tylko src/storage używa Dexie, reszta przez ProgressRepository.
+const dbOnlyInStorage = {
+  group: ['dexie', 'dexie/*', '@/storage/dexieRepository'],
+  message: 'Baza tylko przez @/storage (ProgressRepository), nie bezpośrednio.',
+};
+
 export default defineConfig([
   globalIgnores(['dist', 'node_modules', 'public/draco', 'coverage']),
   {
@@ -47,7 +53,11 @@ export default defineConfig([
   },
   {
     files: ['src/**/*.{ts,tsx}'],
-    ignores: ['src/editor/**'],
+    ignores: ['src/editor/**', 'src/storage/**'],
+    rules: { 'no-restricted-imports': ['error', { patterns: [noStaticEditorImport, dbOnlyInStorage] }] },
+  },
+  {
+    files: ['src/storage/**/*.{ts,tsx}'],
     rules: { 'no-restricted-imports': ['error', { patterns: [noStaticEditorImport] }] },
   },
   {

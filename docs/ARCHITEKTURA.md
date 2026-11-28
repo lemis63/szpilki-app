@@ -111,7 +111,7 @@ Reguły: `resolveName` = override → paczka → kanoniczna; brak `en` → fallb
 | M2 ✅ | `/editor` 3D (klik → punkt, ujęcie kamery, zapis do repo, „Testuj jak student”) — `docs/edytor.md` |
 | M3 | Treść działu: struktury PL/LA(/EN) z migracji słowników + 40–80 szpilek; `content:check` |
 | M4 ✅ | Silnik sesji (`src/core`) + ekran szpilki: animacja kamery, timer, odpowiedź, samoocena — `src/core/session.ts`, `src/features/exam/` |
-| M5 | Podsumowanie, próg zaliczenia, „Powtórz błędne”, zapis w Dexie |
+| M5 ✅ | Podsumowanie, próg zaliczenia, „Powtórz błędne”, zapis w Dexie — `src/core/progress.ts`, `src/storage/` |
 | M6 | Nazwy własne: overrides, `resolveName`, szybka edycja; „Zgłoś błąd” |
 | 🧪 | Test z 3–5 studentami (Egzamin 3D) |
 | M7 | Trening (Leitner) |
@@ -122,6 +122,7 @@ Reguły: `resolveName` = override → paczka → kanoniczna; brak `en` → fallb
 
 ## Dziennik decyzji
 
+- 2026-11-28 — M5: zapis w IndexedDB (Dexie 4) za `ProgressRepository` — historia egzaminów (`ExamRecord` = końcowy stan sesji + wynik), `ReviewLog` (id `<sesja>:<szpilka>`), postęp szpilek (Leitner: Znam +1 do 4, Nie znam → 1; opanowana = ≥3). Zapis wyniku idempotentny (StrictMode). Trwający egzamin zapisywany po każdym kroku → „Wznów” po odświeżeniu (bieżąca szpilka dostaje pełny czas). Wynik pod adresem `/exam?result=<id>`. ESLint: `dexie` tylko w `src/storage`; Dexie ładowany leniwie (start bez zmian). `navigator.storage.persist()` przy starcie.
 - 2026-11-28 — M4: tryb Egzaminu (konfiguracja → szpilki → podsumowanie, „Powtórz błędne”). Silnik `src/core/session.ts` (reducer, czas i losowość wstrzykiwane). Wynik szpilki = ocena studenta + flaga `timedOut` (koniec czasu odsłania odpowiedź, ale nie ocenia). Losowanie: najpierw każda struktura raz. Egzamin pełnoekranowy (bez dolnej nawigacji). Brak zapisu wyników — M5.
 - 2026-11-28 — M2: edytor szpilek 3D (`docs/edytor.md`). Ujęcie automatyczne sprawdza zasłonięcie przez inne kości (raycast) i wybiera pierwszy widoczny kierunek. Pierwsze 11 szpilek (kość ramienna) z hotspotów starego projektu, ujęcia automatyczne — do przejrzenia przez autora.
 - 2026-11-28 — Źródło kości: **BodyParts3D 4.0** (CC BY 4.0) zamiast STL z Wikimedii; Z-Anatomy na później (`docs/zrodla-3d.md`). Model `ul-osteo` = 32 kości prawej kończyny górnej (28 tys. trójkątów, 113 KB). Dodano 19 atomowych struktur kości ręki (śródręcze I–V, paliczki poszczególnych palców) z `refs.fma`; ogólne cechy (`basis-ossis-metacarpi`, `phalanx-proximalis-manus`…) zostają. Wybór w viewerze z tolerancją palca (pierścienie 7/14 px) + `zoomToCursor`.

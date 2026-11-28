@@ -139,3 +139,15 @@ describe('wynik', () => {
     expect(r.config.answerLangs).toEqual(['pl', 'la']);
   });
 });
+
+describe('wznawianie', () => {
+  it('bieżąca szpilka dostaje pełny czas od nowa, odsłonięta zostaje odsłonięta', async () => {
+    const { resumeExam } = await import('./session');
+    const s = start();
+    const resumed = resumeExam(s, 500_000);
+    expect(remainingMs(resumed, 500_000)).toBe(45_000);
+    expect(resumed.pinIds).toEqual(s.pinIds);
+    const revealed = examReducer(s, { type: 'reveal', now: 2000 });
+    expect(resumeExam(revealed, 9)).toBe(revealed);
+  });
+});

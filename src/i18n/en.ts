@@ -65,6 +65,15 @@ export const en: Messages = {
   'exam.summary.newExam': 'New exam',
   'exam.summary.home': 'Back to home',
 
+  'exam.resume.title': 'Unfinished exam',
+  'exam.resume.text': 'Pin {current} of {total} · started {date}',
+  'exam.resume.continue': 'Resume',
+  'exam.resume.discard': 'Discard',
+  'exam.saveFailed': 'Could not save the result on this device.',
+  'exam.loadingResult': 'Loading result…',
+  'exam.resultNotFound': 'This result was not found on this device.',
+  'home.lastExam': 'Last exam: {pct}% · {status} · {date}',
+
   'answerLang.pl': 'PL',
   'answerLang.la': 'LA',
   'answerLang.en': 'EN',

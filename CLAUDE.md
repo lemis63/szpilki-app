@@ -40,7 +40,9 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
    override użytkownika → aktywna paczka uczelniana → kanoniczna. Nigdy nie czytaj `names` bezpośrednio w UI.
    `en` jest opcjonalne — brak EN = fallback na LA i ciche oznaczenie braku.
 5. **Strona L/P** to opcjonalne pole szpilki (`side`), dopisywane do treści odpowiedzi. Nie zmienia mechaniki.
-6. **UI nie zna bazy.** Komponenty używają repozytoriów/hooków, nigdy Dexie bezpośrednio.
+6. **UI nie zna bazy.** Komponenty używają repozytoriów/hooków, nigdy Dexie bezpośrednio (wymusza ESLint).
+   Wejście: `progressRepo` z `@/storage` (interfejs `ProgressRepository`); logika postępu w `src/core/progress.ts`.
+   Zmiana schematu Dexie = nowa `version(n)` z migracją, nigdy edycja istniejącej.
 7. **Logika sesji i powtórek tylko w `src/core`** + testy jednostkowe. Komponenty jej nie duplikują.
    Egzamin: `src/core/session.ts` (reducer `examReducer`, `createExam`, `scoreExam`, `retryWrong`; `now` i `rng` z zewnątrz).
 

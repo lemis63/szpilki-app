@@ -8,7 +8,7 @@ jeśli uczelnie tego wymagają.
 
 ---
 
-## M1.1 Szkielet repo + deploy *(pierwszy krok)*
+## M1.1 Szkielet repo + deploy ✅ *(2026-11-28, szpilki-app.vercel.app)*
 
 - `git init`, Vite + React + TS strict, ESLint + Prettier, Vitest, struktura folderów z `CLAUDE.md`.
 - `src/styles/tokens.css`: prymitywy + semantyczne, Tailwind v4 `@theme` podpięty pod tokeny, `data-theme="default"`.
@@ -20,13 +20,14 @@ jeśli uczelnie tego wymagają.
 **Gotowe, gdy:** URL z Vercel otwiera się na telefonie, przełącznik PL/EN działa, `/editor` daje 404 na produkcji,
 a lokalnie pokazuje placeholder. CI jest zielone.
 
-## M1.2 Schematy treści i walidator
+## M1.2 Schematy treści i walidator ✅ *(2026-11-28)*
 
-- `src/core/schemas.ts` (Zod) dla Structure, Section, Model3D, Source, Pin (zgodnie z `ARCHITEKTURA.md`).
-- `content/sections.json` (`ul-osteo`), `content/sources.json` (BodyParts3D, Z-Anatomy, Sobotta 1909).
-- `content/structures/ul-osteo.json`: na razie ~30 kości (łopatka, obojczyk, ramienna, promieniowa, łokciowa,
-  8 nadgarstka, 5 śródręcza, 14 paliczków), PL/LA, EN tam, gdzie się da. Pełna migracja słowników w M3.
-- `npm run content:check` + testy walidatora.
+- `src/core/content/schemas.ts` (Zod) dla Structure, Section, Source, Model3D, Plate2D, Pin.
+- `src/core/content/validate.ts` (czysta funkcja) + `tools/content-check.ts` (CLI) → `npm run content:check`, także w CI.
+- Słownik zmigrowany ze starego projektu od razu w całości (95 struktur PL/LA/EN) — `docs/migracja-ul-osteo.md`.
+- Model testowy `public/models/humerus-test.glb` (BodyParts3D) + `content/models/humerus-test.json`;
+  11 hotspotów ze starego projektu w `content/legacy/` do importu w M2.
+- Źródła: na razie tylko BodyParts3D (dodajemy źródło, gdy pojawi się jego plik).
 
 **Gotowe, gdy:** zepsuty JSON (duplikat ID, brak `la`, nieistniejąca struktura) failuje `content:check` z czytelnym komunikatem.
 

@@ -87,6 +87,9 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 
 ## Treść i modele 3D
 
+- Schematy: `src/core/content/schemas.ts` (źródło prawdy). Słownik `content/structures/ul-osteo.json` generuje
+  `tools/migrate/legacy-ul-osteo.ts` — poprawki nazw rób w skrypcie (tablice decyzji) i uruchom go ponownie,
+  albo edytuj JSON ręcznie i porzuć skrypt; nie mieszaj obu. Format plików `content/`: `JSON.stringify(…, 2)` (poza Prettierem).
 - Każda zmiana w `content/` musi przejść `npm run content:check` (Zod + spójność: szpilka → struktura/mesh/model istnieją,
   unikalne ID, zgodny `contentHash` modelu).
 - Modele: `tools/pipeline` (Blender headless → `.glb`, potem gltf-transform: weld, simplify, **Draco**, walidacja nazw).
@@ -115,7 +118,10 @@ npm run test             # Vitest
 npm run lint / format    # ESLint / Prettier
 npm run check:tokens     # zakaz surowych kolorów i arbitralnych wartości Tailwinda
 npm run check:no-editor  # po buildzie: dist/ bez kodu edytora
-# później: content:check (M1.2), pipeline (M1.3), e2e
+npm run content:check    # walidacja content/ (Zod + referencje + hashe modeli)
+npm run glb:inspect -- <plik.glb>   # węzły, meshe, trójkąty, wymiary
+npx tsx tools/pipeline/name-single-mesh.ts <in.glb> <out.glb> <mesh_R>  # nazwanie gotowego modelu
+# później: pipeline (M1.3), e2e
 ```
 
 Routing: React Router 8 (`createBrowserRouter` z `react-router`, `RouterProvider` z `react-router/dom`).

@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "clavicula",
+    "names": {
+      "pl": "Obojczyk",
+      "la": "Clavicula",
+      "en": "Clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "scapula",
+    "names": {
+      "pl": "Łopatka",
+      "la": "Scapula",
+      "en": "Scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "humerus",
+    "names": {
+      "pl": "Kość ramienna",
+      "la": "Humerus",
+      "en": "Humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "radius",
+    "names": {
+      "pl": "Kość promieniowa",
+      "la": "Radius",
+      "en": "Radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ulna",
+    "names": {
+      "pl": "Kość łokciowa",
+      "la": "Ulna",
+      "en": "Ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "extremitas-sternalis-claviculae",
+    "names": {
+      "pl": "Koniec mostkowy obojczyka",
+      "la": "Extremitas sternalis claviculae",
+      "en": "Sternal end of clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-sternalis-claviculae",
+    "names": {
+      "pl": "Powierzchnia stawowa mostkowa obojczyka",
+      "la": "Facies articularis sternalis claviculae",
+      "en": "Sternal facet of clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "impressio-ligamenti-costoclavicularis",
+    "names": {
+      "pl": "Wycisk więzadła żebrowo-obojczykowego",
+      "la": "Impressio ligamenti costoclavicularis",
+      "en": "Impression for costoclavicular ligament"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "corpus-claviculae",
+    "names": {
+      "pl": "Trzon obojczyka",
+      "la": "Corpus claviculae",
+      "en": "Body of clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "sulcus-musculi-subclavii",
+    "names": {
+      "pl": "Bruzda mięśnia podobojczykowego",
+      "la": "Sulcus musculi subclavii",
+      "en": "Subclavian groove"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "extremitas-acromialis-claviculae",
+    "names": {
+      "pl": "Koniec barkowy obojczyka",
+      "la": "Extremitas acromialis claviculae",
+      "en": "Acromial end of clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-acromialis-claviculae",
+    "names": {
+      "pl": "Powierzchnia stawowa barkowa obojczyka",
+      "la": "Facies articularis acromialis claviculae",
+      "en": "Acromial facet of clavicle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-conoideum",
+    "names": {
+      "pl": "Guzek stożkowaty",
+      "la": "Tuberculum conoideum",
+      "en": "Conoid tubercle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "linea-trapezoidea",
+    "names": {
+      "pl": "Kresa czworoboczna",
+      "la": "Linea trapezoidea",
+      "en": "Trapezoid line"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "clavicula",
+    "paired": true
+  },
+  {
+    "id": "margo-superior-scapulae",
+    "names": {
+      "pl": "Brzeg górny łopatki",
+      "la": "Margo superior scapulae",
+      "en": "Superior border of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "margo-medialis-scapulae",
+    "names": {
+      "pl": "Brzeg przyśrodkowy łopatki",
+      "la": "Margo medialis scapulae",
+      "en": "Medial border of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "margo-lateralis-scapulae",
+    "names": {
+      "pl": "Brzeg boczny łopatki",
+      "la": "Margo lateralis scapulae",
+      "en": "Lateral border of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "angulus-superior-scapulae",
+    "names": {
+      "pl": "Kąt górny łopatki",
+      "la": "Angulus superior scapulae",
+      "en": "Superior angle of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "angulus-lateralis-scapulae",
+    "names": {
+      "pl": "Kąt boczny łopatki",
+      "la": "Angulus lateralis scapulae",
+      "en": "Lateral angle of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "angulus-inferior-scapulae",
+    "names": {
+      "pl": "Kąt dolny łopatki",
+      "la": "Angulus inferior scapulae",
+      "en": "Inferior angle of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "spina-scapulae",
+    "names": {
+      "pl": "Grzebień łopatki",
+      "la": "Spina scapulae",
+      "en": "Spine of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "acromion",
+    "names": {
+      "pl": "Wyrostek barkowy",
+      "la": "Acromion",
+      "en": "Acromion"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-acromii",
+    "names": {
+      "pl": "Powierzchnia stawowa wyrostka barkowego",
+      "la": "Facies articularis acromii",
+      "en": "Clavicular facet of acromion"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "fossa-supraspinata",
+    "names": {
+      "pl": "Dół nadgrzebieniowy",
+      "la": "Fossa supraspinata",
+      "en": "Supraspinous fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "fossa-infraspinata",
+    "names": {
+      "pl": "Dół podgrzebieniowy",
+      "la": "Fossa infraspinata",
+      "en": "Infraspinous fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "fossa-subscapularis",
+    "names": {
+      "pl": "Dół podłopatkowy",
+      "la": "Fossa subscapularis",
+      "en": "Subscapular fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "processus-coracoideus",
+    "names": {
+      "pl": "Wyrostek kruczy",
+      "la": "Processus coracoideus scapulae",
+      "en": "Coracoid process"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "incisura-scapulae",
+    "names": {
+      "pl": "Wcięcie łopatki",
+      "la": "Incisura scapulae",
+      "en": "Suprascapular notch"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "cavitas-glenoidalis",
+    "names": {
+      "pl": "Wydrążenie stawowe",
+      "la": "Cavitas glenoidalis",
+      "en": "Glenoid cavity"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-supraglenoidale",
+    "names": {
+      "pl": "Guzek nadpanewkowy",
+      "la": "Tuberculum supraglenoidale",
+      "en": "Supraglenoid tubercle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-infraglenoidale",
+    "names": {
+      "pl": "Guzek podpanewkowy",
+      "la": "Tuberculum infraglenoidale",
+      "en": "Infraglenoid tubercle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "collum-scapulae",
+    "names": {
+      "pl": "Szyjka łopatki",
+      "la": "Collum scapulae",
+      "en": "Neck of scapula"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "scapula",
+    "paired": true
+  },
+  {
+    "id": "caput-humeri",
+    "names": {
+      "pl": "Głowa kości ramiennej",
+      "la": "Caput humeri",
+      "en": "Head of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "collum-anatomicum-humeri",
+    "names": {
+      "pl": "Szyjka anatomiczna",
+      "la": "Collum anatomicum",
+      "en": "Anatomical neck of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-majus-humeri",
+    "names": {
+      "pl": "Guzek większy kości ramiennej",
+      "la": "Tuberculum majus humeri",
+      "en": "Greater tubercle of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "tuberculum-minus-humeri",
+    "names": {
+      "pl": "Guzek mniejszy kości ramiennej",
+      "la": "Tuberculum minus humeri",
+      "en": "Lesser tubercle of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "crista-tuberculi-majoris",
+    "names": {
+      "pl": "Grzebień guzka większego",
+      "la": "Crista tuberculi majoris",
+      "en": "Crest of greater tubercle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "crista-tuberculi-minoris",
+    "names": {
+      "pl": "Grzebień guzka mniejszego",
+      "la": "Crista tuberculi minoris",
+      "en": "Crest of lesser tubercle"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-intertubercularis",
+    "names": {
+      "pl": "Bruzda międzyguzkowa",
+      "la": "Sulcus intertubercularis",
+      "en": "Intertubercular sulcus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "collum-chirurgicum-humeri",
+    "names": {
+      "pl": "Szyjka chirurgiczna",
+      "la": "Collum chirurgicum",
+      "en": "Surgical neck of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "corpus-humeri",
+    "names": {
+      "pl": "Trzon kości ramiennej",
+      "la": "Corpus humeri",
+      "en": "Shaft of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "margo-medialis-humeri",
+    "names": {
+      "pl": "Brzeg przyśrodkowy kości ramiennej",
+      "la": "Margo medialis",
+      "en": "Medial border of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "margo-lateralis-humeri",
+    "names": {
+      "pl": "Brzeg boczny kości ramiennej",
+      "la": "Margo lateralis",
+      "en": "Lateral border of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-deltoidea",
+    "names": {
+      "pl": "Guzowatość naramienna",
+      "la": "Tuberositas deltoidea",
+      "en": "Deltoid tuberosity"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-nervi-radialis",
+    "names": {
+      "pl": "Bruzda nerwu promieniowego",
+      "la": "Sulcus nervi radialis",
+      "en": "Groove for radial nerve"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "epicondylus-lateralis-humeri",
+    "names": {
+      "pl": "Nadkłykieć boczny kości ramiennej",
+      "la": "Epicondylus lateralis",
+      "en": "Lateral epicondyle of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "epicondylus-medialis-humeri",
+    "names": {
+      "pl": "Nadkłykieć przyśrodkowy kości ramiennej",
+      "la": "Epicondylus medialis",
+      "en": "Medial epicondyle of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "sulcus-nervi-ulnaris",
+    "names": {
+      "pl": "Bruzda nerwu łokciowego",
+      "la": "Sulcus nervi ulnaris",
+      "en": "Groove for ulnar nerve"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "capitulum-humeri",
+    "names": {
+      "pl": "Główka kości ramiennej",
+      "la": "Capitulum humeri",
+      "en": "Capitulum of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "trochlea-humeri",
+    "names": {
+      "pl": "Bloczek kości ramiennej",
+      "la": "Trochlea humeri",
+      "en": "Trochlea of humerus"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "fossa-radialis",
+    "names": {
+      "pl": "Dół promieniowy",
+      "la": "Fossa radialis",
+      "en": "Radial fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "fossa-coronoidea",
+    "names": {
+      "pl": "Dół dziobiasty",
+      "la": "Fossa coronoidea",
+      "en": "Coronoid fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "fossa-olecrani",
+    "names": {
+      "pl": "Dół wyrostka łokciowego",
+      "la": "Fossa olecrani",
+      "en": "Olecranon fossa"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "humerus",
+    "paired": true
+  },
+  {
+    "id": "caput-radii",
+    "names": {
+      "pl": "Głowa kości promieniowej",
+      "la": "Caput radii",
+      "en": "Head of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "fovea-articularis-capitis-radii",
+    "names": {
+      "pl": "Dołek stawowy głowy",
+      "la": "Fovea articularis capitis",
+      "en": "Articular facet of head of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "circumferentia-articularis-radii",
+    "names": {
+      "pl": "Obwód stawowy głowy kości promieniowej",
+      "la": "Circumferentia articularis radii",
+      "en": "Articular circumference of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "collum-radii",
+    "names": {
+      "pl": "Szyjka kości promieniowej",
+      "la": "Collum radii",
+      "en": "Neck of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-radii",
+    "names": {
+      "pl": "Guzowatość kości promieniowej",
+      "la": "Tuberositas radii",
+      "en": "Radial tuberosity"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "corpus-radii",
+    "names": {
+      "pl": "Trzon kości promieniowej",
+      "la": "Corpus radii",
+      "en": "Shaft of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "margo-anterior-radii",
+    "names": {
+      "pl": "Brzeg przedni kości promieniowej",
+      "la": "Margo anterior",
+      "en": "Anterior border of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "margo-posterior-radii",
+    "names": {
+      "pl": "Brzeg tylny kości promieniowej",
+      "la": "Margo posterior",
+      "en": "Posterior border of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "margo-interosseus-radii",
+    "names": {
+      "pl": "Brzeg międzykostny kości promieniowej",
+      "la": "Margo interosseus",
+      "en": "Interosseous border of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-pronatoria",
+    "names": {
+      "pl": "Guzowatość mięśnia nawrotnego",
+      "la": "Tuberositas pronatoria",
+      "en": "Pronator tuberosity"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "processus-styloideus-radii",
+    "names": {
+      "pl": "Wyrostek rylcowaty kości promieniowej",
+      "la": "Processus styloideus radii",
+      "en": "Styloid process of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-carpalis-radii",
+    "names": {
+      "pl": "Powierzchnia stawowa nadgarstkowa",
+      "la": "Facies articularis carpalis",
+      "en": "Carpal articular surface of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "incisura-ulnaris-radii",
+    "names": {
+      "pl": "Wcięcie łokciowe kości promieniowej",
+      "la": "Incisura ulnaris radii",
+      "en": "Ulnar notch of radius"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "radius",
+    "paired": true
+  },
+  {
+    "id": "olecranon",
+    "names": {
+      "pl": "Wyrostek łokciowy",
+      "la": "Olecranon",
+      "en": "Olecranon"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "incisura-trochlearis",
+    "names": {
+      "pl": "Wcięcie bloczkowe",
+      "la": "Incisura trochlearis",
+      "en": "Trochlear notch of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "processus-coronoideus-ulnae",
+    "names": {
+      "pl": "Wyrostek dziobiasty kości łokciowej",
+      "la": "Processus coronoideus ulnae",
+      "en": "Coronoid process of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "incisura-radialis-ulnae",
+    "names": {
+      "pl": "Wcięcie promieniowe",
+      "la": "Incisura radialis",
+      "en": "Radial notch of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "crista-musculi-supinatoris",
+    "names": {
+      "pl": "Grzebień mięśnia odwracacza",
+      "la": "Crista musculi supinatoris",
+      "en": "Supinator crest"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "tuberositas-ulnae",
+    "names": {
+      "pl": "Guzowatość kości łokciowej",
+      "la": "Tuberositas ulnae",
+      "en": "Tuberosity of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "corpus-ulnae",
+    "names": {
+      "pl": "Trzon kości łokciowej",
+      "la": "Corpus ulnae",
+      "en": "Shaft of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "caput-ulnae",
+    "names": {
+      "pl": "Głowa kości łokciowej",
+      "la": "Caput ulnae",
+      "en": "Head of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "circumferentia-articularis-ulnae",
+    "names": {
+      "pl": "Obwód stawowy głowy kości łokciowej",
+      "la": "Circumferentia articularis ulnae",
+      "en": "Articular circumference of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "processus-styloideus-ulnae",
+    "names": {
+      "pl": "Wyrostek rylcowaty kości łokciowej",
+      "la": "Processus styloideus ulnae",
+      "en": "Styloid process of ulna"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "ulna",
+    "paired": true
+  },
+  {
+    "id": "os-scaphoideum",
+    "names": {
+      "pl": "Kość łódeczkowata",
+      "la": "Os scaphoideum",
+      "en": "Scaphoid"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberculum-ossis-scaphoidei",
+    "names": {
+      "pl": "Guzek kości łódeczkowatej",
+      "la": "Tuberculum ossis scaphoidei",
+      "en": "Tubercle of scaphoid"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "os-scaphoideum",
+    "paired": true
+  },
+  {
+    "id": "os-lunatum",
+    "names": {
+      "pl": "Kość księżycowata",
+      "la": "Os lunatum",
+      "en": "Lunate"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "os-triquetrum",
+    "names": {
+      "pl": "Kość trójgraniasta",
+      "la": "Os triquetrum",
+      "en": "Triquetrum"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "os-pisiforme",
+    "names": {
+      "pl": "Kość grochowata",
+      "la": "Os pisiforme",
+      "en": "Pisiform"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "os-trapezium",
+    "names": {
+      "pl": "Kość czworoboczna większa",
+      "la": "Os trapezium",
+      "en": "Trapezium"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberculum-ossis-trapezii",
+    "names": {
+      "pl": "Guzek kości czworobocznej większej",
+      "la": "Tuberculum ossis trapezii",
+      "en": "Tubercle of trapezium"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "os-trapezium",
+    "paired": true
+  },
+  {
+    "id": "os-trapezoideum",
+    "names": {
+      "pl": "Kość czworoboczna mniejsza",
+      "la": "Os trapezoideum",
+      "en": "Trapezoid"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "os-capitatum",
+    "names": {
+      "pl": "Kość główkowata",
+      "la": "Os capitatum",
+      "en": "Capitate"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "os-hamatum",
+    "names": {
+      "pl": "Kość haczykowata",
+      "la": "Os hamatum",
+      "en": "Hamate"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "hamulus-ossis-hamati",
+    "names": {
+      "pl": "Haczyk kości haczykowatej",
+      "la": "Hamulus ossis hamati",
+      "en": "Hook of hamate"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "os-hamatum",
+    "paired": true
+  },
+  {
+    "id": "basis-ossis-metacarpi",
+    "names": {
+      "pl": "Podstawa kości śródręcza",
+      "la": "Basis ossis metacarpi",
+      "en": "Base of metacarpal"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-ossis-metacarpi",
+    "names": {
+      "pl": "Trzon kości śródręcza",
+      "la": "Corpus ossis metacarpi",
+      "en": "Body of metacarpal"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-ossis-metacarpi",
+    "names": {
+      "pl": "Głowa kości śródręcza",
+      "la": "Caput ossis metacarpi",
+      "en": "Head of metacarpal"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ossa-sesamoidea-manus",
+    "names": {
+      "pl": "Trzeszczki ręki",
+      "la": "Ossa sesamoidea",
+      "en": "Sesamoid bones of hand"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "phalanx-proximalis-manus",
+    "names": {
+      "pl": "Paliczek bliższy",
+      "la": "Phalanx proximalis",
+      "en": "Proximal phalanx of hand"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "phalanx-media-manus",
+    "names": {
+      "pl": "Paliczek środkowy",
+      "la": "Phalanx media",
+      "en": "Middle phalanx of hand"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "phalanx-distalis-manus",
+    "names": {
+      "pl": "Paliczek dalszy",
+      "la": "Phalanx distalis",
+      "en": "Distal phalanx of hand"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberositas-phalangis-distalis-manus",
+    "names": {
+      "pl": "Guzowatość paliczka dalszego",
+      "la": "Tuberositas phalangis distalis",
+      "en": "Tuberosity of distal phalanx of hand"
+    },
+    "sectionIds": [
+      "ul-osteo"
+    ],
+    "partOf": "phalanx-distalis-manus",
+    "paired": true
+  }
+]

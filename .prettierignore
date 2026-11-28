@@ -4,3 +4,5 @@ node_modules
 package-lock.json
 public/draco
 *.md
+# content/ zapisują skrypty (migracja, /editor) przez JSON.stringify(…, 2) — to jest format kanoniczny
+content

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ul-osteo",
+    "names": {
+      "pl": "Osteologia kończyny górnej",
+      "en": "Upper limb osteology"
+    },
+    "modelIds": ["humerus-test"],
+    "plateIds": [],
+    "order": 1
+  }
+]

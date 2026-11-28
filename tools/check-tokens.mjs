@@ -5,7 +5,8 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const ROOT = 'src';
-const SKIP_DIRS = [join('src', 'styles')];
+// src/core to czysta logika bez stylów (regexy typu `-[0-9a-f]` dawałyby fałszywe alarmy).
+const SKIP_DIRS = [join('src', 'styles'), join('src', 'core')];
 const RULES = [
   { re: /(['"`\s])#[0-9a-fA-F]{3,8}\b/, why: 'surowy kolor hex — użyj tokenu semantycznego' },
   { re: /\b(rgba?|hsla?|oklch|oklab)\(/, why: 'surowy kolor — użyj tokenu semantycznego' },

@@ -19,6 +19,8 @@ Stan na 2026-11-28. Zmiana którejkolwiek decyzji = nowy wpis w sekcji „Dzienn
 
 ## Schemat danych
 
+> **Źródło prawdy to `src/core/content/schemas.ts` (Zod).** Poniżej skrót do czytania. Przy rozbieżności wygrywa kod.
+
 ```ts
 type StructureId = string;          // własny stały slug, np. "humerus.tuberculum-majus"
 type PinId = string;                // np. "p3d.ul-osteo.0001"
@@ -33,6 +35,7 @@ interface Structure {
   names: StructureNames;
   synonyms?: Partial<Record<AnswerLang, string[]>>; // pod przyszły fuzzy matching
   sectionIds: string[];
+  partOf?: StructureId;                             // hierarchia: cecha → kość (NIE grupa)
   paired?: boolean;                                 // czy ma stronę L/P
   refs?: { fma?: string; ta2?: string };            // BodyParts3D (FMA) / Z-Anatomy (TA2)
   deprecated?: { replacedBy: StructureId };
@@ -48,6 +51,7 @@ interface Model3D {
   id: string; src: string; contentHash: string;
   meshes: Record<string, { structureId: StructureId; side?: Side }>; // "humerus_R" → kość
   sourceIds: string[];                              // → content/sources.json
+  approximate?: boolean;                            // uproszczony / testowy
 }
 
 interface Plate2D { id: string; src: string; width: number; height: number; sectionIds: string[]; sourceIds: string[] }
@@ -118,4 +122,5 @@ Reguły: `resolveName` = override → paczka → kanoniczna; brak `en` → fallb
 
 ## Dziennik decyzji
 
+- 2026-11-28 — M1.2: dodane `Structure.partOf` (cecha → kość) i `Model3D.approximate`. Id: kebab-case ASCII; mesh: `<structureId>_<L|R>`; szpilka: `p3d|p2d.<dział>.<NNNN>`. Pliki `content/` są poza Prettierem (format kanoniczny = `JSON.stringify(…, 2)`). Migracja słownika: `docs/migracja-ul-osteo.md`.
 - 2026-11-28 — zamknięcie architektury (powyżej). Draco wybrane zamiast Meshopt na życzenie autora; do weryfikacji pomiarem w M1.

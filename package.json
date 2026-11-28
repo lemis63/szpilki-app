@@ -18,16 +18,22 @@
     "test:watch": "vitest",
     "check:no-editor": "node tools/check-no-editor.mjs",
     "check:tokens": "node tools/check-tokens.mjs",
-    "ci": "npm run typecheck && npm run lint && npm run check:tokens && npm run format:check && npm run test && npm run build && npm run check:no-editor"
+    "content:check": "tsx tools/content-check.ts",
+    "glb:inspect": "tsx tools/pipeline/inspect-glb.ts",
+    "ci": "npm run typecheck && npm run lint && npm run check:tokens && npm run format:check && npm run content:check && npm run test && npm run build && npm run check:no-editor"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.3"
+    "react-router": "^8.5.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -42,6 +48,7 @@
     "jsdom": "^31.0.1",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vite": "^8.4.0",

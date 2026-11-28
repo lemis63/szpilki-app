@@ -1,0 +1,10 @@
+{
+  "id": "humerus-test",
+  "src": "/models/humerus-test.glb",
+  "contentHash": "sha256-b6a3ebe7b8058e2b8d223935228402b44108cf34e8abdc43ac256d6de842d895",
+  "meshes": {
+    "humerus_R": { "structureId": "humerus", "side": "R" }
+  },
+  "sourceIds": ["bodyparts3d"],
+  "approximate": true
+}

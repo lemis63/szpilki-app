@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bodyparts3d",
+    "title": "BodyParts3D",
+    "author": "The Database Center for Life Science (DBCLS)",
+    "license": "CC BY-SA 2.1 JP",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Humerus.stl",
+    "modified": true,
+    "note": {
+      "pl": "Prawa kość ramienna, przekonwertowana do GLB; zmienione nazwy węzła i materiału.",
+      "en": "Right humerus, converted to GLB; node and material renamed."
+    }
+  }
+]

@@ -21,7 +21,21 @@ export const en: Messages = {
   },
 
   'viewer.title': '3D viewer',
-  'viewer.placeholder': 'The 3D model of the upper limb bones will appear here.',
+  'viewer.hint': 'Rotate the model with your finger, tap a bone to see its name.',
+  'viewer.loading': 'Loading model… {percent}%',
+  'viewer.tapToSelect': 'Tap a bone on the model',
+  'viewer.side.L': 'left side',
+  'viewer.side.R': 'right side',
+  'viewer.fallbackEn': 'no English name — showing Latin',
+  'viewer.contextLost': 'The browser released 3D graphics (e.g. after returning from background).',
+  'viewer.reload': 'Reload',
+  'viewer.noWebgl': 'This device or browser does not support 3D graphics (WebGL).',
+  'viewer.noModel': 'No 3D model for this section.',
+  'viewer.resetView': 'Reset view',
+
+  'answerLang.pl': 'PL',
+  'answerLang.la': 'LA',
+  'answerLang.en': 'EN',
 
   'profile.title': 'Profile',
   'profile.placeholder': 'Your progress will appear here.',

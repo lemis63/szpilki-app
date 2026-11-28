@@ -11,3 +11,5 @@ Thumbs.db
 *.log
 # źródłowe modele (duże, poza repo — pipeline czyta je z dysku)
 tools/pipeline/sources/
+# dekoder Draco kopiowany z node_modules (tools/sync-draco.mjs)
+public/draco/

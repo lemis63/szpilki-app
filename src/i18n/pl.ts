@@ -26,7 +26,21 @@ export const pl = {
   },
 
   'viewer.title': 'Podgląd 3D',
-  'viewer.placeholder': 'Tu pojawi się model 3D kości kończyny górnej.',
+  'viewer.hint': 'Obracaj model palcem, stuknij kość, aby zobaczyć nazwę.',
+  'viewer.loading': 'Ładowanie modelu… {percent}%',
+  'viewer.tapToSelect': 'Stuknij kość na modelu',
+  'viewer.side.L': 'strona lewa',
+  'viewer.side.R': 'strona prawa',
+  'viewer.fallbackEn': 'brak nazwy angielskiej — pokazano łacińską',
+  'viewer.contextLost': 'Przeglądarka zwolniła grafikę 3D (np. po powrocie z tła).',
+  'viewer.reload': 'Wczytaj ponownie',
+  'viewer.noWebgl': 'To urządzenie lub przeglądarka nie obsługuje grafiki 3D (WebGL).',
+  'viewer.noModel': 'Brak modelu 3D dla tego działu.',
+  'viewer.resetView': 'Wyśrodkuj widok',
+
+  'answerLang.pl': 'PL',
+  'answerLang.la': 'LA',
+  'answerLang.en': 'EN',
 
   'profile.title': 'Profil',
   'profile.placeholder': 'Tu zobaczysz swoje postępy.',

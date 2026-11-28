@@ -8,6 +8,10 @@ export default defineConfig({
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
+  build: {
+    // Kawałek ViewerPage (three.js + drei, ~290 KB gzip) jest duży z natury i ładowany leniwie.
+    chunkSizeWarningLimit: 1200,
+  },
   define: {
     __APP_VERSION__: JSON.stringify(process.env.npm_package_version ?? '0.0.0'),
   },

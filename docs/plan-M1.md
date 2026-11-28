@@ -42,16 +42,19 @@ a lokalnie pokazuje placeholder. CI jest zielone.
 pełny zestaw BodyParts3D lub Z-Anatomy, dopisać kości do `configs/ul-osteo.json` i przebudować.
 Dekoder Draco do `public/draco/` dochodzi w M1.4 (razem z three.js).
 
-## M1.4 Viewer 3D
+## M1.4 Viewer 3D ✅ *(2026-11-28 — sprawdzone w przeglądarce desktop/mobile 375 px; iPhone: do sprawdzenia przez autora)*
 
-- `src/three/Viewer.tsx`: Canvas R3F, `dpr={[1,2]}`, `frameloop="demand"`, OrbitControls (dotyk: obrót, pinch-zoom, pan dwoma palcami).
-- Draco loader z `public/draco/`, ekran ładowania z postępem.
-- Kolory z tokenów (`--viewport-bg`, `--bone-color`, `--bone-highlight`) przez `readToken()`.
-- Picking: three-mesh-bvh. Tap (nie przeciągnięcie) podświetla kość i pokazuje panel z nazwami przez `resolveName`
-  (na razie bez overrides).
-- Obsługa `webglcontextlost` / `restored`.
+- `src/three/ModelViewer.tsx`: Canvas R3F, `dpr={[1,2]}`, `frameloop="demand"`, OrbitControls (obrót, pinch-zoom; bez przesuwania).
+  Kamera dopasowana do modelu (widok przedni), „Wyśrodkuj widok”; bez resetu przy zmianie rozmiaru (pasek adresu iOS).
+- Draco z `public/draco/` (kopiowany z `three` przez `tools/sync-draco.mjs` przed `dev`/`build`, poza gitem).
+- Kolory z tokenów (`--color-viewport-bg`, `--color-bone`, `--color-bone-highlight`) przez `readToken()`.
+- Picking: drei `<Bvh firstHitOnly>` (three-mesh-bvh). Stuknięcie (≤ 6 px ruchu) zaznacza kość, w tło — odznacza; obrót nie zaznacza.
+- Panel nazw PL/LA/EN przez `resolveName` (`src/core/names.ts`: override → paczka → kanoniczna, brak EN → LA) + strona ciała.
+- Utrata kontekstu WebGL → komunikat + „Wczytaj ponownie”; brak WebGL → komunikat.
+- Treść w aplikacji: `src/content/bundle.ts` (`import.meta.glob` z `/content`, bez Zoda w bundlu).
+- Podgląd ładowany leniwie: start 104 KB gzip, viewer (three + drei) 287 KB gzip osobno.
 
-**Gotowe, gdy:** na iPhonie obrót jest płynny (cel 60 fps, minimum 30), tap trafia w kość, a panel pokazuje PL/LA/EN.
+**Do zrobienia przez autora:** otworzyć `/viewer` na iPhonie — płynność obrotu, trafianie palcem w kość.
 
 ## M1.5 Ekran „Źródła / Atrybucja”
 

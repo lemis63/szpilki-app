@@ -87,6 +87,11 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 
 ## Treść i modele 3D
 
+- W aplikacji treść czytaj tylko przez `src/content/bundle.ts` (`structures`, `sections`, `getStructure`, `getModel`…),
+  nazwy tylko przez `resolveName` z `src/core/names.ts`.
+- Viewer 3D: `src/three/ModelViewer.tsx` (kolory z tokenów, dekoder Draco z `/draco/` — `DRACO_DECODER_PATH`
+  w `src/three/webgl.ts`; nigdy domyślny CDN z drei). Kod three.js trzymaj w trasach ładowanych leniwie.
+
 - Schematy: `src/core/content/schemas.ts` (źródło prawdy). Słownik `content/structures/ul-osteo.json` generuje
   `tools/migrate/legacy-ul-osteo.ts` — poprawki nazw rób w skrypcie (tablice decyzji) i uruchom go ponownie,
   albo edytuj JSON ręcznie i porzuć skrypt; nie mieszaj obu. Format plików `content/`: `JSON.stringify(…, 2)` (poza Prettierem).

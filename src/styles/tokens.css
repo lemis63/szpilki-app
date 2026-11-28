@@ -104,6 +104,8 @@
 
   /* Rozmiary dotykowe */
   --spacing-touch: 2.75rem; /* 44 px — minimum celu dotykowego → min-h-touch, h-touch… */
+  --spacing-viewport: 48dvh; /* wysokość viewportu 3D na telefonie → h-viewport */
+  --spacing-viewport-lg: 70dvh; /* … na większych ekranach → md:h-viewport-lg */
 }
 
 /*

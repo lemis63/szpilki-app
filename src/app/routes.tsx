@@ -3,7 +3,6 @@ import { HomePage } from '@/features/home/HomePage';
 import { ProfilePage } from '@/features/profile/ProfilePage';
 import { SettingsPage } from '@/features/settings/SettingsPage';
 import { SourcesPage } from '@/features/sources/SourcesPage';
-import { ViewerPage } from '@/features/viewer/ViewerPage';
 import { AppShell } from './AppShell';
 import { NotFoundPage } from './NotFoundPage';
 import { RouteError } from './RouteError';
@@ -31,9 +30,18 @@ export const routes: RouteObject[] = [
     path: '/',
     Component: AppShell,
     errorElement: <RouteError />,
+    // Pierwsze wejście bezpośrednio na trasę ładowaną leniwie (np. /viewer) — nic nie migamy.
+    HydrateFallback: () => null,
     children: [
       { index: true, Component: HomePage },
-      { path: 'viewer', Component: ViewerPage },
+      {
+        // three.js (~0,7 MB) ładowany dopiero przy wejściu w Podgląd — start aplikacji zostaje lekki.
+        path: 'viewer',
+        lazy: async () => {
+          const { ViewerPage } = await import('@/features/viewer/ViewerPage');
+          return { Component: ViewerPage };
+        },
+      },
       { path: 'profile', Component: ProfilePage },
       { path: 'settings', Component: SettingsPage },
       { path: 'sources', Component: SourcesPage },

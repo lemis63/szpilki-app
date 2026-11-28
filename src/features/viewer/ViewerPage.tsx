@@ -5,12 +5,15 @@ import { ModelViewer, type ModelViewerLabels } from '@/three/ModelViewer';
 import { isWebGLAvailable } from '@/three/webgl';
 import { Button } from '@/ui/Button';
 import { Card, Page } from '@/ui/Page';
+import { ReportButton } from '@/features/feedback/ReportButton';
+import { NameEditDialog } from '@/features/names/NameEditDialog';
 import { StructureNamesPanel } from './StructureNamesPanel';
 
 export function ViewerPage() {
   const { t } = useT();
   const [selectedMesh, setSelectedMesh] = useState<string | null>(null);
   const [resetSignal, setResetSignal] = useState(0);
+  const [editingName, setEditingName] = useState(false);
   const webgl = useMemo(() => isWebGLAvailable(), []);
 
   // Na razie: pierwszy model pierwszego działu (wybór działu/modelu dojdzie z kolejnymi modelami).
@@ -60,9 +63,18 @@ export function ViewerPage() {
         )}
       </div>
 
-      <Card>
+      <Card className="flex flex-col gap-2">
         <StructureNamesPanel structure={structure} side={ref?.side} />
+        {structure && (
+          <div className="-mx-2 flex flex-wrap gap-1">
+            <Button variant="ghost" className="text-sm" onClick={() => setEditingName(true)}>
+              {t('names.edit')}
+            </Button>
+            <ReportButton structureId={structure.id} />
+          </div>
+        )}
       </Card>
+      <NameEditDialog structure={editingName ? structure : null} onClose={() => setEditingName(false)} />
     </Page>
   );
 }

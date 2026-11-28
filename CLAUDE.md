@@ -36,7 +36,7 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 2. **Struktury są atomowe** — brak struktur grupowych. Dział to tag (`sectionIds`), nie struktura.
 3. **Mesh ≠ struktura.** Mesh to kość (np. `humerus_R`). Szpilka wskazuje *punkt* na meshu
    i odpowiada strukturze (np. guzek większy). Nazwy meshy: `<structureId kości>_<L|R>`, bez spacji.
-4. **Nazwa wyświetlana** zawsze przez `resolveName(structureId, lang)`:
+4. **Nazwa wyświetlana** zawsze przez `useNames().resolve(structure, lang)` (w UI) / `resolveName` (poza Reactem):
    override użytkownika → aktywna paczka uczelniana → kanoniczna. Nigdy nie czytaj `names` bezpośrednio w UI.
    `en` jest opcjonalne — brak EN = fallback na LA i ciche oznaczenie braku.
 5. **Strona L/P** to opcjonalne pole szpilki (`side`), dopisywane do treści odpowiedzi. Nie zmienia mechaniki.

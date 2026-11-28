@@ -45,3 +45,41 @@ export function resolveName(structure: Structure, lang: AnswerLang, layers: Name
   const latin = pick(structure, 'la', layers)!;
   return { ...latin, fallback: true };
 }
+
+/** Nazwa własna użytkownika dla jednego języka (zapisywana lokalnie, eksportowana jako paczka — M9). */
+export interface NameOverride {
+  structureId: string;
+  lang: AnswerLang;
+  value: string;
+  updatedAt: number;
+}
+
+export const MAX_NAME_LENGTH = 200;
+
+/** Porządkuje wpisaną nazwę: przycina, zwija wielokrotne spacje, ogranicza długość. */
+export function normalizeNameInput(raw: string): string {
+  return raw.replace(/\s+/g, ' ').trim().slice(0, MAX_NAME_LENGTH);
+}
+
+/**
+ * Co zrobić z wpisaną nazwą: `null` = usuń nadpisanie (puste pole albo to samo co nazwa domyślna
+ * bez nadpisania — paczka/kanoniczna), w przeciwnym razie znormalizowany tekst do zapisania.
+ */
+export function overrideToStore(
+  structure: Structure,
+  lang: AnswerLang,
+  raw: string,
+  pack?: NameLayer,
+): string | null {
+  const value = normalizeNameInput(raw);
+  if (!value) return null;
+  const base = resolveName(structure, lang, pack ? { pack } : {});
+  return !base.fallback && base.text === value ? null : value;
+}
+
+/** Warstwa nadpisań z listy zapisanych nazw własnych. */
+export function buildOverrideLayer(overrides: readonly NameOverride[]): NameLayer {
+  const map = new Map<string, Partial<StructureNames>>();
+  for (const o of overrides) map.set(o.structureId, { ...map.get(o.structureId), [o.lang]: o.value });
+  return map;
+}

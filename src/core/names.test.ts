@@ -63,3 +63,28 @@ describe('resolveName', () => {
     });
   });
 });
+
+describe('nazwy własne', () => {
+  it('normalizuje wpis i usuwa nadpisanie, gdy równe domyślnej albo puste', async () => {
+    const { normalizeNameInput, overrideToStore } = await import('./names');
+    expect(normalizeNameInput('  Kość   ramieniowa  ')).toBe('Kość ramieniowa');
+    expect(overrideToStore(humerus, 'pl', '   ')).toBeNull();
+    expect(overrideToStore(humerus, 'pl', ' Kość  ramienna ')).toBeNull();
+    expect(overrideToStore(humerus, 'pl', 'Kość ramieniowa')).toBe('Kość ramieniowa');
+    // brak EN: wpisanie łacińskiej nazwy w polu EN to świadome nadpisanie (fallback ≠ nazwa EN)
+    expect(overrideToStore(noEn, 'en', 'Tuberositas pronatoria')).toBe('Tuberositas pronatoria');
+  });
+
+  it('buduje warstwę nadpisań i resolveName jej używa', async () => {
+    const { buildOverrideLayer } = await import('./names');
+    const layer = buildOverrideLayer([
+      { structureId: 'humerus', lang: 'pl', value: 'Ramię', updatedAt: 1 },
+      { structureId: 'humerus', lang: 'la', value: 'Os humeri', updatedAt: 2 },
+    ]);
+    expect(layer.get('humerus')).toEqual({ pl: 'Ramię', la: 'Os humeri' });
+    expect(resolveName(humerus, 'la', { overrides: layer })).toMatchObject({
+      text: 'Os humeri',
+      source: 'override',
+    });
+  });
+});

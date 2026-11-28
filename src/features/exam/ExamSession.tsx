@@ -6,6 +6,8 @@ import { useT } from '@/i18n/useT';
 import { ModelViewer, type ModelViewerLabels, type ViewerApi } from '@/three/ModelViewer';
 import { PinMarker } from '@/three/PinMarker';
 import { Button } from '@/ui/Button';
+import { ReportButton } from '@/features/feedback/ReportButton';
+import { NameEditDialog } from '@/features/names/NameEditDialog';
 import { AnswerNames } from './AnswerNames';
 
 const pinById = new Map(pins.map((p) => [p.id, p]));
@@ -23,6 +25,7 @@ export function ExamSession({
   const { t } = useT();
   const api = useRef<ViewerApi>(null);
   const [resetSignal, setResetSignal] = useState(0);
+  const [editingName, setEditingName] = useState(false);
 
   const pinId = currentPinId(exam);
   const pin = pinId ? pinById.get(pinId) : undefined;
@@ -141,6 +144,12 @@ export function ExamSession({
                 <p className="text-sm font-semibold text-danger">{t('exam.timeUp')}</p>
               )}
               <AnswerNames structure={structure} langs={exam.config.answerLangs} side={pin3d.side} />
+              <div className="-my-2 flex flex-wrap gap-1">
+                <Button variant="ghost" className="text-sm" onClick={() => setEditingName(true)}>
+                  {t('names.edit')}
+                </Button>
+                <ReportButton pinId={pin3d.id} structureId={pin3d.structureId} />
+              </div>
               <div className="grid grid-cols-2 gap-2">
                 <Button
                   variant="danger"
@@ -159,6 +168,7 @@ export function ExamSession({
           )}
         </section>
       </main>
+      <NameEditDialog structure={editingName ? structure : null} onClose={() => setEditingName(false)} />
     </div>
   );
 }

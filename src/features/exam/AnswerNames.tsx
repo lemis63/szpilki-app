@@ -1,5 +1,5 @@
 import type { AnswerLang, Side, Structure } from '@/core/content/schemas';
-import { resolveName } from '@/core/names';
+import { useNames } from '@/features/names/useNames';
 import { useT } from '@/i18n/useT';
 
 /** Odpowiedź na szpilce: nazwy w wybranych językach (pierwszy — największy) + strona ciała. */
@@ -13,10 +13,11 @@ export function AnswerNames({
   side?: Side | undefined;
 }) {
   const { t } = useT();
+  const { resolve } = useNames();
   return (
     <div className="flex flex-col gap-1" aria-live="polite">
       {langs.map((lang, i) => {
-        const name = resolveName(structure, lang);
+        const name = resolve(structure, lang);
         return (
           <p
             key={lang}
@@ -26,6 +27,11 @@ export function AnswerNames({
           >
             {name.text}
             {name.fallback && ' *'}
+            {name.source === 'override' && (
+              <span className="ml-2 rounded-full bg-accent-soft px-2 align-middle text-xs font-medium text-accent">
+                {t('names.custom')}
+              </span>
+            )}
           </p>
         );
       })}

@@ -2,7 +2,8 @@ import 'fake-indexeddb/auto';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { Pin3D } from '@/core/content/schemas';
 import { createExam, examReducer, seededRng, type ExamState } from '@/core/session';
-import { createDexieRepository } from './dexieRepository';
+import { Dexie } from 'dexie';
+import { openDexieStorage } from './dexieRepository';
 
 const pin = (n: number): Pin3D => ({
   id: `p3d.ul-osteo.000${n}`,
@@ -40,11 +41,12 @@ function exam(id: string, grades: ('known' | 'unknown')[], t0 = 0): ExamState {
 
 let n = 0;
 const repos: { close(): void }[] = [];
-function repo() {
-  const r = createDexieRepository(`test-${++n}`);
-  repos.push(r);
-  return r;
+function storage() {
+  const s = openDexieStorage(`test-${++n}`);
+  repos.push(s);
+  return s;
 }
+const repo = () => storage().progress;
 afterEach(() => repos.splice(0).forEach((r) => r.close()));
 
 describe('dexieRepository', () => {
@@ -110,5 +112,43 @@ describe('dexieRepository', () => {
     await r.clearAll();
     expect(await r.listExams()).toEqual([]);
     expect(await r.getProgress()).toEqual([]);
+  });
+});
+
+describe('nazwy własne', () => {
+  it('zapisuje, podmienia i usuwa nadpisania (klucz: struktura + język)', async () => {
+    const { names } = storage();
+    await names.setOverride({ structureId: 'humerus', lang: 'pl', value: 'Ramię', updatedAt: 1 });
+    await names.setOverride({ structureId: 'humerus', lang: 'la', value: 'Os humeri', updatedAt: 2 });
+    await names.setOverride({ structureId: 'humerus', lang: 'pl', value: 'Kość ramieniowa', updatedAt: 3 });
+    expect((await names.listOverrides()).map((o) => `${o.lang}:${o.value}`).sort()).toEqual([
+      'la:Os humeri',
+      'pl:Kość ramieniowa',
+    ]);
+    await names.deleteOverride('humerus', 'la');
+    expect(await names.listOverrides()).toHaveLength(1);
+    await names.clearOverrides();
+    expect(await names.listOverrides()).toEqual([]);
+  });
+
+  it('migracja v1 → v2 zachowuje wyniki zapisane w starej bazie', async () => {
+    const name = `migr-${++n}`;
+    const v1 = new Dexie(name);
+    v1.version(1).stores({
+      exams: 'id, finishedAt, *sectionIds',
+      reviews: 'id',
+      progress: 'pinId',
+      kv: 'key',
+    });
+    await v1
+      .table('progress')
+      .put({ pinId: 'p1', box: 3, seen: 4, known: 3, unknown: 1, lastSeenAt: 1, lastResult: 'known' });
+    v1.close();
+
+    const s = openDexieStorage(name);
+    repos.push(s);
+    expect(await s.progress.getProgress()).toHaveLength(1);
+    await s.names.setOverride({ structureId: 'radius', lang: 'pl', value: 'Promieniowa', updatedAt: 1 });
+    expect(await s.names.listOverrides()).toHaveLength(1);
   });
 });

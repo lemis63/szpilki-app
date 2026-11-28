@@ -79,6 +79,18 @@ export const pl = {
   'exam.resultNotFound': 'Nie znaleziono tego wyniku na tym urządzeniu.',
   'home.lastExam': 'Ostatni egzamin: {pct}% · {status} · {date}',
 
+  'names.edit': 'Edytuj nazwę',
+  'names.dialog.title': 'Nazwa pod Twoją uczelnię',
+  'names.dialog.hint':
+    'Zmieniona nazwa będzie widoczna wszędzie w aplikacji. Zapisuje się tylko na tym urządzeniu.',
+  'names.dialog.default': 'Domyślnie: {name}',
+  'names.dialog.restore': 'Przywróć domyślną',
+  'names.dialog.save': 'Zapisz',
+  'names.dialog.cancel': 'Anuluj',
+  'names.dialog.saveFailed': 'Nie udało się zapisać nazwy na tym urządzeniu.',
+  'names.custom': 'własna',
+  'feedback.report': 'Zgłoś błąd',
+
   'answerLang.pl': 'PL',
   'answerLang.la': 'LA',
   'answerLang.en': 'EN',

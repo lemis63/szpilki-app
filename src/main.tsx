@@ -3,6 +3,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { RouterProvider } from 'react-router/dom';
 import { router } from '@/app/router';
+import { NamesProvider } from '@/features/names/NamesProvider';
 import { I18nProvider } from '@/i18n/I18nProvider';
 import { requestPersistentStorage } from '@/storage/persist';
 import './styles/index.css';
@@ -16,7 +17,9 @@ if (!root) throw new Error('Brak elementu #root');
 createRoot(root).render(
   <StrictMode>
     <I18nProvider>
-      <RouterProvider router={router} />
+      <NamesProvider>
+        <RouterProvider router={router} />
+      </NamesProvider>
     </I18nProvider>
     {import.meta.env.PROD && <Analytics />}
   </StrictMode>,

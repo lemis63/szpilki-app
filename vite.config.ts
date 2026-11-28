@@ -11,7 +11,9 @@ export default defineConfig({
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
   build: {
-    // Kawałek ViewerPage (three.js + drei, ~290 KB gzip) jest duży z natury i ładowany leniwie.
+    // Kawałek z three.js + R3F + drei (~285 KB gzip) jest duży z natury i ładowany leniwie.
+    // Uwaga: grupy codeSplitting (stała nazwa „three”) wciągnęły ten kawałek do startu — nie używać bez sprawdzenia
+    // dist/index.html (modulepreload) i importów w index-*.js.
     chunkSizeWarningLimit: 1200,
   },
   define: {

@@ -1,7 +1,10 @@
+import { useState } from 'react';
 import { Link } from 'react-router';
-import { resolveName } from '@/core/names';
+import type { Structure } from '@/core/content/schemas';
 import { scoreExam, type ExamState } from '@/core/session';
 import { getStructure, pins } from '@/content/bundle';
+import { NameEditDialog } from '@/features/names/NameEditDialog';
+import { useNames } from '@/features/names/useNames';
 import { useT } from '@/i18n/useT';
 import { Button } from '@/ui/Button';
 import { buttonClass } from '@/ui/buttonClass';
@@ -21,6 +24,8 @@ export function ExamSummary({
   const { t, lang } = useT();
   const score = scoreExam(exam);
   const firstLang = exam.config.answerLangs[0] ?? 'pl';
+  const { resolve } = useNames();
+  const [editing, setEditing] = useState<Structure | null>(null);
 
   return (
     <div className="flex flex-col gap-4">
@@ -52,15 +57,23 @@ export function ExamSummary({
               const s = pin ? getStructure(pin.structureId) : undefined;
               if (!s) return null;
               return (
-                <li key={id} className="flex flex-col border-b border-border pb-2 last:border-0">
-                  <span className="font-medium">{resolveName(s, firstLang).text}</span>
-                  <span className="text-sm text-text-muted">
-                    {exam.config.answerLangs
-                      .slice(1)
-                      .map((l) => resolveName(s, l).text)
-                      .join(' · ')}
-                    {exam.results[id]?.timedOut ? ` · ${t('exam.summary.timedOut')}` : ''}
-                  </span>
+                <li
+                  key={id}
+                  className="flex items-start justify-between gap-2 border-b border-border pb-2 last:border-0"
+                >
+                  <div className="flex flex-col">
+                    <span className="font-medium">{resolve(s, firstLang).text}</span>
+                    <span className="text-sm text-text-muted">
+                      {exam.config.answerLangs
+                        .slice(1)
+                        .map((l) => resolve(s, l).text)
+                        .join(' · ')}
+                      {exam.results[id]?.timedOut ? ` · ${t('exam.summary.timedOut')}` : ''}
+                    </span>
+                  </div>
+                  <Button variant="ghost" className="shrink-0 text-sm" onClick={() => setEditing(s)}>
+                    {t('names.edit')}
+                  </Button>
                 </li>
               );
             })}
@@ -79,6 +92,7 @@ export function ExamSummary({
           {t('exam.summary.home')}
         </Link>
       </div>
+      <NameEditDialog structure={editing} onClose={() => setEditing(null)} />
     </div>
   );
 }

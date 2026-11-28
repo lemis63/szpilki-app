@@ -74,6 +74,18 @@ export const en: Messages = {
   'exam.resultNotFound': 'This result was not found on this device.',
   'home.lastExam': 'Last exam: {pct}% · {status} · {date}',
 
+  'names.edit': 'Edit name',
+  'names.dialog.title': 'Name for your university',
+  'names.dialog.hint':
+    'The changed name will be shown everywhere in the app. It is saved on this device only.',
+  'names.dialog.default': 'Default: {name}',
+  'names.dialog.restore': 'Restore default',
+  'names.dialog.save': 'Save',
+  'names.dialog.cancel': 'Cancel',
+  'names.dialog.saveFailed': 'Could not save the name on this device.',
+  'names.custom': 'custom',
+  'feedback.report': 'Report an error',
+
   'answerLang.pl': 'PL',
   'answerLang.la': 'LA',
   'answerLang.en': 'EN',

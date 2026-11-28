@@ -1,7 +1,12 @@
-/** Implementacja ProgressRepository na IndexedDB (Dexie). Jedyne miejsce w aplikacji, które zna Dexie. */
+/**
+ * Implementacja repozytoriów na IndexedDB (Dexie). Jedyne miejsce w aplikacji, które zna Dexie.
+ * Jedna baza „szpilki”, kilka repozytoriów (postęp, nazwy własne).
+ */
 import { Dexie, type EntityTable } from 'dexie';
+import type { NameOverride } from '@/core/names';
 import { examToRecords, type ExamRecord, type PinProgress, type ReviewLog } from '@/core/progress';
 import type { ExamState } from '@/core/session';
+import type { NamesRepository } from './NamesRepository';
 import type { ProgressRepository } from './ProgressRepository';
 
 interface KvEntry {
@@ -16,23 +21,34 @@ class SzpilkiDb extends Dexie {
   reviews!: EntityTable<ReviewLog, 'id'>;
   progress!: EntityTable<PinProgress, 'pinId'>;
   kv!: EntityTable<KvEntry, 'key'>;
+  overrides!: Dexie.Table<NameOverride, [string, string]>;
 
   constructor(name: string) {
     super(name);
-    // Zmiana schematu = nowa wersja z migracją (nigdy edycja istniejącej).
+    // Zmiana schematu = nowa wersja z migracją (nigdy edycja istniejącej) — dane z poprzednich wersji zostają.
     this.version(1).stores({
       exams: 'id, finishedAt, *sectionIds',
       reviews: 'id, pinId, structureId, sessionId, at',
       progress: 'pinId, box, lastSeenAt',
       kv: 'key',
     });
+    // v2 (M6): nazwy własne, klucz złożony [struktura + język].
+    this.version(2).stores({
+      overrides: '[structureId+lang], structureId, updatedAt',
+    });
   }
 }
 
-export function createDexieRepository(dbName = 'szpilki'): ProgressRepository & { close(): void } {
+export interface DexieStorage {
+  progress: ProgressRepository;
+  names: NamesRepository;
+  close(): void;
+}
+
+export function openDexieStorage(dbName = 'szpilki'): DexieStorage {
   const db = new SzpilkiDb(dbName);
 
-  return {
+  const progress: ProgressRepository = {
     async recordExam(exam: ExamState, structureOf: (pinId: string) => string | undefined) {
       return db.transaction('rw', [db.exams, db.reviews, db.progress, db.kv], async () => {
         const existing = await db.exams.get(exam.id);
@@ -77,7 +93,20 @@ export function createDexieRepository(dbName = 'szpilki'): ProgressRepository & 
         await Promise.all([db.exams.clear(), db.reviews.clear(), db.progress.clear(), db.kv.clear()]);
       });
     },
-
-    close: () => db.close(),
   };
+
+  const names: NamesRepository = {
+    listOverrides: () => db.overrides.toArray(),
+    async setOverride(o) {
+      await db.overrides.put(o);
+    },
+    async deleteOverride(structureId, lang) {
+      await db.overrides.delete([structureId, lang]);
+    },
+    async clearOverrides() {
+      await db.overrides.clear();
+    },
+  };
+
+  return { progress, names, close: () => db.close() };
 }

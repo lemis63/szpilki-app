@@ -140,6 +140,10 @@ ESLint wymusza: brak statycznych importów `@/editor` poza edytorem oraz czysto�
 
 ## Styl pracy
 
+- **Po każdym ważnym commicie (nowa funkcja, zmiana 3D/UI widoczna dla użytkownika) wypisz autorowi krótką
+  checklistę „Sprawdź na iPhonie”**: adres na `szpilki-app.vercel.app`, konkretne kroki i czego oczekiwać.
+  Autor testuje płynność i dotyk na prawdziwym telefonie — tego nie da się sprawdzić w przeglądarce dewelopera.
+
 - Małe, testowalne kroki zgodne z `docs/plan-M1.md`; po każdym kroku działający build na Vercel.
 - Każdy nowy kod w `src/core` ma testy. Przed zakończeniem zadania: `typecheck`, `test`, `content:check`.
 - Nie dodawaj funkcji spoza MVP (wpisywanie odpowiedzi, tryb odwrócony, konta, lekcje, grywalizacja),

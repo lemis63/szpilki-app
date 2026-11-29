@@ -27,7 +27,7 @@ export const pl = {
   'viewer.section': 'Dział',
   'viewer.hint': 'Obracaj model palcem, stuknij kość, aby zobaczyć nazwę.',
   'viewer.loading': 'Ładowanie modelu… {percent}%',
-  'viewer.tapToSelect': 'Dotknij kości, aby zobaczyć nazwę',
+  'viewer.tapToSelect': 'Dotknij kości lub mięśnia, aby zobaczyć nazwę',
   'viewer.side.L': 'Strona: lewa',
   'viewer.side.R': 'Strona: prawa',
   'viewer.fallbackEn': 'brak nazwy angielskiej — pokazano łacińską',
@@ -163,6 +163,9 @@ export const pl = {
   'names.restore': 'Przywróć',
   'names.cancel': 'Anuluj',
   'names.saveFailed': 'Nie udało się zapisać nazwy na tym urządzeniu.',
+
+  'viewer.hide': 'Ukryj (pokaż to, co pod spodem)',
+  'viewer.showHidden': 'Pokaż ukryte ({count})',
 } as const satisfies Record<string, string | PluralForms>;
 
 export type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };

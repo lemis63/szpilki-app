@@ -1,7 +1,7 @@
 {
   "id": "spine-osteo",
   "src": "/models/spine-osteo.glb",
-  "contentHash": "sha256-d6d5627084ef9f2919c540ae26dbacb958f7da1e8dcf90c3b69f726fa2a21434",
+  "contentHash": "sha256-78d68d8a395f5f86ec4d620a0c8855f35bed175984fc065981c163c0115f6454",
   "meshes": {
     "atlas": {
       "structureId": "atlas"

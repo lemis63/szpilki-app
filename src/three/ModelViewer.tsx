@@ -19,6 +19,8 @@ import {
 import {
   Box3,
   Color,
+  DirectionalLight,
+  NeutralToneMapping,
   Mesh,
   MeshStandardMaterial,
   Raycaster,
@@ -155,6 +157,8 @@ export function ModelViewer({
           camera={{ fov: FOV, near: 0.005, far: 20, position: [0, 0, 1] }}
           gl={{ antialias: true, powerPreference: 'high-performance' }}
           onCreated={({ gl }) => {
+            // Neutralne mapowanie tonów: ACES (domyślne) spłaszcza jasne kości i przyciemnia czerwień mięśni.
+            gl.toneMapping = NeutralToneMapping;
             gl.domElement.addEventListener('webglcontextlost', (event) => {
               event.preventDefault();
               setContextLost(true);
@@ -162,9 +166,10 @@ export function ModelViewer({
           }}
         >
           <color attach="background" args={[colors.background]} />
-          <hemisphereLight intensity={1.1} />
-          <directionalLight position={[0.6, 1, 1.2]} intensity={1.6} />
-          <directionalLight position={[-0.8, -0.4, -1]} intensity={0.5} />
+          {/* Słabe światło otoczenia + „czołówka” przy kamerze (CameraLights): cienie podkreślają rzeźbę
+              kości i mięśni z każdej strony, nie tylko od przodu modelu. */}
+          <hemisphereLight intensity={0.35} />
+          <CameraLights />
           <Suspense fallback={null}>
             <Bvh firstHitOnly>
               <LoadedModel
@@ -221,8 +226,9 @@ function LoadedModel({
 
   const materials = useMemo(
     () => ({
-      bone: new MeshStandardMaterial({ color: new Color(colors.bone), roughness: 0.75, metalness: 0 }),
-      muscle: new MeshStandardMaterial({ color: new Color(colors.muscle), roughness: 0.6, metalness: 0 }),
+      // Niższa szorstkość = delikatny połysk na krzywiznach — lepiej widać rzeźbę powierzchni.
+      bone: new MeshStandardMaterial({ color: new Color(colors.bone), roughness: 0.55, metalness: 0 }),
+      muscle: new MeshStandardMaterial({ color: new Color(colors.muscle), roughness: 0.45, metalness: 0 }),
       highlight: new MeshStandardMaterial({
         color: new Color(colors.highlight),
         roughness: 0.6,
@@ -293,6 +299,35 @@ function CameraFit({ resetSignal, homeView }: { resetSignal: number; homeView: C
     invalidate();
   }, [get, hasControls, resetSignal]);
 
+  return null;
+}
+
+/**
+ * Światła przypięte do kamery: główne z góry-lewej i słabe wypełniające z dołu-prawej (względem widoku).
+ * Model zawsze jest oświetlony od strony patrzącego, a cienie pokazują kształt; obrót nie daje „płaskiej” strony.
+ */
+function CameraLights() {
+  const camera = useThree((s) => s.camera);
+  const scene = useThree((s) => s.scene);
+  const invalidate = useThree((s) => s.invalidate);
+  useEffect(() => {
+    if (!camera.parent) scene.add(camera); // dzieci kamery renderują się tylko, gdy kamera jest w scenie
+    const key = new DirectionalLight(undefined, 2.6);
+    key.position.set(-0.6, 0.9, 0.5);
+    const fill = new DirectionalLight(undefined, 0.55);
+    fill.position.set(0.8, -0.5, 0.4);
+    for (const l of [key, fill]) {
+      l.target.position.set(0, 0, -1);
+      camera.add(l, l.target);
+    }
+    invalidate();
+    return () => {
+      for (const l of [key, fill]) {
+        camera.remove(l, l.target);
+        l.dispose();
+      }
+    };
+  }, [camera, scene, invalidate]);
   return null;
 }
 

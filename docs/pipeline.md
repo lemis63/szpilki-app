@@ -85,6 +85,11 @@ Wiersz tabeli może mieć opcje: `{ left: '<pojęcie lewej kości>' }` — drugi
 `{ file: 'FJ…' }` — wybór pliku, gdy pojęcie ma kilka (np. duplikaty kości gnykowej), `{ tissue: 'muscle' }` — mesh
 mięśnia (kolor mięśni w viewerze; dział mięśni ma kości jako tło — np. `LL_BONES` z mniejszą liczbą trójkątów).
 
-Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0). Kości ręki mają 110–750 trójkątów,
+Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0) — dlatego `bp3d-config` **nie decymuje
+dodatkowo**: liczba trójkątów z tabeli działa jako minimum, a mesh dostaje pełną siatkę źródła (od 2026-11-29). Dokładniejsze
+siatki ma tylko wydanie 3.0 (`BodyParts3D_3.0_obj_95.zip`, 547 MB) — nie używamy (decyzja autora).
+Po przebudowie modelu: `/editor` → „Sprawdź widoczność” (szpilki niewidoczne z własnego ujęcia).
+
+Kości ręki mają 110–750 trójkątów,
 promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy
 (np. wyrostki rylcowate) mogą być mało wyraźne — do oceny przy stawianiu szpilek w M2.

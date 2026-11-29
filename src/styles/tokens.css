@@ -50,9 +50,9 @@
   --p-red-a30: rgb(248 113 113 / 0.3);
 
   /* Viewport 3D */
-  --p-bone-100: #ece9e2;
+  --p-bone-100: #dfd9cd;
   --p-bone-300: #cfcac0;
-  --p-muscle-500: #b5605a;
+  --p-muscle-500: #b4534b;
   --p-viewport-950: #050506;
 
   --p-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;

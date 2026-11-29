@@ -1,7 +1,7 @@
 {
   "id": "skull-osteo",
   "src": "/models/skull-osteo.glb",
-  "contentHash": "sha256-6f1d8cf70e2500f3021f8bc87a78d8b2137603dd967bc3d6cc6b94fbdd8f8762",
+  "contentHash": "sha256-baac8b1f994a31538b790ed411da2f80efa657d1e84ba9cf2a07935557c6434a",
   "meshes": {
     "os-frontale": {
       "structureId": "os-frontale"

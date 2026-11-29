@@ -21,7 +21,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3200.obj"
       },
-      "targetTriangles": 10000
+      "targetTriangles": 14510
     },
     {
       "name": "os-parietale_R",
@@ -30,7 +30,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3380.obj"
       },
-      "targetTriangles": 8000
+      "targetTriangles": 13002
     },
     {
       "name": "os-parietale_L",
@@ -39,7 +39,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3274.obj"
       },
-      "targetTriangles": 8000
+      "targetTriangles": 13210
     },
     {
       "name": "os-occipitale",
@@ -47,7 +47,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3309.obj"
       },
-      "targetTriangles": 10000
+      "targetTriangles": 12450
     },
     {
       "name": "os-temporale_R",
@@ -81,7 +81,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3199.obj"
       },
-      "targetTriangles": 6000
+      "targetTriangles": 22276
     },
     {
       "name": "maxilla_R",
@@ -197,7 +197,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3395.obj"
       },
-      "targetTriangles": 2000
+      "targetTriangles": 7218
     },
     {
       "name": "mandibula",

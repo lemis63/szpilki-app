@@ -2,7 +2,7 @@
  * Atlas 3D: model działu na cały ekran, selektor działu jako pływająca pigułka, „Reset” w rogu,
  * karta z nazwą stukniętej kości na dole. Bez edycji nazw (pełna edycja: Ustawienia → Edytuj nazwy struktur).
  */
-import { ChevronDown, RotateCcw } from 'lucide-react';
+import { ChevronDown, Eye, EyeOff, RotateCcw } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import type { AnswerLang } from '@/core/content/schemas';
@@ -19,6 +19,8 @@ export function ViewerPage() {
   const section = sections.find((s) => s.id === params.get('section')) ?? sections[0];
   const [selectedMesh, setSelectedMesh] = useState<string | null>(null);
   const [resetSignal, setResetSignal] = useState(0);
+  // Meshe schowane przez użytkownika (np. mięśnie powierzchowne, żeby stuknąć głębokie). Kasowane przy zmianie działu.
+  const [hidden, setHidden] = useState<string[]>([]);
   const webgl = useMemo(() => isWebGLAvailable(), []);
   // Język interfejsu najpierw, łacina pod spodem, trzeci język jako etykieta.
   const langs: AnswerLang[] = lang === 'pl' ? ['pl', 'la', 'en'] : ['en', 'la', 'pl'];
@@ -57,6 +59,7 @@ export function ViewerPage() {
             onPick={(hit) => setSelectedMesh(hit?.mesh ?? null)}
             labels={labels}
             resetSignal={resetSignal}
+            hiddenMeshes={hidden}
           />
         )}
       </div>
@@ -69,6 +72,7 @@ export function ViewerPage() {
               value={section.id}
               onChange={(e) => {
                 setSelectedMesh(null);
+                setHidden([]);
                 setParams({ section: e.target.value }, { replace: true });
               }}
               className="glass field-sizing-content min-h-touch max-w-full appearance-none truncate rounded-full border border-border-strong py-2 pr-10 pl-5 text-sm font-semibold text-text"
@@ -91,20 +95,45 @@ export function ViewerPage() {
 
       <div className="bottom-nav absolute inset-x-0 flex flex-col items-end gap-2 px-4 pb-3">
         {model && webgl && (
-          <button
-            type="button"
-            onClick={() => setResetSignal((n) => n + 1)}
-            className="btn-frost inline-flex min-h-touch items-center gap-1.5 rounded-full px-4 text-sm font-medium"
-          >
-            <RotateCcw size={14} strokeWidth={1.75} aria-hidden />
-            {t('viewer.resetView')}
-          </button>
+          <div className="flex gap-2">
+            {hidden.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setHidden([])}
+                className="btn-frost inline-flex min-h-touch items-center gap-1.5 rounded-full px-4 text-sm font-medium"
+              >
+                <Eye size={14} strokeWidth={1.75} aria-hidden />
+                {t('viewer.showHidden', { count: hidden.length })}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setResetSignal((n) => n + 1)}
+              className="btn-frost inline-flex min-h-touch items-center gap-1.5 rounded-full px-4 text-sm font-medium"
+            >
+              <RotateCcw size={14} strokeWidth={1.75} aria-hidden />
+              {t('viewer.resetView')}
+            </button>
+          </div>
         )}
         <section className="glass surface-card w-full rounded-lg p-4">
-          {structure ? (
-            <div className="flex items-start justify-between gap-3">
-              <AnswerNames structure={structure} langs={langs} side={ref?.side} />
-              <ReportButton structureId={structure.id} />
+          {structure && selectedMesh ? (
+            <div className="flex flex-col gap-3">
+              <div className="flex items-start justify-between gap-3">
+                <AnswerNames structure={structure} langs={langs} side={ref?.side} />
+                <ReportButton structureId={structure.id} />
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setHidden((h) => [...h, selectedMesh]);
+                  setSelectedMesh(null);
+                }}
+                className="btn-frost inline-flex min-h-touch items-center justify-center gap-2 rounded-md px-4 text-sm font-semibold"
+              >
+                <EyeOff size={16} strokeWidth={1.75} aria-hidden />
+                {t('viewer.hide')}
+              </button>
             </div>
           ) : (
             <p className="py-1 text-sm text-text-muted">{t('viewer.tapToSelect')}</p>

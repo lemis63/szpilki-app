@@ -1,7 +1,7 @@
 {
   "id": "ul-osteo",
   "src": "/models/ul-osteo.glb",
-  "contentHash": "sha256-ca8db78ee383a1a06e1a0f4093b6c1ddfaf15bb2da3e253d5654510e1c7432ec",
+  "contentHash": "sha256-265af60eb6e594ea051ac221b5a6cbd2c7dc7ae63a16e8af009054c4c4442ed9",
   "meshes": {
     "clavicula_R": {
       "structureId": "clavicula",

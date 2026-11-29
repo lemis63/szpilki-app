@@ -82,6 +82,7 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - **3D też bierze kolory z tokenów** (tło viewportu, kolor kości, szpilki, podświetlenia) — odczyt przez helper
   `readToken('--color-viewport-bg')` (`src/styles/readToken.ts`), nigdy stałe w kodzie three.
 - Viewport 3D: ciemne, kontrastowe tło eksponujące jasne kości (w obu motywach); szpilka i podświetlenie kości w kolorze `--color-pin`.
+  Światło: słabe otoczenie + światła przypięte do kamery (`CameraLights`), mapowanie tonów Neutral — cienie pokazują rzeźbę.
 - Mobile-first, cele dotykowe ≥ 44 px, kontrast WCAG AA.
 
 ## Ukryty `/editor`

@@ -22,7 +22,7 @@ export const en: Messages = {
   'viewer.section': 'Section',
   'viewer.hint': 'Rotate the model with your finger, tap a bone to see its name.',
   'viewer.loading': 'Loading model… {percent}%',
-  'viewer.tapToSelect': 'Tap a bone to see its name',
+  'viewer.tapToSelect': 'Tap a bone or muscle to see its name',
   'viewer.side.L': 'Side: left',
   'viewer.side.R': 'Side: right',
   'viewer.fallbackEn': 'no English name — showing Latin',
@@ -152,4 +152,7 @@ export const en: Messages = {
   'names.restore': 'Restore',
   'names.cancel': 'Cancel',
   'names.saveFailed': 'Could not save the name on this device.',
+
+  'viewer.hide': 'Hide (see what is underneath)',
+  'viewer.showHidden': 'Show hidden ({count})',
 };

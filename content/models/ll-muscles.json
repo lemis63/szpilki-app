@@ -1,7 +1,7 @@
 {
   "id": "ll-muscles",
   "src": "/models/ll-muscles.glb",
-  "contentHash": "sha256-3c9f3eb9d9ed5c3469b911274c4d7469efac9cdccb08e06c50128959b9c8444d",
+  "contentHash": "sha256-b20fb17bbec95497aea770ec8f0a5b385991b317412d3a827027b7bd9ab81f89",
   "meshes": {
     "os-coxae_R": {
       "structureId": "os-coxae",

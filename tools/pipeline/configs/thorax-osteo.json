@@ -29,7 +29,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3178.obj"
       },
-      "targetTriangles": 4000
+      "targetTriangles": 4646
     },
     {
       "name": "processus-xiphoideus",
@@ -55,7 +55,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3336.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 5594
     },
     {
       "name": "costa-iii_R",
@@ -64,7 +64,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3338.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 7254
     },
     {
       "name": "costa-iv_R",
@@ -73,7 +73,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3340.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 8832
     },
     {
       "name": "costa-v_R",
@@ -82,7 +82,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3342.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 9710
     },
     {
       "name": "costa-vi_R",
@@ -91,7 +91,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3344.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 10246
     },
     {
       "name": "costa-vii_R",
@@ -100,7 +100,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3346.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 10032
     },
     {
       "name": "costa-viii_R",
@@ -109,7 +109,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3347.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 8336
     },
     {
       "name": "costa-ix_R",
@@ -118,7 +118,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3348.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 7576
     },
     {
       "name": "costa-x_R",
@@ -127,7 +127,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3330.obj"
       },
-      "targetTriangles": 5000
+      "targetTriangles": 6820
     },
     {
       "name": "costa-xi_R",
@@ -208,7 +208,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3345.obj"
       },
-      "targetTriangles": 2000
+      "targetTriangles": 2450
     },
     {
       "name": "vertebra-thoracica-i",
@@ -264,7 +264,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3173.obj"
       },
-      "targetTriangles": 2500
+      "targetTriangles": 2574
     },
     {
       "name": "vertebra-thoracica-viii",
@@ -280,7 +280,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3175.obj"
       },
-      "targetTriangles": 2500
+      "targetTriangles": 2586
     },
     {
       "name": "vertebra-thoracica-x",
@@ -288,7 +288,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3154.obj"
       },
-      "targetTriangles": 2500
+      "targetTriangles": 2790
     },
     {
       "name": "vertebra-thoracica-xi",
@@ -296,7 +296,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3155.obj"
       },
-      "targetTriangles": 2500
+      "targetTriangles": 2674
     },
     {
       "name": "vertebra-thoracica-xii",
@@ -304,7 +304,7 @@
       "source": {
         "file": "bodyparts3d/4.0/obj/FJ3156.obj"
       },
-      "targetTriangles": 2500
+      "targetTriangles": 2772
     }
   ]
 }

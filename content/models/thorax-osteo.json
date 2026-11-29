@@ -1,7 +1,7 @@
 {
   "id": "thorax-osteo",
   "src": "/models/thorax-osteo.glb",
-  "contentHash": "sha256-8d73a423d7eb61ddf26a7a2561b38c59004a235e8dbcd9dc3498299aa5b24f18",
+  "contentHash": "sha256-8dbd4b60be7724c409e02391ea4274d82fcbdc59664dfbdeec2daf2101f3185b",
   "meshes": {
     "manubrium-sterni": {
       "structureId": "manubrium-sterni"

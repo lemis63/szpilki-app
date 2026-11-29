@@ -380,6 +380,22 @@ export function EditorPage() {
    * Ujęcia „z kontekstem” dla szpilek na całych kościach: kamera dalej, w kadrze sąsiednie kości (np. żeby policzyć żebra).
    * Szkice trafiają do kolejki — autor przegląda (P) i zapisuje. Gdy żadne ujęcie nie pokazuje punktu, szpilka zostaje bez zmian.
    */
+  /** Po przebudowie modelu: które szpilki nie pokazują swojego punktu z zapisanego ujęcia (z ukrytymi meshami). */
+  const checkVisibility = useCallback(() => {
+    const a = api.current;
+    if (!model || !a) return;
+    const all = pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id);
+    const bad = all.filter(
+      (p) => !a.isPointVisible(p.camera, p.anchor.point, p.anchor.mesh, { ignore: p.hiddenMeshes ?? [] }),
+    );
+    setStatus({
+      kind: bad.length ? 'error' : 'info',
+      text: bad.length
+        ? `Niewidoczne z własnego ujęcia: ${bad.length} z ${all.length} — ${bad.map((p) => p.id).join(', ')}. Popraw (A / C) albo postaw ponownie.`
+        : `Wszystkie ${all.length} szpilek widać z ich ujęć.`,
+    });
+  }, [model, pins]);
+
   const contextViews = useCallback(() => {
     const a = api.current;
     const bounds = a?.getModelBounds();
@@ -606,6 +622,9 @@ export function EditorPage() {
               </Button>
               <Button variant="ghost" className="text-sm" onClick={contextViews}>
                 Ujęcia z kontekstem
+              </Button>
+              <Button variant="ghost" className="text-sm" onClick={checkVisibility}>
+                Sprawdź widoczność
               </Button>
               <Button
                 variant="ghost"

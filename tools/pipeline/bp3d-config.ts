@@ -57,6 +57,19 @@ function extract(fileIds: string[]) {
   }
 }
 
+/** Liczba trójkątów w pliku OBJ (BodyParts3D: same trójkąty). */
+function facesOf(fileId: string): number {
+  return readFileSync(join(OBJ_DIR, `${fileId}.obj`), 'utf8')
+    .split('\n')
+    .filter((l) => l.startsWith('f ')).length;
+}
+
+/**
+ * Bez dodatkowej decymacji: obj_99 to już 99% redukcji (jedyny poziom w BodyParts3D 4.0), więc bierzemy pełną siatkę.
+ * Liczba z tabeli działa jako minimum (budżet sceny pilnuje pipeline: ≤ 300 tys. trójkątów).
+ */
+const fullDetail = (fileId: string, target: number) => Math.max(target, facesOf(fileId));
+
 function centroidX(fileId: string): number {
   let sum = 0;
   let n = 0;
@@ -111,7 +124,7 @@ const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangl
       ...(side ? { side } : {}),
       source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
       ...(opts?.tissue ? { tissue: opts.tissue } : {}),
-      targetTriangles,
+      targetTriangles: fullDetail(file, targetTriangles),
     },
   ];
   if (opts?.left) {
@@ -125,7 +138,7 @@ const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangl
       structureId,
       side: 'L',
       source: { file: `bodyparts3d/4.0/obj/${left[0]}.obj` },
-      targetTriangles,
+      targetTriangles: fullDetail(left[0]!, targetTriangles),
     });
   }
   return out;

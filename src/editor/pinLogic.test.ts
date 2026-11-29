@@ -4,6 +4,7 @@ import type { Model3D, Pin, Pin3D, Structure } from '@/core/content/schemas';
 import {
   chooseVisibleView,
   descendantsOf,
+  wholeBonePins,
   wholeBoneTargets,
   draftFromHit,
   draftProblems,
@@ -251,5 +252,12 @@ describe('cechy ogólne działu', () => {
         (x) => x.id,
       ),
     ).toEqual(['vertebra-cervicalis-v', 'processus-spinosus']);
+  });
+});
+
+describe('wholeBonePins', () => {
+  it('wybiera tylko szpilki, których struktura to kość pod szpilką', () => {
+    const pins = [pin('p3d.ul-osteo.0001', 'humerus'), pin('p3d.ul-osteo.0002', 'caput-humeri')];
+    expect(wholeBonePins(model, pins).map((p) => p.id)).toEqual(['p3d.ul-osteo.0001']);
   });
 });

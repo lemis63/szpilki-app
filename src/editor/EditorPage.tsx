@@ -8,7 +8,13 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
-import { autoViewCandidates, viewDistanceFor, type Vec3 } from '@/core/camera';
+import {
+  autoViewCandidates,
+  contextDistanceFor,
+  contextViewCandidates,
+  viewDistanceFor,
+  type Vec3,
+} from '@/core/camera';
 import type { Pin, Pin3D } from '@/core/content/schemas';
 import { resolveName } from '@/core/names';
 import { getModel, getStructure, sections, structures } from '@/content/bundle';
@@ -20,6 +26,7 @@ import { Button } from '@/ui/Button';
 import { loadPins, savePins, type SaveIssue } from './editorApi';
 import {
   chooseVisibleView,
+  wholeBonePins,
   wholeBoneTargets,
   draftFromHit,
   draftFromPin,
@@ -298,6 +305,37 @@ export function EditorPage() {
     });
   }, [model, section, pins, openDraft, bestView]);
 
+  /**
+   * Ujęcia „z kontekstem” dla szpilek na całych kościach: kamera dalej, w kadrze sąsiednie kości (np. żeby policzyć żebra).
+   * Szkice trafiają do kolejki — autor przegląda (P) i zapisuje. Gdy żadne ujęcie nie pokazuje punktu, szpilka zostaje bez zmian.
+   */
+  const contextViews = useCallback(() => {
+    const a = api.current;
+    const bounds = a?.getModelBounds();
+    if (!model || !a || !bounds) return;
+    const distance = contextDistanceFor(bounds.radius);
+    const drafts: PinDraft[] = [];
+    const hidden: string[] = [];
+    for (const p of wholeBonePins(model, pins)) {
+      const { point, normal, mesh } = p.anchor;
+      const candidates = contextViewCandidates(point, normal, bounds.center, distance, a.getView().fov);
+      const best = chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh));
+      if (best?.visible) drafts.push({ ...draftFromPin(p), camera: best.view });
+      else hidden.push(p.id);
+    }
+    if (!drafts.length)
+      return setStatus({ kind: 'info', text: 'Brak szpilek „cała kość” do zmiany ujęcia.' });
+    const [first, ...rest] = drafts;
+    setQueue(rest);
+    openDraft(first!);
+    setStatus({
+      kind: hidden.length ? 'error' : 'info',
+      text:
+        `Ujęcia z kontekstem: ${drafts.length}. Sprawdź (P) i „Zapisz wszystkie”.` +
+        (hidden.length ? ` Bez widocznego ujęcia (bez zmian): ${hidden.join(', ')}.` : ''),
+    });
+  }, [model, pins, openDraft]);
+
   /** Zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice). */
   const saveAll = useCallback(async () => {
     const all = [draft, ...queue].filter((d): d is PinDraft => !!d && draftProblems(d).length === 0);
@@ -491,6 +529,9 @@ export function EditorPage() {
               </Button>
               <Button variant="ghost" className="text-sm" onClick={wholeBones}>
                 Szkice: całe kości
+              </Button>
+              <Button variant="ghost" className="text-sm" onClick={contextViews}>
+                Ujęcia z kontekstem
               </Button>
               <Button
                 variant="ghost"

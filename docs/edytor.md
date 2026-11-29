@@ -27,6 +27,10 @@ Dział wybierasz listą u góry panelu (adres `/editor?section=<dział>`).
 punkt = pierwsze trafienie promienia w środek kości z kilku kierunków, ujęcie automatyczne (bez zasłonięcia).
 **„Zapisz wszystkie”** zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice).
 
+**„Ujęcia z kontekstem”** przelicza ujęcia istniejących szpilek „na całej kości”: kamera dalej (skala całego modelu),
+patrzy pośrodku między szpilką a środkiem modelu — w kadrze są sąsiednie kości (np. żeby policzyć żebra). Szpilka,
+dla której żadne takie ujęcie nie pokazuje punktu, zostaje bez zmian. Szkice idą do kolejki: sprawdź (P) i „Zapisz wszystkie”.
+
 ## Import hotspotów
 
 „Importuj hotspoty” tworzy szkice z `content/legacy/*.hotspots.json` (punkty ze starego projektu) z ujęciem automatycznym

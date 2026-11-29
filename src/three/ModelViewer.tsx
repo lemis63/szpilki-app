@@ -51,6 +51,8 @@ export interface ViewerApi {
   isPointVisible(view: CameraView, point: Vec3, mesh: string): boolean;
   /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
   getMeshBounds(name: string): { center: Vec3; radius: number } | null;
+  /** Środek i promień sfery otaczającej cały model (null, gdy model niezaładowany). */
+  getModelBounds(): { center: Vec3; radius: number } | null;
   /**
    * Punkt leżący na samej kości: wierzchołek najbliższy środka ciężkości wierzchołków (null, gdy brak).
    * Dla kości łukowatych (żebro) środek bryły otaczającej leży w pustce — ten punkt zawsze jest na kości.
@@ -117,6 +119,7 @@ export function ModelViewer({
   apiRef,
 }: ModelViewerProps) {
   const colors = useMemo(() => readColors(), []);
+  const meshNames = useMemo(() => Object.keys(model.meshes), [model]);
   const [canvasKey, setCanvasKey] = useState(0);
   const [contextLost, setContextLost] = useState(false);
 
@@ -148,7 +151,7 @@ export function ModelViewer({
             <TapPicker meshes={model.meshes} onPick={onPick} tolerance={pickTolerance} />
             {children}
           </Suspense>
-          <CameraRig apiRef={apiRef} />
+          <CameraRig apiRef={apiRef} meshNames={meshNames} />
           {/* zoomToCursor: szczypanie przybliża tam, gdzie są palce (np. do ręki), a nie do środka modelu. */}
           <OrbitControls makeDefault enableDamping={false} zoomToCursor rotateSpeed={0.8} />
         </Canvas>
@@ -255,7 +258,14 @@ function CameraFit({ resetSignal, homeView }: { resetSignal: number; homeView: C
 }
 
 /** API kamery dla rodzica (getView / flyTo) + animacja przelotu. */
-function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
+function CameraRig({
+  apiRef,
+  meshNames,
+}: {
+  apiRef: Ref<ViewerApi> | undefined;
+  /** Meshe kości modelu (bez znaczników szpilek i pomocników sceny). */
+  meshNames: readonly string[];
+}) {
   const get = useThree((s) => s.get);
   const tween = useRef<{ from: CameraView; to: CameraView; start: number } | null>(null);
 
@@ -294,6 +304,16 @@ function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
         if (!sphere) return null;
         const center = sphere.center.clone().applyMatrix4(obj.matrixWorld);
         return { center: roundVec(center.toArray()), radius: sphere.radius };
+      },
+      getModelBounds: () => {
+        const box = new Box3();
+        for (const name of meshNames) {
+          const o = get().scene.getObjectByName(name);
+          if (o instanceof Mesh) box.expandByObject(o);
+        }
+        if (box.isEmpty()) return null;
+        const sphere = box.getBoundingSphere(new Sphere());
+        return { center: roundVec(sphere.center.toArray()), radius: sphere.radius };
       },
       getMeshSurfacePoint: (name) => {
         const obj = get().scene.getObjectByName(name);
@@ -342,7 +362,7 @@ function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
         return Boolean(first && first.object.name === mesh && first.distance >= dist - 0.003);
       },
     };
-  }, [get]);
+  }, [get, meshNames]);
 
   useFrame(() => {
     const t = tween.current;

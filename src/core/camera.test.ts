@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { autoView, autoViewCandidates, lerpView, viewDistanceFor } from './camera';
+import {
+  autoView,
+  autoViewCandidates,
+  contextDistanceFor,
+  contextViewCandidates,
+  lerpView,
+  viewDistanceFor,
+} from './camera';
 
 describe('autoView', () => {
   it('stawia kamerę na przedłużeniu normalnej', () => {
@@ -54,5 +61,25 @@ describe('lerpView', () => {
   });
   it('w połowie jest w połowie drogi', () => {
     expect(lerpView(a, b, 0.5).position[0]).toBeCloseTo(0.5);
+  });
+});
+
+describe('contextViewCandidates', () => {
+  it('patrzy w punkt pośrodku między szpilką a środkiem modelu, z tego samego kierunku', () => {
+    const [first] = contextViewCandidates([0.1, 0, 0], [0, 0, 1], [0, 0, 0], 0.5, 35);
+    expect(first).toEqual({ position: [0.05, 0, 0.5], target: [0.05, 0, 0], fov: 35 });
+  });
+  it('zwraca tyle kandydatów co ujęcie automatyczne', () => {
+    expect(contextViewCandidates([0.1, 0.2, 0], [1, 0, 0], [0, 0, 0], 0.5, 35)).toHaveLength(
+      autoViewCandidates([0.1, 0.2, 0], [1, 0, 0], 0.5, 35).length,
+    );
+  });
+});
+
+describe('contextDistanceFor', () => {
+  it('rośnie z modelem w granicach', () => {
+    expect(contextDistanceFor(0.2)).toBeCloseTo(0.48);
+    expect(contextDistanceFor(0.01)).toBe(0.2);
+    expect(contextDistanceFor(2)).toBe(0.9);
   });
 });

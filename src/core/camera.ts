@@ -69,6 +69,36 @@ export function autoViewCandidates(point: Vec3, normal: Vec3, distance: number, 
     });
 }
 
+/**
+ * Kandydaci ujęcia „z kontekstem” (szpilka na całej kości, którą rozpoznaje się po sąsiadach — np. które to żebro):
+ * te same kierunki co w `autoViewCandidates`, ale kamera patrzy w punkt pośrodku między szpilką a środkiem modelu
+ * i stoi dalej, żeby było widać sąsiednie kości.
+ */
+export function contextViewCandidates(
+  point: Vec3,
+  normal: Vec3,
+  modelCenter: Vec3,
+  distance: number,
+  fov: number,
+): CameraView[] {
+  const lookAt: Vec3 = [
+    (point[0] + modelCenter[0]) / 2,
+    (point[1] + modelCenter[1]) / 2,
+    (point[2] + modelCenter[2]) / 2,
+  ];
+  const off: Vec3 = [lookAt[0] - point[0], lookAt[1] - point[1], lookAt[2] - point[2]];
+  return autoViewCandidates(point, normal, distance, fov).map((v) => ({
+    position: roundVec([v.position[0] + off[0], v.position[1] + off[1], v.position[2] + off[2]]),
+    target: roundVec(lookAt),
+    fov,
+  }));
+}
+
+/** Odległość ujęcia „z kontekstem” dla modelu o promieniu `modelRadius` (cała klatka / cała kończyna w kadrze). */
+export function contextDistanceFor(modelRadius: number): number {
+  return Math.min(0.9, Math.max(0.2, modelRadius * 2.4));
+}
+
 /** Odległość ujęcia dla obiektu o promieniu `radius` (kości ręki bliżej, łopatka dalej). */
 export function viewDistanceFor(radius: number): number {
   return Math.min(0.6, Math.max(0.09, radius * 3));

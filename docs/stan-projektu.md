@@ -37,7 +37,7 @@ Punkt startowy dla kolejnej sesji. Zasady pracy: `CLAUDE.md`; decyzje i dziennik
 - Łacina bez dopełniacza kości w części cech (np. „Margo medialis”, „Labium laterale”) — raporty `docs/migracja-*.md`.
 - Dodane nazwy łacińskie: powierzchnie stawowe kości łódkowatej (ll-osteo).
 - Zapis PL paliczków stopy („palca II stopy”) i kręgów piersiowych („Th5” vs „T5”).
-- Ujęcia automatyczne szpilek — przejrzeć klawiszem P w `/editor`; w klatce piersiowej ujęcia żeber są bliskie.
+- Ujęcia automatyczne szpilek — przejrzeć klawiszem P w `/editor`; klatka piersiowa ma ujęcia „z kontekstem” (cała klatka w kadrze) — ten sam przycisk może pomóc w innych działach.
 - Kość guziczna: brak modelu w BodyParts3D (ew. Z-Anatomy).
 - Klatka piersiowa: tylko prawa połowa (lewa przez odbicie — jeśli potrzebna).
 

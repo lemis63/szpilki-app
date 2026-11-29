@@ -94,6 +94,14 @@ export function wholeBoneTargets(
     .map(([mesh]) => mesh);
 }
 
+/** Szpilki „na całej kości” w modelu: struktura szpilki = struktura mesha, na którym stoi. */
+export function wholeBonePins(model: Model3D, pins: readonly Pin[]): Pin3D[] {
+  return pins.filter(
+    (p): p is Pin3D =>
+      p.kind === '3d' && p.modelId === model.id && model.meshes[p.anchor.mesh]?.structureId === p.structureId,
+  );
+}
+
 /** Szkic szpilki w edytorze: jak Pin3D, ale bez id (nadawane przy zapisie) i z opcjonalnymi polami. */
 export interface PinDraft {
   id?: string;

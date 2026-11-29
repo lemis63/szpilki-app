@@ -31,7 +31,6 @@ mostek z częściami i otwory klatki — **nieparzyste** (nowa opcja migracji `u
 
 ## Do przeglądu
 
-1. Ujęcia szpilek na żebrach są bliskie — żeby policzyć żebra, student musi oddalić widok. Ewentualnie poprawić ujęcia
-   klawiszem C w `/editor`.
+1. Ujęcia szpilek „cała kość” są „z kontekstem” (cała klatka w kadrze, edytor: „Ujęcia z kontekstem”) — przejrzeć klawiszem P.
 2. Otwory klatki, łuk żebrowy i kąt mostka są w słowniku, ale szpilki na nich stawia autor (styk kilku kości).
 3. Lewa połowa klatki (odbicie) — jeśli przyda się widok całej klatki.

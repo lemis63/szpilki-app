@@ -35,7 +35,7 @@ export function Dialog({
       onClick={(e) => {
         if (e.target === ref.current) onClose(); // klik w tło
       }}
-      className="m-auto w-full max-w-md rounded-lg border border-border bg-surface p-0 text-text shadow-card backdrop:bg-text/50"
+      className="m-auto w-full max-w-md rounded-lg border border-border bg-surface p-0 text-text shadow-card backdrop:bg-bg/70"
     >
       {open && (
         <div className="flex flex-col gap-4 p-5">

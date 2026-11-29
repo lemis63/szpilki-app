@@ -1,15 +1,18 @@
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'success' | 'danger';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger';
 
 const base =
-  'inline-flex min-h-touch items-center justify-center gap-2 rounded-md px-4 text-base font-medium ' +
-  'transition-colors disabled:cursor-not-allowed disabled:opacity-50';
+  'inline-flex min-h-touch items-center justify-center gap-2 rounded-md px-4 text-base font-semibold ' +
+  'transition-opacity active:opacity-80 disabled:cursor-not-allowed disabled:opacity-40';
 
 const variants: Record<ButtonVariant, string> = {
-  primary: 'bg-accent text-on-accent enabled:hover:bg-accent-hover',
-  secondary: 'border border-border bg-surface text-text enabled:hover:bg-surface-muted',
-  ghost: 'text-accent enabled:hover:bg-accent-soft',
-  success: 'bg-success text-on-accent enabled:hover:opacity-90',
-  danger: 'bg-danger text-on-accent enabled:hover:opacity-90',
+  /** Główna akcja (Egzamin, Znam, Zapisz) — perłowa biel. */
+  primary: 'btn-pearl enabled:hover:opacity-95',
+  /** Drugorzędna (Trening, Powtórz trudne) — mrożona biel. */
+  secondary: 'btn-frost enabled:hover:opacity-90',
+  /** Tekstowa (Przywróć, linki w kartach). */
+  ghost: 'text-text-muted enabled:hover:text-text',
+  /** Negatywna samoocena (Nie znam). */
+  danger: 'border border-danger-border bg-danger-soft text-danger enabled:hover:opacity-90',
 };
 
 /** Klasy przycisku — także dla <Link> wyglądających jak przycisk. */

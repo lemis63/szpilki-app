@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { AnswerLang, Section } from '@/core/content/schemas';
-import { eligiblePins, type ExamConfig } from '@/core/session';
+import { DEFAULT_PASS_PCT, eligiblePins, type ExamConfig } from '@/core/session';
 import { pins } from '@/content/bundle';
 import { useT } from '@/i18n/useT';
 import { Button } from '@/ui/Button';
@@ -10,8 +10,6 @@ import { Card } from '@/ui/Page';
 const COUNTS = [5, 10, 20, 30] as const;
 const TIMERS = [30, 45, 60, 90, null] as const;
 const LANGS: readonly AnswerLang[] = ['pl', 'la', 'en'];
-/** Domyślny próg zaliczenia (będzie w Ustawieniach — M9). */
-export const DEFAULT_PASS_PCT = 60;
 
 export function ExamSetup({ section, onStart }: { section: Section; onStart: (config: ExamConfig) => void }) {
   const { t, lang } = useT();

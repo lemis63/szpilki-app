@@ -8,10 +8,10 @@ import type { AnswerLang, Pin3D } from '@/core/content/schemas';
 import { nextDrillPin, sectionMastery } from '@/core/drill';
 import type { PinProgress } from '@/core/progress';
 import { eligiblePins, type Grade } from '@/core/session';
+import { hardPins } from '@/core/stats';
 import { pins, sections } from '@/content/bundle';
 import { PinScreen } from '@/features/pin/PinScreen';
 import { useT } from '@/i18n/useT';
-import { Button } from '@/ui/Button';
 import { buttonClass } from '@/ui/buttonClass';
 import { Card } from '@/ui/Page';
 
@@ -27,12 +27,17 @@ export function DrillPage() {
   const { t, lang } = useT();
   const navigate = useNavigate();
   const [params] = useSearchParams();
-  const section = sections.find((s) => s.id === params.get('section')) ?? sections[0];
-  const sectionPins = useMemo(
-    () => (section ? (eligiblePins(pins, { sectionIds: [section.id], source: '3d' }) as Pin3D[]) : []),
-    [section],
-  );
-  const pinById = useMemo(() => new Map(sectionPins.map((p) => [p.id, p])), [sectionPins]);
+  // ?mode=hard — „Powtórz trudne” z Profilu: trudne szpilki ze wszystkich działów (pula ustalona na starcie).
+  const hardMode = params.get('mode') === 'hard';
+  const section = hardMode
+    ? undefined
+    : (sections.find((s) => s.id === params.get('section')) ?? sections[0]);
+  const basePins = useMemo(() => {
+    const ids = hardMode ? sections.map((s) => s.id) : section ? [section.id] : [];
+    return eligiblePins(pins, { sectionIds: ids, source: '3d' }) as Pin3D[];
+  }, [hardMode, section]);
+  const pinById = useMemo(() => new Map(basePins.map((p) => [p.id, p])), [basePins]);
+  const [pool, setPool] = useState<Pin3D[] | null>(null);
   const answerLangs: AnswerLang[] = lang === 'pl' ? ['pl', 'la'] : ['en', 'la'];
 
   const [sessionId] = useState(newId);
@@ -45,8 +50,10 @@ export function DrillPage() {
   // Postęp z bazy, potem pierwsza szpilka z kolejki.
   useEffect(() => {
     const start = (map: Map<string, PinProgress>) => {
+      const chosen = hardMode ? hardPins(basePins, map) : basePins;
+      setPool(chosen);
       setProgress(map);
-      const first = nextDrillPin(sectionPins, map, [], Math.random);
+      const first = nextDrillPin(chosen, map, [], Math.random);
       if (first) setCurrent({ pinId: first, shownAt: Date.now(), revealedAt: null });
     };
     import('@/storage')
@@ -56,7 +63,7 @@ export function DrillPage() {
         setSaveFailed(true);
         start(new Map());
       });
-  }, [sectionPins]);
+  }, [basePins, hardMode]);
 
   const grade = useCallback(
     async (g: Grade) => {
@@ -86,28 +93,30 @@ export function DrillPage() {
       setProgress(nextProgress);
       setRecent(nextRecent);
       setStats((s) => ({ ...s, [g]: s[g] + 1 }));
-      const next = nextDrillPin(sectionPins, nextProgress, nextRecent, Math.random);
+      const next = nextDrillPin(pool ?? [], nextProgress, nextRecent, Math.random);
       setCurrent(next ? { pinId: next, shownAt: Date.now(), revealedAt: null } : null);
     },
-    [current, progress, pinById, recent, sectionPins, sessionId],
+    [current, progress, pinById, recent, pool, sessionId],
   );
 
-  if (!section || !sectionPins.length) {
+  if (!basePins.length || pool?.length === 0) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-10">
-        <Card className="flex flex-col gap-4">
-          <p className="text-text-muted">{t('drill.noPins')}</p>
-          <Link to="/" className={buttonClass('secondary', 'self-start')}>
-            {t('nav.home')}
-          </Link>
-        </Card>
+      <main className="pt-safe mx-auto max-w-content">
+        <div className="px-4 py-10">
+          <Card className="flex flex-col gap-4">
+            <p className="text-text-muted">{t(hardMode ? 'drill.noHardPins' : 'drill.noPins')}</p>
+            <Link to="/" className={buttonClass('secondary', 'self-start')}>
+              {t('nav.home')}
+            </Link>
+          </Card>
+        </div>
       </main>
     );
   }
 
   const pin = current ? pinById.get(current.pinId) : undefined;
-  if (!pin || !progress) return null;
-  const mastery = sectionMastery(sectionPins, progress);
+  if (!pin || !progress || !pool) return null;
+  const mastery = sectionMastery(pool, progress);
 
   return (
     <PinScreen
@@ -117,21 +126,10 @@ export function DrillPage() {
       revealedNote={saveFailed && <p className="text-xs text-danger">{t('drill.saveFailed')}</p>}
       onReveal={() => setCurrent((c) => (c ? { ...c, revealedAt: Date.now() } : c))}
       onGrade={(g) => void grade(g)}
-      header={
-        <>
-          <div className="flex min-w-0 flex-col leading-tight">
-            <span className="truncate font-semibold" title={section.names[lang]}>
-              {t('drill.title')}
-            </span>
-            <span className="truncate text-xs text-text-muted">
-              {t('drill.stats', stats)} · {t('drill.mastered', mastery)}
-            </span>
-          </div>
-          <Button variant="ghost" className="text-sm" onClick={() => navigate('/')}>
-            {t('drill.finish')}
-          </Button>
-        </>
-      }
+      onClose={() => navigate('/')}
+      title={hardMode ? t('drill.hardTitle') : `${t('drill.title')} · ${section?.names[lang] ?? ''}`}
+      subtitle={`${t('drill.stats', stats)} · ${t('drill.mastered', mastery)}`}
+      progress={mastery.total ? mastery.mastered / mastery.total : 0}
     />
   );
 }

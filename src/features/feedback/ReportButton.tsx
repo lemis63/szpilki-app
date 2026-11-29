@@ -1,5 +1,5 @@
+import { Flag } from 'lucide-react';
 import { useT } from '@/i18n/useT';
-import { buttonClass } from '@/ui/buttonClass';
 import { buildFeedbackUrl } from './feedbackUrl';
 
 /** „Zgłoś błąd” → zewnętrzny formularz z pinId/structureId. Bez VITE_FEEDBACK_URL przycisk się nie pokazuje. */
@@ -13,7 +13,13 @@ export function ReportButton({ pinId, structureId }: { pinId?: string; structure
   });
   if (!href) return null;
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={buttonClass('ghost', 'text-sm')}>
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="-m-2 inline-flex min-h-touch shrink-0 items-center gap-1.5 p-2 text-xs text-text-muted hover:text-text"
+    >
+      <Flag size={14} strokeWidth={1.75} aria-hidden />
       {t('feedback.report')}
     </a>
   );

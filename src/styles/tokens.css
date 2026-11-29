@@ -5,41 +5,60 @@
  * Warstwa 2: semantyczne (w @theme) — to jest API dla komponentów i Tailwinda
  *            (np. --color-surface → klasy bg-surface, text-surface…).
  * Motyw = nadpisanie zmiennych semantycznych w [data-theme='…'].
+ *   Domyślny: „Ciemny OLED Mono” (czarne tło, monochromatyczne powierzchnie, kolor tylko semantycznie).
+ *   [data-theme='light']: „Jasny”.
  */
 
 /* ── Warstwa 1: prymitywy ─────────────────────────────────────────────── */
 :root {
-  --p-ink-950: #0b111c;
-  --p-ink-900: #111a2b;
-  --p-ink-800: #1b2740;
-  --p-ink-700: #2a3854;
-  --p-ink-500: #5b6782;
-  --p-ink-400: #8590a8;
-  --p-ink-200: #d5dae4;
-  --p-ink-100: #e8ebf1;
-  --p-ink-50: #f5f6f9;
+  --p-black: #000000;
   --p-white: #ffffff;
+  --p-zinc-950: #09090b;
+  --p-zinc-900: #18181b;
+  --p-zinc-800: #27272a;
+  --p-zinc-700: #3f3f46;
+  --p-zinc-500: #71717a;
+  --p-zinc-400: #a1a1aa;
+  --p-zinc-300: #d4d4d8;
+  --p-zinc-200: #e4e4e7;
+  --p-zinc-100: #f4f4f5;
+  --p-zinc-50: #fafafa;
 
-  --p-bone-100: #f3ecdc;
-  --p-bone-300: #e3d5b4;
+  /* Biel z przezroczystością — powierzchnie OLED */
+  --p-white-a02: rgb(255 255 255 / 0.02);
+  --p-white-a055: rgb(255 255 255 / 0.055);
+  --p-white-a06: rgb(255 255 255 / 0.06);
+  --p-white-a07: rgb(255 255 255 / 0.07);
+  --p-white-a09: rgb(255 255 255 / 0.09);
+  --p-white-a13: rgb(255 255 255 / 0.13);
+  --p-white-a18: rgb(255 255 255 / 0.18);
+  --p-black-a04: rgb(0 0 0 / 0.04);
+  --p-black-a06: rgb(0 0 0 / 0.06);
+  --p-black-a10: rgb(0 0 0 / 0.1);
+  --p-black-a60: rgb(0 0 0 / 0.6);
+  --p-white-a75: rgb(255 255 255 / 0.75);
 
-  --p-indigo-600: #4752c4;
-  --p-indigo-700: #3a43a6;
-  --p-indigo-100: #e4e6fb;
+  /* Kolory semantyczne (jedyne kolory w interfejsie) */
+  --p-emerald-400: #34d399;
+  --p-emerald-700: #047857;
+  --p-red-400: #f87171;
+  --p-red-700: #b91c1c;
+  --p-sky-400: #38bdf8;
+  --p-sky-600: #0284c7;
+  --p-emerald-a14: rgb(52 211 153 / 0.14);
+  --p-red-a12: rgb(248 113 113 / 0.12);
+  --p-red-a30: rgb(248 113 113 / 0.3);
 
-  --p-pin-500: #ff3d6e;
-  --p-amber-400: #ffc94a;
-
-  --p-green-600: #1f8a4c;
-  --p-green-100: #ddf3e5;
-  --p-red-600: #c8333f;
-  --p-red-100: #fbe1e3;
+  /* Viewport 3D */
+  --p-bone-100: #ece9e2;
+  --p-bone-300: #cfcac0;
+  --p-viewport-950: #050506;
 
   --p-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --p-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 
-/* ── Warstwa 2: semantyczne (motyw domyślny) ─────────────────────────── */
+/* ── Warstwa 2: semantyczne (motyw domyślny: Ciemny OLED Mono) ───────── */
 @theme static {
   /* static: wszystkie zmienne trafiają do CSS (potrzebne m.in. readToken() w 3D). */
   /* Wyłączamy domyślne skale Tailwinda — dostępne są tylko nasze tokeny. */
@@ -48,34 +67,49 @@
   --text-*: initial;
   --radius-*: initial;
   --shadow-*: initial;
+  --blur-*: initial;
 
   /* Powierzchnie i tekst */
-  --color-bg: var(--p-ink-50);
-  --color-surface: var(--p-white);
-  --color-surface-muted: var(--p-ink-100);
-  --color-border: var(--p-ink-200);
-  --color-text: var(--p-ink-900);
-  --color-text-muted: var(--p-ink-500);
-  --color-text-inverse: var(--p-white);
+  --color-bg: var(--p-black);
+  --color-surface: var(--p-zinc-950); /* pola formularzy, okna */
+  --color-surface-muted: var(--p-white-a06); /* tło przełączników, pasków postępu */
+  --color-border: var(--p-white-a09);
+  --color-border-strong: var(--p-white-a18);
+  --color-text: var(--p-zinc-50);
+  --color-text-muted: var(--p-zinc-400);
+  --color-text-subtle: var(--p-zinc-500);
+  --color-text-inverse: var(--p-zinc-950);
+  --color-nav-bg: var(--p-black-a60); /* półprzezroczysty dolny pasek */
+  --color-track: var(--p-zinc-800); /* tor paska postępu */
+  --color-fill: var(--p-white); /* wypełnienie paska postępu */
 
-  /* Akcje i statusy */
-  --color-accent: var(--p-indigo-600);
-  --color-accent-hover: var(--p-indigo-700);
-  --color-accent-soft: var(--p-indigo-100);
-  --color-on-accent: var(--p-white);
-  --color-success: var(--p-green-600);
-  --color-success-soft: var(--p-green-100);
-  --color-danger: var(--p-red-600);
-  --color-danger-soft: var(--p-red-100);
-  --color-focus: var(--p-indigo-600);
+  /* Akcje: monochromatycznie (akcent = biel) */
+  --color-accent: var(--p-zinc-50);
+  --color-accent-hover: var(--p-white);
+  --color-accent-soft: var(--p-white-a09);
+  --color-on-accent: var(--p-zinc-950);
+  --color-focus: var(--p-sky-400);
 
-  /* Viewport 3D/2D — kontrastowe tło pod jasne kości */
-  --color-viewport-bg: var(--p-ink-950);
-  --color-viewport-text: var(--p-ink-100);
+  /* Kolor wyłącznie semantycznie */
+  --color-success: var(--p-emerald-400);
+  --color-success-soft: var(--p-emerald-a14);
+  --color-danger: var(--p-red-400);
+  --color-danger-soft: var(--p-red-a12);
+  --color-danger-border: var(--p-red-a30);
+  --color-pin: var(--p-sky-400); /* aktywna szpilka */
+
+  /* Viewport 3D — kontrastowe tło pod jasne kości (ciemne w obu motywach) */
+  --color-viewport-bg: var(--p-viewport-950);
+  --color-viewport-text: var(--p-zinc-300);
   --color-bone: var(--p-bone-100);
-  --color-bone-highlight: var(--p-amber-400);
-  --color-pin: var(--p-pin-500);
-  --color-pin-muted: var(--p-ink-400); /* pozostałe szpilki (edytor) */
+  --color-bone-highlight: var(--p-sky-400);
+  --color-pin-muted: var(--p-zinc-500); /* pozostałe szpilki (edytor) */
+
+  /* Wypełnienia gradientowe (utility w index.css: surface-card, btn-pearl, btn-frost) */
+  --gradient-card: linear-gradient(180deg, var(--p-white-a055) 0%, var(--p-white-a02) 100%);
+  --gradient-pearl: linear-gradient(180deg, var(--p-white) 0%, var(--p-zinc-200) 100%);
+  --gradient-frost: linear-gradient(180deg, var(--p-white-a13) 0%, var(--p-white-a06) 100%);
+  --color-on-pearl: var(--p-zinc-950);
 
   /* Typografia */
   --font-body: var(--p-font-sans);
@@ -92,24 +126,62 @@
   --text-xl--line-height: 1.875rem;
   --text-2xl: 1.75rem;
   --text-2xl--line-height: 2.25rem;
+  --text-3xl: 2rem;
+  --text-3xl--line-height: 2.5rem;
+  --text-4xl: 2.5rem;
+  --text-4xl--line-height: 3rem;
 
   /* Odstępy: skala Tailwinda (p-4 = 4 × --spacing) */
   --spacing: 0.25rem;
 
   /* Kształt i głębia */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.625rem;
-  --radius-lg: 1rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.5rem;
   --radius-full: 9999px;
-  --shadow-card: 0 1px 2px rgb(11 17 28 / 0.06), 0 2px 8px rgb(11 17 28 / 0.06);
+  --shadow-card: inset 0 1px 0 var(--p-white-a07); /* górny blik kart */
+  --shadow-pearl: inset 0 1px 0 var(--p-white), 0 1px 2px var(--p-black-a60);
+  --blur-frost: 10px;
+  --blur-nav: 20px;
 
   /* Rozmiary dotykowe */
   --spacing-touch: 2.75rem; /* 44 px — minimum celu dotykowego → min-h-touch, h-touch… */
+  --spacing-touch-lg: 3.25rem; /* główne przyciski akcji → h-touch-lg */
   --spacing-viewport: 48dvh; /* wysokość viewportu 3D na telefonie → h-viewport */
   --spacing-viewport-lg: 70dvh; /* … na większych ekranach → md:h-viewport-lg */
+  --spacing-nav: 4.5rem; /* wysokość dolnego paska (bez bezpiecznego obszaru) */
+  --spacing-content: 48rem; /* maks. szerokość treści → max-w-content */
 }
 
-/*
- * Kolejne motywy nadpisują tylko zmienne semantyczne, np.:
- * [data-theme='dark'] { --color-bg: var(--p-ink-900); --color-surface: var(--p-ink-800); … }
- */
+/* ── Motyw Jasny ──────────────────────────────────────────────────────── */
+[data-theme='light'] {
+  --color-bg: var(--p-zinc-100);
+  --color-surface: var(--p-white);
+  --color-surface-muted: var(--p-black-a06);
+  --color-border: var(--p-black-a10);
+  --color-border-strong: var(--p-black-a10);
+  --color-text: var(--p-zinc-950);
+  --color-text-muted: var(--p-zinc-500);
+  --color-text-subtle: var(--p-zinc-400);
+  --color-text-inverse: var(--p-zinc-50);
+  --color-nav-bg: var(--p-white-a75);
+  --color-track: var(--p-zinc-200);
+  --color-fill: var(--p-zinc-950);
+
+  --color-accent: var(--p-zinc-950);
+  --color-accent-hover: var(--p-zinc-800);
+  --color-accent-soft: var(--p-black-a06);
+  --color-on-accent: var(--p-zinc-50);
+  --color-focus: var(--p-sky-600);
+
+  --color-success: var(--p-emerald-700);
+  --color-danger: var(--p-red-700);
+
+  --gradient-card: linear-gradient(180deg, var(--p-white) 0%, var(--p-zinc-50) 100%);
+  --gradient-pearl: linear-gradient(180deg, var(--p-zinc-800) 0%, var(--p-zinc-950) 100%);
+  --gradient-frost: linear-gradient(180deg, var(--p-white) 0%, var(--p-zinc-100) 100%);
+  --color-on-pearl: var(--p-zinc-50);
+  --shadow-card: 0 1px 2px var(--p-black-a06);
+  --shadow-pearl: 0 1px 2px var(--p-black-a10);
+}

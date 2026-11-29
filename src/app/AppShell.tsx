@@ -1,52 +1,76 @@
-import { NavLink, Outlet } from 'react-router';
+import { BookOpen, ChartNoAxesColumn, House, type LucideIcon } from 'lucide-react';
+import { NavLink, Outlet, useLocation } from 'react-router';
 import { useT } from '@/i18n/useT';
 import type { MessageKey } from '@/i18n/pl';
 
-const NAV: { to: string; label: MessageKey; end?: boolean }[] = [
-  { to: '/', label: 'nav.home', end: true },
-  { to: '/viewer', label: 'nav.viewer' },
-  { to: '/profile', label: 'nav.profile' },
-  { to: '/settings', label: 'nav.settings' },
+const NAV: { to: string; label: MessageKey; icon: LucideIcon; end?: boolean }[] = [
+  { to: '/', label: 'nav.home', icon: House, end: true },
+  { to: '/viewer', label: 'nav.viewer', icon: BookOpen },
+  // Ustawienia są pod kołem zębatym na Profilu — zakładka Profil świeci się też tam.
+  { to: '/profile', label: 'nav.profile', icon: ChartNoAxesColumn },
 ];
 
-function navClass({ isActive }: { isActive: boolean }) {
-  return (
-    'flex min-h-touch flex-1 items-center justify-center rounded-md px-3 text-sm font-medium transition-colors ' +
-    (isActive ? 'bg-accent-soft text-accent' : 'text-text-muted hover:text-text')
-  );
+/** Trasy, które należą do zakładki Profil (Ustawienia, Edycja nazw, Źródła). */
+const PROFILE_ROUTES = ['/settings', '/sources'];
+
+/** Aktywna zakładka: dopasowanie trasy albo podstrona Profilu. */
+function isProfileTab(to: string, isActive: boolean, pathname: string): boolean {
+  return isActive || (to === '/profile' && PROFILE_ROUTES.some((r) => pathname.startsWith(r)));
 }
 
 export function AppShell() {
   const { t } = useT();
-
-  const links = NAV.map((item) => (
-    <NavLink key={item.to} to={item.to} end={item.end ?? false} className={navClass}>
-      {t(item.label)}
-    </NavLink>
-  ));
+  const { pathname } = useLocation();
+  // Atlas: viewport na całą wysokość, bez marginesów strony.
+  const fullBleed = pathname.startsWith('/viewer');
 
   return (
-    <div className="flex min-h-dvh flex-col">
-      <header className="pt-safe sticky top-0 z-10 border-b border-border bg-surface">
-        <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-4 px-4">
-          <NavLink to="/" className="text-lg font-semibold text-text">
-            {t('app.name')}
-          </NavLink>
-          <nav aria-label={t('nav.main')} className="hidden gap-1 md:flex">
-            {links}
-          </nav>
-        </div>
-      </header>
-
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 pb-24 md:pb-6">
-        <Outlet />
-      </main>
+    <div className="flex min-h-dvh flex-col bg-bg">
+      {fullBleed ? (
+        <main className="flex flex-1 flex-col">
+          <Outlet />
+        </main>
+      ) : (
+        <main className="pt-safe pb-nav mx-auto w-full max-w-content flex-1 px-4">
+          <div className="pt-4">
+            <Outlet />
+          </div>
+        </main>
+      )}
 
       <nav
         aria-label={t('nav.main')}
-        className="pb-safe fixed inset-x-0 bottom-0 z-10 border-t border-border bg-surface md:hidden"
+        className="glass pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-border"
       >
-        <div className="flex gap-1 px-2 py-2">{links}</div>
+        <div className="mx-auto flex h-nav max-w-content items-stretch">
+          {NAV.map(({ to, label, icon: Icon, end }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={end ?? false}
+              className={({ isActive }) =>
+                'flex flex-1 flex-col items-center justify-center gap-1 text-xs transition-colors ' +
+                (isProfileTab(to, isActive, pathname)
+                  ? 'font-semibold text-text'
+                  : 'text-text-subtle hover:text-text-muted')
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  <Icon size={22} strokeWidth={1.75} aria-hidden />
+                  <span>{t(label)}</span>
+                  <span
+                    className={
+                      'size-1 rounded-full ' +
+                      (isProfileTab(to, isActive, pathname) ? 'bg-text' : 'invisible')
+                    }
+                    aria-hidden
+                  />
+                </>
+              )}
+            </NavLink>
+          ))}
+        </div>
       </nav>
     </div>
   );

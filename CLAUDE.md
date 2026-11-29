@@ -71,11 +71,17 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - **Komponenty używają wyłącznie tokenów semantycznych.** Zakaz surowych hexów/rgb i
   arbitralnych wartości Tailwinda (`bg-[#…]`, `p-[13px]`) — pilnuje tego `npm run check:tokens`.
   Brakuje wartości? Dodaj token w `tokens.css`, nie obchodź reguły.
-- Wspólne prymitywy UI w `src/ui/` (Button, Page, Card…) — zanim dodasz nowy styl przycisku/karty, rozbuduj je.
+- Wspólne prymitywy UI w `src/ui/` (Button, Page, Card, CardLabel, ProgressBar, Segmented, ChoiceChips…) — zanim dodasz nowy styl
+  przycisku/karty, rozbuduj je. Powierzchnie z gradientem/rozmyciem to utility w `src/styles/index.css` nad tokenami:
+  `surface-card` (karta), `btn-pearl` (główny przycisk), `btn-frost` (drugorzędny), `glass` (pasek/pigułka nad treścią).
+- Ikony: `lucide-react`, `strokeWidth={1.75}`. Kolor w UI tylko semantycznie: zaliczone (`success`), błąd (`danger`),
+  aktywna szpilka (`pin`). Reszta monochromatyczna.
 - Motyw = nadpisanie zmiennych semantycznych na `[data-theme="…"]`. Zmiana motywu nie może wymagać zmian w komponentach.
+  Domyślny: **Ciemny OLED Mono** (bez atrybutu); `[data-theme='light']` = Jasny. Wybór w Ustawieniach, zapis i ustawienie
+  przed renderem: `src/styles/theme.ts`.
 - **3D też bierze kolory z tokenów** (tło viewportu, kolor kości, szpilki, podświetlenia) — odczyt przez helper
   `readToken('--color-viewport-bg')` (`src/styles/readToken.ts`), nigdy stałe w kodzie three.
-- Viewport 3D: ciemne, kontrastowe tło (granat/grafit) eksponujące jasne kości; szpilka w kolorze akcentu widocznym na jasnej kości.
+- Viewport 3D: ciemne, kontrastowe tło eksponujące jasne kości (w obu motywach); szpilka i podświetlenie kości w kolorze `--color-pin`.
 - Mobile-first, cele dotykowe ≥ 44 px, kontrast WCAG AA.
 
 ## Ukryty `/editor`

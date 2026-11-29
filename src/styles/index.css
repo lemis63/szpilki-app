@@ -8,14 +8,52 @@
 @utility pt-safe {
   padding-top: env(safe-area-inset-top, 0px);
 }
+/* Treść nad dolnym paskiem nawigacji (pasek + bezpieczny obszar) */
+@utility pb-nav {
+  padding-bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom, 0px) + 1rem);
+}
+@utility bottom-nav {
+  bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom, 0px));
+}
+
+/* Karta wtapiająca się w tło: gradient, cienka obwódka, górny blik */
+@utility surface-card {
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+/* Przycisk główny — perłowa biel */
+@utility btn-pearl {
+  background: var(--gradient-pearl);
+  color: var(--color-on-pearl);
+  box-shadow: var(--shadow-pearl);
+}
+/* Przycisk drugorzędny — mrożona biel */
+@utility btn-frost {
+  background: var(--gradient-frost);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text);
+  -webkit-backdrop-filter: blur(var(--blur-frost));
+  backdrop-filter: blur(var(--blur-frost));
+}
+/* Półprzezroczysty pasek / pigułka nad treścią */
+@utility glass {
+  background: var(--color-nav-bg);
+  -webkit-backdrop-filter: blur(var(--blur-nav));
+  backdrop-filter: blur(var(--blur-nav));
+}
 
 @layer base {
   html {
     font-family: var(--font-body);
     background: var(--color-bg);
     color: var(--color-text);
+    color-scheme: dark;
     -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: transparent;
+  }
+  html[data-theme='light'] {
+    color-scheme: light;
   }
 
   body {

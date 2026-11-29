@@ -7,7 +7,7 @@
  *   więc odświeżenie podsumowania pokazuje ten sam wynik.
  */
 import { useCallback, useEffect, useState } from 'react';
-import { Link, useSearchParams } from 'react-router';
+import { useSearchParams } from 'react-router';
 import {
   createExam,
   examReducer,
@@ -21,7 +21,6 @@ import { pins, sections } from '@/content/bundle';
 import { useT } from '@/i18n/useT';
 import { progressRepo } from '@/storage';
 import { Button } from '@/ui/Button';
-import { buttonClass } from '@/ui/buttonClass';
 import { Card, Page } from '@/ui/Page';
 import { ExamSession } from './ExamSession';
 import { ExamSetup } from './ExamSetup';
@@ -105,10 +104,10 @@ export function ExamPage() {
   let content;
   if (summaryExam) {
     content = (
-      <>
-        {saveFailed && exam && <p className="mb-4 text-sm text-danger">{t('exam.saveFailed')}</p>}
+      <Page title={t('exam.summary.title')} back="/" backLabel={t('nav.home')}>
+        {saveFailed && exam && <p className="text-sm text-danger">{t('exam.saveFailed')}</p>}
         <ExamSummary exam={summaryExam} onRetryWrong={() => retry(summaryExam)} onNewExam={newExam} />
-      </>
+      </Page>
     );
   } else if (resultId) {
     content = (
@@ -120,9 +119,9 @@ export function ExamPage() {
     );
   } else if (section) {
     content = (
-      <Page title={t('exam.setup.title')}>
+      <Page title={t('exam.setup.title')} back="/" backLabel={t('nav.home')}>
         {pending && (
-          <Card className="flex flex-col gap-3 border-accent">
+          <Card className="flex flex-col gap-3">
             <div>
               <h2 className="font-semibold">{t('exam.resume.title')}</h2>
               <p className="text-sm text-text-muted">
@@ -162,18 +161,10 @@ export function ExamPage() {
   }
 
   return (
-    <div className="flex min-h-dvh flex-col bg-bg">
-      <header className="pt-safe border-b border-border bg-surface">
-        <div className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4">
-          <Link to="/" className="text-lg font-semibold text-text">
-            {t('app.name')}
-          </Link>
-          <Link to="/" className={buttonClass('ghost', 'text-sm')}>
-            {t('nav.home')}
-          </Link>
-        </div>
-      </header>
-      <main className="pb-safe mx-auto w-full max-w-3xl flex-1 px-4 py-6">{content}</main>
+    <div className="min-h-dvh bg-bg">
+      <main className="pt-safe pb-safe mx-auto w-full max-w-content">
+        <div className="px-4 pt-4 pb-6">{content}</div>
+      </main>
     </div>
   );
 }

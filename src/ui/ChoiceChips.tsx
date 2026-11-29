@@ -31,9 +31,9 @@ export function ChoiceChips<T extends string | number | null>({
               disabled={c.disabled}
               onClick={() => onToggle(c.value)}
               className={
-                'min-h-touch rounded-full border px-4 text-sm font-medium transition-colors ' +
+                'min-h-touch rounded-full px-4 text-sm font-semibold transition-colors ' +
                 'disabled:cursor-not-allowed disabled:opacity-40 ' +
-                (on ? 'border-accent bg-accent-soft text-accent' : 'border-border bg-surface text-text')
+                (on ? 'btn-pearl' : 'border border-border text-text-muted')
               }
             >
               {c.label}

@@ -4,7 +4,6 @@ import { currentPinId, remainingMs, type ExamAction, type ExamState } from '@/co
 import { pins } from '@/content/bundle';
 import { PinScreen } from '@/features/pin/PinScreen';
 import { useT } from '@/i18n/useT';
-import { Button } from '@/ui/Button';
 
 const pinById = new Map(pins.map((p) => [p.id, p]));
 
@@ -38,9 +37,9 @@ export function ExamSession({
 
   if (pin?.kind !== '3d') return null;
 
-  const limitMs = (exam.config.secondsPerPin ?? 0) * 1000;
-  const fraction = left !== null && limitMs ? left / limitMs : null;
-  const urgent = left !== null && left <= 10_000;
+  const current = exam.index + 1;
+  const total = exam.pinIds.length;
+  const seconds = left !== null ? Math.ceil(left / 1000) : null;
 
   return (
     <PinScreen
@@ -52,42 +51,13 @@ export function ExamSession({
       }
       onReveal={() => dispatch({ type: 'reveal', now: Date.now() })}
       onGrade={(grade) => dispatch({ type: 'grade', grade, now: Date.now() })}
-      header={
-        <>
-          <span className="font-semibold">
-            {t('exam.progress', { current: exam.index + 1, total: exam.pinIds.length })}
-          </span>
-          <div className="flex items-center gap-3">
-            {left !== null && (
-              <span
-                className={
-                  'text-sm tabular-nums ' + (urgent ? 'font-semibold text-danger' : 'text-text-muted')
-                }
-                aria-label={t('exam.secondsLeft', { seconds: Math.ceil(left / 1000) })}
-              >
-                {Math.ceil(left / 1000)} s
-              </span>
-            )}
-            <Button
-              variant="ghost"
-              className="text-sm"
-              onClick={() => window.confirm(t('exam.quitConfirm')) && onQuit()}
-            >
-              {t('exam.quit')}
-            </Button>
-          </div>
-        </>
-      }
-      headerBottom={
-        fraction !== null && (
-          <div className="h-1 w-full bg-surface-muted">
-            <div
-              className={'h-full transition-all duration-200 ' + (urgent ? 'bg-danger' : 'bg-accent')}
-              style={{ width: `${Math.round(fraction * 1000) / 10}%` }}
-            />
-          </div>
-        )
-      }
+      onClose={() => window.confirm(t('exam.quitConfirm')) && onQuit()}
+      title={t('exam.progress', { current, total })}
+      progress={current / total}
+      progressLabel={`${Math.round((current / total) * 100)}%`}
+      {...(seconds !== null
+        ? { timer: { seconds, urgent: seconds <= 10, label: t('exam.secondsLeft', { seconds }) } }
+        : {})}
     />
   );
 }

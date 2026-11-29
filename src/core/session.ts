@@ -60,6 +60,9 @@ export function shuffle<T>(items: readonly T[], rng: Rng): T[] {
 }
 
 /** Szpilki pasujące do konfiguracji (dział + rodzaj). */
+/** Domyślny próg zaliczenia egzaminu w % (będzie w Ustawieniach — M9). */
+export const DEFAULT_PASS_PCT = 60;
+
 export function eligiblePins(pins: readonly Pin[], config: Pick<ExamConfig, 'sectionIds' | 'source'>): Pin[] {
   return pins.filter(
     (p) => config.sectionIds.includes(p.sectionId) && (config.source === 'mixed' || p.kind === config.source),

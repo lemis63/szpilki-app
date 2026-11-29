@@ -83,3 +83,20 @@ export function buildOverrideLayer(overrides: readonly NameOverride[]): NameLaye
   for (const o of overrides) map.set(o.structureId, { ...map.get(o.structureId), [o.lang]: o.value });
   return map;
 }
+
+/** Tekst do wyszukiwania: małe litery, bez znaków diakrytycznych (ł → l). */
+export function normalizeSearch(s: string): string {
+  return s
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .replace(/ł/g, 'l');
+}
+
+/** Czy któraś z nazw (PL / LA / EN, własne i domyślne) zawiera wszystkie słowa zapytania. */
+export function matchesSearch(texts: readonly string[], query: string): boolean {
+  const words = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  const hay = normalizeSearch(texts.join(' '));
+  return words.every((w) => hay.includes(w));
+}

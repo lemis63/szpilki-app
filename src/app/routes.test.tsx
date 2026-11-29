@@ -19,13 +19,13 @@ function renderAt(path: string, lang: UiLang = 'pl') {
 describe('routing', () => {
   it('pokazuje ekran startowy z działem', async () => {
     renderAt('/');
-    expect(await screen.findByRole('heading', { name: 'Wybierz dział' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Działy' })).toBeInTheDocument();
     expect(screen.getByText('Osteologia kończyny górnej')).toBeInTheDocument();
   });
 
   it('renderuje UI po angielsku', async () => {
     renderAt('/', 'en');
-    expect(await screen.findByRole('heading', { name: 'Choose a section' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Sections' })).toBeInTheDocument();
   });
 
   it('przełącza język UI w ustawieniach', async () => {

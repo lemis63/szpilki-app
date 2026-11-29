@@ -18,6 +18,7 @@ Punkt startowy dla kolejnej sesji. Zasady pracy: `CLAUDE.md`; decyzje i dziennik
 | M4–M5 | Egzamin (konfiguracja, przelot kamery, timer, samoocena, wynik, „Powtórz błędne”), zapis w IndexedDB, wznawianie, wynik pod adresem |
 | M6 | Nazwy własne pod uczelnię (PL/LA/EN, „własna”), „Zgłoś błąd” → Tally |
 | M7 | Trening: kolejka powtórek (pudełka Leitnera), zapis po każdej odpowiedzi |
+| UI | Redesign (2026-11-29): Ciemny OLED Mono / Jasny, dolny pasek Start · Atlas · Profil, Profil z postępami i „Powtórz trudne”, Ustawienia → Edytuj nazwy struktur |
 | Działy 3D | **ul-osteo** (kończyna górna, 114 struktur, 32 kości, 11 szpilek na cechach kości ramiennej) · **ll-osteo** (kończyna dolna + kość miedniczna, 184 struktury, 31 kości, 31 szpilek „cała kość”) · **spine-osteo** (kręgosłup, 83 struktury, 25 kości, 25 szpilek „cała kość”) · **thorax-osteo** (klatka piersiowa, 43 struktury, 22 kości/chrząstki + Th1–Th12 jako oparcie, 22 szpilki „cała kość”) |
 
 **Odłożone (decyzja autora):** M8 — plansze 2D. Priorytet: kolejne działy 3D.
@@ -29,7 +30,7 @@ Punkt startowy dla kolejnej sesji. Zasady pracy: `CLAUDE.md`; decyzje i dziennik
    wzór decyzji: `tools/migrate/chapters/*.ts` (opcje `generic`, `unpaired`, `borrowFrom`).
 2. **Szpilki na cechach kości** we wszystkich działach — autor w `/editor` (dziś są głównie szpilki „cała kość”).
 3. **Test z 3–5 studentami** (Egzamin 3D) — aplikacja gotowa od M6.
-4. Później: M9 (Profil, Ustawienia, eksport/import paczek i kopii zapasowej, reset), M10 (PWA offline, wydajność na starszym iPhonie,
+4. Później: M9 (wybór uczelni = paczki nazw, eksport/import JSON i kopii zapasowej, próg zaliczenia w Ustawieniach, reset), M10 (PWA offline, wydajność na starszym iPhonie,
    ekran Źródła/Atrybucja), M11 (Capacitor → TestFlight; Mac dostępny wkrótce), warstwy (mięśnie, więzadła, krążki) dla działów miękkich.
 
 ## Do przeglądu przez autora

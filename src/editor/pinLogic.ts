@@ -1,6 +1,7 @@
 /** Logika edytora szpilek (bez UI) — testowana w pinLogic.test.ts. */
 import type { CameraView, Vec3 } from '@/core/camera';
 import type { Model3D, Pin, Pin3D, Side, Structure } from '@/core/content/schemas';
+import { normalizeSearch } from '@/core/names';
 
 /** Kolejne id szpilki w dziale: p3d.<dział>.<NNNN> (najwyższy numer + 1). */
 export function nextPinId(pins: readonly Pin[], sectionId: string, kind: '3d' | '2d' = '3d'): string {
@@ -12,13 +13,7 @@ export function nextPinId(pins: readonly Pin[], sectionId: string, kind: '3d' | 
 }
 
 /** Małe litery, bez polskich znaków i diakrytyków — do wyszukiwania. */
-export function normalizeSearch(s: string): string {
-  return s
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .replace(/ł/g, 'l');
-}
+export { normalizeSearch };
 
 /** Struktura i wszystkie jej podrzędne (np. kość miedniczna → kość biodrowa → grzebień biodrowy). */
 export function descendantsOf(structures: readonly Structure[], rootId: string): Set<string> {
@@ -55,7 +50,7 @@ export function rankStructures(
   boneId: string | null,
   opts: RankOptions = {},
 ): Structure[] {
-  const words = normalizeSearch(query).split(/s+/).filter(Boolean);
+  const words = normalizeSearch(query).split(/\s+/).filter(Boolean);
   const onBoneIds = boneId ? descendantsOf(structures, boneId) : new Set<string>();
   const isGeneric = (s: Structure) =>
     opts.sectionId !== undefined &&

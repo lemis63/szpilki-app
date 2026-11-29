@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Structure } from './content/schemas';
-import { resolveName } from './names';
+import { matchesSearch, resolveName } from './names';
 
 const humerus: Structure = {
   id: 'humerus',
@@ -86,5 +86,19 @@ describe('nazwy własne', () => {
       text: 'Os humeri',
       source: 'override',
     });
+  });
+});
+
+describe('matchesSearch', () => {
+  it('szuka bez polskich znaków i wielkości liter, wszystkie słowa', () => {
+    expect(matchesSearch(['Kość ramienna', 'Humerus'], 'kosc ram')).toBe(true);
+    expect(matchesSearch(['Głowa kości ramiennej'], 'GLOWA')).toBe(true);
+    expect(matchesSearch(['Kość ramienna', 'Humerus'], 'humerus ulna')).toBe(false);
+  });
+  it('słowa z literą „s” nie są dzielone', () => {
+    expect(matchesSearch(['Processus coracoideus'], 'processus')).toBe(true);
+  });
+  it('puste zapytanie pasuje do wszystkiego', () => {
+    expect(matchesSearch(['Obojczyk'], '  ')).toBe(true);
   });
 });

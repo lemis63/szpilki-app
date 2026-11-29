@@ -1,9 +1,6 @@
-import { useState } from 'react';
 import { Link } from 'react-router';
-import type { Structure } from '@/core/content/schemas';
 import { scoreExam, type ExamState } from '@/core/session';
 import { getStructure, pins } from '@/content/bundle';
-import { NameEditDialog } from '@/features/names/NameEditDialog';
 import { useNames } from '@/features/names/useNames';
 import { useT } from '@/i18n/useT';
 import { Button } from '@/ui/Button';
@@ -25,13 +22,12 @@ export function ExamSummary({
   const score = scoreExam(exam);
   const firstLang = exam.config.answerLangs[0] ?? 'pl';
   const { resolve } = useNames();
-  const [editing, setEditing] = useState<Structure | null>(null);
 
   return (
     <div className="flex flex-col gap-4">
       <Card className="flex flex-col items-center gap-2 py-6 text-center">
         <p className="text-sm text-text-muted">{t('exam.summary.title')}</p>
-        <p className="text-5xl font-semibold tabular-nums">{score.pct.toLocaleString(lang)}%</p>
+        <p className="text-4xl font-bold tabular-nums">{score.pct.toLocaleString(lang)}%</p>
         <p
           className={
             'rounded-full px-3 py-1 text-sm font-semibold ' +
@@ -71,9 +67,6 @@ export function ExamSummary({
                       {exam.results[id]?.timedOut ? ` · ${t('exam.summary.timedOut')}` : ''}
                     </span>
                   </div>
-                  <Button variant="ghost" className="shrink-0 text-sm" onClick={() => setEditing(s)}>
-                    {t('names.edit')}
-                  </Button>
                 </li>
               );
             })}
@@ -92,7 +85,6 @@ export function ExamSummary({
           {t('exam.summary.home')}
         </Link>
       </div>
-      <NameEditDialog structure={editing} onClose={() => setEditing(null)} />
     </div>
   );
 }

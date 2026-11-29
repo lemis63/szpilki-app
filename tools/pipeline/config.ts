@@ -21,6 +21,8 @@ export const meshJob = z.strictObject({
      */
     half: z.enum(['-X', '+X']).optional(),
   }),
+  /** Tkanka (kolor w viewerze); brak = kość. */
+  tissue: z.enum(['bone', 'muscle']).optional(),
   /** Docelowa liczba trójkątów po decymacji (jeśli źródło ma mniej — bez zmian). */
   targetTriangles: z.number().int().min(100),
   /** Odbicie lustrzane w osi X (np. lewa kość z prawej). */

@@ -70,6 +70,7 @@ function centroidX(fileId: string): number {
 }
 
 type Mesh = {
+  tissue?: 'muscle';
   name: string;
   structureId: string;
   side?: 'L' | 'R';
@@ -109,6 +110,7 @@ const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangl
       structureId,
       ...(side ? { side } : {}),
       source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
+      ...(opts?.tissue ? { tissue: opts.tissue } : {}),
       targetTriangles,
     },
   ];

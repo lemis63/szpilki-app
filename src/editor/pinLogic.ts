@@ -112,6 +112,8 @@ export interface PinDraft {
   anchor: Pin3D['anchor'];
   camera: CameraView | null;
   createdAt?: string;
+  /** Meshe ukryte przy tej szpilce (mięśnie powierzchowne nad mięśniem głębokim). */
+  hiddenMeshes?: string[];
   /** Skąd pochodzi szkic (do podpowiedzi w UI). */
   origin: 'click' | 'hotspot' | 'existing' | 'auto';
 }
@@ -143,6 +145,7 @@ export function draftFromPin(pin: Pin3D): PinDraft {
     anchor: pin.anchor,
     camera: pin.camera,
     createdAt: pin.createdAt,
+    ...(pin.hiddenMeshes?.length ? { hiddenMeshes: pin.hiddenMeshes } : {}),
     origin: 'existing',
   };
 }
@@ -169,6 +172,7 @@ export function finalizeDraft(d: PinDraft, pins: readonly Pin[], today: string):
     modelId: d.modelId,
     anchor: d.anchor,
     camera: d.camera,
+    ...(d.hiddenMeshes?.length ? { hiddenMeshes: [...d.hiddenMeshes].sort() } : {}),
   };
 }
 

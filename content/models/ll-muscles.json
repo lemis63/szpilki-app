@@ -1,0 +1,440 @@
+{
+  "id": "ll-muscles",
+  "src": "/models/ll-muscles.glb",
+  "contentHash": "sha256-3c9f3eb9d9ed5c3469b911274c4d7469efac9cdccb08e06c50128959b9c8444d",
+  "meshes": {
+    "os-coxae_R": {
+      "structureId": "os-coxae",
+      "side": "R"
+    },
+    "femur_R": {
+      "structureId": "femur",
+      "side": "R"
+    },
+    "patella_R": {
+      "structureId": "patella",
+      "side": "R"
+    },
+    "tibia_R": {
+      "structureId": "tibia",
+      "side": "R"
+    },
+    "fibula_R": {
+      "structureId": "fibula",
+      "side": "R"
+    },
+    "talus_R": {
+      "structureId": "talus",
+      "side": "R"
+    },
+    "calcaneus_R": {
+      "structureId": "calcaneus",
+      "side": "R"
+    },
+    "os-naviculare_R": {
+      "structureId": "os-naviculare",
+      "side": "R"
+    },
+    "os-cuboideum_R": {
+      "structureId": "os-cuboideum",
+      "side": "R"
+    },
+    "os-cuneiforme-mediale_R": {
+      "structureId": "os-cuneiforme-mediale",
+      "side": "R"
+    },
+    "os-cuneiforme-intermedium_R": {
+      "structureId": "os-cuneiforme-intermedium",
+      "side": "R"
+    },
+    "os-cuneiforme-laterale_R": {
+      "structureId": "os-cuneiforme-laterale",
+      "side": "R"
+    },
+    "os-metatarsi-i_R": {
+      "structureId": "os-metatarsi-i",
+      "side": "R"
+    },
+    "os-metatarsi-ii_R": {
+      "structureId": "os-metatarsi-ii",
+      "side": "R"
+    },
+    "os-metatarsi-iii_R": {
+      "structureId": "os-metatarsi-iii",
+      "side": "R"
+    },
+    "os-metatarsi-iv_R": {
+      "structureId": "os-metatarsi-iv",
+      "side": "R"
+    },
+    "os-metatarsi-v_R": {
+      "structureId": "os-metatarsi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-hallucis_R": {
+      "structureId": "phalanx-proximalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-pedis_R": {
+      "structureId": "phalanx-media-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-pedis_R": {
+      "structureId": "phalanx-media-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-pedis_R": {
+      "structureId": "phalanx-media-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-pedis_R": {
+      "structureId": "phalanx-media-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-hallucis_R": {
+      "structureId": "phalanx-distalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-v-pedis",
+      "side": "R"
+    },
+    "os-sacrum": {
+      "structureId": "os-sacrum"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    },
+    "vertebra-lumbalis-i": {
+      "structureId": "vertebra-lumbalis-i"
+    },
+    "vertebra-lumbalis-ii": {
+      "structureId": "vertebra-lumbalis-ii"
+    },
+    "vertebra-lumbalis-iii": {
+      "structureId": "vertebra-lumbalis-iii"
+    },
+    "vertebra-lumbalis-iv": {
+      "structureId": "vertebra-lumbalis-iv"
+    },
+    "vertebra-lumbalis-v": {
+      "structureId": "vertebra-lumbalis-v"
+    },
+    "gluteus-maximus_R": {
+      "structureId": "gluteus-maximus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "gluteus-medius_R": {
+      "structureId": "gluteus-medius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "gluteus-minimus_R": {
+      "structureId": "gluteus-minimus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "tensor-fasciae-latae_R": {
+      "structureId": "tensor-fasciae-latae",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "piriformis_R": {
+      "structureId": "piriformis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obturator-internus_R": {
+      "structureId": "obturator-internus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "gemellus-superior_R": {
+      "structureId": "gemellus-superior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "gemellus-inferior_R": {
+      "structureId": "gemellus-inferior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "quadratus-femoris_R": {
+      "structureId": "quadratus-femoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "psoas-major_R": {
+      "structureId": "psoas-major",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "iliacus_R": {
+      "structureId": "iliacus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "sartorius_R": {
+      "structureId": "sartorius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rectus-femoris_R": {
+      "structureId": "rectus-femoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "vastus-lateralis_R": {
+      "structureId": "vastus-lateralis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "vastus-intermedius_R": {
+      "structureId": "vastus-intermedius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "vastus-medialis_R": {
+      "structureId": "vastus-medialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pectineus_R": {
+      "structureId": "pectineus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "adductor-longus_R": {
+      "structureId": "adductor-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "adductor-brevis_R": {
+      "structureId": "adductor-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "adductor-magnus_R": {
+      "structureId": "adductor-magnus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "adductor-minimus_R": {
+      "structureId": "adductor-minimus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "gracilis_R": {
+      "structureId": "gracilis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obturator-externus_R": {
+      "structureId": "obturator-externus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-longum-musculi-bicipitis-femoris_R": {
+      "structureId": "caput-longum-musculi-bicipitis-femoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-breve-musculi-bicipitis-femoris_R": {
+      "structureId": "caput-breve-musculi-bicipitis-femoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "semitendinosus_R": {
+      "structureId": "semitendinosus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "semimembranosus_R": {
+      "structureId": "semimembranosus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "tibialis-anterior_R": {
+      "structureId": "tibialis-anterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-digitorum-longus_R": {
+      "structureId": "extensor-digitorum-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-hallucis-longus_R": {
+      "structureId": "extensor-hallucis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "fibularis-tertius_R": {
+      "structureId": "fibularis-tertius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "fibularis-longus_R": {
+      "structureId": "fibularis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "fibularis-brevis_R": {
+      "structureId": "fibularis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-mediale-musculi-gastrocnemii_R": {
+      "structureId": "caput-mediale-musculi-gastrocnemii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-laterale-musculi-gastrocnemii_R": {
+      "structureId": "caput-laterale-musculi-gastrocnemii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "soleus_R": {
+      "structureId": "soleus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "plantaris_R": {
+      "structureId": "plantaris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "popliteus_R": {
+      "structureId": "popliteus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digitorum-longus_R": {
+      "structureId": "flexor-digitorum-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "tibialis-posterior_R": {
+      "structureId": "tibialis-posterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-hallucis-longus_R": {
+      "structureId": "flexor-hallucis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-hallucis-brevis_R": {
+      "structureId": "extensor-hallucis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "abductor-hallucis_R": {
+      "structureId": "abductor-hallucis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-mediale-musculi-flexoris-hallucis-brevis_R": {
+      "structureId": "caput-mediale-musculi-flexoris-hallucis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-laterale-musculi-flexoris-hallucis-brevis_R": {
+      "structureId": "caput-laterale-musculi-flexoris-hallucis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-obliquum-musculi-adductoris-hallucis_R": {
+      "structureId": "caput-obliquum-musculi-adductoris-hallucis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-transversum-musculi-adductoris-hallucis_R": {
+      "structureId": "caput-transversum-musculi-adductoris-hallucis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "abductor-digiti-minimi-pedis_R": {
+      "structureId": "abductor-digiti-minimi-pedis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digiti-minimi-brevis-pedis_R": {
+      "structureId": "flexor-digiti-minimi-brevis-pedis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digitorum-brevis_R": {
+      "structureId": "flexor-digitorum-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interosseus-plantaris-i_R": {
+      "structureId": "interosseus-plantaris-i",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interosseus-plantaris-ii_R": {
+      "structureId": "interosseus-plantaris-ii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interosseus-plantaris-iii_R": {
+      "structureId": "interosseus-plantaris-iii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "lumbricalis-pedis-i_R": {
+      "structureId": "lumbricalis-pedis-i",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "lumbricalis-pedis-ii_R": {
+      "structureId": "lumbricalis-pedis-ii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "lumbricalis-pedis-iii_R": {
+      "structureId": "lumbricalis-pedis-iii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "lumbricalis-pedis-iv_R": {
+      "structureId": "lumbricalis-pedis-iv",
+      "side": "R",
+      "tissue": "muscle"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

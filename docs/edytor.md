@@ -27,6 +27,9 @@ Dział wybierasz listą u góry panelu (adres `/editor?section=<dział>`).
 punkt = pierwsze trafienie promienia w środek kości z kilku kierunków, ujęcie automatyczne (bez zasłonięcia, z wolnym
 „oknem” wokół szpilki). Gdy tak się nie da (żebro, kość w głębi czaszki), punkt na samej kości albo próbki z całej
 powierzchni. Jedna szpilka na kość — przy kościach z obu stron prawa.
+Mięśnie: szpilka musi leżeć na brzuścu (całe okno wokół punktu na tym mięśniu). Mięsień głęboki dostaje ujęcie, w którym
+trzeba schować najmniej mięśni powierzchownych — zapisują się w szpilce (`hiddenMeshes`); podgląd (P) chowa je jak egzamin.
+W dużym dziale mięśni liczenie trwa do ~1 min (karta w tym czasie nie odpowiada).
 **„Zapisz wszystkie”** zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice).
 
 **„Ujęcia z kontekstem”** przelicza ujęcia istniejących szpilek „na całej kości”: kamera dalej (skala całego modelu),

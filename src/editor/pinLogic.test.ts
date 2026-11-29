@@ -9,6 +9,7 @@ import {
   draftFromHit,
   draftProblems,
   draftsFromHotspots,
+  draftFromPin,
   finalizeDraft,
   nextPinId,
   normalizeSearch,
@@ -273,5 +274,18 @@ describe('wholeBoneTargets — kości z obu stron', () => {
       },
     };
     expect(wholeBoneTargets(skull, [])).toEqual(['os-parietale_R', 'vomer']);
+  });
+});
+
+describe('ukryte meshe (warstwy mięśni)', () => {
+  it('przechodzą z szpilki do szkicu i z powrotem (posortowane), puste znikają', () => {
+    const p: Pin3D = { ...pin('p3d.ul-osteo.0001', 'humerus'), hiddenMeshes: ['radius_R'] };
+    const d = draftFromPin(p);
+    expect(d.hiddenMeshes).toEqual(['radius_R']);
+    expect(finalizeDraft({ ...d, hiddenMeshes: ['z_R', 'a_R'] }, [], '2026-11-29').hiddenMeshes).toEqual([
+      'a_R',
+      'z_R',
+    ]);
+    expect('hiddenMeshes' in finalizeDraft({ ...d, hiddenMeshes: [] }, [], '2026-11-29')).toBe(false);
   });
 });

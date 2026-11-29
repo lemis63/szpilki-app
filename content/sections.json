@@ -58,5 +58,17 @@
     ],
     "plateIds": [],
     "order": 5
+  },
+  {
+    "id": "ll-muscles",
+    "names": {
+      "pl": "Mięśnie kończyny dolnej",
+      "en": "Lower limb muscles"
+    },
+    "modelIds": [
+      "ll-muscles"
+    ],
+    "plateIds": [],
+    "order": 6
   }
 ]

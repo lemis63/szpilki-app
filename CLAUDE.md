@@ -115,6 +115,9 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Układ modelu: metry, Y w górę, przód ciała → +Z, **prawa strona ciała = −X**. BodyParts3D: Z w górę, prawa = −X,
   pliki często zawierają parę kości (wybór przez `source.half`).
   Dekoder Draco hostowany lokalnie w `public/draco/` (działa offline i w Capacitorze — nie z CDN).
+- Działy mięśni: mesh ma `tissue: 'muscle'` (kolor `--color-muscle`), kości z innych działów są tłem (bez szpilek).
+  Szpilka na mięśniu głębokim ma `hiddenMeshes` — mięśnie powierzchowne chowane przy tej szpilce (viewer, egzamin,
+  podgląd w edytorze). Edytor wylicza je sam („Szkice: całe kości”); kości nigdy nie są chowane.
 - Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
   `dpr={[1, 2]}`, `frameloop="demand"`, obsługa `webglcontextlost`.
 - Źródła: BodyParts3D, Z-Anatomy (CC BY-SA), plansze Sobotta 1909 (domena publiczna).

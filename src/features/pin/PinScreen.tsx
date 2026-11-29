@@ -84,6 +84,7 @@ export function PinScreen({
           onPick={noop}
           labels={labels}
           homeView={pin.camera}
+          hiddenMeshes={pin.hiddenMeshes}
           resetSignal={resetSignal}
           apiRef={api}
         >

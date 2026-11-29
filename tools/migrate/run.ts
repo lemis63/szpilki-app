@@ -1,6 +1,7 @@
 // Migracja rozdziału słownika: npx tsx tools/migrate/run.ts <dział>   (np. ul-osteo, ll-osteo)
 import type { ChapterMigration } from './migrateChapter';
 import { writeMigration } from './migrateChapter';
+import { llMuscles } from './chapters/ll-muscles';
 import { llOsteo } from './chapters/ll-osteo';
 import { spineOsteo } from './chapters/spine-osteo';
 import { thoraxOsteo } from './chapters/thorax-osteo';
@@ -11,6 +12,7 @@ const CHAPTERS: Record<string, ChapterMigration> = {
   'll-osteo': llOsteo,
   'spine-osteo': spineOsteo,
   'thorax-osteo': thoraxOsteo,
+  'll-muscles': llMuscles,
 };
 
 const name = process.argv[2];

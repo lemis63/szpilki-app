@@ -82,7 +82,8 @@ potrzebnych `FJ*.obj` do `4.0/obj/`, zapis `configs/<model>.json`. Potem `npm ru
 („Szkice: całe kości” + szpilki na cechach). Kości-oparcia z innego działu (np. kręgi przy żebrach) mogą być w modelu —
 szkice „cała kość” obejmują tylko struktury z `sectionIds` danego działu.
 Wiersz tabeli może mieć opcje: `{ left: '<pojęcie lewej kości>' }` — drugi mesh `_L` (czaszka: obie strony),
-`{ file: 'FJ…' }` — wybór pliku, gdy pojęcie ma kilka (np. duplikaty kości gnykowej).
+`{ file: 'FJ…' }` — wybór pliku, gdy pojęcie ma kilka (np. duplikaty kości gnykowej), `{ tissue: 'muscle' }` — mesh
+mięśnia (kolor mięśni w viewerze; dział mięśni ma kości jako tło — np. `LL_BONES` z mniejszą liczbą trójkątów).
 
 Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0). Kości ręki mają 110–750 trójkątów,
 promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy

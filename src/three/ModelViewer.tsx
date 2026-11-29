@@ -39,6 +39,7 @@ const FOV = 35;
 const TAP_TOLERANCE_PX = 6;
 const FLY_MS = 700;
 const visibilityRay = new Raycaster();
+const NO_HIDDEN: readonly string[] = [];
 
 export interface ViewerApi {
   /** Aktualne ujęcie kamery (do zapisania w szpilce). */
@@ -47,11 +48,10 @@ export interface ViewerApi {
   flyTo(view: CameraView, instant?: boolean): void;
   /** Promień sfery otaczającej mesh o danej nazwie (0, gdy brak / model niezaładowany). */
   getMeshRadius(name: string): number;
-  /**
-   * Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inna kość).
-   * `clearance` (m) — dodatkowo wolne „okno” tej szerokości wokół punktu (szpilka nie wystaje przez szczelinę).
-   */
-  isPointVisible(view: CameraView, point: Vec3, mesh: string, clearance?: number): boolean;
+  /** Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inny mesh) — opcje: SightOptions. */
+  isPointVisible(view: CameraView, point: Vec3, mesh: string, opts?: SightOptions): boolean;
+  /** Inne meshe zasłaniające punkt z tego ujęcia (do ukrycia przy szpilce na mięśniu głębokim). */
+  blockersOf(view: CameraView, point: Vec3, mesh: string, opts?: SightOptions): string[];
   /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
   getMeshBounds(name: string): { center: Vec3; radius: number } | null;
   /** Środek i promień sfery otaczającej cały model (null, gdy model niezaładowany). */
@@ -69,6 +69,18 @@ export interface ViewerApi {
     target: Vec3,
     onlyMesh?: string,
   ): { mesh: string; point: Vec3; normal: Vec3 } | null;
+}
+
+export interface SightOptions {
+  /** Szerokość (m) wolnego „okna” wokół punktu — szpilka nie wystaje przez szczelinę ani nie chowa się w dołku. */
+  clearance?: number;
+  /** Meshe traktowane jak ukryte (Pin3D.hiddenMeshes). */
+  ignore?: readonly string[];
+  /**
+   * Całe okno musi leżeć na TYM meshu (mięśnie: szpilka na brzuścu, nie na granicy dwóch mięśni ani przy krawędzi).
+   * Bez tego (kości) wokół punktu może być powietrze.
+   */
+  surround?: boolean;
 }
 
 export interface ModelViewerLabels {
@@ -93,6 +105,8 @@ export interface ModelViewerProps {
    * i przy resetSignal; jego zmiana sama nie rusza kamery (do płynnych przejść służy apiRef.flyTo).
    */
   homeView?: CameraView | undefined;
+  /** Meshe ukryte (np. mięśnie powierzchowne nad szpilką na mięśniu głębokim — Pin3D.hiddenMeshes). */
+  hiddenMeshes?: readonly string[] | undefined;
   /** Dodatkowe obiekty sceny (np. szpilki) — w układzie modelu. */
   children?: ReactNode;
   apiRef?: Ref<ViewerApi>;
@@ -101,6 +115,7 @@ export interface ModelViewerProps {
 interface ViewerColors {
   background: string;
   bone: string;
+  muscle: string;
   highlight: string;
 }
 
@@ -108,6 +123,7 @@ function readColors(): ViewerColors {
   return {
     background: readToken('--color-viewport-bg'),
     bone: readToken('--color-bone'),
+    muscle: readToken('--color-muscle'),
     highlight: readToken('--color-bone-highlight'),
   };
 }
@@ -120,6 +136,7 @@ export function ModelViewer({
   pickTolerance = true,
   resetSignal = 0,
   homeView,
+  hiddenMeshes,
   children,
   apiRef,
 }: ModelViewerProps) {
@@ -150,7 +167,12 @@ export function ModelViewer({
           <directionalLight position={[-0.8, -0.4, -1]} intensity={0.5} />
           <Suspense fallback={null}>
             <Bvh firstHitOnly>
-              <LoadedModel model={model} selectedMesh={selectedMesh} colors={colors} />
+              <LoadedModel
+                model={model}
+                selectedMesh={selectedMesh}
+                colors={colors}
+                hiddenMeshes={hiddenMeshes ?? NO_HIDDEN}
+              />
             </Bvh>
             <CameraFit resetSignal={resetSignal} homeView={homeView} />
             <TapPicker meshes={model.meshes} onPick={onPick} tolerance={pickTolerance} />
@@ -187,10 +209,12 @@ function LoadedModel({
   model,
   selectedMesh,
   colors,
+  hiddenMeshes,
 }: {
   model: Model3D;
   selectedMesh: string | null;
   colors: ViewerColors;
+  hiddenMeshes: readonly string[];
 }) {
   const { scene } = useGLTF(model.src, DRACO_DECODER_PATH);
   const invalidate = useThree((s) => s.invalidate);
@@ -198,6 +222,7 @@ function LoadedModel({
   const materials = useMemo(
     () => ({
       bone: new MeshStandardMaterial({ color: new Color(colors.bone), roughness: 0.75, metalness: 0 }),
+      muscle: new MeshStandardMaterial({ color: new Color(colors.muscle), roughness: 0.6, metalness: 0 }),
       highlight: new MeshStandardMaterial({
         color: new Color(colors.highlight),
         roughness: 0.6,
@@ -208,14 +233,23 @@ function LoadedModel({
   );
   useEffect(() => () => Object.values(materials).forEach((m) => m.dispose()), [materials]);
 
-  // Kolorowanie meshy: wybrany → highlight, pozostałe → kość.
+  // Kolorowanie meshy: wybrany → highlight, mięśnie → kolor mięśni, pozostałe → kość.
+  // Ukryte meshe (szpilka na mięśniu głębokim chowa powierzchowne) — visible = false.
   useLayoutEffect(() => {
+    const hidden = new Set(hiddenMeshes);
     scene.traverse((obj) => {
-      if (obj instanceof Mesh)
-        obj.material = obj.name === selectedMesh ? materials.highlight : materials.bone;
+      if (!(obj instanceof Mesh)) return;
+      const tissue = model.meshes[obj.name]?.tissue;
+      obj.material =
+        obj.name === selectedMesh
+          ? materials.highlight
+          : tissue === 'muscle'
+            ? materials.muscle
+            : materials.bone;
+      obj.visible = !hidden.has(obj.name);
     });
     invalidate();
-  }, [scene, selectedMesh, materials, invalidate]);
+  }, [scene, selectedMesh, materials, invalidate, model, hiddenMeshes]);
 
   return <primitive object={scene} />;
 }
@@ -276,6 +310,66 @@ function CameraRig({
 
   useImperativeHandle(apiRef, () => {
     const bones = new Set(meshNames);
+    /**
+     * Linia wzroku z ujęcia do punktu szpilki (+ „okno” 4 promieni obok, gdy clearance > 0).
+     * visible — punkt widać; blockers — INNE meshe, które go zasłaniają (kandydaci do ukrycia: warstwy mięśni).
+     * Meshe z `ignore` traktujemy jak ukryte.
+     */
+    const sightCheck = (
+      view: CameraView,
+      point: Vec3,
+      mesh: string,
+      { clearance = 0, ignore: ignoreList = [], surround = false }: SightOptions,
+    ): { visible: boolean; blockers: string[] } => {
+      const ignore = new Set(ignoreList);
+      const origin = new Vector3(...view.position);
+      const target = new Vector3(...point);
+      const dir = target.clone().sub(origin).normalize();
+      // Tylko meshe modelu, widoczne i nie ignorowane (znaczniki szpilek w scenie nie zasłaniają).
+      const hitsTo = (to: Vector3, beyond = 0.01) => {
+        visibilityRay.set(origin, to.clone().sub(origin).normalize());
+        visibilityRay.far = origin.distanceTo(to) + beyond;
+        return visibilityRay
+          .intersectObject(get().scene, true)
+          .filter((h) => h.object.visible && bones.has(h.object.name) && !ignore.has(h.object.name));
+      };
+      const blockers = new Set<string>();
+      let visible = true;
+      // Środek: pierwsze trafienie to ten mesh w punkcie szpilki (±3 mm na niedokładność współrzędnych).
+      const dist = origin.distanceTo(target);
+      const center = hitsTo(target);
+      if (!center.some((h) => h.object.name === mesh && h.distance >= dist - 0.003)) visible = false;
+      for (const h of center) {
+        if (h.distance >= dist - 0.003) break;
+        if (h.object.name === mesh) visible = false;
+        else blockers.add(h.object.name);
+      }
+      if (clearance > 0) {
+        // „Okno” wokół szpilki: promienie do 4 punktów obok (prostopadle do linii wzroku). Inny mesh wyraźnie przed
+        // punktem = zasłania (blocker). Ten sam mesh: dopuszczamy pochyłą powierzchnię, ale nie brzeg zagłębienia.
+        // surround: pierwsze niezasłaniające trafienie musi być tym meshem (nie powietrze, nie sąsiedni mięsień).
+        const up = Math.abs(dir.y) > 0.9 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0);
+        const u = new Vector3().crossVectors(dir, up).normalize().multiplyScalar(clearance);
+        const v = new Vector3().crossVectors(dir, u).normalize().multiplyScalar(clearance);
+        for (const off of [u, u.clone().negate(), v, v.clone().negate()]) {
+          const p = target.clone().add(off);
+          const d = origin.distanceTo(p);
+          let landed = false;
+          for (const h of hitsTo(p, surround ? 3 * clearance : 0.01)) {
+            const own = h.object.name === mesh;
+            if (!own && h.distance < d - 0.004) {
+              blockers.add(h.object.name);
+              continue;
+            }
+            if (own && h.distance < d - 1.5 * clearance) visible = false;
+            landed = own;
+            break;
+          }
+          if (surround && !landed) visible = false;
+        }
+      }
+      return { visible: visible && blockers.size === 0, blockers: [...blockers] };
+    };
     const readView = (): CameraView => {
       const camera = get().camera as PerspectiveCamera;
       const controls = get().controls as OrbitControlsImpl | null;
@@ -360,7 +454,9 @@ function CameraRig({
         visibilityRay.far = Infinity;
         const root = onlyMesh ? get().scene.getObjectByName(onlyMesh) : get().scene;
         if (!root) return null;
-        const hit = visibilityRay.intersectObject(root, true).find((h) => h.object instanceof Mesh && h.face);
+        const hit = visibilityRay
+          .intersectObject(root, true)
+          .find((h) => h.object instanceof Mesh && h.object.visible && h.face);
         if (!hit || !hit.face) return null;
         const normal = hit.face.normal.clone().transformDirection(hit.object.matrixWorld);
         return {
@@ -369,37 +465,8 @@ function CameraRig({
           normal: roundVec(normal.toArray()),
         };
       },
-      isPointVisible: (view, point, mesh, clearance = 0) => {
-        const origin = new Vector3(...view.position);
-        const target = new Vector3(...point);
-        const dir = target.clone().sub(origin);
-        const dist = dir.length();
-        dir.normalize();
-        // Tylko kości modelu (znaczniki szpilek w scenie nie zasłaniają).
-        const firstBoneHit = (to: Vector3) => {
-          visibilityRay.set(origin, to.clone().sub(origin).normalize());
-          visibilityRay.far = origin.distanceTo(to) + 0.01;
-          return visibilityRay.intersectObject(get().scene, true).find((h) => bones.has(h.object.name));
-        };
-        const first = firstBoneHit(target);
-        // Pierwsze trafienie: ten mesh, w punkcie szpilki (±3 mm na niedokładność zapisanych współrzędnych).
-        if (!(first && first.object.name === mesh && first.distance >= dist - 0.003)) return false;
-        if (clearance <= 0) return true;
-        // „Okno” wokół szpilki: promienie do 4 punktów obok (prostopadle do linii wzroku) nie mogą trafić w kość
-        // wyraźnie przed tymi punktami — inaczej szpilka wystaje tylko przez szczelinę albo chowa się w dołku.
-        const up = Math.abs(dir.y) > 0.9 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0);
-        const u = new Vector3().crossVectors(dir, up).normalize().multiplyScalar(clearance);
-        const v = new Vector3().crossVectors(dir, u).normalize().multiplyScalar(clearance);
-        return [u, u.clone().negate(), v, v.clone().negate()].every((off) => {
-          const p = target.clone().add(off);
-          const hit = firstBoneHit(p);
-          if (!hit) return true;
-          const d = origin.distanceTo(p);
-          // Inna kość: nic przed punktem. Ta sama kość: dopuszczamy pochyłą powierzchnię wokół szpilki,
-          // ale nie brzeg zagłębienia, w którym szpilka by się schowała.
-          return hit.distance >= d - (hit.object.name === mesh ? 1.5 * clearance : 0.004);
-        });
-      },
+      isPointVisible: (view, point, mesh, opts = {}) => sightCheck(view, point, mesh, opts).visible,
+      blockersOf: (view, point, mesh, opts = {}) => sightCheck(view, point, mesh, opts).blockers,
     };
   }, [get, meshNames]);
 

@@ -74,7 +74,9 @@ export function pickAt(
         -((clientY + dy - rect.top) / rect.height) * 2 + 1,
       );
       raycaster.setFromCamera(ndc, camera);
-      const hit = raycaster.intersectObject(root, true).find((h) => accept(h.object.name));
+      const hit = raycaster
+        .intersectObject(root, true)
+        .find((h) => h.object.visible && accept(h.object.name)); // ukryte meshe (warstwy) nie łapią stuknięć
       if (hit && (!best || hit.distance < best.distance)) best = hit;
     }
     if (best) return toHit(best);

@@ -71,7 +71,12 @@ export const model3d = z.strictObject({
   contentHash: z.string().regex(/^sha256-[0-9a-f]{64}$/),
   meshes: z.record(
     z.string().regex(MESH_NAME_RE),
-    z.strictObject({ structureId: slug, side: side.optional() }),
+    z.strictObject({
+      structureId: slug,
+      side: side.optional(),
+      /** Tkanka mesha (kolor w viewerze); brak = kość. Mięśnie: kolor --color-muscle. */
+      tissue: z.enum(['bone', 'muscle']).optional(),
+    }),
   ),
   sourceIds: z.array(slug).min(1),
   /** Przybliżona geometria (np. model testowy) — nie do szpilek produkcyjnych. */

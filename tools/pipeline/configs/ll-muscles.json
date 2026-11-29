@@ -1,0 +1,924 @@
+{
+  "modelId": "ll-muscles",
+  "sourceIds": [
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 0.001,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "os-coxae_R",
+      "structureId": "os-coxae",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3152.obj"
+      },
+      "targetTriangles": 7500
+    },
+    {
+      "name": "femur_R",
+      "structureId": "femur",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3365.obj"
+      },
+      "targetTriangles": 6000
+    },
+    {
+      "name": "patella_R",
+      "structureId": "patella",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3381.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "tibia_R",
+      "structureId": "tibia",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3387.obj"
+      },
+      "targetTriangles": 5000
+    },
+    {
+      "name": "fibula_R",
+      "structureId": "fibula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3366.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "talus_R",
+      "structureId": "talus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3385.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "calcaneus_R",
+      "structureId": "calcaneus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3360.obj"
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "os-naviculare_R",
+      "structureId": "os-naviculare",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3308.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-cuboideum_R",
+      "structureId": "os-cuboideum",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3364.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-cuneiforme-mediale_R",
+      "structureId": "os-cuneiforme-mediale",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3377.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-cuneiforme-intermedium_R",
+      "structureId": "os-cuneiforme-intermedium",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3370.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-cuneiforme-laterale_R",
+      "structureId": "os-cuneiforme-laterale",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3373.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-metatarsi-i_R",
+      "structureId": "os-metatarsi-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3351.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-metatarsi-ii_R",
+      "structureId": "os-metatarsi-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3353.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-metatarsi-iii_R",
+      "structureId": "os-metatarsi-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3355.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-metatarsi-iv_R",
+      "structureId": "os-metatarsi-iv",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3357.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "os-metatarsi-v_R",
+      "structureId": "os-metatarsi-v",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3359.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "phalanx-proximalis-hallucis_R",
+      "structureId": "phalanx-proximalis-hallucis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3310.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-ii-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3319.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iii-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3320.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iv-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3321.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-proximalis-digiti-v-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3324.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-media-digiti-ii-pedis_R",
+      "structureId": "phalanx-media-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3300.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-media-digiti-iii-pedis_R",
+      "structureId": "phalanx-media-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3301.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-media-digiti-iv-pedis_R",
+      "structureId": "phalanx-media-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3302.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-media-digiti-v-pedis_R",
+      "structureId": "phalanx-media-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3305.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-distalis-hallucis_R",
+      "structureId": "phalanx-distalis-hallucis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3192.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-distalis-digiti-ii-pedis_R",
+      "structureId": "phalanx-distalis-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3189.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-distalis-digiti-iii-pedis_R",
+      "structureId": "phalanx-distalis-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3190.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-distalis-digiti-iv-pedis_R",
+      "structureId": "phalanx-distalis-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3191.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "phalanx-distalis-digiti-v-pedis_R",
+      "structureId": "phalanx-distalis-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3195.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "os-sacrum",
+      "structureId": "os-sacrum",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3393.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "vertebra-thoracica-xii",
+      "structureId": "vertebra-thoracica-xii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3156.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-i",
+      "structureId": "vertebra-lumbalis-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3157.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-ii",
+      "structureId": "vertebra-lumbalis-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3159.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-iii",
+      "structureId": "vertebra-lumbalis-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3162.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-iv",
+      "structureId": "vertebra-lumbalis-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3165.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-v",
+      "structureId": "vertebra-lumbalis-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3168.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "gluteus-maximus_R",
+      "structureId": "gluteus-maximus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1418.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 6000
+    },
+    {
+      "name": "gluteus-medius_R",
+      "structureId": "gluteus-medius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1419.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "gluteus-minimus_R",
+      "structureId": "gluteus-minimus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1420.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "tensor-fasciae-latae_R",
+      "structureId": "tensor-fasciae-latae",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1438.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "piriformis_R",
+      "structureId": "piriformis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1428.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "obturator-internus_R",
+      "structureId": "obturator-internus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1426.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "gemellus-superior_R",
+      "structureId": "gemellus-superior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1417.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "gemellus-inferior_R",
+      "structureId": "gemellus-inferior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1416.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "quadratus-femoris_R",
+      "structureId": "quadratus-femoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1432.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2500
+    },
+    {
+      "name": "psoas-major_R",
+      "structureId": "psoas-major",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1431.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "iliacus_R",
+      "structureId": "iliacus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1422.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "sartorius_R",
+      "structureId": "sartorius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1434.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "rectus-femoris_R",
+      "structureId": "rectus-femoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1433.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "vastus-lateralis_R",
+      "structureId": "vastus-lateralis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1442.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 6000
+    },
+    {
+      "name": "vastus-intermedius_R",
+      "structureId": "vastus-intermedius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1441.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "vastus-medialis_R",
+      "structureId": "vastus-medialis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1443.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "pectineus_R",
+      "structureId": "pectineus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1427.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2500
+    },
+    {
+      "name": "adductor-longus_R",
+      "structureId": "adductor-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1402.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3500
+    },
+    {
+      "name": "adductor-brevis_R",
+      "structureId": "adductor-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1401.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "adductor-magnus_R",
+      "structureId": "adductor-magnus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1403.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 6000
+    },
+    {
+      "name": "adductor-minimus_R",
+      "structureId": "adductor-minimus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1404.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "gracilis_R",
+      "structureId": "gracilis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1421.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3500
+    },
+    {
+      "name": "obturator-externus_R",
+      "structureId": "obturator-externus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1425.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2500
+    },
+    {
+      "name": "caput-longum-musculi-bicipitis-femoris_R",
+      "structureId": "caput-longum-musculi-bicipitis-femoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1395.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "caput-breve-musculi-bicipitis-femoris_R",
+      "structureId": "caput-breve-musculi-bicipitis-femoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1444.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "semitendinosus_R",
+      "structureId": "semitendinosus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1436.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "semimembranosus_R",
+      "structureId": "semimembranosus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1435.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "tibialis-anterior_R",
+      "structureId": "tibialis-anterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1439.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "extensor-digitorum-longus_R",
+      "structureId": "extensor-digitorum-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1406.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "extensor-hallucis-longus_R",
+      "structureId": "extensor-hallucis-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1408.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "fibularis-tertius_R",
+      "structureId": "fibularis-tertius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1411.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "fibularis-longus_R",
+      "structureId": "fibularis-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1410.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "fibularis-brevis_R",
+      "structureId": "fibularis-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1409.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3000
+    },
+    {
+      "name": "caput-mediale-musculi-gastrocnemii_R",
+      "structureId": "caput-mediale-musculi-gastrocnemii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1397.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "caput-laterale-musculi-gastrocnemii_R",
+      "structureId": "caput-laterale-musculi-gastrocnemii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1394.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4000
+    },
+    {
+      "name": "soleus_R",
+      "structureId": "soleus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1437.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "plantaris_R",
+      "structureId": "plantaris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1429.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "popliteus_R",
+      "structureId": "popliteus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1430.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "flexor-digitorum-longus_R",
+      "structureId": "flexor-digitorum-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1414.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3500
+    },
+    {
+      "name": "tibialis-posterior_R",
+      "structureId": "tibialis-posterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1440.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3500
+    },
+    {
+      "name": "flexor-hallucis-longus_R",
+      "structureId": "flexor-hallucis-longus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1415.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3500
+    },
+    {
+      "name": "extensor-hallucis-brevis_R",
+      "structureId": "extensor-hallucis-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1407.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "abductor-hallucis_R",
+      "structureId": "abductor-hallucis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1400.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "caput-mediale-musculi-flexoris-hallucis-brevis_R",
+      "structureId": "caput-mediale-musculi-flexoris-hallucis-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1396.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "caput-laterale-musculi-flexoris-hallucis-brevis_R",
+      "structureId": "caput-laterale-musculi-flexoris-hallucis-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1393.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "caput-obliquum-musculi-adductoris-hallucis_R",
+      "structureId": "caput-obliquum-musculi-adductoris-hallucis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1398.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "caput-transversum-musculi-adductoris-hallucis_R",
+      "structureId": "caput-transversum-musculi-adductoris-hallucis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1445.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "abductor-digiti-minimi-pedis_R",
+      "structureId": "abductor-digiti-minimi-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1390.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "flexor-digiti-minimi-brevis-pedis_R",
+      "structureId": "flexor-digiti-minimi-brevis-pedis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1391.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1500
+    },
+    {
+      "name": "flexor-digitorum-brevis_R",
+      "structureId": "flexor-digitorum-brevis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1413.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2000
+    },
+    {
+      "name": "interosseus-plantaris-i_R",
+      "structureId": "interosseus-plantaris-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1384.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "interosseus-plantaris-ii_R",
+      "structureId": "interosseus-plantaris-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1386.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "interosseus-plantaris-iii_R",
+      "structureId": "interosseus-plantaris-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1388.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "lumbricalis-pedis-i_R",
+      "structureId": "lumbricalis-pedis-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1383.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "lumbricalis-pedis-ii_R",
+      "structureId": "lumbricalis-pedis-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1385.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "lumbricalis-pedis-iii_R",
+      "structureId": "lumbricalis-pedis-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1387.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "lumbricalis-pedis-iv_R",
+      "structureId": "lumbricalis-pedis-iv",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1389.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    }
+  ]
+}

@@ -52,11 +52,17 @@ export interface ChapterMigration {
    * tego rozdziału, a zdefiniowane gdzie indziej (np. głowa żebra opisana w rozdziale o kręgosłupie).
    */
   borrowFrom?: string[];
+  /**
+   * Bierzemy tylko struktury tych typów starego słownika (np. ['muscle']); reszta pominięta z powodem „typ …”
+   * (przyczepy, ruchy, nerwy — teoria albo inne działy).
+   */
+  keepTypes?: string[];
 }
 
 export interface MigrationResult {
   structures: Structure[];
   changes: string[];
+  dropped: number;
 }
 
 export function migrateChapter(cfg: ChapterMigration): MigrationResult {
@@ -78,7 +84,10 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
       if (bone && !partOf.has(id) && !cfg.generic?.includes(id)) partOf.set(id, bone);
     }
   }
-  for (const s of legacy) if (!order.includes(s.id) && !(s.id in cfg.drop)) order.push(s.id);
+  const drop: Record<string, string> = { ...cfg.drop };
+  if (cfg.keepTypes)
+    for (const s of legacy) if (!cfg.keepTypes.includes(s.type)) drop[s.id] ??= `typ „${s.type}”`;
+  for (const s of legacy) if (!order.includes(s.id) && !(s.id in drop)) order.push(s.id);
 
   const changes: string[] = [];
   const out: Structure[] = (cfg.extra ?? []).map((x) => {
@@ -94,7 +103,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
   });
 
   for (const legacyId of order) {
-    if (legacyId in cfg.drop) continue;
+    if (legacyId in drop) continue;
     const src = legacyById.get(legacyId);
     if (!src) throw new Error(`Brak struktury „${legacyId}” w structures.json`);
 
@@ -117,14 +126,14 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
     });
   }
 
-  return { structures: structuresFile.parse(out), changes }; // twarda walidacja przed zapisem
+  return { structures: structuresFile.parse(out), changes, dropped: Object.keys(drop).length }; // twarda walidacja przed zapisem
 }
 
 export function writeMigration(cfg: ChapterMigration): void {
-  const { structures, changes } = migrateChapter(cfg);
+  const { structures, changes, dropped } = migrateChapter(cfg);
   writeFileSync(cfg.out, JSON.stringify(structures, null, 2) + '\n');
   console.log(`✓ Zapisano ${structures.length} struktur → ${cfg.out}`);
-  console.log(`  Pominięto ${Object.keys(cfg.drop).length}: ${Object.keys(cfg.drop).join(', ')}`);
+  console.log(`  Pominięto ${dropped} (w tym jawnie: ${Object.keys(cfg.drop).join(', ') || '—'})`);
   console.log(`  Bez EN: ${structures.filter((s) => !s.names.en).length}`);
   console.log(`  Zmiany względem źródła (${changes.length}):\n    ${changes.join('\n    ')}`);
 }

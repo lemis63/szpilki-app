@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "p3d.ll-muscles.0001",
+    "kind": "3d",
+    "structureId": "gluteus-maximus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gluteus-maximus_R",
+      "point": [
+        -0.0721,
+        0.2858,
+        -0.079
+      ],
+      "normal": [
+        -0.728,
+        -0.1948,
+        -0.6573
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4196,
+        0.1928,
+        -0.3928
+      ],
+      "target": [
+        -0.0721,
+        0.2858,
+        -0.079
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0002",
+    "kind": "3d",
+    "structureId": "gluteus-medius",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gluteus-medius_R",
+      "point": [
+        -0.0909,
+        0.3555,
+        -0.0486
+      ],
+      "normal": [
+        -0.9879,
+        -0.0115,
+        -0.1549
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3933,
+        0.352,
+        -0.096
+      ],
+      "target": [
+        -0.0909,
+        0.3555,
+        -0.0486
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0003",
+    "kind": "3d",
+    "structureId": "gluteus-minimus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gluteus-minimus_R",
+      "point": [
+        -0.0785,
+        0.3318,
+        -0.0274
+      ],
+      "normal": [
+        -0.7926,
+        -0.187,
+        0.5803
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3176,
+        0.3054,
+        0.0546
+      ],
+      "target": [
+        -0.0785,
+        0.3318,
+        -0.0274
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0004",
+    "kind": "3d",
+    "structureId": "tensor-fasciae-latae",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "tensor-fasciae-latae_R",
+      "point": [
+        -0.0885,
+        0.3249,
+        0.0189
+      ],
+      "normal": [
+        -0.3524,
+        -0.0655,
+        0.9336
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1766,
+        0.3085,
+        0.2524
+      ],
+      "target": [
+        -0.0885,
+        0.3249,
+        0.0189
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0005",
+    "kind": "3d",
+    "structureId": "piriformis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "piriformis_R",
+      "point": [
+        0.0047,
+        0.3249,
+        -0.066
+      ],
+      "normal": [
+        0.3078,
+        -0.1591,
+        0.9381
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0707,
+        0.2908,
+        0.1352
+      ],
+      "target": [
+        0.0047,
+        0.3249,
+        -0.066
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0006",
+    "kind": "3d",
+    "structureId": "obturator-internus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "obturator-internus_R",
+      "point": [
+        0.0115,
+        0.2846,
+        -0.0399
+      ],
+      "normal": [
+        0.9126,
+        0.4083,
+        -0.0198
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1993,
+        0.3686,
+        -0.044
+      ],
+      "target": [
+        0.0115,
+        0.2846,
+        -0.0399
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0007",
+    "kind": "3d",
+    "structureId": "gemellus-superior",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gemellus-superior_R",
+      "point": [
+        -0.0083,
+        0.3049,
+        -0.0731
+      ],
+      "normal": [
+        -0.3297,
+        0.7172,
+        -0.614
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.036,
+        0.3651,
+        -0.2001
+      ],
+      "target": [
+        -0.0083,
+        0.3049,
+        -0.0731
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "gluteus-maximus_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0008",
+    "kind": "3d",
+    "structureId": "gemellus-inferior",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gemellus-inferior_R",
+      "point": [
+        -0.0017,
+        0.2771,
+        -0.078
+      ],
+      "normal": [
+        0.9262,
+        -0.1527,
+        -0.3446
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1353,
+        0.2771,
+        -0.078
+      ],
+      "target": [
+        -0.0017,
+        0.2771,
+        -0.078
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0009",
+    "kind": "3d",
+    "structureId": "quadratus-femoris",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "quadratus-femoris_R",
+      "point": [
+        -0.0104,
+        0.2374,
+        -0.0562
+      ],
+      "normal": [
+        0.6188,
+        -0.6432,
+        0.451
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0104,
+        0.118,
+        -0.0084
+      ],
+      "target": [
+        -0.0104,
+        0.2374,
+        -0.0562
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0010",
+    "kind": "3d",
+    "structureId": "psoas-major",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "psoas-major_R",
+      "point": [
+        -0.005,
+        0.4026,
+        -0.0047
+      ],
+      "normal": [
+        -0.3154,
+        0.3011,
+        0.8999
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1869,
+        0.5763,
+        0.5144
+      ],
+      "target": [
+        -0.005,
+        0.4026,
+        -0.0047
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0011",
+    "kind": "3d",
+    "structureId": "iliacus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "iliacus_R",
+      "point": [
+        -0.0444,
+        0.3315,
+        0.0177
+      ],
+      "normal": [
+        0.1092,
+        0.0377,
+        0.9933
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0042,
+        0.3454,
+        0.3831
+      ],
+      "target": [
+        -0.0444,
+        0.3315,
+        0.0177
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0012",
+    "kind": "3d",
+    "structureId": "sartorius",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "sartorius_R",
+      "point": [
+        0.0098,
+        0.0534,
+        0.0195
+      ],
+      "normal": [
+        0.7297,
+        0.0096,
+        0.6837
+      ]
+    },
+    "camera": {
+      "position": [
+        0.4476,
+        0.0592,
+        0.4297
+      ],
+      "target": [
+        0.0098,
+        0.0534,
+        0.0195
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0013",
+    "kind": "3d",
+    "structureId": "rectus-femoris",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "rectus-femoris_R",
+      "point": [
+        -0.0531,
+        0.0785,
+        0.0436
+      ],
+      "normal": [
+        0.0681,
+        -0.0146,
+        0.9976
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0122,
+        0.0697,
+        0.6421
+      ],
+      "target": [
+        -0.0531,
+        0.0785,
+        0.0436
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0014",
+    "kind": "3d",
+    "structureId": "vastus-lateralis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "vastus-lateralis_R",
+      "point": [
+        -0.0976,
+        0.0387,
+        -0.0108
+      ],
+      "normal": [
+        -0.9198,
+        -0.1719,
+        -0.3526
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.6495,
+        -0.0644,
+        -0.2224
+      ],
+      "target": [
+        -0.0976,
+        0.0387,
+        -0.0108
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0015",
+    "kind": "3d",
+    "structureId": "vastus-intermedius",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "vastus-intermedius_R",
+      "point": [
+        -0.0518,
+        0.0392,
+        0.0255
+      ],
+      "normal": [
+        -0.2641,
+        0.0068,
+        0.9645
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2103,
+        0.0433,
+        0.6042
+      ],
+      "target": [
+        -0.0518,
+        0.0392,
+        0.0255
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "rectus-femoris_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0016",
+    "kind": "3d",
+    "structureId": "vastus-medialis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "vastus-medialis_R",
+      "point": [
+        -0.0147,
+        0.025,
+        0.0362
+      ],
+      "normal": [
+        0.5068,
+        -0.0213,
+        0.8618
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2894,
+        0.0122,
+        0.5533
+      ],
+      "target": [
+        -0.0147,
+        0.025,
+        0.0362
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0017",
+    "kind": "3d",
+    "structureId": "pectineus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "pectineus_R",
+      "point": [
+        -0.0051,
+        0.2311,
+        0.0198
+      ],
+      "normal": [
+        -0.4251,
+        -0.1558,
+        0.8916
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1133,
+        0.1915,
+        0.2467
+      ],
+      "target": [
+        -0.0051,
+        0.2311,
+        0.0198
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0018",
+    "kind": "3d",
+    "structureId": "adductor-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "adductor-longus_R",
+      "point": [
+        0.0116,
+        0.146,
+        0.0206
+      ],
+      "normal": [
+        0.0603,
+        -0.1141,
+        0.9916
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1849,
+        -0.182,
+        0.284
+      ],
+      "target": [
+        0.0116,
+        0.146,
+        0.0206
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0019",
+    "kind": "3d",
+    "structureId": "adductor-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "adductor-brevis_R",
+      "point": [
+        0.01,
+        0.2216,
+        0.009
+      ],
+      "normal": [
+        0.4185,
+        -0.2208,
+        0.881
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1455,
+        0.1501,
+        0.2943
+      ],
+      "target": [
+        0.01,
+        0.2216,
+        0.009
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "adductor-longus_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0020",
+    "kind": "3d",
+    "structureId": "adductor-magnus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "adductor-magnus_R",
+      "point": [
+        0.0331,
+        0.2051,
+        -0.0325
+      ],
+      "normal": [
+        0.9012,
+        0.1163,
+        -0.4175
+      ]
+    },
+    "camera": {
+      "position": [
+        0.5738,
+        0.2749,
+        -0.283
+      ],
+      "target": [
+        0.0331,
+        0.2051,
+        -0.0325
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0021",
+    "kind": "3d",
+    "structureId": "adductor-minimus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "adductor-minimus_R",
+      "point": [
+        -0.0042,
+        0.2162,
+        -0.0118
+      ],
+      "normal": [
+        0.3604,
+        0.431,
+        -0.8272
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1828,
+        0.2801,
+        -0.1345
+      ],
+      "target": [
+        -0.0042,
+        0.2162,
+        -0.0118
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "adductor-magnus_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0022",
+    "kind": "3d",
+    "structureId": "gracilis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "gracilis_R",
+      "point": [
+        0.0397,
+        0.0405,
+        -0.0151
+      ],
+      "normal": [
+        0.8968,
+        -0.0644,
+        0.4377
+      ]
+    },
+    "camera": {
+      "position": [
+        0.5778,
+        0.0019,
+        0.2475
+      ],
+      "target": [
+        0.0397,
+        0.0405,
+        -0.0151
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0023",
+    "kind": "3d",
+    "structureId": "obturator-externus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "obturator-externus_R",
+      "point": [
+        0.002,
+        0.253,
+        -0.0412
+      ],
+      "normal": [
+        0.0184,
+        -0.9322,
+        -0.3615
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0038,
+        0.0758,
+        -0.0039
+      ],
+      "target": [
+        0.002,
+        0.253,
+        -0.0412
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0024",
+    "kind": "3d",
+    "structureId": "caput-longum-musculi-bicipitis-femoris",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-longum-musculi-bicipitis-femoris_R",
+      "point": [
+        -0.0664,
+        0.0319,
+        -0.0629
+      ],
+      "normal": [
+        -0.7598,
+        0.0814,
+        -0.6451
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.6251,
+        0.0593,
+        -0.28
+      ],
+      "target": [
+        -0.0664,
+        0.0319,
+        -0.0629
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0025",
+    "kind": "3d",
+    "structureId": "caput-breve-musculi-bicipitis-femoris",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-breve-musculi-bicipitis-femoris_R",
+      "point": [
+        -0.0446,
+        -0.0732,
+        -0.0528
+      ],
+      "normal": [
+        -0.3511,
+        0.1811,
+        -0.9187
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1359,
+        -0.0261,
+        -0.5257
+      ],
+      "target": [
+        -0.0446,
+        -0.0732,
+        -0.0528
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "caput-longum-musculi-bicipitis-femoris_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0026",
+    "kind": "3d",
+    "structureId": "semitendinosus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "semitendinosus_R",
+      "point": [
+        0.0156,
+        0.1087,
+        -0.0808
+      ],
+      "normal": [
+        0.6297,
+        -0.04,
+        -0.7758
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2266,
+        0.0953,
+        -0.6423
+      ],
+      "target": [
+        0.0156,
+        0.1087,
+        -0.0808
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0027",
+    "kind": "3d",
+    "structureId": "semimembranosus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "semimembranosus_R",
+      "point": [
+        0.0413,
+        0.0656,
+        -0.0452
+      ],
+      "normal": [
+        0.7634,
+        -0.1972,
+        -0.6151
+      ]
+    },
+    "camera": {
+      "position": [
+        0.6413,
+        0.0656,
+        -0.0452
+      ],
+      "target": [
+        0.0413,
+        0.0656,
+        -0.0452
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0028",
+    "kind": "3d",
+    "structureId": "tibialis-anterior",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "tibialis-anterior_R",
+      "point": [
+        -0.0566,
+        -0.2748,
+        -0.0099
+      ],
+      "normal": [
+        -0.0437,
+        0.1749,
+        0.9836
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4686,
+        -0.1984,
+        0.4195
+      ],
+      "target": [
+        -0.0566,
+        -0.2748,
+        -0.0099
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0029",
+    "kind": "3d",
+    "structureId": "extensor-digitorum-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "extensor-digitorum-longus_R",
+      "point": [
+        -0.0598,
+        -0.5347,
+        0.0204
+      ],
+      "normal": [
+        -0.88,
+        0.3261,
+        -0.3452
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4009,
+        -0.0595,
+        -0.1134
+      ],
+      "target": [
+        -0.0598,
+        -0.5347,
+        0.0204
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0030",
+    "kind": "3d",
+    "structureId": "fibularis-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "fibularis-longus_R",
+      "point": [
+        -0.0708,
+        -0.2531,
+        -0.0518
+      ],
+      "normal": [
+        -0.9882,
+        0.0661,
+        -0.1379
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4977,
+        0.1643,
+        -0.1114
+      ],
+      "target": [
+        -0.0708,
+        -0.2531,
+        -0.0518
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0031",
+    "kind": "3d",
+    "structureId": "caput-mediale-musculi-gastrocnemii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-mediale-musculi-gastrocnemii_R",
+      "point": [
+        0.0288,
+        -0.2369,
+        -0.0549
+      ],
+      "normal": [
+        0.934,
+        0.1674,
+        0.3158
+      ]
+    },
+    "camera": {
+      "position": [
+        0.482,
+        -0.1557,
+        0.0983
+      ],
+      "target": [
+        0.0288,
+        -0.2369,
+        -0.0549
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0032",
+    "kind": "3d",
+    "structureId": "caput-laterale-musculi-gastrocnemii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-laterale-musculi-gastrocnemii_R",
+      "point": [
+        -0.0335,
+        -0.2363,
+        -0.1
+      ],
+      "normal": [
+        0.0029,
+        0.0521,
+        -0.9986
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0322,
+        -0.2125,
+        -0.557
+      ],
+      "target": [
+        -0.0335,
+        -0.2363,
+        -0.1
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0033",
+    "kind": "3d",
+    "structureId": "soleus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "soleus_R",
+      "point": [
+        -0.0182,
+        -0.4016,
+        -0.0703
+      ],
+      "normal": [
+        0.2995,
+        -0.0085,
+        -0.9541
+      ]
+    },
+    "camera": {
+      "position": [
+        0.135,
+        -0.4059,
+        -0.5583
+      ],
+      "target": [
+        -0.0182,
+        -0.4016,
+        -0.0703
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0034",
+    "kind": "3d",
+    "structureId": "popliteus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "popliteus_R",
+      "point": [
+        -0.0064,
+        -0.2208,
+        -0.0247
+      ],
+      "normal": [
+        0.9504,
+        -0.0639,
+        0.3044
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1695,
+        -0.066,
+        0.0317
+      ],
+      "target": [
+        -0.0064,
+        -0.2208,
+        -0.0247
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "semitendinosus_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0035",
+    "kind": "3d",
+    "structureId": "flexor-digitorum-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "flexor-digitorum-longus_R",
+      "point": [
+        -0.0782,
+        -0.5821,
+        0.0769
+      ],
+      "normal": [
+        -0.4834,
+        -0.8632,
+        -0.1454
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3113,
+        -0.9983,
+        0.4408
+      ],
+      "target": [
+        -0.0782,
+        -0.5821,
+        0.0769
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "flexor-digitorum-brevis_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0036",
+    "kind": "3d",
+    "structureId": "extensor-hallucis-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "extensor-hallucis-brevis_R",
+      "point": [
+        -0.0419,
+        -0.5316,
+        -0.019
+      ],
+      "normal": [
+        -0.6615,
+        0.4644,
+        -0.5888
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1701,
+        -0.4416,
+        -0.1331
+      ],
+      "target": [
+        -0.0419,
+        -0.5316,
+        -0.019
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0037",
+    "kind": "3d",
+    "structureId": "abductor-hallucis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "abductor-hallucis_R",
+      "point": [
+        -0.0159,
+        -0.567,
+        0.0053
+      ],
+      "normal": [
+        0.5918,
+        -0.7974,
+        0.1177
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0734,
+        -0.6874,
+        0.1589
+      ],
+      "target": [
+        -0.0159,
+        -0.567,
+        0.0053
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0038",
+    "kind": "3d",
+    "structureId": "caput-mediale-musculi-flexoris-hallucis-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-mediale-musculi-flexoris-hallucis-brevis_R",
+      "point": [
+        -0.0298,
+        -0.5804,
+        0.0663
+      ],
+      "normal": [
+        0.5594,
+        -0.785,
+        -0.2661
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0456,
+        -0.6862,
+        0.0304
+      ],
+      "target": [
+        -0.0298,
+        -0.5804,
+        0.0663
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0039",
+    "kind": "3d",
+    "structureId": "caput-laterale-musculi-flexoris-hallucis-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-laterale-musculi-flexoris-hallucis-brevis_R",
+      "point": [
+        -0.0442,
+        -0.5851,
+        0.0734
+      ],
+      "normal": [
+        0.1398,
+        -0.9708,
+        0.1951
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0272,
+        -0.7032,
+        0.1458
+      ],
+      "target": [
+        -0.0442,
+        -0.5851,
+        0.0734
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0040",
+    "kind": "3d",
+    "structureId": "caput-obliquum-musculi-adductoris-hallucis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-obliquum-musculi-adductoris-hallucis_R",
+      "point": [
+        -0.0444,
+        -0.5643,
+        0.0469
+      ],
+      "normal": [
+        0.2792,
+        0.7707,
+        0.5728
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0444,
+        -0.4604,
+        0.0884
+      ],
+      "target": [
+        -0.0444,
+        -0.5643,
+        0.0469
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0041",
+    "kind": "3d",
+    "structureId": "caput-transversum-musculi-adductoris-hallucis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "caput-transversum-musculi-adductoris-hallucis_R",
+      "point": [
+        -0.0506,
+        -0.5764,
+        0.0649
+      ],
+      "normal": [
+        -0.012,
+        0.9977,
+        0.0674
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0516,
+        -0.4949,
+        0.1031
+      ],
+      "target": [
+        -0.0506,
+        -0.5764,
+        0.0649
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0042",
+    "kind": "3d",
+    "structureId": "abductor-digiti-minimi-pedis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "abductor-digiti-minimi-pedis_R",
+      "point": [
+        -0.0476,
+        -0.5777,
+        -0.0239
+      ],
+      "normal": [
+        0.1214,
+        -0.9877,
+        0.0986
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0476,
+        -0.7788,
+        0.0565
+      ],
+      "target": [
+        -0.0476,
+        -0.5777,
+        -0.0239
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0043",
+    "kind": "3d",
+    "structureId": "flexor-digiti-minimi-brevis-pedis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "flexor-digiti-minimi-brevis-pedis_R",
+      "point": [
+        -0.0769,
+        -0.581,
+        0.021
+      ],
+      "normal": [
+        -0.0454,
+        -0.9794,
+        -0.1966
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0823,
+        -0.6974,
+        0.0452
+      ],
+      "target": [
+        -0.0769,
+        -0.581,
+        0.021
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0044",
+    "kind": "3d",
+    "structureId": "flexor-digitorum-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "flexor-digitorum-brevis_R",
+      "point": [
+        -0.0559,
+        -0.5815,
+        0.0238
+      ],
+      "normal": [
+        -0.3608,
+        -0.8893,
+        -0.2811
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1659,
+        -0.8526,
+        -0.0619
+      ],
+      "target": [
+        -0.0559,
+        -0.5815,
+        0.0238
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0045",
+    "kind": "3d",
+    "structureId": "interosseus-plantaris-i",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "interosseus-plantaris-i_R",
+      "point": [
+        -0.0612,
+        -0.566,
+        0.0563
+      ],
+      "normal": [
+        -0.5838,
+        0.783,
+        0.2147
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0973,
+        -0.5176,
+        0.1253
+      ],
+      "target": [
+        -0.0612,
+        -0.566,
+        0.0563
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0046",
+    "kind": "3d",
+    "structureId": "interosseus-plantaris-ii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "interosseus-plantaris-ii_R",
+      "point": [
+        -0.0692,
+        -0.5665,
+        0.0456
+      ],
+      "normal": [
+        -0.1904,
+        0.9781,
+        0.0843
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0847,
+        -0.487,
+        0.0849
+      ],
+      "target": [
+        -0.0692,
+        -0.5665,
+        0.0456
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0047",
+    "kind": "3d",
+    "structureId": "interosseus-plantaris-iii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "interosseus-plantaris-iii_R",
+      "point": [
+        -0.07,
+        -0.5713,
+        0.0242
+      ],
+      "normal": [
+        0.2495,
+        -0.9671,
+        -0.0497
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0483,
+        -0.6553,
+        0.0546
+      ],
+      "target": [
+        -0.07,
+        -0.5713,
+        0.0242
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "flexor-digitorum-brevis_R",
+      "flexor-digitorum-longus_R",
+      "lumbricalis-pedis-iv_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0048",
+    "kind": "3d",
+    "structureId": "lumbricalis-pedis-ii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "lumbricalis-pedis-ii_R",
+      "point": [
+        -0.0515,
+        -0.5784,
+        0.0468
+      ],
+      "normal": [
+        0.4268,
+        -0.9042,
+        0.0148
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0028,
+        -0.6815,
+        0.0485
+      ],
+      "target": [
+        -0.0515,
+        -0.5784,
+        0.0468
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "flexor-digitorum-brevis_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0049",
+    "kind": "3d",
+    "structureId": "lumbricalis-pedis-iii",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "lumbricalis-pedis-iii_R",
+      "point": [
+        -0.0645,
+        -0.5811,
+        0.0428
+      ],
+      "normal": [
+        0.5076,
+        -0.8517,
+        0.1298
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1088,
+        -0.6773,
+        0.0575
+      ],
+      "target": [
+        -0.0645,
+        -0.5811,
+        0.0428
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0050",
+    "kind": "3d",
+    "structureId": "lumbricalis-pedis-iv",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "lumbricalis-pedis-iv_R",
+      "point": [
+        -0.0666,
+        -0.5796,
+        0.0273
+      ],
+      "normal": [
+        0.3198,
+        -0.9335,
+        0.162
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.116,
+        -0.659,
+        0.0411
+      ],
+      "target": [
+        -0.0666,
+        -0.5796,
+        0.0273
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "flexor-digitorum-brevis_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0051",
+    "kind": "3d",
+    "structureId": "fibularis-tertius",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "fibularis-tertius_R",
+      "point": [
+        -0.0507,
+        -0.5281,
+        -0.0167
+      ],
+      "normal": [
+        -0.7303,
+        0.4541,
+        0.5103
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0507,
+        -0.3305,
+        0.0623
+      ],
+      "target": [
+        -0.0507,
+        -0.5281,
+        -0.0167
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0052",
+    "kind": "3d",
+    "structureId": "fibularis-brevis",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "fibularis-brevis_R",
+      "point": [
+        -0.0503,
+        -0.4201,
+        -0.0526
+      ],
+      "normal": [
+        -0.9858,
+        -0.1551,
+        -0.0643
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3089,
+        -0.6969,
+        -0.0695
+      ],
+      "target": [
+        -0.0503,
+        -0.4201,
+        -0.0526
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "fibularis-longus_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0053",
+    "kind": "3d",
+    "structureId": "plantaris",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "plantaris_R",
+      "point": [
+        -0.0304,
+        -0.0911,
+        -0.0452
+      ],
+      "normal": [
+        -0.181,
+        0.67,
+        -0.7199
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.139,
+        0.3109,
+        -0.4772
+      ],
+      "target": [
+        -0.0304,
+        -0.0911,
+        -0.0452
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "caput-longum-musculi-bicipitis-femoris_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0054",
+    "kind": "3d",
+    "structureId": "tibialis-posterior",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "tibialis-posterior_R",
+      "point": [
+        -0.0132,
+        -0.5523,
+        0.0036
+      ],
+      "normal": [
+        -0.0146,
+        -0.8874,
+        -0.4608
+      ]
+    },
+    "camera": {
+      "position": [
+        0.375,
+        -0.9414,
+        -0.1985
+      ],
+      "target": [
+        -0.0132,
+        -0.5523,
+        0.0036
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "abductor-hallucis_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0055",
+    "kind": "3d",
+    "structureId": "flexor-hallucis-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "flexor-hallucis-longus_R",
+      "point": [
+        -0.0318,
+        -0.4421,
+        -0.0611
+      ],
+      "normal": [
+        -0.5168,
+        -0.149,
+        -0.843
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.322,
+        -0.5258,
+        -0.5344
+      ],
+      "target": [
+        -0.0318,
+        -0.4421,
+        -0.0611
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "fibularis-brevis_R"
+    ]
+  },
+  {
+    "id": "p3d.ll-muscles.0056",
+    "kind": "3d",
+    "structureId": "lumbricalis-pedis-i",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "lumbricalis-pedis-i_R",
+      "point": [
+        -0.0347,
+        -0.572,
+        0.0354
+      ],
+      "normal": [
+        0.8735,
+        -0.4792,
+        0.086
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0891,
+        -0.6399,
+        0.0476
+      ],
+      "target": [
+        -0.0347,
+        -0.572,
+        0.0354
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ll-muscles.0057",
+    "kind": "3d",
+    "structureId": "extensor-hallucis-longus",
+    "sectionId": "ll-muscles",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "ll-muscles",
+    "anchor": {
+      "mesh": "extensor-hallucis-longus_R",
+      "point": [
+        -0.0453,
+        -0.3818,
+        -0.0347
+      ],
+      "normal": [
+        -0.9751,
+        -0.0838,
+        0.2054
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3518,
+        -0.4081,
+        0.3127
+      ],
+      "target": [
+        -0.0453,
+        -0.3818,
+        -0.0347
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "extensor-digitorum-longus_R",
+      "tibialis-anterior_R"
+    ]
+  }
+]

@@ -198,8 +198,14 @@ export function validateContent(
     if (p.kind === '3d') {
       const model = modelById.get(p.modelId);
       if (!model) add(file, at('modelId'), `nieznany model „${p.modelId}”`);
-      else if (!(p.anchor.mesh in model.meshes))
-        add(file, at('anchor.mesh'), `model „${p.modelId}” nie ma mesha „${p.anchor.mesh}”`);
+      else {
+        if (!(p.anchor.mesh in model.meshes))
+          add(file, at('anchor.mesh'), `model „${p.modelId}” nie ma mesha „${p.anchor.mesh}”`);
+        for (const h of p.hiddenMeshes ?? []) {
+          if (!(h in model.meshes)) add(file, at('hiddenMeshes'), `model „${p.modelId}” nie ma mesha „${h}”`);
+          if (h === p.anchor.mesh) add(file, at('hiddenMeshes'), 'szpilka nie może ukrywać własnego mesha');
+        }
+      }
     } else if (!plateIds.has(p.plateId)) {
       add(file, at('plateId'), `nieznana plansza „${p.plateId}”`);
     }

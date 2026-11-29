@@ -14,12 +14,13 @@ import {
   contextDistanceFor,
   contextViewCandidates,
   viewDistanceFor,
+  type CameraView,
   type Vec3,
 } from '@/core/camera';
 import type { Pin, Pin3D } from '@/core/content/schemas';
 import { resolveName } from '@/core/names';
 import { getModel, getStructure, sections, structures } from '@/content/bundle';
-import { ModelViewer, type ViewerApi } from '@/three/ModelViewer';
+import { ModelViewer, type SightOptions, type ViewerApi } from '@/three/ModelViewer';
 import { PinMarker } from '@/three/PinMarker';
 import { isWebGLAvailable } from '@/three/webgl';
 import type { PickHit } from '@/three/tapPick';
@@ -60,6 +61,9 @@ const plName = (id: string | null) => {
 };
 
 type Status = { kind: 'info' | 'ok' | 'error'; text: string; issues?: SaveIssue[] } | null;
+
+/** Trafienie promienia w mesh (punkt + normalna). */
+type Hit = { mesh: string; point: Vec3; normal: Vec3 };
 
 export function EditorPage() {
   const [params, setParams] = useSearchParams();
@@ -111,18 +115,37 @@ export function EditorPage() {
     if (view) setDraft((d) => (d ? { ...d, camera: view } : d));
   }, []);
 
-  /** Najlepsze ujęcie automatyczne: pierwszy kandydat, z którego punkt nie jest zasłonięty przez inną kość. */
-  const bestView = useCallback((point: Vec3, normal: Vec3, mesh: string) => {
-    const a = api.current;
-    if (!a) return null;
-    const distance = viewDistanceFor(a.getMeshRadius(mesh));
-    const candidates = autoViewCandidates(point, normal, distance, a.getView().fov);
-    return chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh, clearanceFor(distance)));
-  }, []);
+  /**
+   * Opcje widoczności szpilki: kości — wolne okno wokół punktu; mięśnie — szersze okno, które w całości musi leżeć
+   * na tym mięśniu (nie na granicy dwóch mięśni). `hidden` — meshe ukryte przy szpilce.
+   */
+  const sightFor = useCallback(
+    (mesh: string, distance: number, hidden: readonly string[] = [], relax = false): SightOptions => {
+      const muscle = model?.meshes[mesh]?.tissue === 'muscle';
+      // relax: węższe okno — ostatnia próba dla cienkich mięśni (podeszwowy, strzałkowy trzeci…).
+      const factor = muscle && !relax ? 2 : 1;
+      return { clearance: clearanceFor(distance) * factor, ignore: hidden, surround: muscle };
+    },
+    [model],
+  );
+
+  /** Najlepsze ujęcie automatyczne: pierwszy kandydat, z którego punkt nie jest zasłonięty przez inny mesh. */
+  const bestView = useCallback(
+    (point: Vec3, normal: Vec3, mesh: string, hidden: readonly string[] = []) => {
+      const a = api.current;
+      if (!a) return null;
+      const distance = viewDistanceFor(a.getMeshRadius(mesh));
+      const candidates = autoViewCandidates(point, normal, distance, a.getView().fov);
+      return chooseVisibleView(candidates, (v) =>
+        a.isPointVisible(v, point, mesh, sightFor(mesh, distance, hidden)),
+      );
+    },
+    [sightFor],
+  );
 
   const autoCapture = useCallback(() => {
     if (!draft) return;
-    const best = bestView(draft.anchor.point, draft.anchor.normal, draft.anchor.mesh);
+    const best = bestView(draft.anchor.point, draft.anchor.normal, draft.anchor.mesh, draft.hiddenMeshes);
     if (!best) return;
     setDraft({ ...draft, camera: best.view });
     api.current?.flyTo(best.view);
@@ -228,12 +251,13 @@ export function EditorPage() {
     ];
     const drafts: PinDraft[] = [];
     const missed: string[] = [];
+    let peeledCount = 0;
     const inSection = (id: string) => Boolean(getStructure(id)?.sectionIds.includes(section.id));
     for (const mesh of wholeBoneTargets(model, pins, inSection)) {
       const ref = model.meshes[mesh];
       const b = a.getMeshBounds(mesh);
       if (!ref || !b) continue;
-      let hit: { mesh: string; point: Vec3; normal: Vec3 } | null = null;
+      let hit: Hit | null = null;
       for (const d of dirs) {
         const origin: Vec3 = [
           b.center[0] + d[0] * b.radius * 4,
@@ -283,6 +307,46 @@ export function EditorPage() {
         }
         if (hit) break;
       }
+      // Mięsień głęboki: zdejmujemy warstwy — ujęcie, w którym trzeba ukryć najmniej mięśni powierzchownych
+      // (kości nigdy nie chowamy). Ukryte meshe zapisują się w szpilce (hiddenMeshes).
+      let peeled = null as { hit: Hit; view: CameraView; hidden: string[] } | null;
+      if (!hit && ref.tissue === 'muscle') {
+        const distance = viewDistanceFor(b.radius);
+        // Najpierw pełne okno, potem (cienkie mięśnie) węższe — wtedy dopuszczamy też ujęcie bez ukrywania.
+        for (const relax of [false, true]) {
+          for (const target of targets.slice(0, relax ? 121 : 31)) {
+            for (const d of dirs) {
+              const h = a.raycastFrom(
+                [
+                  target[0] + d[0] * b.radius * 4,
+                  target[1] + d[1] * b.radius * 4,
+                  target[2] + d[2] * b.radius * 4,
+                ],
+                target,
+                mesh,
+              );
+              if (!h) continue;
+              for (const view of autoViewCandidates(h.point, h.normal, distance, a.getView().fov)) {
+                const blockers = a.blockersOf(view, h.point, mesh, sightFor(mesh, distance, [], relax));
+                if (
+                  (!relax && !blockers.length) ||
+                  blockers.some((m) => model.meshes[m]?.tissue !== 'muscle')
+                )
+                  continue;
+                if (peeled && blockers.length >= peeled.hidden.length) continue;
+                if (a.isPointVisible(view, h.point, mesh, sightFor(mesh, distance, blockers, relax)))
+                  peeled = { hit: h, view, hidden: blockers };
+              }
+            }
+            if (peeled && peeled.hidden.length <= 1) break;
+          }
+          if (peeled) break;
+        }
+        if (peeled) {
+          hit = peeled.hit;
+          if (peeled.hidden.length) peeledCount++;
+        }
+      }
       if (!hit) {
         missed.push(mesh);
         continue;
@@ -293,7 +357,8 @@ export function EditorPage() {
         sectionId: section.id,
         ...(ref.side ? { side: ref.side } : {}),
         anchor: { mesh, point: hit.point, normal: hit.normal },
-        camera: bestView(hit.point, hit.normal, mesh)?.view ?? null,
+        camera: peeled ? peeled.view : (bestView(hit.point, hit.normal, mesh)?.view ?? null),
+        ...(peeled ? { hiddenMeshes: peeled.hidden } : {}),
         origin: 'auto',
       });
     }
@@ -306,9 +371,10 @@ export function EditorPage() {
       kind: missed.length ? 'error' : 'info',
       text:
         `Szkice „cała kość”: ${drafts.length}. Sprawdź (P) i zapisz pojedynczo albo „Zapisz wszystkie”.` +
+        (peeledCount ? ` Z ukrytymi mięśniami powierzchownymi: ${peeledCount}.` : '') +
         (missed.length ? ` Bez punktu: ${missed.join(', ')} — postaw ręcznie.` : ''),
     });
-  }, [model, section, pins, openDraft, bestView]);
+  }, [model, section, pins, openDraft, bestView, sightFor]);
 
   /**
    * Ujęcia „z kontekstem” dla szpilek na całych kościach: kamera dalej, w kadrze sąsiednie kości (np. żeby policzyć żebra).
@@ -325,7 +391,7 @@ export function EditorPage() {
       const { point, normal, mesh } = p.anchor;
       const candidates = contextViewCandidates(point, normal, bounds.center, distance, a.getView().fov);
       const best = chooseVisibleView(candidates, (v) =>
-        a.isPointVisible(v, point, mesh, clearanceFor(distance)),
+        a.isPointVisible(v, point, mesh, sightFor(mesh, distance, p.hiddenMeshes)),
       );
       if (best?.visible) drafts.push({ ...draftFromPin(p), camera: best.view });
       else hidden.push(p.id);
@@ -341,7 +407,7 @@ export function EditorPage() {
         `Ujęcia z kontekstem: ${drafts.length}. Sprawdź (P) i „Zapisz wszystkie”.` +
         (hidden.length ? ` Bez widocznego ujęcia (bez zmian): ${hidden.join(', ')}.` : ''),
     });
-  }, [model, pins, openDraft]);
+  }, [model, pins, openDraft, sightFor]);
 
   /** Zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice). */
   const saveAll = useCallback(async () => {
@@ -387,6 +453,7 @@ export function EditorPage() {
             onPick={handlePick}
             labels={viewerLabels}
             pickTolerance={false}
+            hiddenMeshes={draft?.hiddenMeshes}
             apiRef={api}
           >
             {!preview &&

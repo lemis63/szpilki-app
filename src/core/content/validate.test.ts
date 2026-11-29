@@ -146,6 +146,15 @@ describe('validateContent', () => {
     expect(out).toMatch(/nie ma mesha „radius_R”/);
   });
 
+  it('sprawdza ukryte meshe szpilki (warstwy mięśni)', () => {
+    const input = fixture();
+    const p = first(input.pins[0]!);
+    p.hiddenMeshes = ['radius_R', (p.anchor as { mesh: string }).mesh];
+    const out = messages(input).join('\n');
+    expect(out).toMatch(/hiddenMeshes.*nie ma mesha „radius_R”/);
+    expect(out).toMatch(/nie może ukrywać własnego mesha/);
+  });
+
   it('wykrywa wskazanie wycofanej struktury', () => {
     const input = fixture();
     const s = (input.structures[0]!.data as Record<string, unknown>[])[1]!;

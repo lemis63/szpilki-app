@@ -1,0 +1,1014 @@
+[
+  {
+    "id": "adductor-minimus",
+    "names": {
+      "pl": "M. przywodziciel najmniejszy",
+      "la": "Musculus adductor minimus",
+      "en": "Adductor minimus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "adductor-magnus",
+    "paired": true,
+    "refs": {
+      "fma": "FMA43886"
+    }
+  },
+  {
+    "id": "caput-longum-musculi-bicipitis-femoris",
+    "names": {
+      "pl": "M. dwugłowy uda – głowa długa",
+      "la": "Caput longum musculi bicipitis femoris",
+      "en": "Biceps femoris, long head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "biceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45888"
+    }
+  },
+  {
+    "id": "caput-breve-musculi-bicipitis-femoris",
+    "names": {
+      "pl": "M. dwugłowy uda – głowa krótka",
+      "la": "Caput breve musculi bicipitis femoris",
+      "en": "Biceps femoris, short head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "biceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45891"
+    }
+  },
+  {
+    "id": "psoas-major",
+    "names": {
+      "pl": "M. lędźwiowy większy",
+      "la": "Musculus psoas major",
+      "en": "Psoas major"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "iliopsoas",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22342"
+    }
+  },
+  {
+    "id": "iliacus",
+    "names": {
+      "pl": "M. biodrowy",
+      "la": "Musculus iliacus",
+      "en": "Iliacus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "iliopsoas",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22322"
+    }
+  },
+  {
+    "id": "fibularis-tertius",
+    "names": {
+      "pl": "M. strzałkowy trzeci",
+      "la": "Musculus fibularis tertius",
+      "en": "Fibularis tertius"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22550"
+    }
+  },
+  {
+    "id": "gastrocnemius",
+    "names": {
+      "pl": "M. brzuchaty łydki",
+      "la": "Musculus gastrocnemius",
+      "en": "Gastrocnemius"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-mediale-musculi-flexoris-hallucis-brevis",
+    "names": {
+      "pl": "M. zginacz krótki palucha – głowa przyśrodkowa",
+      "la": "Caput mediale musculi flexoris hallucis brevis",
+      "en": "Flexor hallucis brevis, medial head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "flexor-hallucis-brevis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45971"
+    }
+  },
+  {
+    "id": "caput-laterale-musculi-flexoris-hallucis-brevis",
+    "names": {
+      "pl": "M. zginacz krótki palucha – głowa boczna",
+      "la": "Caput laterale musculi flexoris hallucis brevis",
+      "en": "Flexor hallucis brevis, lateral head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "flexor-hallucis-brevis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45973"
+    }
+  },
+  {
+    "id": "caput-obliquum-musculi-adductoris-hallucis",
+    "names": {
+      "pl": "M. przywodziciel palucha – głowa skośna",
+      "la": "Caput obliquum musculi adductoris hallucis",
+      "en": "Adductor hallucis, oblique head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "adductor-hallucis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA46018"
+    }
+  },
+  {
+    "id": "caput-transversum-musculi-adductoris-hallucis",
+    "names": {
+      "pl": "M. przywodziciel palucha – głowa poprzeczna",
+      "la": "Caput transversum musculi adductoris hallucis",
+      "en": "Adductor hallucis, transverse head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "adductor-hallucis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA46020"
+    }
+  },
+  {
+    "id": "interosseus-plantaris-i",
+    "names": {
+      "pl": "M. międzykostny podeszwowy I",
+      "la": "Musculus interosseus plantaris I",
+      "en": "First plantar interosseous"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "interossei-plantares",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37745"
+    }
+  },
+  {
+    "id": "interosseus-plantaris-ii",
+    "names": {
+      "pl": "M. międzykostny podeszwowy II",
+      "la": "Musculus interosseus plantaris II",
+      "en": "Second plantar interosseous"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "interossei-plantares",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37743"
+    }
+  },
+  {
+    "id": "interosseus-plantaris-iii",
+    "names": {
+      "pl": "M. międzykostny podeszwowy III",
+      "la": "Musculus interosseus plantaris III",
+      "en": "Third plantar interosseous"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "interossei-plantares",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37741"
+    }
+  },
+  {
+    "id": "lumbricales-pedis",
+    "names": {
+      "pl": "Mm. glistowate stopy",
+      "la": "Musculi lumbricales pedis",
+      "en": "Lumbricals of foot"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37453"
+    }
+  },
+  {
+    "id": "lumbricalis-pedis-i",
+    "names": {
+      "pl": "M. glistowaty stopy I",
+      "la": "Musculus lumbricalis pedis I",
+      "en": "First lumbrical of foot"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "lumbricales-pedis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37717"
+    }
+  },
+  {
+    "id": "lumbricalis-pedis-ii",
+    "names": {
+      "pl": "M. glistowaty stopy II",
+      "la": "Musculus lumbricalis pedis II",
+      "en": "Second lumbrical of foot"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "lumbricales-pedis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37719"
+    }
+  },
+  {
+    "id": "lumbricalis-pedis-iii",
+    "names": {
+      "pl": "M. glistowaty stopy III",
+      "la": "Musculus lumbricalis pedis III",
+      "en": "Third lumbrical of foot"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "lumbricales-pedis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37485"
+    }
+  },
+  {
+    "id": "lumbricalis-pedis-iv",
+    "names": {
+      "pl": "M. glistowaty stopy IV",
+      "la": "Musculus lumbricalis pedis IV",
+      "en": "Fourth lumbrical of foot"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "lumbricales-pedis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37483"
+    }
+  },
+  {
+    "id": "sartorius",
+    "names": {
+      "pl": "M. krawiecki",
+      "la": "Musculus sartorius",
+      "en": "Sartorius"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22354"
+    }
+  },
+  {
+    "id": "quadriceps-femoris",
+    "names": {
+      "pl": "M. czworogłowy uda",
+      "la": "Musculus quadriceps femoris",
+      "en": "Quadriceps femoris"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "rectus-femoris",
+    "names": {
+      "pl": "M. prosty uda",
+      "la": "Musculus rectus femoris",
+      "en": "Rectus femoris"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "quadriceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38928"
+    }
+  },
+  {
+    "id": "vastus-lateralis",
+    "names": {
+      "pl": "M. obszerny boczny",
+      "la": "Musculus vastus lateralis",
+      "en": "Vastus lateralis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "quadriceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38930"
+    }
+  },
+  {
+    "id": "vastus-intermedius",
+    "names": {
+      "pl": "M. obszerny pośredni",
+      "la": "Musculus vastus intermedius",
+      "en": "Vastus intermedius"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "quadriceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38934"
+    }
+  },
+  {
+    "id": "vastus-medialis",
+    "names": {
+      "pl": "M. obszerny przyśrodkowy",
+      "la": "Musculus vastus medialis",
+      "en": "Vastus medialis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "quadriceps-femoris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38932"
+    }
+  },
+  {
+    "id": "pectineus",
+    "names": {
+      "pl": "M. grzebieniowy",
+      "la": "Musculus pectineus",
+      "en": "Pectineus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22450"
+    }
+  },
+  {
+    "id": "adductor-longus",
+    "names": {
+      "pl": "M. przywodziciel długi",
+      "la": "Musculus adductor longus",
+      "en": "Adductor longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22456"
+    }
+  },
+  {
+    "id": "gracilis",
+    "names": {
+      "pl": "M. smukły",
+      "la": "Musculus gracilis",
+      "en": "Gracilis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA43883"
+    }
+  },
+  {
+    "id": "adductor-brevis",
+    "names": {
+      "pl": "M. przywodziciel krótki",
+      "la": "Musculus adductor brevis",
+      "en": "Adductor brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22452"
+    }
+  },
+  {
+    "id": "adductor-magnus",
+    "names": {
+      "pl": "M. przywodziciel wielki",
+      "la": "Musculus adductor magnus",
+      "en": "Adductor magnus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22459"
+    }
+  },
+  {
+    "id": "obturator-externus",
+    "names": {
+      "pl": "M. zasłaniacz zewnętrzny",
+      "la": "Musculus obturatorius externus",
+      "en": "Obturator externus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22326"
+    }
+  },
+  {
+    "id": "biceps-femoris",
+    "names": {
+      "pl": "M. dwugłowy uda",
+      "la": "Musculus biceps femoris",
+      "en": "Biceps femoris"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "semitendinosus",
+    "names": {
+      "pl": "M. półścięgnisty",
+      "la": "Musculus semitendinosus",
+      "en": "Semitendinosus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22358"
+    }
+  },
+  {
+    "id": "semimembranosus",
+    "names": {
+      "pl": "M. półbłoniasty",
+      "la": "Musculus semimembranosus",
+      "en": "Semimembranosus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22448"
+    }
+  },
+  {
+    "id": "gluteus-maximus",
+    "names": {
+      "pl": "M. pośladkowy wielki",
+      "la": "Musculus gluteus maximus",
+      "en": "Gluteus maximus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22328"
+    }
+  },
+  {
+    "id": "tensor-fasciae-latae",
+    "names": {
+      "pl": "M. napinacz powięzi szerokiej",
+      "la": "Musculus tensor fasciae latae",
+      "en": "Tensor fasciae latae"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22425"
+    }
+  },
+  {
+    "id": "gluteus-medius",
+    "names": {
+      "pl": "M. pośladkowy średni",
+      "la": "Musculus gluteus medius",
+      "en": "Gluteus medius"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22330"
+    }
+  },
+  {
+    "id": "gluteus-minimus",
+    "names": {
+      "pl": "M. pośladkowy mały",
+      "la": "Musculus gluteus minimus",
+      "en": "Gluteus minimus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22332"
+    }
+  },
+  {
+    "id": "piriformis",
+    "names": {
+      "pl": "M. gruszkowaty",
+      "la": "Musculus piriformis",
+      "en": "Piriformis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22340"
+    }
+  },
+  {
+    "id": "obturator-internus",
+    "names": {
+      "pl": "M. zasłaniacz wewnętrzny",
+      "la": "Musculus obturatorius internus",
+      "en": "Obturator internus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22324"
+    }
+  },
+  {
+    "id": "gemellus-superior",
+    "names": {
+      "pl": "M. bliźniaczy górny",
+      "la": "Musculus gemellus superior",
+      "en": "Superior gemellus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22334"
+    }
+  },
+  {
+    "id": "gemellus-inferior",
+    "names": {
+      "pl": "M. bliźniaczy dolny",
+      "la": "Musculus gemellus inferior",
+      "en": "Inferior gemellus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22336"
+    }
+  },
+  {
+    "id": "quadratus-femoris",
+    "names": {
+      "pl": "M. czworoboczny uda",
+      "la": "Musculus quadratus femoris",
+      "en": "Quadratus femoris"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22338"
+    }
+  },
+  {
+    "id": "iliopsoas",
+    "names": {
+      "pl": "M. biodrowo-lędźwiowy",
+      "la": "Musculus iliopsoas",
+      "en": "Iliopsoas"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tibialis-anterior",
+    "names": {
+      "pl": "M. piszczelowy przedni",
+      "la": "Musculus tibialis anterior",
+      "en": "Tibialis anterior"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22544"
+    }
+  },
+  {
+    "id": "extensor-digitorum-longus",
+    "names": {
+      "pl": "M. prostownik długi palców",
+      "la": "Musculus extensor digitorum longus",
+      "en": "Extensor digitorum longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22548"
+    }
+  },
+  {
+    "id": "extensor-hallucis-longus",
+    "names": {
+      "pl": "M. prostownik długi palucha",
+      "la": "Musculus extensor hallucis longus",
+      "en": "Extensor hallucis longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22546"
+    }
+  },
+  {
+    "id": "fibularis-longus",
+    "names": {
+      "pl": "M. strzałkowy długi",
+      "la": "Musculus fibularis longus",
+      "en": "Fibularis longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22552"
+    }
+  },
+  {
+    "id": "fibularis-brevis",
+    "names": {
+      "pl": "M. strzałkowy krótki",
+      "la": "Musculus fibularis brevis",
+      "en": "Fibularis brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22554"
+    }
+  },
+  {
+    "id": "caput-mediale-musculi-gastrocnemii",
+    "names": {
+      "pl": "M. brzuchaty łydki – głowa przyśrodkowa",
+      "la": "Caput mediale musculi gastrocnemii",
+      "en": "Gastrocnemius, medial head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "gastrocnemius",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45957"
+    }
+  },
+  {
+    "id": "caput-laterale-musculi-gastrocnemii",
+    "names": {
+      "pl": "M. brzuchaty łydki – głowa boczna",
+      "la": "Caput laterale musculi gastrocnemii",
+      "en": "Gastrocnemius, lateral head"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "partOf": "gastrocnemius",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45960"
+    }
+  },
+  {
+    "id": "soleus",
+    "names": {
+      "pl": "M. płaszczkowaty",
+      "la": "Musculus soleus",
+      "en": "Soleus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22558"
+    }
+  },
+  {
+    "id": "plantaris",
+    "names": {
+      "pl": "M. podeszwowy",
+      "la": "Musculus plantaris",
+      "en": "Plantaris"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22560"
+    }
+  },
+  {
+    "id": "popliteus",
+    "names": {
+      "pl": "M. podkolanowy",
+      "la": "Musculus popliteus",
+      "en": "Popliteus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22591"
+    }
+  },
+  {
+    "id": "flexor-digitorum-longus",
+    "names": {
+      "pl": "M. zginacz długi palców",
+      "la": "Musculus flexor digitorum longus",
+      "en": "Flexor digitorum longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA65016"
+    }
+  },
+  {
+    "id": "tibialis-posterior",
+    "names": {
+      "pl": "M. piszczelowy tylny",
+      "la": "Musculus tibialis posterior",
+      "en": "Tibialis posterior"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA65018"
+    }
+  },
+  {
+    "id": "flexor-hallucis-longus",
+    "names": {
+      "pl": "M. zginacz długi palucha",
+      "la": "Musculus flexor hallucis longus",
+      "en": "Flexor hallucis longus"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA65014"
+    }
+  },
+  {
+    "id": "extensor-digitorum-brevis",
+    "names": {
+      "pl": "M. prostownik krótki palców",
+      "la": "Musculus extensor digitorum brevis",
+      "en": "Extensor digitorum brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "extensor-hallucis-brevis",
+    "names": {
+      "pl": "M. prostownik krótki palucha",
+      "la": "Musculus extensor hallucis brevis",
+      "en": "Extensor hallucis brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA51144"
+    }
+  },
+  {
+    "id": "abductor-hallucis",
+    "names": {
+      "pl": "M. odwodziciel palucha",
+      "la": "Musculus abductor hallucis",
+      "en": "Abductor hallucis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37459"
+    }
+  },
+  {
+    "id": "flexor-hallucis-brevis",
+    "names": {
+      "pl": "M. zginacz krótki palucha",
+      "la": "Musculus flexor hallucis brevis",
+      "en": "Flexor hallucis brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "adductor-hallucis",
+    "names": {
+      "pl": "M. przywodziciel palucha",
+      "la": "Musculus adductor hallucis",
+      "en": "Adductor hallucis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "abductor-digiti-minimi-pedis",
+    "names": {
+      "pl": "M. odwodziciel palca małego",
+      "la": "Musculus abductor digiti minimi",
+      "en": "Abductor digiti minimi"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37463"
+    }
+  },
+  {
+    "id": "flexor-digiti-minimi-brevis-pedis",
+    "names": {
+      "pl": "M. zginacz krótki palca małego",
+      "la": "Musculus flexor digiti minimi brevis",
+      "en": "Flexor digiti minimi brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37471"
+    }
+  },
+  {
+    "id": "flexor-digitorum-brevis",
+    "names": {
+      "pl": "M. zginacz krótki palców",
+      "la": "Musculus flexor digitorum brevis",
+      "en": "Flexor digitorum brevis"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37461"
+    }
+  },
+  {
+    "id": "quadratus-plantae",
+    "names": {
+      "pl": "M. czworoboczny podeszwy",
+      "la": "Musculus quadratus plantae",
+      "en": "Quadratus plantae"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "interossei-plantares",
+    "names": {
+      "pl": "Mm. międzykostne podeszwowe",
+      "la": "Musculi interossei plantares",
+      "en": "Plantar interossei"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "interossei-dorsales",
+    "names": {
+      "pl": "Mm. międzykostne grzbietowe",
+      "la": "Musculi interossei dorsales",
+      "en": "Dorsal interossei"
+    },
+    "sectionIds": [
+      "ll-muscles"
+    ],
+    "paired": true
+  }
+]

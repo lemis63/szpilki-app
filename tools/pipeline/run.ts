@@ -165,7 +165,14 @@ async function main() {
     src: publicPath,
     contentHash,
     meshes: Object.fromEntries(
-      cfg.meshes.map((m) => [m.name, { structureId: m.structureId, ...(m.side ? { side: m.side } : {}) }]),
+      cfg.meshes.map((m) => [
+        m.name,
+        {
+          structureId: m.structureId,
+          ...(m.side ? { side: m.side } : {}),
+          ...(m.tissue === 'muscle' ? { tissue: 'muscle' } : {}),
+        },
+      ]),
     ),
     sourceIds: cfg.sourceIds,
     ...(cfg.approximate ? { approximate: true } : {}),

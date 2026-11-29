@@ -51,7 +51,11 @@ export interface ViewerApi {
   isPointVisible(view: CameraView, point: Vec3, mesh: string): boolean;
   /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
   getMeshBounds(name: string): { center: Vec3; radius: number } | null;
-  /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu). */
+  /**
+   * Punkt leżący na samej kości: wierzchołek najbliższy środka ciężkości wierzchołków (null, gdy brak).
+   * Dla kości łukowatych (żebro) środek bryły otaczającej leży w pustce — ten punkt zawsze jest na kości.
+   */
+  getMeshSurfacePoint(name: string): Vec3 | null;
   /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu albo tylko `onlyMesh`). */
   raycastFrom(
     origin: Vec3,
@@ -290,6 +294,26 @@ function CameraRig({ apiRef }: { apiRef: Ref<ViewerApi> | undefined }) {
         if (!sphere) return null;
         const center = sphere.center.clone().applyMatrix4(obj.matrixWorld);
         return { center: roundVec(center.toArray()), radius: sphere.radius };
+      },
+      getMeshSurfacePoint: (name) => {
+        const obj = get().scene.getObjectByName(name);
+        if (!(obj instanceof Mesh)) return null;
+        const pos = obj.geometry.getAttribute('position');
+        if (!pos || pos.count === 0) return null;
+        const mean = new Vector3();
+        const v = new Vector3();
+        for (let i = 0; i < pos.count; i++) mean.add(v.fromBufferAttribute(pos, i));
+        mean.divideScalar(pos.count);
+        let best = 0;
+        let bestDist = Infinity;
+        for (let i = 0; i < pos.count; i++) {
+          const d = v.fromBufferAttribute(pos, i).distanceToSquared(mean);
+          if (d < bestDist) {
+            bestDist = d;
+            best = i;
+          }
+        }
+        return roundVec(v.fromBufferAttribute(pos, best).applyMatrix4(obj.matrixWorld).toArray());
       },
       raycastFrom: (origin, target, onlyMesh) => {
         const o = new Vector3(...origin);

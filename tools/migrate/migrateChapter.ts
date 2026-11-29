@@ -45,6 +45,13 @@ export interface ChapterMigration {
   generic?: string[];
   /** Czy struktury działu są parzyste (mają stronę L/P). Kręgosłup: false. Domyślnie true. */
   paired?: boolean;
+  /** Wyjątki od `paired`: NOWE id struktur nieparzystych w dziale parzystym (np. mostek wśród żeber). */
+  unpaired?: string[];
+  /**
+   * Inne rozdziały starego projektu (katalogi ze structures.json), z których bierzemy struktury wskazane przez encje
+   * tego rozdziału, a zdefiniowane gdzie indziej (np. głowa żebra opisana w rozdziale o kręgosłupie).
+   */
+  borrowFrom?: string[];
 }
 
 export interface MigrationResult {
@@ -56,6 +63,10 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
   const legacy = JSON.parse(readFileSync(join(cfg.src, 'structures.json'), 'utf8')) as LegacyStructure[];
   const entities = JSON.parse(readFileSync(join(cfg.src, 'entities.json'), 'utf8')) as LegacyEntity[];
   const legacyById = new Map(legacy.map((s) => [s.id, s]));
+  for (const dir of cfg.borrowFrom ?? [])
+    for (const s of JSON.parse(readFileSync(join(dir, 'structures.json'), 'utf8')) as LegacyStructure[])
+      if (!legacyById.has(s.id)) legacyById.set(s.id, s);
+  const pairedFor = (id: string) => (cfg.unpaired?.includes(id) ? false : (cfg.paired ?? true));
 
   const partOf = new Map<string, string>(Object.entries(cfg.partOfExtra ?? {}));
   const order: string[] = [...(cfg.first ?? [])];
@@ -77,7 +88,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
       names: x.names,
       sectionIds: [cfg.section],
       ...(x.partOf ? { partOf: x.partOf } : {}),
-      paired: cfg.paired ?? true,
+      paired: pairedFor(x.id),
       ...(x.fma ? { refs: { fma: x.fma } } : {}),
     };
   });
@@ -101,7 +112,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
       names: { pl: src.names.pl, la, ...(en ? { en } : {}) },
       sectionIds: [cfg.section],
       ...(parent ? { partOf: parent } : {}),
-      paired: cfg.paired ?? true,
+      paired: pairedFor(id),
       ...(cfg.fma?.[id] ? { refs: { fma: cfg.fma[id] } } : {}),
     });
   }

@@ -80,12 +80,17 @@ export function rankStructures(
  * Meshe modelu, których kość nie ma jeszcze szpilki „na całej kości” (szpilka ze structureId = kość mesha).
  * Kolejność jak w modelu.
  */
-export function wholeBoneTargets(model: Model3D, pins: readonly Pin[]): string[] {
+export function wholeBoneTargets(
+  model: Model3D,
+  pins: readonly Pin[],
+  /** Czy kość należy do działu — meshe-oparcia z innych działów (np. kręgi przy żebrach) nie dostają szpilek. */
+  inSection: (structureId: string) => boolean = () => true,
+): string[] {
   const pinned = new Set(
     pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id).map((p) => p.structureId),
   );
   return Object.entries(model.meshes)
-    .filter(([, ref]) => !pinned.has(ref.structureId))
+    .filter(([, ref]) => !pinned.has(ref.structureId) && inSection(ref.structureId))
     .map(([mesh]) => mesh);
 }
 

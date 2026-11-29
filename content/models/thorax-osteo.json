@@ -1,0 +1,131 @@
+{
+  "id": "thorax-osteo",
+  "src": "/models/thorax-osteo.glb",
+  "contentHash": "sha256-8d73a423d7eb61ddf26a7a2561b38c59004a235e8dbcd9dc3498299aa5b24f18",
+  "meshes": {
+    "manubrium-sterni": {
+      "structureId": "manubrium-sterni"
+    },
+    "corpus-sterni": {
+      "structureId": "corpus-sterni"
+    },
+    "processus-xiphoideus": {
+      "structureId": "processus-xiphoideus"
+    },
+    "costa-i_R": {
+      "structureId": "costa-i",
+      "side": "R"
+    },
+    "costa-ii_R": {
+      "structureId": "costa-ii",
+      "side": "R"
+    },
+    "costa-iii_R": {
+      "structureId": "costa-iii",
+      "side": "R"
+    },
+    "costa-iv_R": {
+      "structureId": "costa-iv",
+      "side": "R"
+    },
+    "costa-v_R": {
+      "structureId": "costa-v",
+      "side": "R"
+    },
+    "costa-vi_R": {
+      "structureId": "costa-vi",
+      "side": "R"
+    },
+    "costa-vii_R": {
+      "structureId": "costa-vii",
+      "side": "R"
+    },
+    "costa-viii_R": {
+      "structureId": "costa-viii",
+      "side": "R"
+    },
+    "costa-ix_R": {
+      "structureId": "costa-ix",
+      "side": "R"
+    },
+    "costa-x_R": {
+      "structureId": "costa-x",
+      "side": "R"
+    },
+    "costa-xi_R": {
+      "structureId": "costa-xi",
+      "side": "R"
+    },
+    "costa-xii_R": {
+      "structureId": "costa-xii",
+      "side": "R"
+    },
+    "cartilago-costalis-i_R": {
+      "structureId": "cartilago-costalis-i",
+      "side": "R"
+    },
+    "cartilago-costalis-ii_R": {
+      "structureId": "cartilago-costalis-ii",
+      "side": "R"
+    },
+    "cartilago-costalis-iii_R": {
+      "structureId": "cartilago-costalis-iii",
+      "side": "R"
+    },
+    "cartilago-costalis-iv_R": {
+      "structureId": "cartilago-costalis-iv",
+      "side": "R"
+    },
+    "cartilago-costalis-v_R": {
+      "structureId": "cartilago-costalis-v",
+      "side": "R"
+    },
+    "cartilago-costalis-vi_R": {
+      "structureId": "cartilago-costalis-vi",
+      "side": "R"
+    },
+    "cartilago-costalis-vii_R": {
+      "structureId": "cartilago-costalis-vii",
+      "side": "R"
+    },
+    "vertebra-thoracica-i": {
+      "structureId": "vertebra-thoracica-i"
+    },
+    "vertebra-thoracica-ii": {
+      "structureId": "vertebra-thoracica-ii"
+    },
+    "vertebra-thoracica-iii": {
+      "structureId": "vertebra-thoracica-iii"
+    },
+    "vertebra-thoracica-iv": {
+      "structureId": "vertebra-thoracica-iv"
+    },
+    "vertebra-thoracica-v": {
+      "structureId": "vertebra-thoracica-v"
+    },
+    "vertebra-thoracica-vi": {
+      "structureId": "vertebra-thoracica-vi"
+    },
+    "vertebra-thoracica-vii": {
+      "structureId": "vertebra-thoracica-vii"
+    },
+    "vertebra-thoracica-viii": {
+      "structureId": "vertebra-thoracica-viii"
+    },
+    "vertebra-thoracica-ix": {
+      "structureId": "vertebra-thoracica-ix"
+    },
+    "vertebra-thoracica-x": {
+      "structureId": "vertebra-thoracica-x"
+    },
+    "vertebra-thoracica-xi": {
+      "structureId": "vertebra-thoracica-xi"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

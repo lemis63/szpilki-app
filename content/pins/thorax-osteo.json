@@ -1,0 +1,769 @@
+[
+  {
+    "id": "p3d.thorax-osteo.0001",
+    "kind": "3d",
+    "structureId": "manubrium-sterni",
+    "sectionId": "thorax-osteo",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "manubrium-sterni",
+      "point": [
+        0.0438,
+        0.1103,
+        0.0605
+      ],
+      "normal": [
+        -0.0117,
+        0.6783,
+        0.7347
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0423,
+        0.1974,
+        0.1548
+      ],
+      "target": [
+        0.0438,
+        0.1103,
+        0.0605
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0002",
+    "kind": "3d",
+    "structureId": "corpus-sterni",
+    "sectionId": "thorax-osteo",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "corpus-sterni",
+      "point": [
+        0.0439,
+        0.0422,
+        0.0921
+      ],
+      "normal": [
+        0.0009,
+        0.2343,
+        0.9722
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0441,
+        0.0877,
+        0.2807
+      ],
+      "target": [
+        0.0439,
+        0.0422,
+        0.0921
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0003",
+    "kind": "3d",
+    "structureId": "processus-xiphoideus",
+    "sectionId": "thorax-osteo",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "processus-xiphoideus",
+      "point": [
+        0.0439,
+        -0.0182,
+        0.1022
+      ],
+      "normal": [
+        0.1854,
+        -0.2746,
+        0.9435
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0606,
+        -0.0429,
+        0.1871
+      ],
+      "target": [
+        0.0439,
+        -0.0182,
+        0.1022
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0004",
+    "kind": "3d",
+    "structureId": "costa-i",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-i_R",
+      "point": [
+        -0.0034,
+        0.1542,
+        -0.0194
+      ],
+      "normal": [
+        0.7165,
+        -0.0135,
+        0.6975
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1093,
+        0.1521,
+        0.0903
+      ],
+      "target": [
+        -0.0034,
+        0.1542,
+        -0.0194
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0005",
+    "kind": "3d",
+    "structureId": "costa-ii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-ii_R",
+      "point": [
+        -0.0289,
+        0.1394,
+        -0.024
+      ],
+      "normal": [
+        0.859,
+        -0.3464,
+        0.377
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1845,
+        0.0533,
+        0.0697
+      ],
+      "target": [
+        -0.0289,
+        0.1394,
+        -0.024
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0006",
+    "kind": "3d",
+    "structureId": "costa-iii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-iii_R",
+      "point": [
+        -0.059,
+        0.0974,
+        0.0011
+      ],
+      "normal": [
+        -0.3823,
+        0.7451,
+        0.5465
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1705,
+        0.3147,
+        0.1605
+      ],
+      "target": [
+        -0.059,
+        0.0974,
+        0.0011
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0007",
+    "kind": "3d",
+    "structureId": "costa-iv",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-iv_R",
+      "point": [
+        -0.061,
+        0.08,
+        -0.0292
+      ],
+      "normal": [
+        0.9609,
+        -0.1322,
+        0.2432
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2612,
+        0.0357,
+        0.0523
+      ],
+      "target": [
+        -0.061,
+        0.08,
+        -0.0292
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0008",
+    "kind": "3d",
+    "structureId": "costa-v",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-v_R",
+      "point": [
+        -0.0671,
+        0.053,
+        -0.0447
+      ],
+      "normal": [
+        0.9526,
+        -0.0481,
+        0.3003
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2855,
+        0.0352,
+        0.0664
+      ],
+      "target": [
+        -0.0671,
+        0.053,
+        -0.0447
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0009",
+    "kind": "3d",
+    "structureId": "costa-vi",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-vi_R",
+      "point": [
+        -0.0728,
+        0.0185,
+        -0.0475
+      ],
+      "normal": [
+        0.9132,
+        -0.1254,
+        0.3877
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2809,
+        -0.0301,
+        0.1027
+      ],
+      "target": [
+        -0.0728,
+        0.0185,
+        -0.0475
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0010",
+    "kind": "3d",
+    "structureId": "costa-vii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-vii_R",
+      "point": [
+        -0.0701,
+        -0.0116,
+        -0.0598
+      ],
+      "normal": [
+        0.8597,
+        0.0933,
+        0.5022
+      ]
+    },
+    "camera": {
+      "position": [
+        0.257,
+        0.0239,
+        0.1313
+      ],
+      "target": [
+        -0.0701,
+        -0.0116,
+        -0.0598
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0011",
+    "kind": "3d",
+    "structureId": "costa-viii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-viii_R",
+      "point": [
+        -0.0626,
+        -0.041,
+        -0.0611
+      ],
+      "normal": [
+        0.8365,
+        0.1166,
+        0.5354
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2393,
+        0.0011,
+        0.1322
+      ],
+      "target": [
+        -0.0626,
+        -0.041,
+        -0.0611
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0012",
+    "kind": "3d",
+    "structureId": "costa-ix",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-ix_R",
+      "point": [
+        -0.0503,
+        -0.0675,
+        -0.0767
+      ],
+      "normal": [
+        0.647,
+        0.1902,
+        0.7384
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1613,
+        -0.0053,
+        0.1648
+      ],
+      "target": [
+        -0.0503,
+        -0.0675,
+        -0.0767
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0013",
+    "kind": "3d",
+    "structureId": "costa-x",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-x_R",
+      "point": [
+        -0.0384,
+        -0.0955,
+        -0.0813
+      ],
+      "normal": [
+        0.4283,
+        0.1808,
+        0.8854
+      ]
+    },
+    "camera": {
+      "position": [
+        0.092,
+        -0.0404,
+        0.1883
+      ],
+      "target": [
+        -0.0384,
+        -0.0955,
+        -0.0813
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0014",
+    "kind": "3d",
+    "structureId": "costa-xi",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-xi_R",
+      "point": [
+        -0.0345,
+        -0.1252,
+        -0.0717
+      ],
+      "normal": [
+        0.6122,
+        0.0618,
+        0.7883
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1186,
+        -0.1097,
+        0.1254
+      ],
+      "target": [
+        -0.0345,
+        -0.1252,
+        -0.0717
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0015",
+    "kind": "3d",
+    "structureId": "costa-xii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "costa-xii_R",
+      "point": [
+        -0.0034,
+        -0.133,
+        -0.0689
+      ],
+      "normal": [
+        -0.2391,
+        -0.393,
+        0.8879
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.043,
+        -0.1981,
+        0.0781
+      ],
+      "target": [
+        -0.0034,
+        -0.133,
+        -0.0689
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0016",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-i",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-i_R",
+      "point": [
+        0.0059,
+        0.1161,
+        0.0336
+      ],
+      "normal": [
+        -0.2041,
+        0.6502,
+        0.7318
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0125,
+        0.1746,
+        0.0995
+      ],
+      "target": [
+        0.0059,
+        0.1161,
+        0.0336
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0017",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-ii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-ii_R",
+      "point": [
+        0.0145,
+        0.0866,
+        0.0665
+      ],
+      "normal": [
+        -0.326,
+        0.3477,
+        0.8791
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0148,
+        0.1179,
+        0.1456
+      ],
+      "target": [
+        0.0145,
+        0.0866,
+        0.0665
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0018",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-iii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-iii_R",
+      "point": [
+        0.0119,
+        0.0587,
+        0.08
+      ],
+      "normal": [
+        -0.2474,
+        0.3102,
+        0.9179
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0104,
+        0.0866,
+        0.1626
+      ],
+      "target": [
+        0.0119,
+        0.0587,
+        0.08
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0019",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-iv",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-iv_R",
+      "point": [
+        0.0067,
+        0.0308,
+        0.0906
+      ],
+      "normal": [
+        -0.1068,
+        0.2971,
+        0.9489
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0029,
+        0.0575,
+        0.176
+      ],
+      "target": [
+        0.0067,
+        0.0308,
+        0.0906
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0020",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-v",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-v_R",
+      "point": [
+        -0.0062,
+        0.0009,
+        0.0983
+      ],
+      "normal": [
+        -0.3382,
+        0.7176,
+        0.6089
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0469,
+        0.0873,
+        0.1716
+      ],
+      "target": [
+        -0.0062,
+        0.0009,
+        0.0983
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0021",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-vi",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-vi_R",
+      "point": [
+        -0.0091,
+        -0.0301,
+        0.1039
+      ],
+      "normal": [
+        -0.3392,
+        0.469,
+        0.8154
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0617,
+        0.0426,
+        0.2304
+      ],
+      "target": [
+        -0.0091,
+        -0.0301,
+        0.1039
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.thorax-osteo.0022",
+    "kind": "3d",
+    "structureId": "cartilago-costalis-vii",
+    "sectionId": "thorax-osteo",
+    "side": "R",
+    "createdAt": "2026-11-29",
+    "modelId": "thorax-osteo",
+    "anchor": {
+      "mesh": "cartilago-costalis-vii_R",
+      "point": [
+        0.0136,
+        -0.048,
+        0.1059
+      ],
+      "normal": [
+        0.0856,
+        -0.1194,
+        0.9891
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0374,
+        -0.0812,
+        0.3806
+      ],
+      "target": [
+        0.0136,
+        -0.048,
+        0.1059
+      ],
+      "fov": 35
+    }
+  }
+]

@@ -218,6 +218,9 @@ describe('wholeBoneTargets', () => {
       'radius_R',
     ]);
   });
+  it('pomija meshe-oparcia z innych działów', () => {
+    expect(wholeBoneTargets(model, [], (id) => id !== 'radius')).toEqual(['humerus_R']);
+  });
 });
 
 describe('cechy ogólne działu', () => {

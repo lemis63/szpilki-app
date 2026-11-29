@@ -224,7 +224,8 @@ export function EditorPage() {
     ];
     const drafts: PinDraft[] = [];
     const missed: string[] = [];
-    for (const mesh of wholeBoneTargets(model, pins)) {
+    const inSection = (id: string) => Boolean(getStructure(id)?.sectionIds.includes(section.id));
+    for (const mesh of wholeBoneTargets(model, pins, inSection)) {
       const ref = model.meshes[mesh];
       const b = a.getMeshBounds(mesh);
       if (!ref || !b) continue;
@@ -250,6 +251,21 @@ export function EditorPage() {
           b.center[2] + d[2] * b.radius * 4,
         ];
         const h = a.raycastFrom(origin, b.center, mesh);
+        if (h && bestView(h.point, h.normal, mesh)?.visible) {
+          hit = h;
+          break;
+        }
+      }
+      // Drugi zapas: kość łukowata (żebro) — środek bryły leży w pustce, celujemy w punkt na samej kości.
+      const surface = hit ? null : a.getMeshSurfacePoint(mesh);
+      for (const d of surface ? dirs : []) {
+        if (!surface) break;
+        const origin: Vec3 = [
+          surface[0] + d[0] * b.radius * 4,
+          surface[1] + d[1] * b.radius * 4,
+          surface[2] + d[2] * b.radius * 4,
+        ];
+        const h = a.raycastFrom(origin, surface, mesh);
         if (h && bestView(h.point, h.normal, mesh)?.visible) {
           hit = h;
           break;

@@ -98,9 +98,9 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Viewer 3D: `src/three/ModelViewer.tsx` (kolory z tokenów, dekoder Draco z `/draco/` — `DRACO_DECODER_PATH`
   w `src/three/webgl.ts`; nigdy domyślny CDN z drei). Kod three.js trzymaj w trasach ładowanych leniwie.
 
-- Schematy: `src/core/content/schemas.ts` (źródło prawdy). Słownik `content/structures/ul-osteo.json` generuje
-  `tools/migrate/legacy-ul-osteo.ts` — poprawki nazw rób w skrypcie (tablice decyzji) i uruchom go ponownie,
-  albo edytuj JSON ręcznie i porzuć skrypt; nie mieszaj obu. Format plików `content/`: `JSON.stringify(…, 2)` (poza Prettierem).
+- Schematy: `src/core/content/schemas.ts` (źródło prawdy). Słowniki `content/structures/<dział>.json` generuje
+  `npx tsx tools/migrate/run.ts <dział>` z decyzji w `tools/migrate/chapters/<dział>.ts` — poprawki nazw rób w tych
+  tablicach decyzji i uruchom migrację ponownie, albo edytuj JSON ręcznie i porzuć skrypt; nie mieszaj obu. Format plików `content/`: `JSON.stringify(…, 2)` (poza Prettierem).
 - Każda zmiana w `content/` musi przejść `npm run content:check` (Zod + spójność: szpilka → struktura/mesh/model istnieją,
   unikalne ID, zgodny `contentHash` modelu).
 - Modele: `tools/pipeline` (Blender headless → `.glb`, potem gltf-transform: weld, **Draco**, walidacja nazw) —

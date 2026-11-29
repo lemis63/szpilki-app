@@ -12,6 +12,22 @@ export interface Bp3dModel {
   bones: BoneRow[];
 }
 
+const ORD_EN = [
+  'first',
+  'second',
+  'third',
+  'fourth',
+  'fifth',
+  'sixth',
+  'seventh',
+  'eighth',
+  'ninth',
+  'tenth',
+  'eleventh',
+  'twelfth',
+];
+const ROMAN_LC = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
+
 export const BP3D_MODELS: Record<string, Bp3dModel> = {
   'ul-osteo': {
     label: 'kości prawej kończyny górnej',
@@ -114,6 +130,27 @@ export const BP3D_MODELS: Record<string, Bp3dModel> = {
       ['vertebra-lumbalis-iv', 'fourth lumbar vertebra', 4000],
       ['vertebra-lumbalis-v', 'fifth lumbar vertebra', 4000],
       ['os-sacrum', 'sacrum', 6000],
+    ],
+  },
+  'thorax-osteo': {
+    label: 'prawe żebra i chrząstki żebrowe, mostek (3 części) i kręgi piersiowe jako oparcie',
+    bones: [
+      ['manubrium-sterni', 'manubrium', 4000],
+      ['corpus-sterni', 'body of sternum', 4000],
+      ['processus-xiphoideus', 'xiphoid process', 2000],
+      ...ORD_EN.map((ord, i): BoneRow => [`costa-${ROMAN_LC[i]}`, `right ${ord} rib`, 5000]),
+      // BodyParts3D ma osobne chrząstki tylko dla żeber I–VII (VIII–X łączą się z chrząstką VII).
+      ...ORD_EN.slice(0, 7).map((ord, i): BoneRow => [
+        `cartilago-costalis-${ROMAN_LC[i]}`,
+        `right ${ord} costal cartilage`,
+        2000,
+      ]),
+      // Kręgi piersiowe (struktury działu spine-osteo) — oparcie dla żeber, widać stawy żebrowo-kręgowe.
+      ...ORD_EN.map((ord, i): BoneRow => [
+        `vertebra-thoracica-${ROMAN_LC[i]}`,
+        `${ord} thoracic vertebra`,
+        2500,
+      ]),
     ],
   },
 };

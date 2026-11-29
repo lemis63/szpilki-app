@@ -1,0 +1,597 @@
+[
+  {
+    "id": "sternum",
+    "names": {
+      "pl": "Mostek",
+      "la": "Sternum",
+      "en": "Sternum"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA7485"
+    }
+  },
+  {
+    "id": "costa-i",
+    "names": {
+      "pl": "Żebro I",
+      "la": "Costa I",
+      "en": "First rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7857"
+    }
+  },
+  {
+    "id": "costa-ii",
+    "names": {
+      "pl": "Żebro II",
+      "la": "Costa II",
+      "en": "Second rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7882"
+    }
+  },
+  {
+    "id": "costa-iii",
+    "names": {
+      "pl": "Żebro III",
+      "la": "Costa III",
+      "en": "Third rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7909"
+    }
+  },
+  {
+    "id": "costa-iv",
+    "names": {
+      "pl": "Żebro IV",
+      "la": "Costa IV",
+      "en": "Fourth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7957"
+    }
+  },
+  {
+    "id": "costa-v",
+    "names": {
+      "pl": "Żebro V",
+      "la": "Costa V",
+      "en": "Fifth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8066"
+    }
+  },
+  {
+    "id": "costa-vi",
+    "names": {
+      "pl": "Żebro VI",
+      "la": "Costa VI",
+      "en": "Sixth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8175"
+    }
+  },
+  {
+    "id": "costa-vii",
+    "names": {
+      "pl": "Żebro VII",
+      "la": "Costa VII",
+      "en": "Seventh rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8229"
+    }
+  },
+  {
+    "id": "costa-viii",
+    "names": {
+      "pl": "Żebro VIII",
+      "la": "Costa VIII",
+      "en": "Eighth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8283"
+    }
+  },
+  {
+    "id": "costa-ix",
+    "names": {
+      "pl": "Żebro IX",
+      "la": "Costa IX",
+      "en": "Ninth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8364"
+    }
+  },
+  {
+    "id": "costa-x",
+    "names": {
+      "pl": "Żebro X",
+      "la": "Costa X",
+      "en": "Tenth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8445"
+    }
+  },
+  {
+    "id": "costa-xi",
+    "names": {
+      "pl": "Żebro XI",
+      "la": "Costa XI",
+      "en": "Eleventh rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8531"
+    }
+  },
+  {
+    "id": "costa-xii",
+    "names": {
+      "pl": "Żebro XII",
+      "la": "Costa XII",
+      "en": "Twelfth rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8533"
+    }
+  },
+  {
+    "id": "cartilago-costalis-i",
+    "names": {
+      "pl": "Chrząstka żebrowa I",
+      "la": "Cartilago costalis I",
+      "en": "First costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7875"
+    }
+  },
+  {
+    "id": "cartilago-costalis-ii",
+    "names": {
+      "pl": "Chrząstka żebrowa II",
+      "la": "Cartilago costalis II",
+      "en": "Second costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7886"
+    }
+  },
+  {
+    "id": "cartilago-costalis-iii",
+    "names": {
+      "pl": "Chrząstka żebrowa III",
+      "la": "Cartilago costalis III",
+      "en": "Third costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7913"
+    }
+  },
+  {
+    "id": "cartilago-costalis-iv",
+    "names": {
+      "pl": "Chrząstka żebrowa IV",
+      "la": "Cartilago costalis IV",
+      "en": "Fourth costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA7976"
+    }
+  },
+  {
+    "id": "cartilago-costalis-v",
+    "names": {
+      "pl": "Chrząstka żebrowa V",
+      "la": "Cartilago costalis V",
+      "en": "Fifth costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8070"
+    }
+  },
+  {
+    "id": "cartilago-costalis-vi",
+    "names": {
+      "pl": "Chrząstka żebrowa VI",
+      "la": "Cartilago costalis VI",
+      "en": "Sixth costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8194"
+    }
+  },
+  {
+    "id": "cartilago-costalis-vii",
+    "names": {
+      "pl": "Chrząstka żebrowa VII",
+      "la": "Cartilago costalis VII",
+      "en": "Seventh costal cartilage"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA8248"
+    }
+  },
+  {
+    "id": "manubrium-sterni",
+    "names": {
+      "pl": "Rękojeść mostka",
+      "la": "Manubrium sterni",
+      "en": "Manubrium of sternum"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "sternum",
+    "paired": false,
+    "refs": {
+      "fma": "FMA7486"
+    }
+  },
+  {
+    "id": "corpus-sterni",
+    "names": {
+      "pl": "Trzon mostka",
+      "la": "Corpus sterni",
+      "en": "Body of sternum"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "sternum",
+    "paired": false,
+    "refs": {
+      "fma": "FMA7487"
+    }
+  },
+  {
+    "id": "processus-xiphoideus",
+    "names": {
+      "pl": "Wyrostek mieczykowaty",
+      "la": "Processus xiphoideus",
+      "en": "Xiphoid process"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "sternum",
+    "paired": false,
+    "refs": {
+      "fma": "FMA7488"
+    }
+  },
+  {
+    "id": "apertura-thoracis-superior",
+    "names": {
+      "pl": "Otwór górny klatki piersiowej",
+      "la": "Apertura thoracis superior",
+      "en": "Superior thoracic aperture"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "apertura-thoracis-inferior",
+    "names": {
+      "pl": "Otwór dolny klatki piersiowej",
+      "la": "Apertura thoracis inferior",
+      "en": "Inferior thoracic aperture"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arcus-costalis",
+    "names": {
+      "pl": "Łuk żebrowy",
+      "la": "Arcus costalis",
+      "en": "Costal arch"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "incisura-jugularis-sterni",
+    "names": {
+      "pl": "Wcięcie szyjne mostka",
+      "la": "Incisura jugularis sterni",
+      "en": "Jugular notch of sternum"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "manubrium-sterni",
+    "paired": false
+  },
+  {
+    "id": "incisura-clavicularis-sterni",
+    "names": {
+      "pl": "Wcięcie obojczykowe mostka",
+      "la": "Incisura clavicularis sterni",
+      "en": "Clavicular notch"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "manubrium-sterni",
+    "paired": true
+  },
+  {
+    "id": "incisurae-costales-sterni",
+    "names": {
+      "pl": "Wcięcia żebrowe mostka",
+      "la": "Incisurae costales sterni",
+      "en": "Costal notches"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "sternum",
+    "paired": true
+  },
+  {
+    "id": "angulus-sternalis",
+    "names": {
+      "pl": "Kąt mostka",
+      "la": "Angulus sternalis",
+      "en": "Sternal angle"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "sternum",
+    "paired": false
+  },
+  {
+    "id": "os-costale",
+    "names": {
+      "pl": "Kość żebrowa",
+      "la": "Os costale",
+      "en": "Bony part of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-costae",
+    "names": {
+      "pl": "Głowa żebra",
+      "la": "Caput costae",
+      "en": "Head of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "crista-capitis-costae",
+    "names": {
+      "pl": "Grzebień głowy żebra",
+      "la": "Crista capitis costae",
+      "en": "Crest of head of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "facies-articularis-capitis-costae",
+    "names": {
+      "pl": "Powierzchnia stawowa głowy żebra",
+      "la": "Facies articularis capitis costae",
+      "en": "Articular facet of head of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "collum-costae",
+    "names": {
+      "pl": "Szyjka żebra",
+      "la": "Collum costae",
+      "en": "Neck of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "crista-colli-costae",
+    "names": {
+      "pl": "Grzebień szyjki żebra",
+      "la": "Crista colli costae",
+      "en": "Crest of neck of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberculum-costae",
+    "names": {
+      "pl": "Guzek żebra",
+      "la": "Tuberculum costae",
+      "en": "Tubercle of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-costae",
+    "names": {
+      "pl": "Trzon żebra",
+      "la": "Corpus costae",
+      "en": "Shaft of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-costae",
+    "names": {
+      "pl": "Bruzda żebra",
+      "la": "Sulcus costae",
+      "en": "Costal groove"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "angulus-costae",
+    "names": {
+      "pl": "Kąt żebra",
+      "la": "Angulus costae",
+      "en": "Angle of rib"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tuberculum-musculi-scaleni-anterioris",
+    "names": {
+      "pl": "Guzek m. pochyłego przedniego",
+      "la": "Tuberculum musculi scaleni anterioris",
+      "en": "Scalene tubercle"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "costa-i",
+    "paired": true
+  },
+  {
+    "id": "sulcus-arteriae-subclaviae",
+    "names": {
+      "pl": "Bruzda tętnicy podobojczykowej",
+      "la": "Sulcus arteriae subclaviae",
+      "en": "Groove for subclavian artery"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "costa-i",
+    "paired": true
+  },
+  {
+    "id": "sulcus-venae-subclaviae",
+    "names": {
+      "pl": "Bruzda żyły podobojczykowej",
+      "la": "Sulcus venae subclaviae",
+      "en": "Groove for subclavian vein"
+    },
+    "sectionIds": [
+      "thorax-osteo"
+    ],
+    "partOf": "costa-i",
+    "paired": true
+  }
+]

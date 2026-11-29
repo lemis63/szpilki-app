@@ -34,5 +34,17 @@
     ],
     "plateIds": [],
     "order": 3
+  },
+  {
+    "id": "thorax-osteo",
+    "names": {
+      "pl": "Osteologia klatki piersiowej",
+      "en": "Thoracic skeleton osteology"
+    },
+    "modelIds": [
+      "thorax-osteo"
+    ],
+    "plateIds": [],
+    "order": 4
   }
 ]

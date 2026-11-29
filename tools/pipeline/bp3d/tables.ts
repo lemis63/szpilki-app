@@ -4,7 +4,19 @@
 // Strona: pojęcie zawierające „right” (np. „right femur”, „navicular bone of right foot”) = jeden plik prawej kości; pojęcie ogólne z 2 plikami = wybór pliku po −X
 // (BodyParts3D: prawa strona ciała = −X, docs/pipeline.md).
 
-export type BoneRow = [structureId: string, fmaName: string, targetTriangles: number];
+export interface BoneRowOptions {
+  /** Pojęcie lewej kości — dodaje drugi mesh `<id>_L` (np. czaszka: obie kości ciemieniowe). */
+  left?: string;
+  /** Plik FJ do użycia, gdy pojęcie ma kilka plików (np. duplikaty). */
+  file?: string;
+}
+
+export type BoneRow = [
+  structureId: string,
+  fmaName: string,
+  targetTriangles: number,
+  options?: BoneRowOptions,
+];
 
 export interface Bp3dModel {
   /** Opis do komunikatów. */
@@ -130,6 +142,32 @@ export const BP3D_MODELS: Record<string, Bp3dModel> = {
       ['vertebra-lumbalis-iv', 'fourth lumbar vertebra', 4000],
       ['vertebra-lumbalis-v', 'fifth lumbar vertebra', 4000],
       ['os-sacrum', 'sacrum', 6000],
+    ],
+  },
+  'skull-osteo': {
+    label: 'kości czaszki (parzyste z obu stron) i kość gnykowa',
+    bones: [
+      ['os-frontale', 'frontal bone', 10000],
+      ['os-parietale', 'right parietal bone', 8000, { left: 'left parietal bone' }],
+      ['os-occipitale', 'occipital bone', 10000],
+      ['os-temporale', 'right temporal bone', 10000, { left: 'left temporal bone' }],
+      ['os-sphenoidale', 'sphenoid bone', 10000],
+      ['os-ethmoidale', 'ethmoid', 6000],
+      ['maxilla', 'right maxilla', 8000, { left: 'left maxilla' }],
+      ['os-zygomaticum', 'right zygomatic bone', 4000, { left: 'left zygomatic bone' }],
+      ['os-nasale', 'right nasal bone', 2000, { left: 'left nasal bone' }],
+      ['os-lacrimale', 'right lacrimal bone', 2000, { left: 'left lacrimal bone' }],
+      ['os-palatinum', 'right palatine bone', 3000, { left: 'left palatine bone' }],
+      [
+        'concha-nasalis-inferior',
+        'right inferior nasal concha',
+        3000,
+        { left: 'left inferior nasal concha' },
+      ],
+      ['vomer', 'vomer', 2000],
+      ['mandibula', 'mandible', 10000],
+      // Dwa pliki pojęcia to duplikaty (te same wymiary) — bierzemy jeden.
+      ['os-hyoideum', 'hyoid bone', 2000, { file: 'FJ3201' }],
     ],
   },
   'thorax-osteo': {

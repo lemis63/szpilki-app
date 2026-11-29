@@ -69,13 +69,25 @@ function centroidX(fileId: string): number {
   return sum / n;
 }
 
-const meshes = table.bones.map(([structureId, fmaName, targetTriangles]) => {
+type Mesh = {
+  name: string;
+  structureId: string;
+  side?: 'L' | 'R';
+  source: { file: string };
+  targetTriangles: number;
+};
+
+const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangles, opts]) => {
   const files = filesByName.get(fmaName);
   if (!files?.length) die(`Brak pojęcia „${fmaName}” w isa_element_parts.txt`);
   extract(files);
   let file: string;
   let side: 'R' | undefined = 'R';
-  if (/\bright\b/.test(fmaName)) {
+  if (opts?.file) {
+    if (!files.includes(opts.file)) die(`„${fmaName}”: nie ma pliku ${opts.file} (${files.join(', ')})`);
+    file = opts.file;
+    side = /\bright\b/.test(fmaName) ? 'R' : undefined;
+  } else if (/\bright\b/.test(fmaName)) {
     if (files.length !== 1) die(`„${fmaName}”: oczekiwano 1 pliku, jest ${files.length}`);
     file = files[0]!;
     if (centroidX(file) >= 0) die(`„${fmaName}” (${file}) leży po +X — sprzeczne z konwencją (prawa = −X)`);
@@ -91,13 +103,30 @@ const meshes = table.bones.map(([structureId, fmaName, targetTriangles]) => {
       die(`„${fmaName}”: nie da się jednoznacznie wybrać prawej strony (${files.join(', ')})`);
     file = right[0]!;
   }
-  return {
-    name: side ? `${structureId}_${side}` : structureId,
-    structureId,
-    ...(side ? { side } : {}),
-    source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
-    targetTriangles,
-  };
+  const out: Mesh[] = [
+    {
+      name: side ? `${structureId}_${side}` : structureId,
+      structureId,
+      ...(side ? { side } : {}),
+      source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
+      targetTriangles,
+    },
+  ];
+  if (opts?.left) {
+    const left = filesByName.get(opts.left);
+    if (left?.length !== 1) die(`„${opts.left}”: oczekiwano 1 pliku, jest ${left?.length ?? 0}`);
+    extract(left);
+    if (centroidX(left[0]!) <= 0)
+      die(`„${opts.left}” (${left[0]}) leży po −X — sprzeczne z konwencją (lewa = +X)`);
+    out.push({
+      name: `${structureId}_L`,
+      structureId,
+      side: 'L',
+      source: { file: `bodyparts3d/4.0/obj/${left[0]}.obj` },
+      targetTriangles,
+    });
+  }
+  return out;
 });
 
 const config = {

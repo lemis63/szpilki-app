@@ -47,8 +47,11 @@ export interface ViewerApi {
   flyTo(view: CameraView, instant?: boolean): void;
   /** Promień sfery otaczającej mesh o danej nazwie (0, gdy brak / model niezaładowany). */
   getMeshRadius(name: string): number;
-  /** Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inna kość). */
-  isPointVisible(view: CameraView, point: Vec3, mesh: string): boolean;
+  /**
+   * Czy z pozycji ujęcia punkt na meshu jest widoczny (nie zasłania go inna kość).
+   * `clearance` (m) — dodatkowo wolne „okno” tej szerokości wokół punktu (szpilka nie wystaje przez szczelinę).
+   */
+  isPointVisible(view: CameraView, point: Vec3, mesh: string, clearance?: number): boolean;
   /** Środek i promień sfery otaczającej mesh (null, gdy brak). */
   getMeshBounds(name: string): { center: Vec3; radius: number } | null;
   /** Środek i promień sfery otaczającej cały model (null, gdy model niezaładowany). */
@@ -58,6 +61,8 @@ export interface ViewerApi {
    * Dla kości łukowatych (żebro) środek bryły otaczającej leży w pustce — ten punkt zawsze jest na kości.
    */
   getMeshSurfacePoint(name: string): Vec3 | null;
+  /** Równomiernie rozłożone wierzchołki mesha (do szukania punktu, który dobrze widać — kości w głębi czaszki). */
+  getMeshSamplePoints(name: string, count: number): Vec3[];
   /** Pierwsze trafienie promienia z `origin` w stronę `target` (dowolny mesh modelu albo tylko `onlyMesh`). */
   raycastFrom(
     origin: Vec3,
@@ -270,6 +275,7 @@ function CameraRig({
   const tween = useRef<{ from: CameraView; to: CameraView; start: number } | null>(null);
 
   useImperativeHandle(apiRef, () => {
+    const bones = new Set(meshNames);
     const readView = (): CameraView => {
       const camera = get().camera as PerspectiveCamera;
       const controls = get().controls as OrbitControlsImpl | null;
@@ -315,6 +321,18 @@ function CameraRig({
         const sphere = box.getBoundingSphere(new Sphere());
         return { center: roundVec(sphere.center.toArray()), radius: sphere.radius };
       },
+      getMeshSamplePoints: (name, count) => {
+        const obj = get().scene.getObjectByName(name);
+        if (!(obj instanceof Mesh)) return [];
+        const pos = obj.geometry.getAttribute('position');
+        if (!pos) return [];
+        const step = Math.max(1, Math.floor(pos.count / count));
+        const v = new Vector3();
+        const out: Vec3[] = [];
+        for (let i = 0; i < pos.count; i += step)
+          out.push(roundVec(v.fromBufferAttribute(pos, i).applyMatrix4(obj.matrixWorld).toArray()));
+        return out;
+      },
       getMeshSurfacePoint: (name) => {
         const obj = get().scene.getObjectByName(name);
         if (!(obj instanceof Mesh)) return null;
@@ -351,15 +369,36 @@ function CameraRig({
           normal: roundVec(normal.toArray()),
         };
       },
-      isPointVisible: (view, point, mesh) => {
+      isPointVisible: (view, point, mesh, clearance = 0) => {
         const origin = new Vector3(...view.position);
         const target = new Vector3(...point);
-        const dist = origin.distanceTo(target);
-        visibilityRay.set(origin, target.sub(origin).normalize());
-        visibilityRay.far = dist + 0.01;
-        const first = visibilityRay.intersectObject(get().scene, true)[0];
+        const dir = target.clone().sub(origin);
+        const dist = dir.length();
+        dir.normalize();
+        // Tylko kości modelu (znaczniki szpilek w scenie nie zasłaniają).
+        const firstBoneHit = (to: Vector3) => {
+          visibilityRay.set(origin, to.clone().sub(origin).normalize());
+          visibilityRay.far = origin.distanceTo(to) + 0.01;
+          return visibilityRay.intersectObject(get().scene, true).find((h) => bones.has(h.object.name));
+        };
+        const first = firstBoneHit(target);
         // Pierwsze trafienie: ten mesh, w punkcie szpilki (±3 mm na niedokładność zapisanych współrzędnych).
-        return Boolean(first && first.object.name === mesh && first.distance >= dist - 0.003);
+        if (!(first && first.object.name === mesh && first.distance >= dist - 0.003)) return false;
+        if (clearance <= 0) return true;
+        // „Okno” wokół szpilki: promienie do 4 punktów obok (prostopadle do linii wzroku) nie mogą trafić w kość
+        // wyraźnie przed tymi punktami — inaczej szpilka wystaje tylko przez szczelinę albo chowa się w dołku.
+        const up = Math.abs(dir.y) > 0.9 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0);
+        const u = new Vector3().crossVectors(dir, up).normalize().multiplyScalar(clearance);
+        const v = new Vector3().crossVectors(dir, u).normalize().multiplyScalar(clearance);
+        return [u, u.clone().negate(), v, v.clone().negate()].every((off) => {
+          const p = target.clone().add(off);
+          const hit = firstBoneHit(p);
+          if (!hit) return true;
+          const d = origin.distanceTo(p);
+          // Inna kość: nic przed punktem. Ta sama kość: dopuszczamy pochyłą powierzchnię wokół szpilki,
+          // ale nie brzeg zagłębienia, w którym szpilka by się schowała.
+          return hit.distance >= d - (hit.object.name === mesh ? 1.5 * clearance : 0.004);
+        });
       },
     };
   }, [get, meshNames]);

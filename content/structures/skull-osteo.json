@@ -1,0 +1,227 @@
+[
+  {
+    "id": "os-frontale",
+    "names": {
+      "pl": "Kość czołowa",
+      "la": "Os frontale",
+      "en": "Frontal bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52734"
+    }
+  },
+  {
+    "id": "os-parietale",
+    "names": {
+      "pl": "Kość ciemieniowa",
+      "la": "Os parietale",
+      "en": "Parietal bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9613"
+    }
+  },
+  {
+    "id": "os-occipitale",
+    "names": {
+      "pl": "Kość potyliczna",
+      "la": "Os occipitale",
+      "en": "Occipital bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52735"
+    }
+  },
+  {
+    "id": "os-temporale",
+    "names": {
+      "pl": "Kość skroniowa",
+      "la": "Os temporale",
+      "en": "Temporal bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA52737"
+    }
+  },
+  {
+    "id": "os-sphenoidale",
+    "names": {
+      "pl": "Kość klinowa",
+      "la": "Os sphenoidale",
+      "en": "Sphenoid bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52736"
+    }
+  },
+  {
+    "id": "os-ethmoidale",
+    "names": {
+      "pl": "Kość sitowa",
+      "la": "Os ethmoidale",
+      "en": "Ethmoid bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52740"
+    }
+  },
+  {
+    "id": "maxilla",
+    "names": {
+      "pl": "Szczęka",
+      "la": "Maxilla",
+      "en": "Maxilla"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9711"
+    }
+  },
+  {
+    "id": "os-zygomaticum",
+    "names": {
+      "pl": "Kość jarzmowa",
+      "la": "Os zygomaticum",
+      "en": "Zygomatic bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA52747"
+    }
+  },
+  {
+    "id": "os-nasale",
+    "names": {
+      "pl": "Kość nosowa",
+      "la": "Os nasale",
+      "en": "Nasal bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA52745"
+    }
+  },
+  {
+    "id": "os-lacrimale",
+    "names": {
+      "pl": "Kość łzowa",
+      "la": "Os lacrimale",
+      "en": "Lacrimal bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA52741"
+    }
+  },
+  {
+    "id": "os-palatinum",
+    "names": {
+      "pl": "Kość podniebienna",
+      "la": "Os palatinum",
+      "en": "Palatine bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA52746"
+    }
+  },
+  {
+    "id": "concha-nasalis-inferior",
+    "names": {
+      "pl": "Małżowina nosowa dolna",
+      "la": "Concha nasalis inferior",
+      "en": "Inferior nasal concha"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA54736"
+    }
+  },
+  {
+    "id": "vomer",
+    "names": {
+      "pl": "Lemiesz",
+      "la": "Vomer",
+      "en": "Vomer"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA9710"
+    }
+  },
+  {
+    "id": "mandibula",
+    "names": {
+      "pl": "Żuchwa",
+      "la": "Mandibula",
+      "en": "Mandible"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52748"
+    }
+  },
+  {
+    "id": "os-hyoideum",
+    "names": {
+      "pl": "Kość gnykowa",
+      "la": "Os hyoideum",
+      "en": "Hyoid bone"
+    },
+    "sectionIds": [
+      "skull-osteo"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA52749"
+    }
+  }
+]

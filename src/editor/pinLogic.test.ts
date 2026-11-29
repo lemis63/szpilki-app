@@ -261,3 +261,17 @@ describe('wholeBonePins', () => {
     expect(wholeBonePins(model, pins).map((p) => p.id)).toEqual(['p3d.ul-osteo.0001']);
   });
 });
+
+describe('wholeBoneTargets — kości z obu stron', () => {
+  it('jedna szpilka na strukturę: pierwszy mesh (prawy)', () => {
+    const skull: Model3D = {
+      ...model,
+      meshes: {
+        'os-parietale_R': { structureId: 'os-parietale', side: 'R' },
+        'os-parietale_L': { structureId: 'os-parietale', side: 'L' },
+        vomer: { structureId: 'vomer' },
+      },
+    };
+    expect(wholeBoneTargets(skull, [])).toEqual(['os-parietale_R', 'vomer']);
+  });
+});

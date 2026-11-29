@@ -1,0 +1,95 @@
+{
+  "id": "skull-osteo",
+  "src": "/models/skull-osteo.glb",
+  "contentHash": "sha256-6f1d8cf70e2500f3021f8bc87a78d8b2137603dd967bc3d6cc6b94fbdd8f8762",
+  "meshes": {
+    "os-frontale": {
+      "structureId": "os-frontale"
+    },
+    "os-parietale_R": {
+      "structureId": "os-parietale",
+      "side": "R"
+    },
+    "os-parietale_L": {
+      "structureId": "os-parietale",
+      "side": "L"
+    },
+    "os-occipitale": {
+      "structureId": "os-occipitale"
+    },
+    "os-temporale_R": {
+      "structureId": "os-temporale",
+      "side": "R"
+    },
+    "os-temporale_L": {
+      "structureId": "os-temporale",
+      "side": "L"
+    },
+    "os-sphenoidale": {
+      "structureId": "os-sphenoidale"
+    },
+    "os-ethmoidale": {
+      "structureId": "os-ethmoidale"
+    },
+    "maxilla_R": {
+      "structureId": "maxilla",
+      "side": "R"
+    },
+    "maxilla_L": {
+      "structureId": "maxilla",
+      "side": "L"
+    },
+    "os-zygomaticum_R": {
+      "structureId": "os-zygomaticum",
+      "side": "R"
+    },
+    "os-zygomaticum_L": {
+      "structureId": "os-zygomaticum",
+      "side": "L"
+    },
+    "os-nasale_R": {
+      "structureId": "os-nasale",
+      "side": "R"
+    },
+    "os-nasale_L": {
+      "structureId": "os-nasale",
+      "side": "L"
+    },
+    "os-lacrimale_R": {
+      "structureId": "os-lacrimale",
+      "side": "R"
+    },
+    "os-lacrimale_L": {
+      "structureId": "os-lacrimale",
+      "side": "L"
+    },
+    "os-palatinum_R": {
+      "structureId": "os-palatinum",
+      "side": "R"
+    },
+    "os-palatinum_L": {
+      "structureId": "os-palatinum",
+      "side": "L"
+    },
+    "concha-nasalis-inferior_R": {
+      "structureId": "concha-nasalis-inferior",
+      "side": "R"
+    },
+    "concha-nasalis-inferior_L": {
+      "structureId": "concha-nasalis-inferior",
+      "side": "L"
+    },
+    "vomer": {
+      "structureId": "vomer"
+    },
+    "mandibula": {
+      "structureId": "mandibula"
+    },
+    "os-hyoideum": {
+      "structureId": "os-hyoideum"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

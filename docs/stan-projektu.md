@@ -19,15 +19,15 @@ Punkt startowy dla kolejnej sesji. Zasady pracy: `CLAUDE.md`; decyzje i dziennik
 | M6 | Nazwy własne pod uczelnię (PL/LA/EN, „własna”), „Zgłoś błąd” → Tally |
 | M7 | Trening: kolejka powtórek (pudełka Leitnera), zapis po każdej odpowiedzi |
 | UI | Redesign (2026-11-29): Ciemny OLED Mono / Jasny, dolny pasek Start · Atlas · Profil, Profil z postępami i „Powtórz trudne”, Ustawienia → Edytuj nazwy struktur |
-| Działy 3D | **ul-osteo** (kończyna górna, 114 struktur, 32 kości, 11 szpilek na cechach kości ramiennej) · **ll-osteo** (kończyna dolna + kość miedniczna, 184 struktury, 31 kości, 31 szpilek „cała kość”) · **spine-osteo** (kręgosłup, 83 struktury, 25 kości, 25 szpilek „cała kość”) · **thorax-osteo** (klatka piersiowa, 43 struktury, 22 kości/chrząstki + Th1–Th12 jako oparcie, 22 szpilki „cała kość”) |
+| Działy 3D | **ul-osteo** (kończyna górna, 114 struktur, 32 kości, 11 szpilek na cechach kości ramiennej) · **ll-osteo** (kończyna dolna + kość miedniczna, 184 struktury, 31 kości, 31 szpilek „cała kość”) · **spine-osteo** (kręgosłup, 83 struktury, 25 kości, 25 szpilek „cała kość”) · **thorax-osteo** (klatka piersiowa, 43 struktury, 22 kości/chrząstki + Th1–Th12 jako oparcie, 22 szpilki „cała kość”) · **skull-osteo** (czaszka, 15 kości, obie strony w modelu, 15 szpilek „cała kość”) |
 
 **Odłożone (decyzja autora):** M8 — plansze 2D. Priorytet: kolejne działy 3D.
 
 ## Następne kroki
 
-1. **Kolejny dział 3D** — kandydaci w starym projekcie: czaszka (`C:\anatomia\content\anatomia\...` — sprawdzić rozdział
-   i pokrycie w BodyParts3D: kości czaszki są osobnymi plikami?). Przepis: `docs/pipeline.md` („Nowy dział 3D”),
-   wzór decyzji: `tools/migrate/chapters/*.ts` (opcje `generic`, `unpaired`, `borrowFrom`).
+1. **Kolejny dział 3D** — rozdziały kostne starego projektu są wyczerpane. Kandydaci: cechy kości czaszki (słownik od zera)
+   albo pierwszy dział mięśni (kończyna dolna 223 / grzbiet 127 struktur w starym projekcie) — wymaga koloru mięśni,
+   kości jako tła i decyzji o warstwach. Przepis: `docs/pipeline.md` („Nowy dział 3D”).
 2. **Szpilki na cechach kości** we wszystkich działach — autor w `/editor` (dziś są głównie szpilki „cała kość”).
 3. **Test z 3–5 studentami** (Egzamin 3D) — aplikacja gotowa od M6.
 4. Później: M9 (wybór uczelni = paczki nazw, eksport/import JSON i kopii zapasowej, próg zaliczenia w Ustawieniach, reset), M10 (PWA offline, wydajność na starszym iPhonie,

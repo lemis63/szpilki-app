@@ -24,11 +24,13 @@ zmienić strukturę/ujęcie albo usunąć.
 
 Dział wybierasz listą u góry panelu (adres `/editor?section=<dział>`).
 **„Szkice: całe kości”** tworzy kolejkę szpilek „na całej kości” dla każdej kości modelu, która jeszcze takiej nie ma:
-punkt = pierwsze trafienie promienia w środek kości z kilku kierunków, ujęcie automatyczne (bez zasłonięcia).
+punkt = pierwsze trafienie promienia w środek kości z kilku kierunków, ujęcie automatyczne (bez zasłonięcia, z wolnym
+„oknem” wokół szpilki). Gdy tak się nie da (żebro, kość w głębi czaszki), punkt na samej kości albo próbki z całej
+powierzchni. Jedna szpilka na kość — przy kościach z obu stron prawa.
 **„Zapisz wszystkie”** zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice).
 
 **„Ujęcia z kontekstem”** przelicza ujęcia istniejących szpilek „na całej kości”: kamera dalej (skala całego modelu),
-patrzy pośrodku między szpilką a środkiem modelu — w kadrze są sąsiednie kości (np. żeby policzyć żebra). Szpilka,
+cel lekko przesunięty ku środkowi modelu (szpilka zostaje blisko środka kadru także na wąskim ekranie telefonu) — w kadrze są sąsiednie kości (np. żeby policzyć żebra). Szpilka,
 dla której żadne takie ujęcie nie pokazuje punktu, zostaje bez zmian. Szkice idą do kolejki: sprawdź (P) i „Zapisz wszystkie”.
 
 ## Import hotspotów

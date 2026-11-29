@@ -81,6 +81,8 @@ potrzebnych `FJ*.obj` do `4.0/obj/`, zapis `configs/<model>.json`. Potem `npm ru
 3) tabela kości w `bp3d/tables.ts`, 4) `bp3d-config.ts` + `npm run pipeline`, 5) `modelIds` działu, 6) szpilki w `/editor`
 („Szkice: całe kości” + szpilki na cechach). Kości-oparcia z innego działu (np. kręgi przy żebrach) mogą być w modelu —
 szkice „cała kość” obejmują tylko struktury z `sectionIds` danego działu.
+Wiersz tabeli może mieć opcje: `{ left: '<pojęcie lewej kości>' }` — drugi mesh `_L` (czaszka: obie strony),
+`{ file: 'FJ…' }` — wybór pliku, gdy pojęcie ma kilka (np. duplikaty kości gnykowej).
 
 Uwaga o jakości: `obj_99` = 99% redukcji wielokątów (jedyny poziom w wydaniu 4.0). Kości ręki mają 110–750 trójkątów,
 promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy

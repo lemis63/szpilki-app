@@ -84,9 +84,14 @@ export function wholeBoneTargets(
   const pinned = new Set(
     pins.filter((p): p is Pin3D => p.kind === '3d' && p.modelId === model.id).map((p) => p.structureId),
   );
-  return Object.entries(model.meshes)
-    .filter(([, ref]) => !pinned.has(ref.structureId) && inSection(ref.structureId))
-    .map(([mesh]) => mesh);
+  // Jedna szpilka na kość: przy kościach z obu stron (czaszka) bierzemy pierwszy mesh (prawy — kolejność z pipeline).
+  const out: string[] = [];
+  for (const [mesh, ref] of Object.entries(model.meshes)) {
+    if (pinned.has(ref.structureId) || !inSection(ref.structureId)) continue;
+    pinned.add(ref.structureId);
+    out.push(mesh);
+  }
+  return out;
 }
 
 /** Szpilki „na całej kości” w modelu: struktura szpilki = struktura mesha, na którym stoi. */

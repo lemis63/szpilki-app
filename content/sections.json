@@ -46,5 +46,17 @@
     ],
     "plateIds": [],
     "order": 4
+  },
+  {
+    "id": "skull-osteo",
+    "names": {
+      "pl": "Osteologia czaszki",
+      "en": "Skull osteology"
+    },
+    "modelIds": [
+      "skull-osteo"
+    ],
+    "plateIds": [],
+    "order": 5
   }
 ]

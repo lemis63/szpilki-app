@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import {
   autoViewCandidates,
+  clearanceFor,
   contextDistanceFor,
   contextViewCandidates,
   viewDistanceFor,
@@ -114,13 +115,9 @@ export function EditorPage() {
   const bestView = useCallback((point: Vec3, normal: Vec3, mesh: string) => {
     const a = api.current;
     if (!a) return null;
-    const candidates = autoViewCandidates(
-      point,
-      normal,
-      viewDistanceFor(a.getMeshRadius(mesh)),
-      a.getView().fov,
-    );
-    return chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh));
+    const distance = viewDistanceFor(a.getMeshRadius(mesh));
+    const candidates = autoViewCandidates(point, normal, distance, a.getView().fov);
+    return chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh, clearanceFor(distance)));
   }, []);
 
   const autoCapture = useCallback(() => {
@@ -244,7 +241,8 @@ export function EditorPage() {
           b.center[2] + d[2] * b.radius * 4,
         ];
         const h = a.raycastFrom(origin, b.center);
-        if (h?.mesh === mesh) {
+        // Punkt bierzemy tylko, gdy da się go dobrze pokazać (kości w głębi czaszki: szukamy kierunku z „oknem”).
+        if (h?.mesh === mesh && bestView(h.point, h.normal, mesh)?.visible) {
           hit = h;
           break;
         }
@@ -263,20 +261,27 @@ export function EditorPage() {
           break;
         }
       }
-      // Drugi zapas: kość łukowata (żebro) — środek bryły leży w pustce, celujemy w punkt na samej kości.
-      const surface = hit ? null : a.getMeshSurfacePoint(mesh);
-      for (const d of surface ? dirs : []) {
-        if (!surface) break;
-        const origin: Vec3 = [
-          surface[0] + d[0] * b.radius * 4,
-          surface[1] + d[1] * b.radius * 4,
-          surface[2] + d[2] * b.radius * 4,
-        ];
-        const h = a.raycastFrom(origin, surface, mesh);
-        if (h && bestView(h.point, h.normal, mesh)?.visible) {
-          hit = h;
-          break;
+      // Zapasy: punkt na samej kości (żebro — środek bryły leży w pustce), potem próbki z całej powierzchni
+      // (kość w głębi, np. klinowa w podstawie czaszki) — pierwszy punkt, który z któregoś kierunku dobrze widać.
+      const targets = hit
+        ? []
+        : [a.getMeshSurfacePoint(mesh), ...a.getMeshSamplePoints(mesh, 120)].filter(
+            (p): p is Vec3 => p !== null,
+          );
+      for (const target of targets) {
+        for (const d of dirs) {
+          const origin: Vec3 = [
+            target[0] + d[0] * b.radius * 4,
+            target[1] + d[1] * b.radius * 4,
+            target[2] + d[2] * b.radius * 4,
+          ];
+          const h = a.raycastFrom(origin, target, mesh);
+          if (h && bestView(h.point, h.normal, mesh)?.visible) {
+            hit = h;
+            break;
+          }
         }
+        if (hit) break;
       }
       if (!hit) {
         missed.push(mesh);
@@ -319,7 +324,9 @@ export function EditorPage() {
     for (const p of wholeBonePins(model, pins)) {
       const { point, normal, mesh } = p.anchor;
       const candidates = contextViewCandidates(point, normal, bounds.center, distance, a.getView().fov);
-      const best = chooseVisibleView(candidates, (v) => a.isPointVisible(v, point, mesh));
+      const best = chooseVisibleView(candidates, (v) =>
+        a.isPointVisible(v, point, mesh, clearanceFor(distance)),
+      );
       if (best?.visible) drafts.push({ ...draftFromPin(p), camera: best.view });
       else hidden.push(p.id);
     }

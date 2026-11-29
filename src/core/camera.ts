@@ -81,12 +81,17 @@ export function contextViewCandidates(
   distance: number,
   fov: number,
 ): CameraView[] {
-  const lookAt: Vec3 = [
-    (point[0] + modelCenter[0]) / 2,
-    (point[1] + modelCenter[1]) / 2,
-    (point[2] + modelCenter[2]) / 2,
+  // Przesunięcie celu ku środkowi modelu, ale najwyżej o MAX_CONTEXT_SHIFT × odległość: na wąskim pionowym
+  // ekranie telefonu poziomy kąt widzenia to ~16°, więc szpilka musi zostać blisko środka kadru.
+  const half: Vec3 = [
+    (modelCenter[0] - point[0]) / 2,
+    (modelCenter[1] - point[1]) / 2,
+    (modelCenter[2] - point[2]) / 2,
   ];
-  const off: Vec3 = [lookAt[0] - point[0], lookAt[1] - point[1], lookAt[2] - point[2]];
+  const len = Math.hypot(half[0], half[1], half[2]);
+  const k = len > 0 ? Math.min(1, (MAX_CONTEXT_SHIFT * distance) / len) : 0;
+  const off: Vec3 = [half[0] * k, half[1] * k, half[2] * k];
+  const lookAt: Vec3 = [point[0] + off[0], point[1] + off[1], point[2] + off[2]];
   return autoViewCandidates(point, normal, distance, fov).map((v) => ({
     position: roundVec([v.position[0] + off[0], v.position[1] + off[1], v.position[2] + off[2]]),
     target: roundVec(lookAt),
@@ -94,9 +99,20 @@ export function contextViewCandidates(
   }));
 }
 
+/** Maks. przesunięcie celu ujęcia „z kontekstem” względem szpilki, jako ułamek odległości kamery (≈ 5,7°). */
+export const MAX_CONTEXT_SHIFT = 0.1;
+
 /** Odległość ujęcia „z kontekstem” dla modelu o promieniu `modelRadius` (cała klatka / cała kończyna w kadrze). */
 export function contextDistanceFor(modelRadius: number): number {
   return Math.min(0.9, Math.max(0.2, modelRadius * 2.4));
+}
+
+/**
+ * Szerokość wolnego „okna” wokół szpilki przy sprawdzaniu widoczności (≈ 0,7° — kilka średnic znacznika szpilki):
+ * odrzuca ujęcia, w których szpilka wystaje tylko przez szczelinę między kośćmi.
+ */
+export function clearanceFor(distance: number): number {
+  return distance * 0.012;
 }
 
 /** Odległość ujęcia dla obiektu o promieniu `radius` (kości ręki bliżej, łopatka dalej). */

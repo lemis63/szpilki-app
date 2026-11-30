@@ -130,5 +130,17 @@
     ],
     "plateIds": [],
     "order": 11
+  },
+  {
+    "id": "abdominal-muscles",
+    "names": {
+      "pl": "Mięśnie brzucha",
+      "en": "Abdominal muscles"
+    },
+    "modelIds": [
+      "abdominal-muscles"
+    ],
+    "plateIds": [],
+    "order": 12
   }
 ]

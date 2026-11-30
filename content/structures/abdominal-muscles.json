@@ -1,0 +1,123 @@
+[
+  {
+    "id": "rectus-abdominis",
+    "names": {
+      "pl": "M. prosty brzucha",
+      "la": "Musculus rectus abdominis",
+      "en": "Rectus abdominis"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "obliquus-externus-abdominis",
+    "names": {
+      "pl": "M. skośny zewnętrzny brzucha",
+      "la": "Musculus obliquus externus abdominis",
+      "en": "External oblique"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "obliquus-internus-abdominis",
+    "names": {
+      "pl": "M. skośny wewnętrzny brzucha",
+      "la": "Musculus obliquus internus abdominis",
+      "en": "Internal oblique"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "transversus-abdominis",
+    "names": {
+      "pl": "M. poprzeczny brzucha",
+      "la": "Musculus transversus abdominis",
+      "en": "Transversus abdominis"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pyramidalis",
+    "names": {
+      "pl": "M. piramidowy",
+      "la": "Musculus pyramidalis",
+      "en": "Pyramidalis"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "quadratus-lumborum",
+    "names": {
+      "pl": "M. czworoboczny lędźwi",
+      "la": "Musculus quadratus lumborum",
+      "en": "Quadratus lumborum"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "linea-alba",
+    "names": {
+      "pl": "Kresa biała",
+      "la": "Linea alba",
+      "en": "Linea alba"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ligamentum-inguinale",
+    "names": {
+      "pl": "Więzadło pachwinowe",
+      "la": "Ligamentum inguinale",
+      "en": "Inguinal ligament"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vagina-musculi-recti-abdominis",
+    "names": {
+      "pl": "Pochewka mięśnia prostego brzucha",
+      "la": "Vagina musculi recti abdominis",
+      "en": "Rectus sheath"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "intersectiones-tendineae",
+    "names": {
+      "pl": "Smugi ścięgniste m. prostego brzucha",
+      "la": "Intersectiones tendineae musculi recti abdominis",
+      "en": "Tendinous intersections"
+    },
+    "sectionIds": [
+      "abdominal-muscles"
+    ],
+    "partOf": "rectus-abdominis",
+    "paired": true
+  }
+]

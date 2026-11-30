@@ -1,0 +1,288 @@
+[
+  {
+    "id": "p3d.abdominal-muscles.0001",
+    "kind": "3d",
+    "structureId": "rectus-abdominis",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "rectus-abdominis_R",
+      "point": [
+        -0.0191,
+        0.1572,
+        0.0974
+      ],
+      "normal": [
+        -0.1425,
+        0.2177,
+        0.9656
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1046,
+        0.2878,
+        0.6767
+      ],
+      "target": [
+        -0.0191,
+        0.1572,
+        0.0974
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.abdominal-muscles.0002",
+    "kind": "3d",
+    "structureId": "obliquus-externus-abdominis",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "obliquus-externus-abdominis_R",
+      "point": [
+        -0.0328,
+        -0.012,
+        0.0788
+      ],
+      "normal": [
+        -0.6167,
+        -0.0272,
+        0.7867
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4028,
+        -0.0283,
+        0.5508
+      ],
+      "target": [
+        -0.0328,
+        -0.012,
+        0.0788
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.abdominal-muscles.0003",
+    "kind": "3d",
+    "structureId": "obliquus-internus-abdominis",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "obliquus-internus-abdominis_R",
+      "point": [
+        -0.0183,
+        -0.0341,
+        0.0809
+      ],
+      "normal": [
+        -0.5547,
+        -0.2442,
+        0.7954
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3511,
+        -0.1806,
+        0.5581
+      ],
+      "target": [
+        -0.0183,
+        -0.0341,
+        0.0809
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "obliquus-externus-abdominis_R"
+    ]
+  },
+  {
+    "id": "p3d.abdominal-muscles.0005",
+    "kind": "3d",
+    "structureId": "pyramidalis",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "pyramidalis_R",
+      "point": [
+        0.0141,
+        -0.2211,
+        0.0382
+      ],
+      "normal": [
+        -0.1387,
+        -0.3627,
+        0.9215
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0035,
+        -0.3177,
+        0.1087
+      ],
+      "target": [
+        0.0141,
+        -0.2211,
+        0.0382
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.abdominal-muscles.0007",
+    "kind": "3d",
+    "structureId": "linea-alba",
+    "sectionId": "abdominal-muscles",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "linea-alba",
+      "point": [
+        0.0406,
+        -0.0024,
+        0.0892
+      ],
+      "normal": [
+        0.0503,
+        -0.048,
+        0.9976
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0708,
+        -0.0312,
+        0.6877
+      ],
+      "target": [
+        0.0406,
+        -0.0024,
+        0.0892
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.abdominal-muscles.0008",
+    "kind": "3d",
+    "structureId": "ligamentum-inguinale",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "ligamentum-inguinale_R",
+      "point": [
+        -0.0017,
+        -0.2207,
+        0.0368
+      ],
+      "normal": [
+        0.0845,
+        0.0437,
+        0.9955
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0178,
+        -0.2106,
+        0.2662
+      ],
+      "target": [
+        -0.0017,
+        -0.2207,
+        0.0368
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.abdominal-muscles.0009",
+    "kind": "3d",
+    "structureId": "transversus-abdominis",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "transversus-abdominis_R",
+      "point": [
+        -0.0591,
+        -0.0102,
+        0.0384
+      ],
+      "normal": [
+        -0.7877,
+        0.1766,
+        0.5902
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.5317,
+        0.0958,
+        0.3925
+      ],
+      "target": [
+        -0.0591,
+        -0.0102,
+        0.0384
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "obliquus-externus-abdominis_R",
+      "obliquus-internus-abdominis_R"
+    ]
+  },
+  {
+    "id": "p3d.abdominal-muscles.0010",
+    "kind": "3d",
+    "structureId": "quadratus-lumborum",
+    "sectionId": "abdominal-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "abdominal-muscles",
+    "anchor": {
+      "mesh": "quadratus-lumborum_R",
+      "point": [
+        -0.0004,
+        0.0311,
+        -0.0708
+      ],
+      "normal": [
+        -0.364,
+        0.1778,
+        0.9143
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0816,
+        0.2715,
+        0.1331
+      ],
+      "target": [
+        -0.0004,
+        0.0311,
+        -0.0708
+      ],
+      "fov": 35
+    }
+  }
+]

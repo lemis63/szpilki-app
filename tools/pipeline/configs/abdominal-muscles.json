@@ -1,0 +1,408 @@
+{
+  "modelId": "abdominal-muscles",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.03,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "corpus-sterni",
+      "structureId": "corpus-sterni",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Body of sternum"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "processus-xiphoideus",
+      "structureId": "processus-xiphoideus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Xiphoid process"
+        ]
+      },
+      "targetTriangles": 900,
+      "subdivide": 1
+    },
+    {
+      "name": "vertebra-thoracica-x",
+      "structureId": "vertebra-thoracica-x",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra T10"
+        ]
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-thoracica-xi",
+      "structureId": "vertebra-thoracica-xi",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra T11"
+        ]
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-thoracica-xii",
+      "structureId": "vertebra-thoracica-xii",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra T12"
+        ]
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-lumbalis-i",
+      "structureId": "vertebra-lumbalis-i",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L1"
+        ]
+      },
+      "targetTriangles": 1800
+    },
+    {
+      "name": "vertebra-lumbalis-ii",
+      "structureId": "vertebra-lumbalis-ii",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L2"
+        ]
+      },
+      "targetTriangles": 1800
+    },
+    {
+      "name": "vertebra-lumbalis-iii",
+      "structureId": "vertebra-lumbalis-iii",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L3"
+        ]
+      },
+      "targetTriangles": 1800
+    },
+    {
+      "name": "vertebra-lumbalis-iv",
+      "structureId": "vertebra-lumbalis-iv",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L4"
+        ]
+      },
+      "targetTriangles": 1800
+    },
+    {
+      "name": "vertebra-lumbalis-v",
+      "structureId": "vertebra-lumbalis-v",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L5"
+        ]
+      },
+      "targetTriangles": 1800
+    },
+    {
+      "name": "os-sacrum",
+      "structureId": "os-sacrum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sacrum"
+        ]
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "os-coccygis",
+      "structureId": "os-coccygis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Coccyx"
+        ]
+      },
+      "targetTriangles": 1166,
+      "subdivide": 1
+    },
+    {
+      "name": "os-coxae_R",
+      "structureId": "os-coxae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hip bone.r"
+        ]
+      },
+      "targetTriangles": 3788,
+      "subdivide": 1
+    },
+    {
+      "name": "costa-v_R",
+      "structureId": "costa-v",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fifth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-vi_R",
+      "structureId": "costa-vi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sixth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-vii_R",
+      "structureId": "costa-vii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Seventh rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-viii_R",
+      "structureId": "costa-viii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Eighth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-ix_R",
+      "structureId": "costa-ix",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ninth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-x_R",
+      "structureId": "costa-x",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tenth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-xi_R",
+      "structureId": "costa-xi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Eleventh rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "costa-xii_R",
+      "structureId": "costa-xii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Twelfth rib.r"
+        ]
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "cartilago-costalis-v_R",
+      "structureId": "cartilago-costalis-v",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costal cartilage of fifth rib.r"
+        ]
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "cartilago-costalis-vi_R",
+      "structureId": "cartilago-costalis-vi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costal cartilage of sixth rib.r"
+        ]
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "cartilago-costalis-vii_R",
+      "structureId": "cartilago-costalis-vii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costal cartilage of seventh rib.r"
+        ]
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "rectus-abdominis_R",
+      "structureId": "rectus-abdominis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Rectus abdominis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 12000
+    },
+    {
+      "name": "obliquus-externus-abdominis_R",
+      "structureId": "obliquus-externus-abdominis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "External abdominal oblique muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 15000
+    },
+    {
+      "name": "obliquus-internus-abdominis_R",
+      "structureId": "obliquus-internus-abdominis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Internal abdominal oblique muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 15000
+    },
+    {
+      "name": "transversus-abdominis_R",
+      "structureId": "transversus-abdominis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transversus abdominis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 15000
+    },
+    {
+      "name": "pyramidalis_R",
+      "structureId": "pyramidalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pyramidalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1112,
+      "subdivide": 1
+    },
+    {
+      "name": "quadratus-lumborum_R",
+      "structureId": "quadratus-lumborum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Quadratus lumborum muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2832,
+      "subdivide": 1
+    },
+    {
+      "name": "linea-alba",
+      "structureId": "linea-alba",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Linea alba"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 338,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-inguinale_R",
+      "structureId": "ligamentum-inguinale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inguinal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 1056,
+      "subdivide": 1
+    }
+  ]
+}

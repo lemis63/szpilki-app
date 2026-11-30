@@ -314,5 +314,11 @@ describe('viewOnSide', () => {
     expect(viewOnSide(at(1, 0), [0, 0, 0], 'right-front')).toBe(false);
     expect(viewOnSide(at(0, -1), [0, 0, 0], 'right-front')).toBe(false);
     expect(viewOnSide(at(-0.6, -0.6), [0, 0, 0], 'right-front')).toBe(false);
+    const steep = {
+      position: [0, -1, 0.3] as [number, number, number],
+      target: [0, 0, 0] as [number, number, number],
+      fov: 35,
+    };
+    expect(viewOnSide(steep, [0, 0, 0], 'right-front')).toBe(false);
   });
 });

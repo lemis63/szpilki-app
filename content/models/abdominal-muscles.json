@@ -1,0 +1,134 @@
+{
+  "id": "abdominal-muscles",
+  "src": "/models/abdominal-muscles.glb",
+  "contentHash": "sha256-cab3c96948cbec5043f01c24ca6e55a69f7ed577af3cdcf2f69e32da4b5f6049",
+  "meshes": {
+    "corpus-sterni": {
+      "structureId": "corpus-sterni"
+    },
+    "processus-xiphoideus": {
+      "structureId": "processus-xiphoideus"
+    },
+    "vertebra-thoracica-x": {
+      "structureId": "vertebra-thoracica-x"
+    },
+    "vertebra-thoracica-xi": {
+      "structureId": "vertebra-thoracica-xi"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    },
+    "vertebra-lumbalis-i": {
+      "structureId": "vertebra-lumbalis-i"
+    },
+    "vertebra-lumbalis-ii": {
+      "structureId": "vertebra-lumbalis-ii"
+    },
+    "vertebra-lumbalis-iii": {
+      "structureId": "vertebra-lumbalis-iii"
+    },
+    "vertebra-lumbalis-iv": {
+      "structureId": "vertebra-lumbalis-iv"
+    },
+    "vertebra-lumbalis-v": {
+      "structureId": "vertebra-lumbalis-v"
+    },
+    "os-sacrum": {
+      "structureId": "os-sacrum"
+    },
+    "os-coccygis": {
+      "structureId": "os-coccygis"
+    },
+    "os-coxae_R": {
+      "structureId": "os-coxae",
+      "side": "R"
+    },
+    "costa-v_R": {
+      "structureId": "costa-v",
+      "side": "R"
+    },
+    "costa-vi_R": {
+      "structureId": "costa-vi",
+      "side": "R"
+    },
+    "costa-vii_R": {
+      "structureId": "costa-vii",
+      "side": "R"
+    },
+    "costa-viii_R": {
+      "structureId": "costa-viii",
+      "side": "R"
+    },
+    "costa-ix_R": {
+      "structureId": "costa-ix",
+      "side": "R"
+    },
+    "costa-x_R": {
+      "structureId": "costa-x",
+      "side": "R"
+    },
+    "costa-xi_R": {
+      "structureId": "costa-xi",
+      "side": "R"
+    },
+    "costa-xii_R": {
+      "structureId": "costa-xii",
+      "side": "R"
+    },
+    "cartilago-costalis-v_R": {
+      "structureId": "cartilago-costalis-v",
+      "side": "R"
+    },
+    "cartilago-costalis-vi_R": {
+      "structureId": "cartilago-costalis-vi",
+      "side": "R"
+    },
+    "cartilago-costalis-vii_R": {
+      "structureId": "cartilago-costalis-vii",
+      "side": "R"
+    },
+    "rectus-abdominis_R": {
+      "structureId": "rectus-abdominis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obliquus-externus-abdominis_R": {
+      "structureId": "obliquus-externus-abdominis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obliquus-internus-abdominis_R": {
+      "structureId": "obliquus-internus-abdominis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "transversus-abdominis_R": {
+      "structureId": "transversus-abdominis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pyramidalis_R": {
+      "structureId": "pyramidalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "quadratus-lumborum_R": {
+      "structureId": "quadratus-lumborum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "linea-alba": {
+      "structureId": "linea-alba",
+      "tissue": "ligament"
+    },
+    "ligamentum-inguinale_R": {
+      "structureId": "ligamentum-inguinale",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

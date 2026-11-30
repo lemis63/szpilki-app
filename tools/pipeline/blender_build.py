@@ -208,8 +208,13 @@ def process_mesh(spec, imp, material):
     return obj, {"name": spec["name"], "trianglesSource": before, "triangles": after}
 
 
-def bake_ao(objs, distance):
-    """Okluzja otoczenia (Cycles) → atrybut koloru wierzchołków „AO” (eksport jako COLOR_0)."""
+def bake_ao(objs, soft, distance):
+    """
+    Okluzja otoczenia (Cycles) → atrybut koloru wierzchołków „AO” (eksport jako COLOR_0).
+    Tkanki miękkie (mięśnie, więzadła) można chować przy szpilkach i w Atlasie, więc nie rzucają cienia na inne struktury:
+    kości pieczemy razem (same kości), a każdą tkankę miękką osobno — z samą sobą i kośćmi.
+    Inaczej mięsień głęboki po schowaniu powierzchownego byłby prawie czarny.
+    """
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
@@ -221,9 +226,23 @@ def bake_ao(objs, distance):
         o.hide_render = False  # Z-Anatomy: część obiektów ma wyłączone renderowanie
         attr = o.data.color_attributes.new(name="AO", type="BYTE_COLOR", domain="POINT")
         o.data.color_attributes.active_color = attr
-    select_only(objs)
-    bpy.ops.object.bake(type="AO", target="VERTEX_COLORS", use_clear=True)
-    log(f"AO wypalone ({len(objs)} meshy, zasięg {distance} m)")
+    bones = [o for o in objs if o.name not in soft]
+
+    def bake(targets):
+        visible = set(targets) | set(bones)
+        for o in objs:
+            o.hide_render = o not in visible
+        select_only(targets)
+        bpy.ops.object.bake(type="AO", target="VERTEX_COLORS", use_clear=True)
+
+    if bones:
+        bake(bones)
+    for o in objs:
+        if o.name in soft:
+            bake([o])
+    for o in objs:
+        o.hide_render = False
+    log(f"AO wypalone ({len(bones)} kości razem, {len(soft)} tkanek miękkich osobno; zasięg {distance} m)")
 
 
 def center_all(objs):
@@ -258,7 +277,8 @@ def main():
 
     size = center_all(objs) if job["center"] == "bounds" else None
     if job.get("bakeAO"):
-        bake_ao(objs, job.get("aoDistance", 0.02))
+        soft = {spec["name"] for spec in job["meshes"] if spec.get("soft")}
+        bake_ao(objs, soft, job.get("aoDistance", 0.02))
 
     select_only(objs)
     extra = {"export_vertex_color": "ACTIVE"} if job.get("bakeAO") else {}

@@ -114,4 +114,5 @@ curl.exe -L -o tools/pipeline/sources/z-anatomy/download/Z-Anatomy.zip "https://
 - Każdy model z Z-Anatomy ma `sourceIds: ['z-anatomy', 'bodyparts3d']`; zmodyfikowane `.glb` publikujemy na CC BY-SA.
 - Siatki Z-Anatomy są kanciaste: `subdivide: 1` przy meshu (wygładzenie, ×4 trójkąty), a `bakeAO: true` (+ `aoDistance`)
   w konfiguracji modelu wypala w Cycles okluzję otoczenia do kolorów wierzchołków (`COLOR_0`) — cienie w szczelinach
-  bez kosztu na telefonie. Viewer mnoży kolor tkanki przez te kolory.
+  bez kosztu na telefonie. Viewer mnoży kolor tkanki przez te kolory. Kości pieczone razem, każda tkanka miękka osobno
+  (z sobą i kośćmi) — można ją chować, więc nie może przyciemniać tego, co leży pod nią.

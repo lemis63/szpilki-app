@@ -107,7 +107,9 @@ export function viewOnSide(view: CameraView, point: Vec3, side: ViewSide): boole
   const d = [view.position[0] - point[0], view.position[1] - point[1], view.position[2] - point[2]];
   const z = d[2]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
   const x = d[0]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
-  if (side === 'right-front') return x < 0.2 && z > -0.2 && (z > 0.2 || x < -0.3);
+  const y = d[1]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
+  // right-front: bez ujęć prawie pionowych (z góry / od dołu przez miednicę lub klatkę).
+  if (side === 'right-front') return x < 0.2 && z > -0.2 && Math.abs(y) < 0.8 && (z > 0.2 || x < -0.3);
   return side === 'posterior' ? z < -0.3 : z > 0.3;
 }
 

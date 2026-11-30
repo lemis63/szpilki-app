@@ -123,6 +123,7 @@ async function main() {
       targetTriangles: m.targetTriangles,
       mirrorX: m.mirrorX,
       subdivide: m.subdivide,
+      soft: Boolean(m.tissue && m.tissue !== 'bone'),
     };
   });
 

@@ -247,7 +247,21 @@ function LoadedModel({
     }),
     [colors],
   );
+  // Wersje z cieniem wypalonym w pipeline (kolory wierzchołków = okluzja otoczenia, mnoży kolor tkanki).
+  const shaded = useMemo(() => {
+    const withAO = (m: MeshStandardMaterial) => {
+      const c = m.clone();
+      c.vertexColors = true;
+      return c;
+    };
+    return {
+      bone: withAO(materials.bone),
+      muscle: withAO(materials.muscle),
+      ligament: withAO(materials.ligament),
+    };
+  }, [materials]);
   useEffect(() => () => Object.values(materials).forEach((m) => m.dispose()), [materials]);
+  useEffect(() => () => Object.values(shaded).forEach((m) => m.dispose()), [shaded]);
 
   // Kolorowanie meshy: wybrany → highlight, mięśnie → kolor mięśni, pozostałe → kość.
   // Ukryte meshe (szpilka na mięśniu głębokim chowa powierzchowne) — visible = false.
@@ -256,18 +270,19 @@ function LoadedModel({
     scene.traverse((obj) => {
       if (!(obj instanceof Mesh)) return;
       const tissue = model.meshes[obj.name]?.tissue;
+      const set = obj.geometry.getAttribute('color') ? shaded : materials;
       obj.material =
         obj.name === selectedMesh
           ? materials.highlight
           : tissue === 'muscle'
-            ? materials.muscle
+            ? set.muscle
             : tissue === 'ligament'
-              ? materials.ligament
-              : materials.bone;
+              ? set.ligament
+              : set.bone;
       obj.visible = !hidden.has(obj.name);
     });
     invalidate();
-  }, [scene, selectedMesh, materials, invalidate, model, hiddenMeshes]);
+  }, [scene, selectedMesh, materials, shaded, invalidate, model, hiddenMeshes]);
 
   return <primitive object={scene} />;
 }

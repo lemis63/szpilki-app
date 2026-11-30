@@ -26,7 +26,8 @@
           "Femur.r"
         ]
       },
-      "targetTriangles": 4000
+      "targetTriangles": 4000,
+      "subdivide": 1
     },
     {
       "name": "tibia_R",
@@ -38,7 +39,8 @@
           "Tibia.r"
         ]
       },
-      "targetTriangles": 2000
+      "targetTriangles": 2000,
+      "subdivide": 1
     },
     {
       "name": "fibula_R",
@@ -50,7 +52,8 @@
           "Fibula.r"
         ]
       },
-      "targetTriangles": 1500
+      "targetTriangles": 1500,
+      "subdivide": 1
     },
     {
       "name": "patella_R",
@@ -62,7 +65,8 @@
           "Patella.r"
         ]
       },
-      "targetTriangles": 1000
+      "targetTriangles": 1000,
+      "subdivide": 1
     },
     {
       "name": "meniscus-medialis_R",
@@ -75,7 +79,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "meniscus-lateralis_R",
@@ -88,7 +93,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-transversum-genus_R",
@@ -101,7 +107,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-cruciatum-anterius_R",
@@ -114,7 +121,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-cruciatum-posterius_R",
@@ -127,7 +135,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-patellae_R",
@@ -140,7 +149,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "retinaculum-patellae-mediale_R",
@@ -153,7 +163,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "retinaculum-patellae-laterale_R",
@@ -166,7 +177,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-collaterale-fibulare_R",
@@ -179,7 +191,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-collaterale-tibiale_R",
@@ -193,7 +206,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-popliteum-obliquum_R",
@@ -206,7 +220,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-popliteum-arcuatum_R",
@@ -219,7 +234,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-capitis-fibulae-anterius_R",
@@ -232,7 +248,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-capitis-fibulae-posterius_R",
@@ -245,7 +262,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "ligamentum-popliteofibulare_R",
@@ -258,7 +276,8 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     },
     {
       "name": "capsula-articularis-genus_R",
@@ -271,7 +290,10 @@
         ]
       },
       "tissue": "ligament",
-      "targetTriangles": 5000
+      "targetTriangles": 5000,
+      "subdivide": 1
     }
-  ]
+  ],
+  "bakeAO": true,
+  "aoDistance": 0.015
 }

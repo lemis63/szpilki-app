@@ -187,6 +187,16 @@ def process_mesh(spec, imp, material):
         mod.ratio = target / before
         mod.use_collapse_triangulate = True
         bpy.ops.object.modifier_apply(modifier=mod.name)
+    levels = spec.get("subdivide") or 0
+    if levels:
+        mod = obj.modifiers.new("subdivide", "SUBSURF")
+        mod.levels = levels
+        mod.render_levels = levels
+        bpy.ops.object.modifier_apply(modifier=mod.name)
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action="SELECT")
+        bpy.ops.mesh.quads_convert_to_tris()
+        bpy.ops.object.mode_set(mode="OBJECT")
     after = triangle_count(obj)
 
     bpy.ops.object.shade_smooth()
@@ -196,6 +206,24 @@ def process_mesh(spec, imp, material):
     obj.data.materials.append(material)
     log(f"{spec['name']}: {before} → {after} trójkątów")
     return obj, {"name": spec["name"], "trianglesSource": before, "triangles": after}
+
+
+def bake_ao(objs, distance):
+    """Okluzja otoczenia (Cycles) → atrybut koloru wierzchołków „AO” (eksport jako COLOR_0)."""
+    scene = bpy.context.scene
+    scene.render.engine = "CYCLES"
+    scene.cycles.device = "CPU"
+    scene.cycles.samples = 64
+    if scene.world is None:
+        scene.world = bpy.data.worlds.new("World")
+    scene.world.light_settings.distance = distance
+    for o in objs:
+        o.hide_render = False  # Z-Anatomy: część obiektów ma wyłączone renderowanie
+        attr = o.data.color_attributes.new(name="AO", type="BYTE_COLOR", domain="POINT")
+        o.data.color_attributes.active_color = attr
+    select_only(objs)
+    bpy.ops.object.bake(type="AO", target="VERTEX_COLORS", use_clear=True)
+    log(f"AO wypalone ({len(objs)} meshy, zasięg {distance} m)")
 
 
 def center_all(objs):
@@ -229,9 +257,13 @@ def main():
         stats.append(info)
 
     size = center_all(objs) if job["center"] == "bounds" else None
+    if job.get("bakeAO"):
+        bake_ao(objs, job.get("aoDistance", 0.02))
 
     select_only(objs)
+    extra = {"export_vertex_color": "ACTIVE"} if job.get("bakeAO") else {}
     bpy.ops.export_scene.gltf(
+        **extra,
         filepath=job["output"],
         export_format="GLB",
         use_selection=True,

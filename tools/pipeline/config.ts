@@ -25,6 +25,8 @@ export const meshJob = z.strictObject({
   tissue: z.enum(['bone', 'muscle', 'ligament']).optional(),
   /** Docelowa liczba trójkątów po decymacji (jeśli źródło ma mniej — bez zmian). */
   targetTriangles: z.number().int().min(100),
+  /** Poziomy wygładzenia (Catmull-Clark) po decymacji — kanciaste siatki źródła (Z-Anatomy); ×4 trójkąty na poziom. */
+  subdivide: z.number().int().min(0).max(2).default(0),
   /** Odbicie lustrzane w osi X (np. lewa kość z prawej). */
   mirrorX: z.boolean().default(false),
 });
@@ -44,6 +46,12 @@ export const pipelineConfig = z
     }),
     /** "bounds": środek prostopadłościanu otaczającego całego modelu → (0,0,0). */
     center: z.enum(['bounds', 'none']).default('bounds'),
+    /**
+     * Wypalenie okluzji otoczenia (Cycles) do kolorów wierzchołków: zagłębienia i szczeliny między strukturami ciemniejsze,
+     * bez kosztu w czasie rysowania (iPhone). aoDistance — zasięg cienia w metrach.
+     */
+    bakeAO: z.boolean().default(false),
+    aoDistance: z.number().positive().max(0.2).default(0.02),
     budget: z.strictObject({
       maxTriangles: z.number().int().positive().default(300_000),
       maxBytes: z

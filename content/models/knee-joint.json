@@ -1,7 +1,7 @@
 {
   "id": "knee-joint",
   "src": "/models/knee-joint.glb",
-  "contentHash": "sha256-890af2fb50a8d282c55e26484201c63976d58e8d57476f6223f7460cf9f4f853",
+  "contentHash": "sha256-91f0231e5a44f8cac1d8b39614e7632d34d6bdbf7bd5ec5fb5b8c64327d9b59b",
   "meshes": {
     "femur_R": {
       "structureId": "femur",

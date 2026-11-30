@@ -112,3 +112,6 @@ curl.exe -L -o tools/pipeline/sources/z-anatomy/download/Z-Anatomy.zip "https://
 - Import `.blend` stosuje modyfikatory (więzadła = kilka trójkątów + wygładzanie i pogrubienie) i odpina obiekty
   od grup Z-Anatomy z zachowaniem położenia.
 - Każdy model z Z-Anatomy ma `sourceIds: ['z-anatomy', 'bodyparts3d']`; zmodyfikowane `.glb` publikujemy na CC BY-SA.
+- Siatki Z-Anatomy są kanciaste: `subdivide: 1` przy meshu (wygładzenie, ×4 trójkąty), a `bakeAO: true` (+ `aoDistance`)
+  w konfiguracji modelu wypala w Cycles okluzję otoczenia do kolorów wierzchołków (`COLOR_0`) — cienie w szczelinach
+  bez kosztu na telefonie. Viewer mnoży kolor tkanki przez te kolory.

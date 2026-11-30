@@ -122,6 +122,7 @@ async function main() {
       half: m.source.half ?? null,
       targetTriangles: m.targetTriangles,
       mirrorX: m.mirrorX,
+      subdivide: m.subdivide,
     };
   });
 
@@ -129,6 +130,8 @@ async function main() {
   const job = {
     import: cfg.import,
     center: cfg.center,
+    bakeAO: cfg.bakeAO,
+    aoDistance: cfg.aoDistance,
     meshes,
     output: join(tmp, 'raw.glb'),
     report: join(tmp, 'report.json'),

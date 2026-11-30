@@ -1,0 +1,282 @@
+{
+  "id": "thorax-muscles",
+  "src": "/models/thorax-muscles.glb",
+  "contentHash": "sha256-a9e16189c73a051ed390ab776345b7b443f50791833256f865e7984b302f1fef",
+  "meshes": {
+    "manubrium-sterni": {
+      "structureId": "manubrium-sterni"
+    },
+    "corpus-sterni": {
+      "structureId": "corpus-sterni"
+    },
+    "processus-xiphoideus": {
+      "structureId": "processus-xiphoideus"
+    },
+    "costa-i_R": {
+      "structureId": "costa-i",
+      "side": "R"
+    },
+    "costa-i_L": {
+      "structureId": "costa-i",
+      "side": "L"
+    },
+    "costa-ii_R": {
+      "structureId": "costa-ii",
+      "side": "R"
+    },
+    "costa-ii_L": {
+      "structureId": "costa-ii",
+      "side": "L"
+    },
+    "costa-iii_R": {
+      "structureId": "costa-iii",
+      "side": "R"
+    },
+    "costa-iii_L": {
+      "structureId": "costa-iii",
+      "side": "L"
+    },
+    "costa-iv_R": {
+      "structureId": "costa-iv",
+      "side": "R"
+    },
+    "costa-iv_L": {
+      "structureId": "costa-iv",
+      "side": "L"
+    },
+    "costa-v_R": {
+      "structureId": "costa-v",
+      "side": "R"
+    },
+    "costa-v_L": {
+      "structureId": "costa-v",
+      "side": "L"
+    },
+    "costa-vi_R": {
+      "structureId": "costa-vi",
+      "side": "R"
+    },
+    "costa-vi_L": {
+      "structureId": "costa-vi",
+      "side": "L"
+    },
+    "costa-vii_R": {
+      "structureId": "costa-vii",
+      "side": "R"
+    },
+    "costa-vii_L": {
+      "structureId": "costa-vii",
+      "side": "L"
+    },
+    "costa-viii_R": {
+      "structureId": "costa-viii",
+      "side": "R"
+    },
+    "costa-viii_L": {
+      "structureId": "costa-viii",
+      "side": "L"
+    },
+    "costa-ix_R": {
+      "structureId": "costa-ix",
+      "side": "R"
+    },
+    "costa-ix_L": {
+      "structureId": "costa-ix",
+      "side": "L"
+    },
+    "costa-x_R": {
+      "structureId": "costa-x",
+      "side": "R"
+    },
+    "costa-x_L": {
+      "structureId": "costa-x",
+      "side": "L"
+    },
+    "costa-xi_R": {
+      "structureId": "costa-xi",
+      "side": "R"
+    },
+    "costa-xi_L": {
+      "structureId": "costa-xi",
+      "side": "L"
+    },
+    "costa-xii_R": {
+      "structureId": "costa-xii",
+      "side": "R"
+    },
+    "costa-xii_L": {
+      "structureId": "costa-xii",
+      "side": "L"
+    },
+    "cartilago-costalis-i_R": {
+      "structureId": "cartilago-costalis-i",
+      "side": "R"
+    },
+    "cartilago-costalis-i_L": {
+      "structureId": "cartilago-costalis-i",
+      "side": "L"
+    },
+    "cartilago-costalis-ii_R": {
+      "structureId": "cartilago-costalis-ii",
+      "side": "R"
+    },
+    "cartilago-costalis-ii_L": {
+      "structureId": "cartilago-costalis-ii",
+      "side": "L"
+    },
+    "cartilago-costalis-iii_R": {
+      "structureId": "cartilago-costalis-iii",
+      "side": "R"
+    },
+    "cartilago-costalis-iii_L": {
+      "structureId": "cartilago-costalis-iii",
+      "side": "L"
+    },
+    "cartilago-costalis-iv_R": {
+      "structureId": "cartilago-costalis-iv",
+      "side": "R"
+    },
+    "cartilago-costalis-iv_L": {
+      "structureId": "cartilago-costalis-iv",
+      "side": "L"
+    },
+    "cartilago-costalis-v_R": {
+      "structureId": "cartilago-costalis-v",
+      "side": "R"
+    },
+    "cartilago-costalis-v_L": {
+      "structureId": "cartilago-costalis-v",
+      "side": "L"
+    },
+    "cartilago-costalis-vi_R": {
+      "structureId": "cartilago-costalis-vi",
+      "side": "R"
+    },
+    "cartilago-costalis-vi_L": {
+      "structureId": "cartilago-costalis-vi",
+      "side": "L"
+    },
+    "cartilago-costalis-vii_R": {
+      "structureId": "cartilago-costalis-vii",
+      "side": "R"
+    },
+    "cartilago-costalis-vii_L": {
+      "structureId": "cartilago-costalis-vii",
+      "side": "L"
+    },
+    "vertebra-thoracica-i": {
+      "structureId": "vertebra-thoracica-i"
+    },
+    "vertebra-thoracica-ii": {
+      "structureId": "vertebra-thoracica-ii"
+    },
+    "vertebra-thoracica-iii": {
+      "structureId": "vertebra-thoracica-iii"
+    },
+    "vertebra-thoracica-iv": {
+      "structureId": "vertebra-thoracica-iv"
+    },
+    "vertebra-thoracica-v": {
+      "structureId": "vertebra-thoracica-v"
+    },
+    "vertebra-thoracica-vi": {
+      "structureId": "vertebra-thoracica-vi"
+    },
+    "vertebra-thoracica-vii": {
+      "structureId": "vertebra-thoracica-vii"
+    },
+    "vertebra-thoracica-viii": {
+      "structureId": "vertebra-thoracica-viii"
+    },
+    "vertebra-thoracica-ix": {
+      "structureId": "vertebra-thoracica-ix"
+    },
+    "vertebra-thoracica-x": {
+      "structureId": "vertebra-thoracica-x"
+    },
+    "vertebra-thoracica-xi": {
+      "structureId": "vertebra-thoracica-xi"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    },
+    "vertebra-lumbalis-i": {
+      "structureId": "vertebra-lumbalis-i"
+    },
+    "vertebra-lumbalis-ii": {
+      "structureId": "vertebra-lumbalis-ii"
+    },
+    "vertebra-lumbalis-iii": {
+      "structureId": "vertebra-lumbalis-iii"
+    },
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    },
+    "pars-clavicularis-musculi-pectoralis-majoris_R": {
+      "structureId": "pars-clavicularis-musculi-pectoralis-majoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-sternocostalis-musculi-pectoralis-majoris_R": {
+      "structureId": "pars-sternocostalis-musculi-pectoralis-majoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-abdominalis-musculi-pectoralis-majoris_R": {
+      "structureId": "pars-abdominalis-musculi-pectoralis-majoris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pectoralis-minor_R": {
+      "structureId": "pectoralis-minor",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "subclavius_R": {
+      "structureId": "subclavius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "serratus-anterior_R": {
+      "structureId": "serratus-anterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "intercostales-externi_R": {
+      "structureId": "intercostales-externi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "intercostales-interni_R": {
+      "structureId": "intercostales-interni",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "intercostales-intimi_R": {
+      "structureId": "intercostales-intimi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "transversus-thoracis_R": {
+      "structureId": "transversus-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "diaphragma": {
+      "structureId": "diaphragma",
+      "tissue": "muscle"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

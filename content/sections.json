@@ -94,5 +94,17 @@
     ],
     "plateIds": [],
     "order": 8
+  },
+  {
+    "id": "thorax-muscles",
+    "names": {
+      "pl": "Mięśnie klatki piersiowej i przepona",
+      "en": "Thoracic muscles and diaphragm"
+    },
+    "modelIds": [
+      "thorax-muscles"
+    ],
+    "plateIds": [],
+    "order": 9
   }
 ]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "pars-clavicularis-musculi-pectoralis-majoris",
+    "names": {
+      "pl": "M. piersiowy większy – część obojczykowa",
+      "la": "Pars clavicularis musculi pectoralis majoris",
+      "en": "Pectoralis major, clavicular head"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "pectoralis-major",
+    "paired": true,
+    "refs": {
+      "fma": "FMA34690"
+    }
+  },
+  {
+    "id": "pars-sternocostalis-musculi-pectoralis-majoris",
+    "names": {
+      "pl": "M. piersiowy większy – część mostkowo-żebrowa",
+      "la": "Pars sternocostalis musculi pectoralis majoris",
+      "en": "Pectoralis major, sternocostal head"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "pectoralis-major",
+    "paired": true,
+    "refs": {
+      "fma": "FMA79979"
+    }
+  },
+  {
+    "id": "pars-abdominalis-musculi-pectoralis-majoris",
+    "names": {
+      "pl": "M. piersiowy większy – część brzuszna",
+      "la": "Pars abdominalis musculi pectoralis majoris",
+      "en": "Pectoralis major, abdominal part"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "pectoralis-major",
+    "paired": true,
+    "refs": {
+      "fma": "FMA45874"
+    }
+  },
+  {
+    "id": "intercostales-externi",
+    "names": {
+      "pl": "Mm. międzyżebrowe zewnętrzne",
+      "la": "Musculi intercostales externi",
+      "en": "External intercostals"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9756"
+    }
+  },
+  {
+    "id": "intercostales-interni",
+    "names": {
+      "pl": "Mm. międzyżebrowe wewnętrzne",
+      "la": "Musculi intercostales interni",
+      "en": "Internal intercostals"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9757"
+    }
+  },
+  {
+    "id": "intercostales-intimi",
+    "names": {
+      "pl": "Mm. międzyżebrowe najgłębsze",
+      "la": "Musculi intercostales intimi",
+      "en": "Innermost intercostals"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9758"
+    }
+  },
+  {
+    "id": "subcostales",
+    "names": {
+      "pl": "Mm. podżebrowe",
+      "la": "Musculi subcostales",
+      "en": "Subcostales"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "transversus-thoracis",
+    "names": {
+      "pl": "M. poprzeczny klatki piersiowej",
+      "la": "Musculus transversus thoracis",
+      "en": "Transversus thoracis"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA9761"
+    }
+  },
+  {
+    "id": "diaphragma",
+    "names": {
+      "pl": "Przepona",
+      "la": "Diaphragma",
+      "en": "Diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": false,
+    "refs": {
+      "fma": "FMA13295"
+    }
+  },
+  {
+    "id": "pectoralis-major",
+    "names": {
+      "pl": "M. piersiowy większy",
+      "la": "Musculus pectoralis major",
+      "en": "Pectoralis major"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pectoralis-minor",
+    "names": {
+      "pl": "M. piersiowy mniejszy",
+      "la": "Musculus pectoralis minor",
+      "en": "Pectoralis minor"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13375"
+    }
+  },
+  {
+    "id": "subclavius",
+    "names": {
+      "pl": "M. podobojczykowy",
+      "la": "Musculus subclavius",
+      "en": "Subclavius"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13412"
+    }
+  },
+  {
+    "id": "serratus-anterior",
+    "names": {
+      "pl": "M. zębaty przedni",
+      "la": "Musculus serratus anterior",
+      "en": "Serratus anterior"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13398"
+    }
+  },
+  {
+    "id": "pars-sternalis-diaphragmatis",
+    "names": {
+      "pl": "Część mostkowa przepony",
+      "la": "Pars sternalis diaphragmatis",
+      "en": "Sternal part of diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "diaphragma",
+    "paired": false
+  },
+  {
+    "id": "pars-costalis-diaphragmatis",
+    "names": {
+      "pl": "Część żebrowa przepony",
+      "la": "Pars costalis diaphragmatis",
+      "en": "Costal part of diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "diaphragma",
+    "paired": false
+  },
+  {
+    "id": "pars-lumbalis-diaphragmatis",
+    "names": {
+      "pl": "Część lędźwiowa przepony",
+      "la": "Pars lumbalis diaphragmatis",
+      "en": "Lumbar part of diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "diaphragma",
+    "paired": false
+  },
+  {
+    "id": "crus-dextrum-diaphragmatis",
+    "names": {
+      "pl": "Odnoga prawa przepony",
+      "la": "Crus dextrum diaphragmatis",
+      "en": "Right crus of diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "pars-lumbalis-diaphragmatis",
+    "paired": false
+  },
+  {
+    "id": "crus-sinistrum-diaphragmatis",
+    "names": {
+      "pl": "Odnoga lewa przepony",
+      "la": "Crus sinistrum diaphragmatis",
+      "en": "Left crus of diaphragm"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "pars-lumbalis-diaphragmatis",
+    "paired": false
+  },
+  {
+    "id": "centrum-tendineum-diaphragmatis",
+    "names": {
+      "pl": "Środek ścięgnisty przepony",
+      "la": "Centrum tendineum diaphragmatis",
+      "en": "Central tendon"
+    },
+    "sectionIds": [
+      "thorax-muscles"
+    ],
+    "partOf": "diaphragma",
+    "paired": false
+  }
+]

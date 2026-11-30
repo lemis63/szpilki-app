@@ -242,6 +242,65 @@ export const BP3D_MODELS: Record<string, Bp3dModel> = {
       ).map(([id, name, t]): BoneRow => [id, name, t, { tissue: 'muscle' }]),
     ],
   },
+  'thorax-muscles': {
+    label: 'mięśnie klatki piersiowej (prawa strona) i przepona + kości jako tło',
+    bones: [
+      // Kości tła, uproszczone; żebra i chrząstki z obu stron — oparcie dla przepony.
+      ...(
+        [
+          ['manubrium-sterni', 'manubrium', 1500, {}],
+          ['corpus-sterni', 'body of sternum', 1500, {}],
+          ['processus-xiphoideus', 'xiphoid process', 600, {}],
+          ...ORD_EN.map((o, i) => [
+            `costa-${ROMAN_LC[i]}`,
+            `right ${o} rib`,
+            1200,
+            { left: `left ${o} rib` },
+          ]),
+          ...ORD_EN.slice(0, 7).map((o, i) => [
+            `cartilago-costalis-${ROMAN_LC[i]}`,
+            `right ${o} costal cartilage`,
+            600,
+            { left: `left ${o} costal cartilage` },
+          ]),
+          ...ORD_EN.map((o, i) => [`vertebra-thoracica-${ROMAN_LC[i]}`, `${o} thoracic vertebra`, 1000, {}]),
+          ...ORD_EN.slice(0, 3).map((o, i) => [
+            `vertebra-lumbalis-${ROMAN_LC[i]}`,
+            `${o} lumbar vertebra`,
+            1200,
+            {},
+          ]),
+          ['clavicula', 'right clavicle', 1500, {}],
+          ['scapula', 'right scapula', 3000, {}],
+          ['humerus', 'right humerus', 2500, {}],
+        ] as [string, string, number, BoneRowOptions][]
+      ).map(([id, name, t, o]): BoneRow => [id, name, t, { ...o, reduce: true }]),
+      // Mięśnie (pełna siatka źródła). Międzyżebrowe: pojęcia ogólne z dwoma plikami — generator bierze prawy (−X).
+      ...(
+        [
+          ['pars-clavicularis-musculi-pectoralis-majoris', 'clavicular part of right pectoralis major'],
+          ['pars-sternocostalis-musculi-pectoralis-majoris', 'sternocostal part of right pectoralis major'],
+          ['pars-abdominalis-musculi-pectoralis-majoris', 'abdominal part of right pectoralis major'],
+          ['pectoralis-minor', 'right pectoralis minor'],
+          ['subclavius', 'right subclavius'],
+          ['serratus-anterior', 'right serratus anterior', 20000],
+          ['intercostales-externi', 'external intercostal muscle', 20000],
+          ['intercostales-interni', 'internal intercostal muscle', 20000],
+          ['intercostales-intimi', 'innermost intercostal muscle', 20000],
+          ['transversus-thoracis', 'right transversus thoracis'],
+          ['diaphragma', 'diaphragm', 25000],
+        ] as [string, string, number?][]
+      ).map(
+        // Liczba przy wierszu = bardzo gęsta siatka źródła (40–100 tys.) — decymacja do niej, reszta w pełnym detalu.
+        ([id, name, t]): BoneRow => [
+          id,
+          name,
+          t ?? 1000,
+          { tissue: 'muscle', ...(t ? { reduce: true } : {}) },
+        ],
+      ),
+    ],
+  },
   'ul-muscles': {
     label: 'mięśnie prawej kończyny górnej + kości jako tło',
     bones: [

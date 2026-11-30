@@ -1,0 +1,641 @@
+{
+  "modelId": "thorax-muscles",
+  "sourceIds": [
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 0.001,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "manubrium-sterni",
+      "structureId": "manubrium-sterni",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3290.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "corpus-sterni",
+      "structureId": "corpus-sterni",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3178.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "processus-xiphoideus",
+      "structureId": "processus-xiphoideus",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3153.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "costa-i_R",
+      "structureId": "costa-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3334.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-i_L",
+      "structureId": "costa-i",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3228.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-ii_R",
+      "structureId": "costa-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3336.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-ii_L",
+      "structureId": "costa-ii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3229.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-iii_R",
+      "structureId": "costa-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3338.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-iii_L",
+      "structureId": "costa-iii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3230.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-iv_R",
+      "structureId": "costa-iv",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3340.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-iv_L",
+      "structureId": "costa-iv",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3231.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-v_R",
+      "structureId": "costa-v",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3342.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-v_L",
+      "structureId": "costa-v",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3232.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-vi_R",
+      "structureId": "costa-vi",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3344.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-vi_L",
+      "structureId": "costa-vi",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3233.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-vii_R",
+      "structureId": "costa-vii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3346.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-vii_L",
+      "structureId": "costa-vii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3234.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-viii_R",
+      "structureId": "costa-viii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3347.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-viii_L",
+      "structureId": "costa-viii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3235.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-ix_R",
+      "structureId": "costa-ix",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3348.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-ix_L",
+      "structureId": "costa-ix",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3236.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-x_R",
+      "structureId": "costa-x",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3330.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-x_L",
+      "structureId": "costa-x",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3225.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-xi_R",
+      "structureId": "costa-xi",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3331.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-xi_L",
+      "structureId": "costa-xi",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3226.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-xii_R",
+      "structureId": "costa-xii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3332.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "costa-xii_L",
+      "structureId": "costa-xii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3227.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "cartilago-costalis-i_R",
+      "structureId": "cartilago-costalis-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3333.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-i_L",
+      "structureId": "cartilago-costalis-i",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3239.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-ii_R",
+      "structureId": "cartilago-costalis-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3335.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-ii_L",
+      "structureId": "cartilago-costalis-ii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3242.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-iii_R",
+      "structureId": "cartilago-costalis-iii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3337.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-iii_L",
+      "structureId": "cartilago-costalis-iii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3245.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-iv_R",
+      "structureId": "cartilago-costalis-iv",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3339.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-iv_L",
+      "structureId": "cartilago-costalis-iv",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3248.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-v_R",
+      "structureId": "cartilago-costalis-v",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3341.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-v_L",
+      "structureId": "cartilago-costalis-v",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3251.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-vi_R",
+      "structureId": "cartilago-costalis-vi",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3343.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-vi_L",
+      "structureId": "cartilago-costalis-vi",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3254.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-vii_R",
+      "structureId": "cartilago-costalis-vii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3345.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "cartilago-costalis-vii_L",
+      "structureId": "cartilago-costalis-vii",
+      "side": "L",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3255.obj"
+      },
+      "targetTriangles": 600
+    },
+    {
+      "name": "vertebra-thoracica-i",
+      "structureId": "vertebra-thoracica-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3158.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-ii",
+      "structureId": "vertebra-thoracica-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3160.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-iii",
+      "structureId": "vertebra-thoracica-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3163.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-iv",
+      "structureId": "vertebra-thoracica-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3166.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-v",
+      "structureId": "vertebra-thoracica-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3169.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-vi",
+      "structureId": "vertebra-thoracica-vi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3171.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-vii",
+      "structureId": "vertebra-thoracica-vii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3173.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-viii",
+      "structureId": "vertebra-thoracica-viii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3174.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-ix",
+      "structureId": "vertebra-thoracica-ix",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3175.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-x",
+      "structureId": "vertebra-thoracica-x",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3154.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-xi",
+      "structureId": "vertebra-thoracica-xi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3155.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-thoracica-xii",
+      "structureId": "vertebra-thoracica-xii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3156.obj"
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "vertebra-lumbalis-i",
+      "structureId": "vertebra-lumbalis-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3157.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-lumbalis-ii",
+      "structureId": "vertebra-lumbalis-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3159.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-lumbalis-iii",
+      "structureId": "vertebra-lumbalis-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3162.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "clavicula_R",
+      "structureId": "clavicula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3362.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "scapula_R",
+      "structureId": "scapula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3384.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "humerus_R",
+      "structureId": "humerus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3368.obj"
+      },
+      "targetTriangles": 2500
+    },
+    {
+      "name": "pars-clavicularis-musculi-pectoralis-majoris_R",
+      "structureId": "pars-clavicularis-musculi-pectoralis-majoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1447.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1846
+    },
+    {
+      "name": "pars-sternocostalis-musculi-pectoralis-majoris_R",
+      "structureId": "pars-sternocostalis-musculi-pectoralis-majoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1464.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 7114
+    },
+    {
+      "name": "pars-abdominalis-musculi-pectoralis-majoris_R",
+      "structureId": "pars-abdominalis-musculi-pectoralis-majoris",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1446.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1536
+    },
+    {
+      "name": "pectoralis-minor_R",
+      "structureId": "pectoralis-minor",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1456.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 9468
+    },
+    {
+      "name": "subclavius_R",
+      "structureId": "subclavius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1460.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1640
+    },
+    {
+      "name": "serratus-anterior_R",
+      "structureId": "serratus-anterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1459.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 20000
+    },
+    {
+      "name": "intercostales-externi_R",
+      "structureId": "intercostales-externi",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1451.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 20000
+    },
+    {
+      "name": "intercostales-interni_R",
+      "structureId": "intercostales-interni",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1455.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 20000
+    },
+    {
+      "name": "intercostales-intimi_R",
+      "structureId": "intercostales-intimi",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1454.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 20000
+    },
+    {
+      "name": "transversus-thoracis_R",
+      "structureId": "transversus-thoracis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1461.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4188
+    },
+    {
+      "name": "diaphragma",
+      "structureId": "diaphragma",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3131.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 25000
+    }
+  ]
+}

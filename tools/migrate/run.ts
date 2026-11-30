@@ -5,6 +5,7 @@ import { backMuscles } from './chapters/back-muscles';
 import { llMuscles } from './chapters/ll-muscles';
 import { llOsteo } from './chapters/ll-osteo';
 import { spineOsteo } from './chapters/spine-osteo';
+import { thoraxMuscles } from './chapters/thorax-muscles';
 import { thoraxOsteo } from './chapters/thorax-osteo';
 import { ulOsteo } from './chapters/ul-osteo';
 
@@ -15,6 +16,7 @@ const CHAPTERS: Record<string, ChapterMigration> = {
   'thorax-osteo': thoraxOsteo,
   'll-muscles': llMuscles,
   'back-muscles': backMuscles,
+  'thorax-muscles': thoraxMuscles,
 };
 
 const name = process.argv[2];

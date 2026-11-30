@@ -170,7 +170,7 @@ async function main() {
         {
           structureId: m.structureId,
           ...(m.side ? { side: m.side } : {}),
-          ...(m.tissue === 'muscle' ? { tissue: 'muscle' } : {}),
+          ...(m.tissue && m.tissue !== 'bone' ? { tissue: m.tissue } : {}),
         },
       ]),
     ),

@@ -20,18 +20,21 @@ Punkt startowy dla kolejnej sesji. Zasady pracy: `CLAUDE.md`; decyzje i dziennik
 | M7 | Trening: kolejka powtórek (pudełka Leitnera), zapis po każdej odpowiedzi |
 | UI | Atlas: „Ukryj” / „Pokaż ukryte” (warstwy mięśni); mocniejszy kontrast i pełne siatki modeli |
 | UI | Redesign (2026-11-29): Ciemny OLED Mono / Jasny, dolny pasek Start · Atlas · Profil, Profil z postępami i „Powtórz trudne”, Ustawienia → Edytuj nazwy struktur |
-| Działy 3D | **ul-osteo** (kończyna górna, 114 struktur, 32 kości, 11 szpilek na cechach kości ramiennej) · **ll-osteo** (kończyna dolna + kość miedniczna, 184 struktury, 31 kości, 31 szpilek „cała kość”) · **spine-osteo** (kręgosłup, 83 struktury, 25 kości, 25 szpilek „cała kość”) · **thorax-osteo** (klatka piersiowa, 43 struktury, 22 kości/chrząstki + Th1–Th12 jako oparcie, 22 szpilki „cała kość”) · **skull-osteo** (czaszka, 15 kości, obie strony w modelu, 15 szpilek „cała kość”) · **ll-muscles** (mięśnie kończyny dolnej, 68 struktur, 57 mięśni + kości jako tło, 57 szpilek, 15 z ukrytymi mięśniami powierzchownymi) · **back-muscles** (mięśnie grzbietu, 38 struktur, 31 mięśni + kości tła, 30 szpilek od tyłu, 19 z ukrytymi mięśniami; brak m. najszerszego grzbietu w BodyParts3D) · **ul-muscles** (mięśnie kończyny górnej, 54 struktury od zera, 48 mięśni + kości tła, 47 szpilek, 13 z ukrytymi mięśniami) · **thorax-muscles** (mięśnie klatki piersiowej i przepona, 19 struktur, 11 mięśni + przepona + kości tła, 11 szpilek) · **neck-muscles** (mięśnie szyi, 27 struktur, 21 mięśni + kości tła, 21 szpilek) |
+| Działy 3D | **ul-osteo** (kończyna górna, 114 struktur, 32 kości, 11 szpilek na cechach kości ramiennej) · **ll-osteo** (kończyna dolna + kość miedniczna, 184 struktury, 31 kości, 31 szpilek „cała kość”) · **spine-osteo** (kręgosłup, 83 struktury, 25 kości, 25 szpilek „cała kość”) · **thorax-osteo** (klatka piersiowa, 43 struktury, 22 kości/chrząstki + Th1–Th12 jako oparcie, 22 szpilki „cała kość”) · **skull-osteo** (czaszka, 15 kości, obie strony w modelu, 15 szpilek „cała kość”) · **ll-muscles** (mięśnie kończyny dolnej, 68 struktur, 57 mięśni + kości jako tło, 57 szpilek, 15 z ukrytymi mięśniami powierzchownymi) · **back-muscles** (mięśnie grzbietu, 38 struktur, 31 mięśni + kości tła, 30 szpilek od tyłu, 19 z ukrytymi mięśniami; brak m. najszerszego grzbietu w BodyParts3D) · **ul-muscles** (mięśnie kończyny górnej, 54 struktury od zera, 48 mięśni + kości tła, 47 szpilek, 13 z ukrytymi mięśniami) · **thorax-muscles** (mięśnie klatki piersiowej i przepona, 19 struktur, 11 mięśni + przepona + kości tła, 11 szpilek) · **neck-muscles** (mięśnie szyi, 27 struktur, 21 mięśni + kości tła, 21 szpilek) · **knee-joint** (staw kolanowy, 16 struktur, model z Z-Anatomy, 16 szpilek) |
 
 **Odłożone (decyzja autora):** M8 — plansze 2D. Priorytet: kolejne działy 3D.
 
 ## Następne kroki
 
-1. **Kolejny dział 3D** — ze starego projektu zostały: stawy kończyny dolnej (więzadła — sprawdzić pokrycie w BodyParts3D);
-   poza nim: cechy kości czaszki, mięśnie brzucha, mięśnie głowy (mimiczne, żucia). Mechanizm warstw (`tissue`, `hiddenMeshes`) gotowy. Przepis: `docs/pipeline.md`.
+1. **Kolejny dział 3D** — rozdziały starego projektu wyczerpane. Z Z-Anatomy możliwe: cechy kości czaszki, mięśnie brzucha, mięśnie głowy (mimiczne, żucia). Mechanizm warstw (`tissue`, `hiddenMeshes`) gotowy. Przepis: `docs/pipeline.md`.
 2. **Szpilki na cechach kości** we wszystkich działach — autor w `/editor` (dziś są głównie szpilki „cała kość”).
 3. **Test z 3–5 studentami** (Egzamin 3D) — aplikacja gotowa od M6.
 4. Później: M9 (wybór uczelni = paczki nazw, eksport/import JSON i kopii zapasowej, próg zaliczenia w Ustawieniach, reset), M10 (PWA offline, wydajność na starszym iPhonie,
    ekran Źródła/Atrybucja), M11 (Capacitor → TestFlight; Mac dostępny wkrótce), warstwy (mięśnie, więzadła, krążki) dla działów miękkich.
+
+## Obowiązki licencyjne
+
+- Z-Anatomy (CC BY-SA 4.0): zmodyfikowane modele (`knee-joint.glb`) opublikować w osobnym repozytorium na tej samej licencji.
 
 ## Do przeglądu przez autora
 

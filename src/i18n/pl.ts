@@ -166,6 +166,10 @@ export const pl = {
 
   'viewer.hide': 'Ukryj (pokaż to, co pod spodem)',
   'viewer.showHidden': 'Pokaż ukryte ({count})',
+
+  'sources.license': 'Licencja:',
+  'sources.modified': 'zmodyfikowane',
+  'sources.open': 'Strona źródła',
 } as const satisfies Record<string, string | PluralForms>;
 
 export type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };

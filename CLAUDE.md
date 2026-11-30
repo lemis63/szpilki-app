@@ -121,7 +121,8 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
   podgląd w edytorze). Edytor wylicza je sam („Szkice: całe kości”); kości nigdy nie są chowane.
 - Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
   `dpr={[1, 2]}`, `frameloop="demand"`, obsługa `webglcontextlost`.
-- Źródła: BodyParts3D, Z-Anatomy (CC BY-SA), plansze Sobotta 1909 (domena publiczna).
+- Źródła: BodyParts3D (główne), Z-Anatomy (CC BY-SA; od działu „Staw kolanowy” — więzadła i to, czego nie ma w BodyParts3D;
+  model działu w całości z jednego źródła, bo układy są przesunięte — `docs/pipeline.md`), plansze Sobotta 1909 (domena publiczna).
   Każde nowe źródło **musi** trafić do `content/sources.json` → ekran „Źródła / Atrybucja”.
   Zmodyfikowane `.glb` są publikowane w osobnym repo (CC BY-SA).
 

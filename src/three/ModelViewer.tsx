@@ -20,6 +20,7 @@ import {
   Box3,
   Color,
   DirectionalLight,
+  DoubleSide,
   NeutralToneMapping,
   Mesh,
   MeshStandardMaterial,
@@ -118,6 +119,7 @@ interface ViewerColors {
   background: string;
   bone: string;
   muscle: string;
+  ligament: string;
   highlight: string;
 }
 
@@ -126,6 +128,7 @@ function readColors(): ViewerColors {
     background: readToken('--color-viewport-bg'),
     bone: readToken('--color-bone'),
     muscle: readToken('--color-muscle'),
+    ligament: readToken('--color-ligament'),
     highlight: readToken('--color-bone-highlight'),
   };
 }
@@ -229,6 +232,13 @@ function LoadedModel({
       // Niższa szorstkość = delikatny połysk na krzywiznach — lepiej widać rzeźbę powierzchni.
       bone: new MeshStandardMaterial({ color: new Color(colors.bone), roughness: 0.55, metalness: 0 }),
       muscle: new MeshStandardMaterial({ color: new Color(colors.muscle), roughness: 0.45, metalness: 0 }),
+      // Więzadła: połysk ścięgnisty, widoczne także z obu stron (cienkie pasma z kilku trójkątów).
+      ligament: new MeshStandardMaterial({
+        color: new Color(colors.ligament),
+        roughness: 0.35,
+        metalness: 0,
+        side: DoubleSide,
+      }),
       highlight: new MeshStandardMaterial({
         color: new Color(colors.highlight),
         roughness: 0.6,
@@ -251,7 +261,9 @@ function LoadedModel({
           ? materials.highlight
           : tissue === 'muscle'
             ? materials.muscle
-            : materials.bone;
+            : tissue === 'ligament'
+              ? materials.ligament
+              : materials.bone;
       obj.visible = !hidden.has(obj.name);
     });
     invalidate();

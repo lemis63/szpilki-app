@@ -93,3 +93,22 @@ Po przebudowie modelu: `/editor` → „Sprawdź widoczność” (szpilki niewid
 Kości ręki mają 110–750 trójkątów,
 promieniowa 672, łokciowa 834 — wystarcza do szpilek na całych kościach i dużych cechach; drobne cechy
 (np. wyrostki rylcowate) mogą być mało wyraźne — do oceny przy stawianiu szpilek w M2.
+
+## Z-Anatomy (drugie źródło, CC BY-SA 4.0)
+
+Dla struktur, których nie ma w BodyParts3D 4.0 (więzadła, mięśnie brzucha i głowy, m. najszerszy grzbietu).
+
+```powershell
+# pobranie (≈87 MB) — raz, poza gitem; skryptów z archiwum nie uruchamiamy
+New-Item -ItemType Directory -Force tools/pipeline/sources/z-anatomy/download
+curl.exe -L -o tools/pipeline/sources/z-anatomy/download/Z-Anatomy.zip "https://raw.githubusercontent.com/Z-Anatomy/Models-of-human-anatomy/master/Z-Anatomy.zip"
+# z archiwum potrzebny tylko Z-Anatomy/Startup.blend (307 MB) → tools/pipeline/sources/z-anatomy/Startup.blend
+```
+
+- Układ: metry, Z w górę, przód −Y, prawa strona `.r` po −X — jak BodyParts3D po imporcie, ale **przesunięty**
+  (Y ≈ 10 cm, Z ≈ 6–7 cm): model działu bierzemy w całości z jednego źródła (kości też z Z-Anatomy).
+- Konfiguracja: `source: { file: 'z-anatomy/Startup.blend', objects: ['Femur.r'] }`, `import.scale: 1`. Kilka obiektów
+  w `objects` łączy się w jeden mesh. Nazwy obiektów: listing w Blenderze (`--disable-autoexec`).
+- Import `.blend` stosuje modyfikatory (więzadła = kilka trójkątów + wygładzanie i pogrubienie) i odpina obiekty
+  od grup Z-Anatomy z zachowaniem położenia.
+- Każdy model z Z-Anatomy ma `sourceIds: ['z-anatomy', 'bodyparts3d']`; zmodyfikowane `.glb` publikujemy na CC BY-SA.

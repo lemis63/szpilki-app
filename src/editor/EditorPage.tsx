@@ -64,6 +64,9 @@ const plName = (id: string | null) => {
 
 type Status = { kind: 'info' | 'ok' | 'error'; text: string; issues?: SaveIssue[] } | null;
 
+/** Tkanka miękka (mięsień, więzadło): szpilka na brzuścu/pasmie, można ją chować przy warstwach. Kości — nigdy. */
+const isSoft = (tissue: string | undefined) => tissue !== undefined && tissue !== 'bone';
+
 /** Trafienie promienia w mesh (punkt + normalna). */
 type Hit = { mesh: string; point: Vec3; normal: Vec3 };
 
@@ -125,7 +128,7 @@ export function EditorPage() {
    */
   const sightFor = useCallback(
     (mesh: string, distance: number, hidden: readonly string[] = [], relax = false): SightOptions => {
-      const muscle = model?.meshes[mesh]?.tissue === 'muscle';
+      const muscle = isSoft(model?.meshes[mesh]?.tissue);
       // relax: węższe okno — ostatnia próba dla cienkich mięśni (podeszwowy, strzałkowy trzeci…).
       const factor = muscle && !relax ? 2 : 1;
       return { clearance: clearanceFor(distance) * factor, ignore: hidden, surround: muscle };
@@ -316,7 +319,7 @@ export function EditorPage() {
       // Mięsień głęboki: zdejmujemy warstwy — ujęcie, w którym trzeba ukryć najmniej mięśni powierzchownych
       // (kości nigdy nie chowamy). Ukryte meshe zapisują się w szpilce (hiddenMeshes).
       let peeled = null as { hit: Hit; view: CameraView; hidden: string[] } | null;
-      if (!hit && ref.tissue === 'muscle') {
+      if (!hit && isSoft(ref.tissue)) {
         const distance = viewDistanceFor(b.radius);
         // Najpierw pełne okno, potem (cienkie mięśnie) węższe — wtedy dopuszczamy też ujęcie bez ukrywania.
         for (const relax of [false, true]) {
@@ -335,10 +338,7 @@ export function EditorPage() {
               for (const view of autoViewCandidates(h.point, h.normal, distance, a.getView().fov)) {
                 if (!viewOnSide(view, h.point, viewSide)) continue;
                 const blockers = a.blockersOf(view, h.point, mesh, sightFor(mesh, distance, [], relax));
-                if (
-                  (!relax && !blockers.length) ||
-                  blockers.some((m) => model.meshes[m]?.tissue !== 'muscle')
-                )
+                if ((!relax && !blockers.length) || blockers.some((m) => !isSoft(model.meshes[m]?.tissue)))
                   continue;
                 if (peeled && blockers.length >= peeled.hidden.length) continue;
                 if (a.isPointVisible(view, h.point, mesh, sightFor(mesh, distance, blockers, relax)))

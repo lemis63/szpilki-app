@@ -53,6 +53,7 @@
   --p-bone-100: #dfd9cd;
   --p-bone-300: #cfcac0;
   --p-muscle-500: #b4534b;
+  --p-ligament-200: #c4d3dc;
   --p-viewport-950: #050506;
 
   --p-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -105,6 +106,7 @@
   --color-bone: var(--p-bone-100);
   --color-bone-highlight: var(--p-sky-400);
   --color-pin-muted: var(--p-zinc-500); /* pozostałe szpilki (edytor) */
+  --color-ligament: var(--p-ligament-200); /* więzadła, łąkotki, torebki (działy stawów) */
   --color-muscle: var(--p-muscle-500); /* mięśnie (działy mięśni); kości w tle zostają --color-bone */
 
   /* Wypełnienia gradientowe (utility w index.css: surface-card, btn-pearl, btn-frost) */

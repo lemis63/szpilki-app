@@ -8,8 +8,21 @@
     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
     "modified": true,
     "note": {
-      "pl": "BodyParts3D, © The Database Center for Life Science, licencja CC Attribution 4.0 International. Wydanie 4.0: kości prawej kończyny górnej, przeskalowane do metrów, wyśrodkowane, częściowo zdecymowane i skompresowane (Draco).",
-      "en": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Release 4.0: right upper limb bones, scaled to metres, centred, partly decimated and compressed (Draco)."
+      "pl": "BodyParts3D, © The Database Center for Life Science, licencja CC Attribution 4.0 International. Wydanie 4.0: kości i mięśnie, przeskalowane do metrów, wyśrodkowane, częściowo zdecymowane i skompresowane (Draco).",
+      "en": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Release 4.0: bones and muscles, scaled to metres, centred, partly decimated and compressed (Draco)."
+    }
+  },
+  {
+    "id": "z-anatomy",
+    "title": "Z-Anatomy — The libre 3D atlas of anatomy",
+    "author": "Gauthier Kervyn, Marcin Zielinski (Z-Anatomy); modele oparte na BodyParts3D (DBCLS)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "modified": true,
+    "note": {
+      "pl": "Z-Anatomy, licencja CC BY-SA 4.0 (modele pochodzą z BodyParts3D, DBCLS). Wybrane obiekty (kości i więzadła stawu kolanowego), wyśrodkowane i skompresowane (Draco). Zmodyfikowane modele udostępniamy na tej samej licencji.",
+      "en": "Z-Anatomy, licensed under CC BY-SA 4.0 (models derived from BodyParts3D, DBCLS). Selected objects (knee bones and ligaments), centred and compressed (Draco). Modified models are shared under the same licence."
     }
   }
 ]

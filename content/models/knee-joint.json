@@ -1,0 +1,107 @@
+{
+  "id": "knee-joint",
+  "src": "/models/knee-joint.glb",
+  "contentHash": "sha256-890af2fb50a8d282c55e26484201c63976d58e8d57476f6223f7460cf9f4f853",
+  "meshes": {
+    "femur_R": {
+      "structureId": "femur",
+      "side": "R"
+    },
+    "tibia_R": {
+      "structureId": "tibia",
+      "side": "R"
+    },
+    "fibula_R": {
+      "structureId": "fibula",
+      "side": "R"
+    },
+    "patella_R": {
+      "structureId": "patella",
+      "side": "R"
+    },
+    "meniscus-medialis_R": {
+      "structureId": "meniscus-medialis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "meniscus-lateralis_R": {
+      "structureId": "meniscus-lateralis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-transversum-genus_R": {
+      "structureId": "ligamentum-transversum-genus",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-cruciatum-anterius_R": {
+      "structureId": "ligamentum-cruciatum-anterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-cruciatum-posterius_R": {
+      "structureId": "ligamentum-cruciatum-posterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-patellae_R": {
+      "structureId": "ligamentum-patellae",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-patellae-mediale_R": {
+      "structureId": "retinaculum-patellae-mediale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-patellae-laterale_R": {
+      "structureId": "retinaculum-patellae-laterale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-fibulare_R": {
+      "structureId": "ligamentum-collaterale-fibulare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-tibiale_R": {
+      "structureId": "ligamentum-collaterale-tibiale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-popliteum-obliquum_R": {
+      "structureId": "ligamentum-popliteum-obliquum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-popliteum-arcuatum_R": {
+      "structureId": "ligamentum-popliteum-arcuatum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-capitis-fibulae-anterius_R": {
+      "structureId": "ligamentum-capitis-fibulae-anterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-capitis-fibulae-posterius_R": {
+      "structureId": "ligamentum-capitis-fibulae-posterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-popliteofibulare_R": {
+      "structureId": "ligamentum-popliteofibulare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "capsula-articularis-genus_R": {
+      "structureId": "capsula-articularis-genus",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

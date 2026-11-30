@@ -155,4 +155,8 @@ export const en: Messages = {
 
   'viewer.hide': 'Hide (see what is underneath)',
   'viewer.showHidden': 'Show hidden ({count})',
+
+  'sources.license': 'Licence:',
+  'sources.modified': 'modified',
+  'sources.open': 'Source website',
 };

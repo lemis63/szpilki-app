@@ -1,0 +1,277 @@
+{
+  "modelId": "knee-joint",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "femur_R",
+      "structureId": "femur",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Femur.r"
+        ]
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "tibia_R",
+      "structureId": "tibia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tibia.r"
+        ]
+      },
+      "targetTriangles": 2000
+    },
+    {
+      "name": "fibula_R",
+      "structureId": "fibula",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fibula.r"
+        ]
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "patella_R",
+      "structureId": "patella",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Patella.r"
+        ]
+      },
+      "targetTriangles": 1000
+    },
+    {
+      "name": "meniscus-medialis_R",
+      "structureId": "meniscus-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial meniscus.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "meniscus-lateralis_R",
+      "structureId": "meniscus-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral meniscus.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-transversum-genus_R",
+      "structureId": "ligamentum-transversum-genus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transverse ligament of knee.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-cruciatum-anterius_R",
+      "structureId": "ligamentum-cruciatum-anterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior cruciate ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-cruciatum-posterius_R",
+      "structureId": "ligamentum-cruciatum-posterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior cruciate ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-patellae_R",
+      "structureId": "ligamentum-patellae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Patellar ligament.er"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "retinaculum-patellae-mediale_R",
+      "structureId": "retinaculum-patellae-mediale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial patellar retinaculum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "retinaculum-patellae-laterale_R",
+      "structureId": "retinaculum-patellae-laterale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral patellar retinaculum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-collaterale-fibulare_R",
+      "structureId": "ligamentum-collaterale-fibulare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fibular collateral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-collaterale-tibiale_R",
+      "structureId": "ligamentum-collaterale-tibiale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superficial part of tibial collateral ligament.r",
+          "Deep part of tibial collateral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-popliteum-obliquum_R",
+      "structureId": "ligamentum-popliteum-obliquum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Oblique popliteal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-popliteum-arcuatum_R",
+      "structureId": "ligamentum-popliteum-arcuatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Arcuate popliteal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-capitis-fibulae-anterius_R",
+      "structureId": "ligamentum-capitis-fibulae-anterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior ligament of fibular head.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-capitis-fibulae-posterius_R",
+      "structureId": "ligamentum-capitis-fibulae-posterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior ligament of fibular head.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "ligamentum-popliteofibulare_R",
+      "structureId": "ligamentum-popliteofibulare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Popliteofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    },
+    {
+      "name": "capsula-articularis-genus_R",
+      "structureId": "capsula-articularis-genus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular capsule of knee joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000
+    }
+  ]
+}

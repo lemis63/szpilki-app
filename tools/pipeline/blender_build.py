@@ -75,8 +75,24 @@ def import_source(path, objects, imp):
             if missing:
                 fail(f"w {os.path.basename(path)} brak obiektów: {missing}")
             data_to.objects = list(objects)
-        for obj in data_to.objects:
-            bpy.context.scene.collection.objects.link(obj)
+        keep = list(data_to.objects)
+        # Z-Anatomy: obiekty podpięte pod obiekty-grupy (".g") — cała dociągnięta hierarchia trafia na chwilę do sceny,
+        # żeby Blender policzył położenia w świecie; potem odpinamy wybrane obiekty i usuwamy resztę (rodzice, przekroje).
+        for obj in [o for o in bpy.data.objects if o not in before]:
+            if obj.name not in bpy.context.scene.collection.objects:
+                bpy.context.scene.collection.objects.link(obj)
+        bpy.context.view_layer.update()
+        for obj in keep:
+            mw = obj.matrix_world.copy()
+            obj.parent = None
+            obj.matrix_world = mw
+        for o in [o for o in bpy.data.objects if o not in before and o not in keep]:
+            bpy.data.objects.remove(o, do_unlink=True)
+        # Modyfikatory (np. wygładzanie + pogrubienie więzadeł z kilku trójkątów) stosujemy — liczy się kształt końcowy.
+        for obj in keep:
+            if obj.type == "MESH" and obj.modifiers:
+                select_only([obj])
+                bpy.ops.object.convert(target="MESH")
     else:
         fail(f"nieobsługiwany format: {ext}")
 

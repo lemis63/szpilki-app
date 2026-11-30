@@ -118,5 +118,17 @@
     ],
     "plateIds": [],
     "order": 10
+  },
+  {
+    "id": "knee-joint",
+    "names": {
+      "pl": "Staw kolanowy",
+      "en": "Knee joint"
+    },
+    "modelIds": [
+      "knee-joint"
+    ],
+    "plateIds": [],
+    "order": 11
   }
 ]

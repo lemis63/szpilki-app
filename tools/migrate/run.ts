@@ -2,6 +2,7 @@
 import type { ChapterMigration } from './migrateChapter';
 import { writeMigration } from './migrateChapter';
 import { backMuscles } from './chapters/back-muscles';
+import { kneeJoint } from './chapters/knee-joint';
 import { llMuscles } from './chapters/ll-muscles';
 import { llOsteo } from './chapters/ll-osteo';
 import { neckMuscles } from './chapters/neck-muscles';
@@ -19,6 +20,7 @@ const CHAPTERS: Record<string, ChapterMigration> = {
   'back-muscles': backMuscles,
   'thorax-muscles': thoraxMuscles,
   'neck-muscles': neckMuscles,
+  'knee-joint': kneeJoint,
 };
 
 const name = process.argv[2];

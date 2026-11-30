@@ -1,0 +1,194 @@
+[
+  {
+    "id": "capsula-articularis-genus",
+    "names": {
+      "pl": "Torebka stawowa stawu kolanowego",
+      "la": "Capsula articularis genus",
+      "en": "Joint capsule of knee"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-popliteofibulare",
+    "names": {
+      "pl": "Więzadło podkolanowo-strzałkowe",
+      "la": "Ligamentum popliteofibulare",
+      "en": "Popliteofibular ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "meniscus-medialis",
+    "names": {
+      "pl": "Łąkotka przyśrodkowa",
+      "la": "Meniscus medialis",
+      "en": "Medial meniscus"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "meniscus-lateralis",
+    "names": {
+      "pl": "Łąkotka boczna",
+      "la": "Meniscus lateralis",
+      "en": "Lateral meniscus"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-transversum-genus",
+    "names": {
+      "pl": "Więzadło poprzeczne kolana",
+      "la": "Ligamentum transversum genus",
+      "en": "Transverse ligament of knee"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-cruciatum-anterius",
+    "names": {
+      "pl": "Więzadło krzyżowe przednie",
+      "la": "Ligamentum cruciatum anterius",
+      "en": "Anterior cruciate ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-cruciatum-posterius",
+    "names": {
+      "pl": "Więzadło krzyżowe tylne",
+      "la": "Ligamentum cruciatum posterius",
+      "en": "Posterior cruciate ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-patellae",
+    "names": {
+      "pl": "Więzadło rzepki",
+      "la": "Ligamentum patellae",
+      "en": "Patellar ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-patellae-mediale",
+    "names": {
+      "pl": "Troczek rzepki przyśrodkowy",
+      "la": "Retinaculum patellae mediale",
+      "en": "Medial patellar retinaculum"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-patellae-laterale",
+    "names": {
+      "pl": "Troczek rzepki boczny",
+      "la": "Retinaculum patellae laterale",
+      "en": "Lateral patellar retinaculum"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-fibulare",
+    "names": {
+      "pl": "Więzadło poboczne strzałkowe",
+      "la": "Ligamentum collaterale fibulare",
+      "en": "Fibular collateral ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-tibiale",
+    "names": {
+      "pl": "Więzadło poboczne piszczelowe",
+      "la": "Ligamentum collaterale tibiale",
+      "en": "Tibial collateral ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-popliteum-obliquum",
+    "names": {
+      "pl": "Więzadło podkolanowe skośne",
+      "la": "Ligamentum popliteum obliquum",
+      "en": "Oblique popliteal ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-popliteum-arcuatum",
+    "names": {
+      "pl": "Więzadło podkolanowe łukowate",
+      "la": "Ligamentum popliteum arcuatum",
+      "en": "Arcuate popliteal ligament"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-capitis-fibulae-anterius",
+    "names": {
+      "pl": "Więzadło przednie głowy strzałki",
+      "la": "Ligamentum capitis fibulae anterius",
+      "en": "Anterior ligament of fibular head"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-capitis-fibulae-posterius",
+    "names": {
+      "pl": "Więzadło tylne głowy strzałki",
+      "la": "Ligamentum capitis fibulae posterius",
+      "en": "Posterior ligament of fibular head"
+    },
+    "sectionIds": [
+      "knee-joint"
+    ],
+    "paired": true
+  }
+]

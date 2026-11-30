@@ -1,0 +1,227 @@
+{
+  "id": "head-muscles",
+  "src": "/models/head-muscles.glb",
+  "contentHash": "sha256-2a86664cf08faae1c9edaa1041c9eb944bd3b9491828bfe26b49b21f52f204f2",
+  "meshes": {
+    "os-frontale": {
+      "structureId": "os-frontale"
+    },
+    "os-parietale_R": {
+      "structureId": "os-parietale",
+      "side": "R"
+    },
+    "os-parietale_L": {
+      "structureId": "os-parietale",
+      "side": "L"
+    },
+    "os-occipitale": {
+      "structureId": "os-occipitale"
+    },
+    "os-temporale_R": {
+      "structureId": "os-temporale",
+      "side": "R"
+    },
+    "os-temporale_L": {
+      "structureId": "os-temporale",
+      "side": "L"
+    },
+    "os-sphenoidale": {
+      "structureId": "os-sphenoidale"
+    },
+    "os-ethmoidale": {
+      "structureId": "os-ethmoidale"
+    },
+    "maxilla_R": {
+      "structureId": "maxilla",
+      "side": "R"
+    },
+    "maxilla_L": {
+      "structureId": "maxilla",
+      "side": "L"
+    },
+    "os-zygomaticum_R": {
+      "structureId": "os-zygomaticum",
+      "side": "R"
+    },
+    "os-zygomaticum_L": {
+      "structureId": "os-zygomaticum",
+      "side": "L"
+    },
+    "os-nasale_R": {
+      "structureId": "os-nasale",
+      "side": "R"
+    },
+    "os-nasale_L": {
+      "structureId": "os-nasale",
+      "side": "L"
+    },
+    "os-lacrimale_R": {
+      "structureId": "os-lacrimale",
+      "side": "R"
+    },
+    "os-lacrimale_L": {
+      "structureId": "os-lacrimale",
+      "side": "L"
+    },
+    "os-palatinum_R": {
+      "structureId": "os-palatinum",
+      "side": "R"
+    },
+    "os-palatinum_L": {
+      "structureId": "os-palatinum",
+      "side": "L"
+    },
+    "concha-nasalis-inferior_R": {
+      "structureId": "concha-nasalis-inferior",
+      "side": "R"
+    },
+    "concha-nasalis-inferior_L": {
+      "structureId": "concha-nasalis-inferior",
+      "side": "L"
+    },
+    "vomer": {
+      "structureId": "vomer"
+    },
+    "mandibula": {
+      "structureId": "mandibula"
+    },
+    "masseter_R": {
+      "structureId": "masseter",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "temporalis_R": {
+      "structureId": "temporalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pterygoideus-lateralis_R": {
+      "structureId": "pterygoideus-lateralis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pterygoideus-medialis_R": {
+      "structureId": "pterygoideus-medialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "venter-frontalis-musculi-occipitofrontalis_R": {
+      "structureId": "venter-frontalis-musculi-occipitofrontalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "venter-occipitalis-musculi-occipitofrontalis_R": {
+      "structureId": "venter-occipitalis-musculi-occipitofrontalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "galea-aponeurotica": {
+      "structureId": "galea-aponeurotica",
+      "tissue": "ligament"
+    },
+    "temporoparietalis_R": {
+      "structureId": "temporoparietalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "procerus_R": {
+      "structureId": "procerus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "corrugator-supercilii_R": {
+      "structureId": "corrugator-supercilii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-orbitalis-musculi-orbicularis-oculi_R": {
+      "structureId": "pars-orbitalis-musculi-orbicularis-oculi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-palpebralis-musculi-orbicularis-oculi_R": {
+      "structureId": "pars-palpebralis-musculi-orbicularis-oculi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "nasalis_R": {
+      "structureId": "nasalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "depressor-septi-nasi_R": {
+      "structureId": "depressor-septi-nasi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levator-labii-superioris_R": {
+      "structureId": "levator-labii-superioris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levator-labii-superioris-alaeque-nasi_R": {
+      "structureId": "levator-labii-superioris-alaeque-nasi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "zygomaticus-major_R": {
+      "structureId": "zygomaticus-major",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "zygomaticus-minor_R": {
+      "structureId": "zygomaticus-minor",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levator-anguli-oris_R": {
+      "structureId": "levator-anguli-oris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "risorius_R": {
+      "structureId": "risorius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "depressor-anguli-oris_R": {
+      "structureId": "depressor-anguli-oris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "depressor-labii-inferioris_R": {
+      "structureId": "depressor-labii-inferioris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "mentalis_R": {
+      "structureId": "mentalis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "orbicularis-oris_R": {
+      "structureId": "orbicularis-oris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "discus-articularis-articulationis-temporomandibularis_R": {
+      "structureId": "discus-articularis-articulationis-temporomandibularis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-sphenomandibulare_R": {
+      "structureId": "ligamentum-sphenomandibulare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-stylomandibulare_R": {
+      "structureId": "ligamentum-stylomandibulare",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

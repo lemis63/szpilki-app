@@ -1,0 +1,659 @@
+{
+  "modelId": "head-muscles",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "os-frontale",
+      "structureId": "os-frontale",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Frontal bone"
+        ]
+      },
+      "targetTriangles": 7000
+    },
+    {
+      "name": "os-parietale_R",
+      "structureId": "os-parietale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Parietal bone.r"
+        ]
+      },
+      "targetTriangles": 5000
+    },
+    {
+      "name": "os-parietale_L",
+      "structureId": "os-parietale",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Parietal bone.l"
+        ]
+      },
+      "targetTriangles": 5000
+    },
+    {
+      "name": "os-occipitale",
+      "structureId": "os-occipitale",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Occipital bone"
+        ]
+      },
+      "targetTriangles": 6000
+    },
+    {
+      "name": "os-temporale_R",
+      "structureId": "os-temporale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Temporal bone.r"
+        ]
+      },
+      "targetTriangles": 7000
+    },
+    {
+      "name": "os-temporale_L",
+      "structureId": "os-temporale",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Temporal bone.l"
+        ]
+      },
+      "targetTriangles": 7000
+    },
+    {
+      "name": "os-sphenoidale",
+      "structureId": "os-sphenoidale",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sphenoid bone"
+        ]
+      },
+      "targetTriangles": 6000
+    },
+    {
+      "name": "os-ethmoidale",
+      "structureId": "os-ethmoidale",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ethmoid bone"
+        ]
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "maxilla_R",
+      "structureId": "maxilla",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Maxilla.r"
+        ]
+      },
+      "targetTriangles": 4800
+    },
+    {
+      "name": "maxilla_L",
+      "structureId": "maxilla",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Maxilla.l"
+        ]
+      },
+      "targetTriangles": 4800
+    },
+    {
+      "name": "os-zygomaticum_R",
+      "structureId": "os-zygomaticum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Zygomatic bone.r"
+        ]
+      },
+      "targetTriangles": 1328,
+      "subdivide": 1
+    },
+    {
+      "name": "os-zygomaticum_L",
+      "structureId": "os-zygomaticum",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Zygomatic bone.l"
+        ]
+      },
+      "targetTriangles": 1328,
+      "subdivide": 1
+    },
+    {
+      "name": "os-nasale_R",
+      "structureId": "os-nasale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Nasal bone.r"
+        ]
+      },
+      "targetTriangles": 292,
+      "subdivide": 1
+    },
+    {
+      "name": "os-nasale_L",
+      "structureId": "os-nasale",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Nasal bone.l"
+        ]
+      },
+      "targetTriangles": 292,
+      "subdivide": 1
+    },
+    {
+      "name": "os-lacrimale_R",
+      "structureId": "os-lacrimale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lacrimal bone.r"
+        ]
+      },
+      "targetTriangles": 588
+    },
+    {
+      "name": "os-lacrimale_L",
+      "structureId": "os-lacrimale",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lacrimal bone.l"
+        ]
+      },
+      "targetTriangles": 588
+    },
+    {
+      "name": "os-palatinum_R",
+      "structureId": "os-palatinum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palatine bone.r"
+        ]
+      },
+      "targetTriangles": 1460
+    },
+    {
+      "name": "os-palatinum_L",
+      "structureId": "os-palatinum",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palatine bone.l"
+        ]
+      },
+      "targetTriangles": 1460
+    },
+    {
+      "name": "concha-nasalis-inferior_R",
+      "structureId": "concha-nasalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior nasal concha bone.r"
+        ]
+      },
+      "targetTriangles": 476
+    },
+    {
+      "name": "concha-nasalis-inferior_L",
+      "structureId": "concha-nasalis-inferior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior nasal concha bone.l"
+        ]
+      },
+      "targetTriangles": 476
+    },
+    {
+      "name": "vomer",
+      "structureId": "vomer",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vomer"
+        ]
+      },
+      "targetTriangles": 1022
+    },
+    {
+      "name": "mandibula",
+      "structureId": "mandibula",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Mandible"
+        ]
+      },
+      "targetTriangles": 10000
+    },
+    {
+      "name": "masseter_R",
+      "structureId": "masseter",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superficial part of masseter.r",
+          "Deep part of masseter.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2398,
+      "subdivide": 1
+    },
+    {
+      "name": "temporalis_R",
+      "structureId": "temporalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Temporalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 8000
+    },
+    {
+      "name": "pterygoideus-lateralis_R",
+      "structureId": "pterygoideus-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior head of lateral pterygoid muscle.r",
+          "Inferior head of lateral pterygoid muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 552,
+      "subdivide": 1
+    },
+    {
+      "name": "pterygoideus-medialis_R",
+      "structureId": "pterygoideus-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial pterygoid muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 496,
+      "subdivide": 1
+    },
+    {
+      "name": "venter-frontalis-musculi-occipitofrontalis_R",
+      "structureId": "venter-frontalis-musculi-occipitofrontalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Frontalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5874
+    },
+    {
+      "name": "venter-occipitalis-musculi-occipitofrontalis_R",
+      "structureId": "venter-occipitalis-musculi-occipitofrontalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Occipitalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2602,
+      "subdivide": 1
+    },
+    {
+      "name": "galea-aponeurotica",
+      "structureId": "galea-aponeurotica",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Epicranial aponeurosis.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 8000
+    },
+    {
+      "name": "temporoparietalis_R",
+      "structureId": "temporoparietalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Temporoparietalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 6000
+    },
+    {
+      "name": "procerus_R",
+      "structureId": "procerus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Procerus muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 546,
+      "subdivide": 1
+    },
+    {
+      "name": "corrugator-supercilii_R",
+      "structureId": "corrugator-supercilii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Corrugator supercilii.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 278,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-orbitalis-musculi-orbicularis-oculi_R",
+      "structureId": "pars-orbitalis-musculi-orbicularis-oculi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Orbital part of orbicularis oculi.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2390,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-palpebralis-musculi-orbicularis-oculi_R",
+      "structureId": "pars-palpebralis-musculi-orbicularis-oculi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palpebral part of orbicularis oculi.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 830,
+      "subdivide": 1
+    },
+    {
+      "name": "nasalis_R",
+      "structureId": "nasalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Nasalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 704,
+      "subdivide": 1
+    },
+    {
+      "name": "depressor-septi-nasi_R",
+      "structureId": "depressor-septi-nasi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Depressor septi nasi.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 276,
+      "subdivide": 1
+    },
+    {
+      "name": "levator-labii-superioris_R",
+      "structureId": "levator-labii-superioris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Levator labii superioris.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 540,
+      "subdivide": 1
+    },
+    {
+      "name": "levator-labii-superioris-alaeque-nasi_R",
+      "structureId": "levator-labii-superioris-alaeque-nasi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Levator nasolabialis.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 172,
+      "subdivide": 1
+    },
+    {
+      "name": "zygomaticus-major_R",
+      "structureId": "zygomaticus-major",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Zygomaticus major muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 798,
+      "subdivide": 1
+    },
+    {
+      "name": "zygomaticus-minor_R",
+      "structureId": "zygomaticus-minor",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Zygomaticus minor muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 432,
+      "subdivide": 1
+    },
+    {
+      "name": "levator-anguli-oris_R",
+      "structureId": "levator-anguli-oris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Levator anguli oris.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 330,
+      "subdivide": 1
+    },
+    {
+      "name": "risorius_R",
+      "structureId": "risorius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Risorius muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 592,
+      "subdivide": 1
+    },
+    {
+      "name": "depressor-anguli-oris_R",
+      "structureId": "depressor-anguli-oris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Depressor anguli oris.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 594,
+      "subdivide": 1
+    },
+    {
+      "name": "depressor-labii-inferioris_R",
+      "structureId": "depressor-labii-inferioris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Depressor labii inferioris.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 832,
+      "subdivide": 1
+    },
+    {
+      "name": "mentalis_R",
+      "structureId": "mentalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Mentalis muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 166,
+      "subdivide": 1
+    },
+    {
+      "name": "orbicularis-oris_R",
+      "structureId": "orbicularis-oris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Orbicularis oris muscle.r"
+        ]
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1880,
+      "subdivide": 1
+    },
+    {
+      "name": "discus-articularis-articulationis-temporomandibularis_R",
+      "structureId": "discus-articularis-articulationis-temporomandibularis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular disc of temporomandibular joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 288,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-sphenomandibulare_R",
+      "structureId": "ligamentum-sphenomandibulare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sphenomandibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 200,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-stylomandibulare_R",
+      "structureId": "ligamentum-stylomandibulare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Stylomandibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 200,
+      "subdivide": 1
+    }
+  ]
+}

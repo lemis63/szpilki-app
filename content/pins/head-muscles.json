@@ -1,0 +1,923 @@
+[
+  {
+    "id": "p3d.head-muscles.0001",
+    "kind": "3d",
+    "structureId": "masseter",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "masseter_R",
+      "point": [
+        -0.0457,
+        -0.0564,
+        0.0529
+      ],
+      "normal": [
+        -0.6365,
+        -0.3547,
+        0.6849
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1277,
+        -0.1021,
+        0.1411
+      ],
+      "target": [
+        -0.0457,
+        -0.0564,
+        0.0529
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0002",
+    "kind": "3d",
+    "structureId": "temporalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "temporalis_R",
+      "point": [
+        -0.0542,
+        0.0021,
+        0.0361
+      ],
+      "normal": [
+        -0.8879,
+        -0.2075,
+        0.4106
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2769,
+        -0.0499,
+        0.1391
+      ],
+      "target": [
+        -0.0542,
+        0.0021,
+        0.0361
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0003",
+    "kind": "3d",
+    "structureId": "pterygoideus-lateralis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "pterygoideus-lateralis_R",
+      "point": [
+        -0.0308,
+        -0.0319,
+        0.0232
+      ],
+      "normal": [
+        -0.0541,
+        -0.9642,
+        0.2596
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.034,
+        -0.0894,
+        0.0924
+      ],
+      "target": [
+        -0.0308,
+        -0.0319,
+        0.0232
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "risorius_R"
+    ]
+  },
+  {
+    "id": "p3d.head-muscles.0004",
+    "kind": "3d",
+    "structureId": "pterygoideus-medialis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "pterygoideus-medialis_R",
+      "point": [
+        -0.0256,
+        -0.054,
+        0.0379
+      ],
+      "normal": [
+        -0.9524,
+        0.2897,
+        0.0951
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0827,
+        0.0174,
+        0.0436
+      ],
+      "target": [
+        -0.0256,
+        -0.054,
+        0.0379
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "temporalis_R"
+    ]
+  },
+  {
+    "id": "p3d.head-muscles.0005",
+    "kind": "3d",
+    "structureId": "venter-frontalis-musculi-occipitofrontalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "venter-frontalis-musculi-occipitofrontalis_R",
+      "point": [
+        -0.0262,
+        0.0374,
+        0.0875
+      ],
+      "normal": [
+        -0.6422,
+        -0.1198,
+        0.7571
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1251,
+        0.019,
+        0.204
+      ],
+      "target": [
+        -0.0262,
+        0.0374,
+        0.0875
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0006",
+    "kind": "3d",
+    "structureId": "venter-occipitalis-musculi-occipitofrontalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "venter-occipitalis-musculi-occipitofrontalis_R",
+      "point": [
+        -0.0474,
+        -0.0002,
+        -0.079
+      ],
+      "normal": [
+        -0.6917,
+        -0.422,
+        -0.586
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1347,
+        -0.0535,
+        -0.0394
+      ],
+      "target": [
+        -0.0474,
+        -0.0002,
+        -0.079
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0007",
+    "kind": "3d",
+    "structureId": "galea-aponeurotica",
+    "sectionId": "head-muscles",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "galea-aponeurotica",
+      "point": [
+        -0.0304,
+        0.0975,
+        -0.0084
+      ],
+      "normal": [
+        -0.6106,
+        0.7911,
+        0.0362
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.239,
+        0.3678,
+        0.004
+      ],
+      "target": [
+        -0.0304,
+        0.0975,
+        -0.0084
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0008",
+    "kind": "3d",
+    "structureId": "temporoparietalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "temporoparietalis_R",
+      "point": [
+        -0.0768,
+        0.0244,
+        -0.0109
+      ],
+      "normal": [
+        -0.8782,
+        0.1237,
+        0.462
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2878,
+        0.0541,
+        0.1001
+      ],
+      "target": [
+        -0.0768,
+        0.0244,
+        -0.0109
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0009",
+    "kind": "3d",
+    "structureId": "procerus",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "procerus_R",
+      "point": [
+        -0.0005,
+        -0.0017,
+        0.0898
+      ],
+      "normal": [
+        -0.5366,
+        0.3134,
+        0.7835
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0488,
+        0.0265,
+        0.1603
+      ],
+      "target": [
+        -0.0005,
+        -0.0017,
+        0.0898
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0010",
+    "kind": "3d",
+    "structureId": "corrugator-supercilii",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "corrugator-supercilii_R",
+      "point": [
+        -0.0181,
+        0.0099,
+        0.0834
+      ],
+      "normal": [
+        -0.3789,
+        -0.73,
+        0.5689
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0522,
+        -0.0558,
+        0.1346
+      ],
+      "target": [
+        -0.0181,
+        0.0099,
+        0.0834
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "pars-orbitalis-musculi-orbicularis-oculi_R"
+    ]
+  },
+  {
+    "id": "p3d.head-muscles.0011",
+    "kind": "3d",
+    "structureId": "pars-orbitalis-musculi-orbicularis-oculi",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "pars-orbitalis-musculi-orbicularis-oculi_R",
+      "point": [
+        -0.048,
+        -0.0009,
+        0.0665
+      ],
+      "normal": [
+        -0.8089,
+        -0.146,
+        0.5695
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1369,
+        -0.0169,
+        0.1291
+      ],
+      "target": [
+        -0.048,
+        -0.0009,
+        0.0665
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0012",
+    "kind": "3d",
+    "structureId": "pars-palpebralis-musculi-orbicularis-oculi",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "pars-palpebralis-musculi-orbicularis-oculi_R",
+      "point": [
+        -0.0297,
+        -0.0001,
+        0.0789
+      ],
+      "normal": [
+        -0.1178,
+        0.7685,
+        0.629
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0941,
+        0.0485,
+        0.1187
+      ],
+      "target": [
+        -0.0297,
+        -0.0001,
+        0.0789
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0013",
+    "kind": "3d",
+    "structureId": "nasalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "nasalis_R",
+      "point": [
+        -0.0052,
+        -0.0189,
+        0.0938
+      ],
+      "normal": [
+        -0.7965,
+        0.3243,
+        0.5103
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0769,
+        0.0103,
+        0.1397
+      ],
+      "target": [
+        -0.0052,
+        -0.0189,
+        0.0938
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0014",
+    "kind": "3d",
+    "structureId": "depressor-septi-nasi",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "depressor-septi-nasi_R",
+      "point": [
+        -0.0026,
+        -0.0544,
+        0.0904
+      ],
+      "normal": [
+        -0.335,
+        0.288,
+        0.8971
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0291,
+        -0.1029,
+        0.1614
+      ],
+      "target": [
+        -0.0026,
+        -0.0544,
+        0.0904
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "orbicularis-oris_R"
+    ]
+  },
+  {
+    "id": "p3d.head-muscles.0015",
+    "kind": "3d",
+    "structureId": "levator-labii-superioris",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "levator-labii-superioris_R",
+      "point": [
+        -0.0164,
+        -0.0301,
+        0.0817
+      ],
+      "normal": [
+        -0.4333,
+        0.4218,
+        0.7964
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0554,
+        0.0079,
+        0.1534
+      ],
+      "target": [
+        -0.0164,
+        -0.0301,
+        0.0817
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0016",
+    "kind": "3d",
+    "structureId": "levator-labii-superioris-alaeque-nasi",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "levator-labii-superioris-alaeque-nasi_R",
+      "point": [
+        -0.0116,
+        -0.0239,
+        0.0822
+      ],
+      "normal": [
+        -0.8499,
+        0.4016,
+        0.3412
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0881,
+        0.0122,
+        0.1129
+      ],
+      "target": [
+        -0.0116,
+        -0.0239,
+        0.0822
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0017",
+    "kind": "3d",
+    "structureId": "zygomaticus-major",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "zygomaticus-major_R",
+      "point": [
+        -0.0377,
+        -0.0504,
+        0.066
+      ],
+      "normal": [
+        -0.6225,
+        -0.3947,
+        0.6758
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0999,
+        -0.0898,
+        0.1335
+      ],
+      "target": [
+        -0.0377,
+        -0.0504,
+        0.066
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0018",
+    "kind": "3d",
+    "structureId": "zygomaticus-minor",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "zygomaticus-minor_R",
+      "point": [
+        -0.0284,
+        -0.0371,
+        0.075
+      ],
+      "normal": [
+        0.3705,
+        0.2704,
+        -0.8886
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0284,
+        -0.0371,
+        0.165
+      ],
+      "target": [
+        -0.0284,
+        -0.0371,
+        0.075
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0019",
+    "kind": "3d",
+    "structureId": "levator-anguli-oris",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "levator-anguli-oris_R",
+      "point": [
+        -0.0174,
+        -0.0493,
+        0.0806
+      ],
+      "normal": [
+        -0.5637,
+        0.4051,
+        0.7198
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0958,
+        -0.0276,
+        0.1191
+      ],
+      "target": [
+        -0.0174,
+        -0.0493,
+        0.0806
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0020",
+    "kind": "3d",
+    "structureId": "risorius",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "risorius_R",
+      "point": [
+        -0.0355,
+        -0.0733,
+        0.0582
+      ],
+      "normal": [
+        -0.7975,
+        -0.3409,
+        0.4978
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1073,
+        -0.104,
+        0.103
+      ],
+      "target": [
+        -0.0355,
+        -0.0733,
+        0.0582
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0021",
+    "kind": "3d",
+    "structureId": "depressor-anguli-oris",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "depressor-anguli-oris_R",
+      "point": [
+        -0.0297,
+        -0.0832,
+        0.0652
+      ],
+      "normal": [
+        -0.8873,
+        -0.21,
+        0.4107
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1096,
+        -0.1021,
+        0.1022
+      ],
+      "target": [
+        -0.0297,
+        -0.0832,
+        0.0652
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0022",
+    "kind": "3d",
+    "structureId": "depressor-labii-inferioris",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "depressor-labii-inferioris_R",
+      "point": [
+        -0.0207,
+        -0.0868,
+        0.0748
+      ],
+      "normal": [
+        -0.8865,
+        -0.3003,
+        0.352
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1005,
+        -0.1138,
+        0.1065
+      ],
+      "target": [
+        -0.0207,
+        -0.0868,
+        0.0748
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0023",
+    "kind": "3d",
+    "structureId": "mentalis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "mentalis_R",
+      "point": [
+        -0.0047,
+        -0.0965,
+        0.0824
+      ],
+      "normal": [
+        -0.3371,
+        0.1218,
+        0.9336
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.035,
+        -0.0855,
+        0.1664
+      ],
+      "target": [
+        -0.0047,
+        -0.0965,
+        0.0824
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0024",
+    "kind": "3d",
+    "structureId": "orbicularis-oris",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "orbicularis-oris_R",
+      "point": [
+        -0.0214,
+        -0.0705,
+        0.0839
+      ],
+      "normal": [
+        -0.7669,
+        -0.2937,
+        0.5705
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0214,
+        -0.0705,
+        0.1763
+      ],
+      "target": [
+        -0.0214,
+        -0.0705,
+        0.0839
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0025",
+    "kind": "3d",
+    "structureId": "discus-articularis-articulationis-temporomandibularis",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "discus-articularis-articulationis-temporomandibularis_R",
+      "point": [
+        -0.0509,
+        -0.0267,
+        0.0103
+      ],
+      "normal": [
+        -0.9668,
+        -0.1857,
+        -0.1753
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1379,
+        -0.0434,
+        -0.0055
+      ],
+      "target": [
+        -0.0509,
+        -0.0267,
+        0.0103
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.head-muscles.0026",
+    "kind": "3d",
+    "structureId": "ligamentum-stylomandibulare",
+    "sectionId": "head-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "head-muscles",
+    "anchor": {
+      "mesh": "ligamentum-stylomandibulare_R",
+      "point": [
+        -0.036,
+        -0.0579,
+        0.0078
+      ],
+      "normal": [
+        -0.9799,
+        -0.1665,
+        -0.11
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1242,
+        -0.0729,
+        -0.0021
+      ],
+      "target": [
+        -0.036,
+        -0.0579,
+        0.0078
+      ],
+      "fov": 35
+    }
+  }
+]

@@ -142,5 +142,17 @@
     ],
     "plateIds": [],
     "order": 12
+  },
+  {
+    "id": "head-muscles",
+    "names": {
+      "pl": "Mięśnie głowy",
+      "en": "Head muscles"
+    },
+    "modelIds": [
+      "head-muscles"
+    ],
+    "plateIds": [],
+    "order": 13
   }
 ]

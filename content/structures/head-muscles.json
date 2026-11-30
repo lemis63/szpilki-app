@@ -1,0 +1,326 @@
+[
+  {
+    "id": "masseter",
+    "names": {
+      "pl": "M. żwacz",
+      "la": "Musculus masseter",
+      "en": "Masseter"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "temporalis",
+    "names": {
+      "pl": "M. skroniowy",
+      "la": "Musculus temporalis",
+      "en": "Temporalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pterygoideus-lateralis",
+    "names": {
+      "pl": "M. skrzydłowy boczny",
+      "la": "Musculus pterygoideus lateralis",
+      "en": "Lateral pterygoid"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pterygoideus-medialis",
+    "names": {
+      "pl": "M. skrzydłowy przyśrodkowy",
+      "la": "Musculus pterygoideus medialis",
+      "en": "Medial pterygoid"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "venter-frontalis-musculi-occipitofrontalis",
+    "names": {
+      "pl": "Brzusiec czołowy m. potyliczno-czołowego",
+      "la": "Venter frontalis musculi occipitofrontalis",
+      "en": "Frontal belly of occipitofrontalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "venter-occipitalis-musculi-occipitofrontalis",
+    "names": {
+      "pl": "Brzusiec potyliczny m. potyliczno-czołowego",
+      "la": "Venter occipitalis musculi occipitofrontalis",
+      "en": "Occipital belly of occipitofrontalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "galea-aponeurotica",
+    "names": {
+      "pl": "Czepiec ścięgnisty",
+      "la": "Galea aponeurotica",
+      "en": "Epicranial aponeurosis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": false
+  },
+  {
+    "id": "temporoparietalis",
+    "names": {
+      "pl": "M. skroniowo-ciemieniowy",
+      "la": "Musculus temporoparietalis",
+      "en": "Temporoparietalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "procerus",
+    "names": {
+      "pl": "M. podłużny nosa",
+      "la": "Musculus procerus",
+      "en": "Procerus"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corrugator-supercilii",
+    "names": {
+      "pl": "M. marszczący brwi",
+      "la": "Musculus corrugator supercilii",
+      "en": "Corrugator supercilii"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-orbitalis-musculi-orbicularis-oculi",
+    "names": {
+      "pl": "Część oczodołowa m. okrężnego oka",
+      "la": "Pars orbitalis musculi orbicularis oculi",
+      "en": "Orbital part of orbicularis oculi"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-palpebralis-musculi-orbicularis-oculi",
+    "names": {
+      "pl": "Część powiekowa m. okrężnego oka",
+      "la": "Pars palpebralis musculi orbicularis oculi",
+      "en": "Palpebral part of orbicularis oculi"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "nasalis",
+    "names": {
+      "pl": "M. nosowy",
+      "la": "Musculus nasalis",
+      "en": "Nasalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "depressor-septi-nasi",
+    "names": {
+      "pl": "M. obniżacz przegrody nosa",
+      "la": "Musculus depressor septi nasi",
+      "en": "Depressor septi nasi"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "levator-labii-superioris",
+    "names": {
+      "pl": "M. dźwigacz wargi górnej",
+      "la": "Musculus levator labii superioris",
+      "en": "Levator labii superioris"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "levator-labii-superioris-alaeque-nasi",
+    "names": {
+      "pl": "M. dźwigacz wargi górnej i skrzydła nosa",
+      "la": "Musculus levator labii superioris alaeque nasi",
+      "en": "Levator labii superioris alaeque nasi"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "zygomaticus-major",
+    "names": {
+      "pl": "M. jarzmowy większy",
+      "la": "Musculus zygomaticus major",
+      "en": "Zygomaticus major"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "zygomaticus-minor",
+    "names": {
+      "pl": "M. jarzmowy mniejszy",
+      "la": "Musculus zygomaticus minor",
+      "en": "Zygomaticus minor"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "levator-anguli-oris",
+    "names": {
+      "pl": "M. dźwigacz kąta ust",
+      "la": "Musculus levator anguli oris",
+      "en": "Levator anguli oris"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "risorius",
+    "names": {
+      "pl": "M. śmiechowy",
+      "la": "Musculus risorius",
+      "en": "Risorius"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "depressor-anguli-oris",
+    "names": {
+      "pl": "M. obniżacz kąta ust",
+      "la": "Musculus depressor anguli oris",
+      "en": "Depressor anguli oris"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "depressor-labii-inferioris",
+    "names": {
+      "pl": "M. obniżacz wargi dolnej",
+      "la": "Musculus depressor labii inferioris",
+      "en": "Depressor labii inferioris"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "mentalis",
+    "names": {
+      "pl": "M. bródkowy",
+      "la": "Musculus mentalis",
+      "en": "Mentalis"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "orbicularis-oris",
+    "names": {
+      "pl": "M. okrężny ust",
+      "la": "Musculus orbicularis oris",
+      "en": "Orbicularis oris"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "discus-articularis-articulationis-temporomandibularis",
+    "names": {
+      "pl": "Krążek stawowy stawu skroniowo-żuchwowego",
+      "la": "Discus articularis articulationis temporomandibularis",
+      "en": "Articular disc of temporomandibular joint"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-sphenomandibulare",
+    "names": {
+      "pl": "Więzadło klinowo-żuchwowe",
+      "la": "Ligamentum sphenomandibulare",
+      "en": "Sphenomandibular ligament"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-stylomandibulare",
+    "names": {
+      "pl": "Więzadło rylcowo-żuchwowe",
+      "la": "Ligamentum stylomandibulare",
+      "en": "Stylomandibular ligament"
+    },
+    "sectionIds": [
+      "head-muscles"
+    ],
+    "paired": true
+  }
+]

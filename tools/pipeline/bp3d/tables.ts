@@ -11,6 +11,8 @@ export interface BoneRowOptions {
   file?: string;
   /** Tkanka mesha (domyślnie kość). */
   tissue?: 'muscle';
+  /** Decymacja do liczby z tabeli (kości tła w działach mięśni — oszczędność budżetu sceny). */
+  reduce?: boolean;
 }
 
 export type BoneRow = [
@@ -235,6 +237,74 @@ export const BP3D_MODELS: Record<string, Bp3dModel> = {
           ['lumbricalis-pedis-iv', 'fourth lumbrical of right foot', 1000],
         ] as const
       ).map(([id, name, t]): BoneRow => [id, name, t, { tissue: 'muscle' }]),
+    ],
+  },
+  'back-muscles': {
+    label: 'mięśnie grzbietu (prawa strona) + kości jako tło',
+    bones: [
+      // Kości tła (struktury innych działów), uproszczone — budżet sceny idzie na mięśnie.
+      ...(
+        [
+          ['atlas', 'atlas', 1200],
+          ['axis', 'axis', 1200],
+          ...['third', 'fourth', 'fifth', 'sixth'].map((o, i) => [
+            `vertebra-cervicalis-${ROMAN_LC[i + 2]}`,
+            `${o} cervical vertebra`,
+            1000,
+          ]),
+          ['vertebra-prominens', 'seventh cervical vertebra', 1000],
+          ...ORD_EN.map((o, i) => [`vertebra-thoracica-${ROMAN_LC[i]}`, `${o} thoracic vertebra`, 1200]),
+          ...ORD_EN.slice(0, 5).map((o, i) => [
+            `vertebra-lumbalis-${ROMAN_LC[i]}`,
+            `${o} lumbar vertebra`,
+            1500,
+          ]),
+          ['os-sacrum', 'sacrum', 2500],
+          ...ORD_EN.map((o, i) => [`costa-${ROMAN_LC[i]}`, `right ${o} rib`, 1500]),
+          ['scapula', 'right scapula', 3000],
+          ['clavicula', 'right clavicle', 1500],
+          ['humerus', 'right humerus', 2500],
+          ['os-coxae', 'right hip bone', 4000],
+          ['os-occipitale', 'occipital bone', 3000],
+          ['os-temporale', 'right temporal bone', 2500],
+        ] as [string, string, number][]
+      ).map(([id, name, t]): BoneRow => [id, name, t, { reduce: true }]),
+      // Mięśnie (pełna siatka źródła)
+      ...(
+        [
+          ['pars-descendens-musculi-trapezii', 'descending part of right trapezius'],
+          ['pars-transversa-musculi-trapezii', 'transverse part of right trapezius'],
+          ['pars-ascendens-musculi-trapezii', 'ascending part of right trapezius'],
+          ['levator-scapulae', 'right levator scapulae'],
+          ['rhomboideus-major', 'right rhomboid major'],
+          ['rhomboideus-minor', 'right rhomboid minor'],
+          ['serratus-posterior-superior', 'right serratus posterior superior'],
+          ['serratus-posterior-inferior', 'right serratus posterior inferior'],
+          ['splenius-capitis', 'right splenius capitis'],
+          ['splenius-cervicis', 'right splenius cervicis'],
+          ['iliocostalis-cervicis', 'right iliocostalis cervicis'],
+          ['iliocostalis-thoracis', 'right iliocostalis thoracis'],
+          ['iliocostalis-lumborum', 'right iliocostalis lumborum'],
+          ['longissimus-capitis', 'right longissimus capitis'],
+          ['longissimus-cervicis', 'right longissimus cervicis'],
+          ['longissimus-thoracis', 'right longissimus thoracis'],
+          ['spinalis-thoracis', 'right spinalis thoracis'],
+          ['semispinalis-capitis', 'right semispinalis capitis'],
+          ['semispinalis-cervicis', 'right semispinalis cervicis'],
+          ['semispinalis-thoracis', 'right semispinalis thoracis'],
+          ['rotatores-cervicis', 'right cervical rotator'],
+          ['rotatores-lumborum', 'right lumbar rotator'],
+          ['interspinales-thoracis', 'right interspinalis thoracis'],
+          ['intertransversarii-laterales-lumborum', 'lateral lumbar intertransversarius'],
+          ['intertransversarii-mediales-lumborum', 'medial lumbar intertransversarius'],
+          ['rectus-capitis-posterior-major', 'right rectus capitis posterior major'],
+          ['rectus-capitis-posterior-minor', 'right rectus capitis posterior minor'],
+          ['obliquus-capitis-superior', 'right obliquus capitis superior'],
+          ['obliquus-capitis-inferior', 'right obliquus capitis inferior'],
+          ['levatores-costarum-breves', 'set of right levatores costarum breves'],
+          ['levatores-costarum-longi', 'set of right levatores costarum longi'],
+        ] as const
+      ).map(([id, name]): BoneRow => [id, name, 1000, { tissue: 'muscle' }]),
     ],
   },
   'skull-osteo': {

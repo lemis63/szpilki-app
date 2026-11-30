@@ -1,0 +1,311 @@
+{
+  "id": "back-muscles",
+  "src": "/models/back-muscles.glb",
+  "contentHash": "sha256-ee21da53f01c5d56a2acf3284aac94e5ef47941ac9c756b7a1ef153ba878543a",
+  "meshes": {
+    "atlas": {
+      "structureId": "atlas"
+    },
+    "axis": {
+      "structureId": "axis"
+    },
+    "vertebra-cervicalis-iii": {
+      "structureId": "vertebra-cervicalis-iii"
+    },
+    "vertebra-cervicalis-iv": {
+      "structureId": "vertebra-cervicalis-iv"
+    },
+    "vertebra-cervicalis-v": {
+      "structureId": "vertebra-cervicalis-v"
+    },
+    "vertebra-cervicalis-vi": {
+      "structureId": "vertebra-cervicalis-vi"
+    },
+    "vertebra-prominens": {
+      "structureId": "vertebra-prominens"
+    },
+    "vertebra-thoracica-i": {
+      "structureId": "vertebra-thoracica-i"
+    },
+    "vertebra-thoracica-ii": {
+      "structureId": "vertebra-thoracica-ii"
+    },
+    "vertebra-thoracica-iii": {
+      "structureId": "vertebra-thoracica-iii"
+    },
+    "vertebra-thoracica-iv": {
+      "structureId": "vertebra-thoracica-iv"
+    },
+    "vertebra-thoracica-v": {
+      "structureId": "vertebra-thoracica-v"
+    },
+    "vertebra-thoracica-vi": {
+      "structureId": "vertebra-thoracica-vi"
+    },
+    "vertebra-thoracica-vii": {
+      "structureId": "vertebra-thoracica-vii"
+    },
+    "vertebra-thoracica-viii": {
+      "structureId": "vertebra-thoracica-viii"
+    },
+    "vertebra-thoracica-ix": {
+      "structureId": "vertebra-thoracica-ix"
+    },
+    "vertebra-thoracica-x": {
+      "structureId": "vertebra-thoracica-x"
+    },
+    "vertebra-thoracica-xi": {
+      "structureId": "vertebra-thoracica-xi"
+    },
+    "vertebra-thoracica-xii": {
+      "structureId": "vertebra-thoracica-xii"
+    },
+    "vertebra-lumbalis-i": {
+      "structureId": "vertebra-lumbalis-i"
+    },
+    "vertebra-lumbalis-ii": {
+      "structureId": "vertebra-lumbalis-ii"
+    },
+    "vertebra-lumbalis-iii": {
+      "structureId": "vertebra-lumbalis-iii"
+    },
+    "vertebra-lumbalis-iv": {
+      "structureId": "vertebra-lumbalis-iv"
+    },
+    "vertebra-lumbalis-v": {
+      "structureId": "vertebra-lumbalis-v"
+    },
+    "os-sacrum": {
+      "structureId": "os-sacrum"
+    },
+    "costa-i_R": {
+      "structureId": "costa-i",
+      "side": "R"
+    },
+    "costa-ii_R": {
+      "structureId": "costa-ii",
+      "side": "R"
+    },
+    "costa-iii_R": {
+      "structureId": "costa-iii",
+      "side": "R"
+    },
+    "costa-iv_R": {
+      "structureId": "costa-iv",
+      "side": "R"
+    },
+    "costa-v_R": {
+      "structureId": "costa-v",
+      "side": "R"
+    },
+    "costa-vi_R": {
+      "structureId": "costa-vi",
+      "side": "R"
+    },
+    "costa-vii_R": {
+      "structureId": "costa-vii",
+      "side": "R"
+    },
+    "costa-viii_R": {
+      "structureId": "costa-viii",
+      "side": "R"
+    },
+    "costa-ix_R": {
+      "structureId": "costa-ix",
+      "side": "R"
+    },
+    "costa-x_R": {
+      "structureId": "costa-x",
+      "side": "R"
+    },
+    "costa-xi_R": {
+      "structureId": "costa-xi",
+      "side": "R"
+    },
+    "costa-xii_R": {
+      "structureId": "costa-xii",
+      "side": "R"
+    },
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    },
+    "os-coxae_R": {
+      "structureId": "os-coxae",
+      "side": "R"
+    },
+    "os-occipitale": {
+      "structureId": "os-occipitale"
+    },
+    "os-temporale_R": {
+      "structureId": "os-temporale",
+      "side": "R"
+    },
+    "pars-descendens-musculi-trapezii_R": {
+      "structureId": "pars-descendens-musculi-trapezii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-transversa-musculi-trapezii_R": {
+      "structureId": "pars-transversa-musculi-trapezii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-ascendens-musculi-trapezii_R": {
+      "structureId": "pars-ascendens-musculi-trapezii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levator-scapulae_R": {
+      "structureId": "levator-scapulae",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rhomboideus-major_R": {
+      "structureId": "rhomboideus-major",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rhomboideus-minor_R": {
+      "structureId": "rhomboideus-minor",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "serratus-posterior-superior_R": {
+      "structureId": "serratus-posterior-superior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "serratus-posterior-inferior_R": {
+      "structureId": "serratus-posterior-inferior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "splenius-capitis_R": {
+      "structureId": "splenius-capitis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "splenius-cervicis_R": {
+      "structureId": "splenius-cervicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "iliocostalis-cervicis_R": {
+      "structureId": "iliocostalis-cervicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "iliocostalis-thoracis_R": {
+      "structureId": "iliocostalis-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "iliocostalis-lumborum_R": {
+      "structureId": "iliocostalis-lumborum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "longissimus-capitis_R": {
+      "structureId": "longissimus-capitis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "longissimus-cervicis_R": {
+      "structureId": "longissimus-cervicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "longissimus-thoracis_R": {
+      "structureId": "longissimus-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "spinalis-thoracis_R": {
+      "structureId": "spinalis-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "semispinalis-capitis_R": {
+      "structureId": "semispinalis-capitis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "semispinalis-cervicis_R": {
+      "structureId": "semispinalis-cervicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "semispinalis-thoracis_R": {
+      "structureId": "semispinalis-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rotatores-cervicis_R": {
+      "structureId": "rotatores-cervicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rotatores-lumborum_R": {
+      "structureId": "rotatores-lumborum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interspinales-thoracis_R": {
+      "structureId": "interspinales-thoracis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "intertransversarii-laterales-lumborum_R": {
+      "structureId": "intertransversarii-laterales-lumborum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "intertransversarii-mediales-lumborum_R": {
+      "structureId": "intertransversarii-mediales-lumborum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rectus-capitis-posterior-major_R": {
+      "structureId": "rectus-capitis-posterior-major",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rectus-capitis-posterior-minor_R": {
+      "structureId": "rectus-capitis-posterior-minor",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obliquus-capitis-superior_R": {
+      "structureId": "obliquus-capitis-superior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "obliquus-capitis-inferior_R": {
+      "structureId": "obliquus-capitis-inferior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levatores-costarum-breves_R": {
+      "structureId": "levatores-costarum-breves",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "levatores-costarum-longi_R": {
+      "structureId": "levatores-costarum-longi",
+      "side": "R",
+      "tissue": "muscle"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

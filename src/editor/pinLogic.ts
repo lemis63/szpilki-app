@@ -94,6 +94,17 @@ export function wholeBoneTargets(
   return out;
 }
 
+/** Z której strony ciała mają być ujęcia automatyczne (mięśnie grzbietu ogląda się od tyłu). */
+export type ViewSide = 'any' | 'posterior' | 'anterior';
+
+/** Czy kamera ujęcia stoi po wybranej stronie punktu (przód ciała = +Z; próg ≈ 17° od płaszczyzny czołowej). */
+export function viewOnSide(view: CameraView, point: Vec3, side: ViewSide): boolean {
+  if (side === 'any') return true;
+  const d = [view.position[0] - point[0], view.position[1] - point[1], view.position[2] - point[2]];
+  const z = d[2]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
+  return side === 'posterior' ? z < -0.3 : z > 0.3;
+}
+
 /** Szpilki „na całej kości” w modelu: struktura szpilki = struktura mesha, na którym stoi. */
 export function wholeBonePins(model: Model3D, pins: readonly Pin[]): Pin3D[] {
   return pins.filter(

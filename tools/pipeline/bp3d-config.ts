@@ -124,7 +124,7 @@ const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangl
       ...(side ? { side } : {}),
       source: { file: `bodyparts3d/4.0/obj/${file}.obj` },
       ...(opts?.tissue ? { tissue: opts.tissue } : {}),
-      targetTriangles: fullDetail(file, targetTriangles),
+      targetTriangles: opts?.reduce ? targetTriangles : fullDetail(file, targetTriangles),
     },
   ];
   if (opts?.left) {
@@ -138,7 +138,7 @@ const meshes: Mesh[] = table.bones.flatMap(([structureId, fmaName, targetTriangl
       structureId,
       side: 'L',
       source: { file: `bodyparts3d/4.0/obj/${left[0]}.obj` },
-      targetTriangles: fullDetail(left[0]!, targetTriangles),
+      targetTriangles: opts?.reduce ? targetTriangles : fullDetail(left[0]!, targetTriangles),
     });
   }
   return out;

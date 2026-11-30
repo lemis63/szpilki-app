@@ -57,6 +57,8 @@ export interface ChapterMigration {
    * (przyczepy, ruchy, nerwy — teoria albo inne działy).
    */
   keepTypes?: string[];
+  /** Stare id z innych rozdziałów (`borrowFrom`) dołączane jawnie, gdy encje ich nie wskazują (np. m. czworoboczny z szyi). */
+  include?: string[];
 }
 
 export interface MigrationResult {
@@ -88,6 +90,7 @@ export function migrateChapter(cfg: ChapterMigration): MigrationResult {
   if (cfg.keepTypes)
     for (const s of legacy) if (!cfg.keepTypes.includes(s.type)) drop[s.id] ??= `typ „${s.type}”`;
   for (const s of legacy) if (!order.includes(s.id) && !(s.id in drop)) order.push(s.id);
+  for (const id of cfg.include ?? []) if (!order.includes(id)) order.push(id);
 
   const changes: string[] = [];
   const out: Structure[] = (cfg.extra ?? []).map((x) => {

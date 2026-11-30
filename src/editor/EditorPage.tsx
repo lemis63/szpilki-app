@@ -28,8 +28,10 @@ import { Button } from '@/ui/Button';
 import { loadPins, savePins, type SaveIssue } from './editorApi';
 import {
   chooseVisibleView,
+  viewOnSide,
   wholeBonePins,
   wholeBoneTargets,
+  type ViewSide,
   draftFromHit,
   draftFromPin,
   draftProblems,
@@ -78,6 +80,8 @@ export function EditorPage() {
   const [preview, setPreview] = useState(false);
   const [status, setStatus] = useState<Status>(null);
   const [busy, setBusy] = useState(false);
+  /** Strona ciała dla ujęć automatycznych (mięśnie grzbietu: z tyłu). */
+  const [viewSide, setViewSide] = useState<ViewSide>('any');
 
   useEffect(() => {
     if (!section) return;
@@ -135,12 +139,14 @@ export function EditorPage() {
       const a = api.current;
       if (!a) return null;
       const distance = viewDistanceFor(a.getMeshRadius(mesh));
-      const candidates = autoViewCandidates(point, normal, distance, a.getView().fov);
+      const candidates = autoViewCandidates(point, normal, distance, a.getView().fov).filter((v) =>
+        viewOnSide(v, point, viewSide),
+      );
       return chooseVisibleView(candidates, (v) =>
         a.isPointVisible(v, point, mesh, sightFor(mesh, distance, hidden)),
       );
     },
-    [sightFor],
+    [sightFor, viewSide],
   );
 
   const autoCapture = useCallback(() => {
@@ -327,6 +333,7 @@ export function EditorPage() {
               );
               if (!h) continue;
               for (const view of autoViewCandidates(h.point, h.normal, distance, a.getView().fov)) {
+                if (!viewOnSide(view, h.point, viewSide)) continue;
                 const blockers = a.blockersOf(view, h.point, mesh, sightFor(mesh, distance, [], relax));
                 if (
                   (!relax && !blockers.length) ||
@@ -374,7 +381,7 @@ export function EditorPage() {
         (peeledCount ? ` Z ukrytymi mięśniami powierzchownymi: ${peeledCount}.` : '') +
         (missed.length ? ` Bez punktu: ${missed.join(', ')} — postaw ręcznie.` : ''),
     });
-  }, [model, section, pins, openDraft, bestView, sightFor]);
+  }, [model, section, pins, openDraft, bestView, sightFor, viewSide]);
 
   /**
    * Ujęcia „z kontekstem” dla szpilek na całych kościach: kamera dalej, w kadrze sąsiednie kości (np. żeby policzyć żebra).
@@ -405,7 +412,13 @@ export function EditorPage() {
     const hidden: string[] = [];
     for (const p of wholeBonePins(model, pins)) {
       const { point, normal, mesh } = p.anchor;
-      const candidates = contextViewCandidates(point, normal, bounds.center, distance, a.getView().fov);
+      const candidates = contextViewCandidates(
+        point,
+        normal,
+        bounds.center,
+        distance,
+        a.getView().fov,
+      ).filter((v) => viewOnSide(v, point, viewSide));
       const best = chooseVisibleView(candidates, (v) =>
         a.isPointVisible(v, point, mesh, sightFor(mesh, distance, p.hiddenMeshes)),
       );
@@ -423,7 +436,7 @@ export function EditorPage() {
         `Ujęcia z kontekstem: ${drafts.length}. Sprawdź (P) i „Zapisz wszystkie”.` +
         (hidden.length ? ` Bez widocznego ujęcia (bez zmian): ${hidden.join(', ')}.` : ''),
     });
-  }, [model, pins, openDraft, sightFor]);
+  }, [model, pins, openDraft, sightFor, viewSide]);
 
   /** Zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice). */
   const saveAll = useCallback(async () => {
@@ -620,6 +633,18 @@ export function EditorPage() {
               <Button variant="ghost" className="text-sm" onClick={wholeBones}>
                 Szkice: całe kości
               </Button>
+              <label className="flex items-center gap-1 text-sm text-text-muted">
+                Ujęcia od
+                <select
+                  value={viewSide}
+                  onChange={(e) => setViewSide(e.target.value as ViewSide)}
+                  className="rounded-sm border border-border bg-surface px-1 text-text"
+                >
+                  <option value="any">dowolnie</option>
+                  <option value="posterior">z tyłu</option>
+                  <option value="anterior">z przodu</option>
+                </select>
+              </label>
               <Button variant="ghost" className="text-sm" onClick={contextViews}>
                 Ujęcia z kontekstem
               </Button>

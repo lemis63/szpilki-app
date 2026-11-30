@@ -4,6 +4,7 @@ import type { Model3D, Pin, Pin3D, Structure } from '@/core/content/schemas';
 import {
   chooseVisibleView,
   descendantsOf,
+  viewOnSide,
   wholeBonePins,
   wholeBoneTargets,
   draftFromHit,
@@ -287,5 +288,19 @@ describe('ukryte meshe (warstwy mięśni)', () => {
       'z_R',
     ]);
     expect('hiddenMeshes' in finalizeDraft({ ...d, hiddenMeshes: [] }, [], '2026-11-29')).toBe(false);
+  });
+});
+
+describe('viewOnSide', () => {
+  const v = (z: number) => ({
+    position: [0, 0, z] as [number, number, number],
+    target: [0, 0, 0] as [number, number, number],
+    fov: 35,
+  });
+  it('z tyłu = kamera po stronie −Z punktu, z przodu = +Z, dowolnie = zawsze', () => {
+    expect(viewOnSide(v(-1), [0, 0, 0], 'posterior')).toBe(true);
+    expect(viewOnSide(v(1), [0, 0, 0], 'posterior')).toBe(false);
+    expect(viewOnSide(v(1), [0, 0, 0], 'anterior')).toBe(true);
+    expect(viewOnSide(v(1), [0, 0, 0], 'any')).toBe(true);
   });
 });

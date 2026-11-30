@@ -30,6 +30,8 @@ powierzchni. Jedna szpilka na kość — przy kościach z obu stron prawa.
 Mięśnie: szpilka musi leżeć na brzuścu (całe okno wokół punktu na tym mięśniu). Mięsień głęboki dostaje ujęcie, w którym
 trzeba schować najmniej mięśni powierzchownych — zapisują się w szpilce (`hiddenMeshes`); podgląd (P) chowa je jak egzamin.
 W dużym dziale mięśni liczenie trwa do ~1 min (karta w tym czasie nie odpowiada).
+„Ujęcia od: dowolnie / z tyłu / z przodu” — ogranicza ujęcia automatyczne (szkice i ujęcia z kontekstem) do jednej strony
+ciała; mięśnie grzbietu: „z tyłu”.
 **„Zapisz wszystkie”** zapisuje bieżący szkic i całą kolejkę naraz (tylko kompletne szkice).
 
 **„Ujęcia z kontekstem”** przelicza ujęcia istniejących szpilek „na całej kości”: kamera dalej (skala całego modelu),

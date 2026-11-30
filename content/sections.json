@@ -70,5 +70,17 @@
     ],
     "plateIds": [],
     "order": 6
+  },
+  {
+    "id": "back-muscles",
+    "names": {
+      "pl": "Mięśnie grzbietu",
+      "en": "Back muscles"
+    },
+    "modelIds": [
+      "back-muscles"
+    ],
+    "plateIds": [],
+    "order": 7
   }
 ]

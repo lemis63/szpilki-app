@@ -1,0 +1,562 @@
+[
+  {
+    "id": "erector-spinae",
+    "names": {
+      "pl": "M. prostownik grzbietu",
+      "la": "Musculus erector spinae",
+      "en": "Erector spinae"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-descendens-musculi-trapezii",
+    "names": {
+      "pl": "M. czworoboczny – część zstępująca",
+      "la": "Pars descendens musculi trapezii",
+      "en": "Trapezius, descending part"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "trapezius",
+    "paired": true,
+    "refs": {
+      "fma": "FMA33586"
+    }
+  },
+  {
+    "id": "pars-transversa-musculi-trapezii",
+    "names": {
+      "pl": "M. czworoboczny – część poprzeczna",
+      "la": "Pars transversa musculi trapezii",
+      "en": "Trapezius, transverse part"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "trapezius",
+    "paired": true,
+    "refs": {
+      "fma": "FMA33584"
+    }
+  },
+  {
+    "id": "pars-ascendens-musculi-trapezii",
+    "names": {
+      "pl": "M. czworoboczny – część wstępująca",
+      "la": "Pars ascendens musculi trapezii",
+      "en": "Trapezius, ascending part"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "trapezius",
+    "paired": true,
+    "refs": {
+      "fma": "FMA33581"
+    }
+  },
+  {
+    "id": "semispinalis-cervicis",
+    "names": {
+      "pl": "M. półkolcowy szyi",
+      "la": "Musculus semispinalis cervicis",
+      "en": "Semispinalis cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22874"
+    }
+  },
+  {
+    "id": "rotatores-cervicis",
+    "names": {
+      "pl": "Mm. skręcające szyi",
+      "la": "Musculi rotatores cervicis",
+      "en": "Rotatores cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA81752"
+    }
+  },
+  {
+    "id": "rotatores-lumborum",
+    "names": {
+      "pl": "Mm. skręcające lędźwi",
+      "la": "Musculi rotatores lumborum",
+      "en": "Rotatores lumborum"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA23089"
+    }
+  },
+  {
+    "id": "interspinales-thoracis",
+    "names": {
+      "pl": "Mm. międzykolcowe klatki piersiowej",
+      "la": "Musculi interspinales thoracis",
+      "en": "Interspinales thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22890"
+    }
+  },
+  {
+    "id": "intertransversarii-laterales-lumborum",
+    "names": {
+      "pl": "Mm. międzypoprzeczne boczne lędźwi",
+      "la": "Musculi intertransversarii laterales lumborum",
+      "en": "Lateral lumbar intertransversarii"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22850"
+    }
+  },
+  {
+    "id": "intertransversarii-mediales-lumborum",
+    "names": {
+      "pl": "Mm. międzypoprzeczne przyśrodkowe lędźwi",
+      "la": "Musculi intertransversarii mediales lumborum",
+      "en": "Medial lumbar intertransversarii"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22851"
+    }
+  },
+  {
+    "id": "latissimus-dorsi",
+    "names": {
+      "pl": "M. najszerszy grzbietu",
+      "la": "Musculus latissimus dorsi",
+      "en": "Latissimus dorsi"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "splenius-cervicis",
+    "names": {
+      "pl": "M. płatowaty szyi",
+      "la": "Musculus splenius cervicis",
+      "en": "Splenius cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22726"
+    }
+  },
+  {
+    "id": "rhomboideus-minor",
+    "names": {
+      "pl": "M. równoległoboczny mniejszy",
+      "la": "Musculus rhomboideus minor",
+      "en": "Rhomboid minor"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13383"
+    }
+  },
+  {
+    "id": "rhomboideus-major",
+    "names": {
+      "pl": "M. równoległoboczny większy",
+      "la": "Musculus rhomboideus major",
+      "en": "Rhomboid major"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13381"
+    }
+  },
+  {
+    "id": "serratus-posterior-superior",
+    "names": {
+      "pl": "M. zębaty tylny górny",
+      "la": "Musculus serratus posterior superior",
+      "en": "Serratus posterior superior"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13403"
+    }
+  },
+  {
+    "id": "serratus-posterior-inferior",
+    "names": {
+      "pl": "M. zębaty tylny dolny",
+      "la": "Musculus serratus posterior inferior",
+      "en": "Serratus posterior inferior"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13405"
+    }
+  },
+  {
+    "id": "iliocostalis-cervicis",
+    "names": {
+      "pl": "M. biodrowo-żebrowy szyi",
+      "la": "Musculus iliocostalis cervicis",
+      "en": "Iliocostalis cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22744"
+    }
+  },
+  {
+    "id": "iliocostalis-thoracis",
+    "names": {
+      "pl": "M. biodrowo-żebrowy klatki piersiowej",
+      "la": "Musculus iliocostalis thoracis",
+      "en": "Iliocostalis thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22742"
+    }
+  },
+  {
+    "id": "iliocostalis-lumborum",
+    "names": {
+      "pl": "M. biodrowo-żebrowy lędźwi",
+      "la": "Musculus iliocostalis lumborum",
+      "en": "Iliocostalis lumborum"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22740"
+    }
+  },
+  {
+    "id": "longissimus-capitis",
+    "names": {
+      "pl": "M. najdłuższy głowy",
+      "la": "Musculus longissimus capitis",
+      "en": "Longissimus capitis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22754"
+    }
+  },
+  {
+    "id": "longissimus-cervicis",
+    "names": {
+      "pl": "M. najdłuższy szyi",
+      "la": "Musculus longissimus cervicis",
+      "en": "Longissimus cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22757"
+    }
+  },
+  {
+    "id": "longissimus-thoracis",
+    "names": {
+      "pl": "M. najdłuższy klatki piersiowej",
+      "la": "Musculus longissimus thoracis",
+      "en": "Longissimus thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22751"
+    }
+  },
+  {
+    "id": "spinalis-cervicis",
+    "names": {
+      "pl": "M. kolcowy szyi",
+      "la": "Musculus spinalis cervicis",
+      "en": "Spinalis cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true
+  },
+  {
+    "id": "spinalis-thoracis",
+    "names": {
+      "pl": "M. kolcowy klatki piersiowej",
+      "la": "Musculus spinalis thoracis",
+      "en": "Spinalis thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "partOf": "erector-spinae",
+    "paired": true,
+    "refs": {
+      "fma": "FMA22779"
+    }
+  },
+  {
+    "id": "semispinalis-thoracis",
+    "names": {
+      "pl": "M. półkolcowy klatki piersiowej",
+      "la": "Musculus semispinalis thoracis",
+      "en": "Semispinalis thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22872"
+    }
+  },
+  {
+    "id": "multifidus",
+    "names": {
+      "pl": "M. wielodzielny",
+      "la": "Musculus multifidus",
+      "en": "Multifidus"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "rotatores-thoracis",
+    "names": {
+      "pl": "Mm. skręcające klatki piersiowej",
+      "la": "Musculi rotatores thoracis",
+      "en": "Rotatores thoracis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "interspinales-cervicis",
+    "names": {
+      "pl": "Mm. międzykolcowe szyi",
+      "la": "Musculi interspinales cervicis",
+      "en": "Interspinales cervicis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "rectus-capitis-posterior-minor",
+    "names": {
+      "pl": "M. prosty tylny mniejszy głowy",
+      "la": "Musculus rectus capitis posterior minor",
+      "en": "Rectus capitis posterior minor"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32532"
+    }
+  },
+  {
+    "id": "rectus-capitis-posterior-major",
+    "names": {
+      "pl": "M. prosty tylny większy głowy",
+      "la": "Musculus rectus capitis posterior major",
+      "en": "Rectus capitis posterior major"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32530"
+    }
+  },
+  {
+    "id": "obliquus-capitis-superior",
+    "names": {
+      "pl": "M. skośny górny głowy",
+      "la": "Musculus obliquus capitis superior",
+      "en": "Obliquus capitis superior"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32534"
+    }
+  },
+  {
+    "id": "obliquus-capitis-inferior",
+    "names": {
+      "pl": "M. skośny dolny głowy",
+      "la": "Musculus obliquus capitis inferior",
+      "en": "Obliquus capitis inferior"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32536"
+    }
+  },
+  {
+    "id": "levatores-costarum-breves",
+    "names": {
+      "pl": "Mm. dźwigacze żeber krótkie",
+      "la": "Musculi levatores costarum breves",
+      "en": "Levatores costarum breves"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA74077"
+    }
+  },
+  {
+    "id": "levatores-costarum-longi",
+    "names": {
+      "pl": "Mm. dźwigacze żeber długie",
+      "la": "Musculi levatores costarum longi",
+      "en": "Levatores costarum longi"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA74075"
+    }
+  },
+  {
+    "id": "trapezius",
+    "names": {
+      "pl": "M. czworoboczny",
+      "la": "Musculus trapezius",
+      "en": "Trapezius"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "levator-scapulae",
+    "names": {
+      "pl": "M. dźwigacz łopatki",
+      "la": "Musculus levator scapulae",
+      "en": "Levator scapulae"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32540"
+    }
+  },
+  {
+    "id": "splenius-capitis",
+    "names": {
+      "pl": "M. płatowaty głowy",
+      "la": "Musculus splenius capitis",
+      "en": "Splenius capitis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22728"
+    }
+  },
+  {
+    "id": "semispinalis-capitis",
+    "names": {
+      "pl": "M. półkolcowy głowy",
+      "la": "Musculus semispinalis capitis",
+      "en": "Semispinalis capitis"
+    },
+    "sectionIds": [
+      "back-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA22876"
+    }
+  }
+]

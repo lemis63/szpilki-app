@@ -1,0 +1,378 @@
+{
+  "id": "ul-muscles",
+  "src": "/models/ul-muscles.glb",
+  "contentHash": "sha256-8317e3d234b438f187282391e3342a593aa2365972f9ac097cf347b53e756d13",
+  "meshes": {
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    },
+    "radius_R": {
+      "structureId": "radius",
+      "side": "R"
+    },
+    "ulna_R": {
+      "structureId": "ulna",
+      "side": "R"
+    },
+    "os-scaphoideum_R": {
+      "structureId": "os-scaphoideum",
+      "side": "R"
+    },
+    "os-lunatum_R": {
+      "structureId": "os-lunatum",
+      "side": "R"
+    },
+    "os-triquetrum_R": {
+      "structureId": "os-triquetrum",
+      "side": "R"
+    },
+    "os-pisiforme_R": {
+      "structureId": "os-pisiforme",
+      "side": "R"
+    },
+    "os-trapezium_R": {
+      "structureId": "os-trapezium",
+      "side": "R"
+    },
+    "os-trapezoideum_R": {
+      "structureId": "os-trapezoideum",
+      "side": "R"
+    },
+    "os-capitatum_R": {
+      "structureId": "os-capitatum",
+      "side": "R"
+    },
+    "os-hamatum_R": {
+      "structureId": "os-hamatum",
+      "side": "R"
+    },
+    "os-metacarpi-i_R": {
+      "structureId": "os-metacarpi-i",
+      "side": "R"
+    },
+    "os-metacarpi-ii_R": {
+      "structureId": "os-metacarpi-ii",
+      "side": "R"
+    },
+    "os-metacarpi-iii_R": {
+      "structureId": "os-metacarpi-iii",
+      "side": "R"
+    },
+    "os-metacarpi-iv_R": {
+      "structureId": "os-metacarpi-iv",
+      "side": "R"
+    },
+    "os-metacarpi-v_R": {
+      "structureId": "os-metacarpi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-pollicis_R": {
+      "structureId": "phalanx-proximalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-manus_R": {
+      "structureId": "phalanx-media-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-manus_R": {
+      "structureId": "phalanx-media-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-manus_R": {
+      "structureId": "phalanx-media-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-manus_R": {
+      "structureId": "phalanx-media-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-pollicis_R": {
+      "structureId": "phalanx-distalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-manus_R": {
+      "structureId": "phalanx-distalis-digiti-v-manus",
+      "side": "R"
+    },
+    "pars-clavicularis-musculi-deltoidei_R": {
+      "structureId": "pars-clavicularis-musculi-deltoidei",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-acromialis-musculi-deltoidei_R": {
+      "structureId": "pars-acromialis-musculi-deltoidei",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pars-spinalis-musculi-deltoidei_R": {
+      "structureId": "pars-spinalis-musculi-deltoidei",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "supraspinatus_R": {
+      "structureId": "supraspinatus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "infraspinatus_R": {
+      "structureId": "infraspinatus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "teres-minor_R": {
+      "structureId": "teres-minor",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "teres-major_R": {
+      "structureId": "teres-major",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "subscapularis_R": {
+      "structureId": "subscapularis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-longum-musculi-bicipitis-brachii_R": {
+      "structureId": "caput-longum-musculi-bicipitis-brachii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-breve-musculi-bicipitis-brachii_R": {
+      "structureId": "caput-breve-musculi-bicipitis-brachii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "coracobrachialis_R": {
+      "structureId": "coracobrachialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "brachialis_R": {
+      "structureId": "brachialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-longum-musculi-tricipitis-brachii_R": {
+      "structureId": "caput-longum-musculi-tricipitis-brachii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-laterale-musculi-tricipitis-brachii_R": {
+      "structureId": "caput-laterale-musculi-tricipitis-brachii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-mediale-musculi-tricipitis-brachii_R": {
+      "structureId": "caput-mediale-musculi-tricipitis-brachii",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "anconeus_R": {
+      "structureId": "anconeus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-humerale-musculi-pronatoris-teretis_R": {
+      "structureId": "caput-humerale-musculi-pronatoris-teretis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-ulnare-musculi-pronatoris-teretis_R": {
+      "structureId": "caput-ulnare-musculi-pronatoris-teretis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-carpi-radialis_R": {
+      "structureId": "flexor-carpi-radialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "palmaris-longus_R": {
+      "structureId": "palmaris-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-humerale-musculi-flexoris-carpi-ulnaris_R": {
+      "structureId": "caput-humerale-musculi-flexoris-carpi-ulnaris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-ulnare-musculi-flexoris-carpi-ulnaris_R": {
+      "structureId": "caput-ulnare-musculi-flexoris-carpi-ulnaris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digitorum-superficialis_R": {
+      "structureId": "flexor-digitorum-superficialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digitorum-profundus_R": {
+      "structureId": "flexor-digitorum-profundus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-pollicis-longus_R": {
+      "structureId": "flexor-pollicis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "pronator-quadratus_R": {
+      "structureId": "pronator-quadratus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "brachioradialis_R": {
+      "structureId": "brachioradialis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-carpi-radialis-longus_R": {
+      "structureId": "extensor-carpi-radialis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-carpi-radialis-brevis_R": {
+      "structureId": "extensor-carpi-radialis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-digitorum_R": {
+      "structureId": "extensor-digitorum",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-digiti-minimi_R": {
+      "structureId": "extensor-digiti-minimi",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-carpi-ulnaris_R": {
+      "structureId": "extensor-carpi-ulnaris",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "supinator_R": {
+      "structureId": "supinator",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "abductor-pollicis-longus_R": {
+      "structureId": "abductor-pollicis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-pollicis-brevis_R": {
+      "structureId": "extensor-pollicis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-pollicis-longus_R": {
+      "structureId": "extensor-pollicis-longus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "extensor-indicis_R": {
+      "structureId": "extensor-indicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "abductor-pollicis-brevis_R": {
+      "structureId": "abductor-pollicis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-pollicis-brevis_R": {
+      "structureId": "flexor-pollicis-brevis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "opponens-pollicis_R": {
+      "structureId": "opponens-pollicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-obliquum-musculi-adductoris-pollicis_R": {
+      "structureId": "caput-obliquum-musculi-adductoris-pollicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "caput-transversum-musculi-adductoris-pollicis_R": {
+      "structureId": "caput-transversum-musculi-adductoris-pollicis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "abductor-digiti-minimi-manus_R": {
+      "structureId": "abductor-digiti-minimi-manus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "flexor-digiti-minimi-brevis-manus_R": {
+      "structureId": "flexor-digiti-minimi-brevis-manus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "opponens-digiti-minimi-manus_R": {
+      "structureId": "opponens-digiti-minimi-manus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "lumbricales-manus_R": {
+      "structureId": "lumbricales-manus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interossei-palmares_R": {
+      "structureId": "interossei-palmares",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "interossei-dorsales-manus_R": {
+      "structureId": "interossei-dorsales-manus",
+      "side": "R",
+      "tissue": "muscle"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

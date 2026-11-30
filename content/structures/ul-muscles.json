@@ -1,0 +1,808 @@
+[
+  {
+    "id": "deltoideus",
+    "names": {
+      "pl": "M. naramienny",
+      "la": "Musculus deltoideus",
+      "en": "Deltoid"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-clavicularis-musculi-deltoidei",
+    "names": {
+      "pl": "M. naramienny – część obojczykowa",
+      "la": "Pars clavicularis musculi deltoidei",
+      "en": "Deltoid, clavicular part"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "deltoideus",
+    "paired": true,
+    "refs": {
+      "fma": "FMA34680"
+    }
+  },
+  {
+    "id": "pars-acromialis-musculi-deltoidei",
+    "names": {
+      "pl": "M. naramienny – część barkowa",
+      "la": "Pars acromialis musculi deltoidei",
+      "en": "Deltoid, acromial part"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "deltoideus",
+    "paired": true,
+    "refs": {
+      "fma": "FMA34682"
+    }
+  },
+  {
+    "id": "pars-spinalis-musculi-deltoidei",
+    "names": {
+      "pl": "M. naramienny – część grzebieniowa",
+      "la": "Pars spinalis musculi deltoidei",
+      "en": "Deltoid, spinal part"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "deltoideus",
+    "paired": true,
+    "refs": {
+      "fma": "FMA34684"
+    }
+  },
+  {
+    "id": "supraspinatus",
+    "names": {
+      "pl": "M. nadgrzebieniowy",
+      "la": "Musculus supraspinatus",
+      "en": "Supraspinatus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32544"
+    }
+  },
+  {
+    "id": "infraspinatus",
+    "names": {
+      "pl": "M. podgrzebieniowy",
+      "la": "Musculus infraspinatus",
+      "en": "Infraspinatus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32547"
+    }
+  },
+  {
+    "id": "teres-minor",
+    "names": {
+      "pl": "M. obły mniejszy",
+      "la": "Musculus teres minor",
+      "en": "Teres minor"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32553"
+    }
+  },
+  {
+    "id": "teres-major",
+    "names": {
+      "pl": "M. obły większy",
+      "la": "Musculus teres major",
+      "en": "Teres major"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA32551"
+    }
+  },
+  {
+    "id": "subscapularis",
+    "names": {
+      "pl": "M. podłopatkowy",
+      "la": "Musculus subscapularis",
+      "en": "Subscapularis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13414"
+    }
+  },
+  {
+    "id": "biceps-brachii",
+    "names": {
+      "pl": "M. dwugłowy ramienia",
+      "la": "Musculus biceps brachii",
+      "en": "Biceps brachii"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-longum-musculi-bicipitis-brachii",
+    "names": {
+      "pl": "M. dwugłowy ramienia – głowa długa",
+      "la": "Caput longum musculi bicipitis brachii",
+      "en": "Biceps brachii, long head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "biceps-brachii",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37686"
+    }
+  },
+  {
+    "id": "caput-breve-musculi-bicipitis-brachii",
+    "names": {
+      "pl": "M. dwugłowy ramienia – głowa krótka",
+      "la": "Caput breve musculi bicipitis brachii",
+      "en": "Biceps brachii, short head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "biceps-brachii",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37684"
+    }
+  },
+  {
+    "id": "coracobrachialis",
+    "names": {
+      "pl": "M. kruczo-ramienny",
+      "la": "Musculus coracobrachialis",
+      "en": "Coracobrachialis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37665"
+    }
+  },
+  {
+    "id": "brachialis",
+    "names": {
+      "pl": "M. ramienny",
+      "la": "Musculus brachialis",
+      "en": "Brachialis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37668"
+    }
+  },
+  {
+    "id": "triceps-brachii",
+    "names": {
+      "pl": "M. trójgłowy ramienia",
+      "la": "Musculus triceps brachii",
+      "en": "Triceps brachii"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-longum-musculi-tricipitis-brachii",
+    "names": {
+      "pl": "M. trójgłowy ramienia – głowa długa",
+      "la": "Caput longum musculi tricipitis brachii",
+      "en": "Triceps brachii, long head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "triceps-brachii",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37699"
+    }
+  },
+  {
+    "id": "caput-laterale-musculi-tricipitis-brachii",
+    "names": {
+      "pl": "M. trójgłowy ramienia – głowa boczna",
+      "la": "Caput laterale musculi tricipitis brachii",
+      "en": "Triceps brachii, lateral head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "triceps-brachii",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37697"
+    }
+  },
+  {
+    "id": "caput-mediale-musculi-tricipitis-brachii",
+    "names": {
+      "pl": "M. trójgłowy ramienia – głowa przyśrodkowa",
+      "la": "Caput mediale musculi tricipitis brachii",
+      "en": "Triceps brachii, medial head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "triceps-brachii",
+    "paired": true,
+    "refs": {
+      "fma": "FMA37695"
+    }
+  },
+  {
+    "id": "anconeus",
+    "names": {
+      "pl": "M. łokciowy",
+      "la": "Musculus anconeus",
+      "en": "Anconeus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37705"
+    }
+  },
+  {
+    "id": "pronator-teres",
+    "names": {
+      "pl": "M. nawrotny obły",
+      "la": "Musculus pronator teres",
+      "en": "Pronator teres"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-humerale-musculi-pronatoris-teretis",
+    "names": {
+      "pl": "M. nawrotny obły – głowa ramienna",
+      "la": "Caput humerale musculi pronatoris teretis",
+      "en": "Pronator teres, humeral head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "pronator-teres",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38560"
+    }
+  },
+  {
+    "id": "caput-ulnare-musculi-pronatoris-teretis",
+    "names": {
+      "pl": "M. nawrotny obły – głowa łokciowa",
+      "la": "Caput ulnare musculi pronatoris teretis",
+      "en": "Pronator teres, ulnar head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "pronator-teres",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38562"
+    }
+  },
+  {
+    "id": "flexor-carpi-radialis",
+    "names": {
+      "pl": "M. zginacz promieniowy nadgarstka",
+      "la": "Musculus flexor carpi radialis",
+      "en": "Flexor carpi radialis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38460"
+    }
+  },
+  {
+    "id": "palmaris-longus",
+    "names": {
+      "pl": "M. dłoniowy długi",
+      "la": "Musculus palmaris longus",
+      "en": "Palmaris longus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38463"
+    }
+  },
+  {
+    "id": "flexor-carpi-ulnaris",
+    "names": {
+      "pl": "M. zginacz łokciowy nadgarstka",
+      "la": "Musculus flexor carpi ulnaris",
+      "en": "Flexor carpi ulnaris"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-humerale-musculi-flexoris-carpi-ulnaris",
+    "names": {
+      "pl": "M. zginacz łokciowy nadgarstka – głowa ramienna",
+      "la": "Caput humerale musculi flexoris carpi ulnaris",
+      "en": "Flexor carpi ulnaris, humeral head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "flexor-carpi-ulnaris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38617"
+    }
+  },
+  {
+    "id": "caput-ulnare-musculi-flexoris-carpi-ulnaris",
+    "names": {
+      "pl": "M. zginacz łokciowy nadgarstka – głowa łokciowa",
+      "la": "Caput ulnare musculi flexoris carpi ulnaris",
+      "en": "Flexor carpi ulnaris, ulnar head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "flexor-carpi-ulnaris",
+    "paired": true,
+    "refs": {
+      "fma": "FMA38619"
+    }
+  },
+  {
+    "id": "flexor-digitorum-superficialis",
+    "names": {
+      "pl": "M. zginacz powierzchowny palców",
+      "la": "Musculus flexor digitorum superficialis",
+      "en": "Flexor digitorum superficialis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38470"
+    }
+  },
+  {
+    "id": "flexor-digitorum-profundus",
+    "names": {
+      "pl": "M. zginacz głęboki palców",
+      "la": "Musculus flexor digitorum profundus",
+      "en": "Flexor digitorum profundus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38479"
+    }
+  },
+  {
+    "id": "flexor-pollicis-longus",
+    "names": {
+      "pl": "M. zginacz długi kciuka",
+      "la": "Musculus flexor pollicis longus",
+      "en": "Flexor pollicis longus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38482"
+    }
+  },
+  {
+    "id": "pronator-quadratus",
+    "names": {
+      "pl": "M. nawrotny czworoboczny",
+      "la": "Musculus pronator quadratus",
+      "en": "Pronator quadratus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38454"
+    }
+  },
+  {
+    "id": "brachioradialis",
+    "names": {
+      "pl": "M. ramienno-promieniowy",
+      "la": "Musculus brachioradialis",
+      "en": "Brachioradialis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38486"
+    }
+  },
+  {
+    "id": "extensor-carpi-radialis-longus",
+    "names": {
+      "pl": "M. prostownik promieniowy długi nadgarstka",
+      "la": "Musculus extensor carpi radialis longus",
+      "en": "Extensor carpi radialis longus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38495"
+    }
+  },
+  {
+    "id": "extensor-carpi-radialis-brevis",
+    "names": {
+      "pl": "M. prostownik promieniowy krótki nadgarstka",
+      "la": "Musculus extensor carpi radialis brevis",
+      "en": "Extensor carpi radialis brevis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38498"
+    }
+  },
+  {
+    "id": "extensor-digitorum",
+    "names": {
+      "pl": "M. prostownik palców",
+      "la": "Musculus extensor digitorum",
+      "en": "Extensor digitorum"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38501"
+    }
+  },
+  {
+    "id": "extensor-digiti-minimi",
+    "names": {
+      "pl": "M. prostownik palca małego",
+      "la": "Musculus extensor digiti minimi",
+      "en": "Extensor digiti minimi"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38504"
+    }
+  },
+  {
+    "id": "extensor-carpi-ulnaris",
+    "names": {
+      "pl": "M. prostownik łokciowy nadgarstka",
+      "la": "Musculus extensor carpi ulnaris",
+      "en": "Extensor carpi ulnaris"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38507"
+    }
+  },
+  {
+    "id": "supinator",
+    "names": {
+      "pl": "M. odwracacz",
+      "la": "Musculus supinator",
+      "en": "Supinator"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38513"
+    }
+  },
+  {
+    "id": "abductor-pollicis-longus",
+    "names": {
+      "pl": "M. odwodziciel długi kciuka",
+      "la": "Musculus abductor pollicis longus",
+      "en": "Abductor pollicis longus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38516"
+    }
+  },
+  {
+    "id": "extensor-pollicis-brevis",
+    "names": {
+      "pl": "M. prostownik krótki kciuka",
+      "la": "Musculus extensor pollicis brevis",
+      "en": "Extensor pollicis brevis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38519"
+    }
+  },
+  {
+    "id": "extensor-pollicis-longus",
+    "names": {
+      "pl": "M. prostownik długi kciuka",
+      "la": "Musculus extensor pollicis longus",
+      "en": "Extensor pollicis longus"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38522"
+    }
+  },
+  {
+    "id": "extensor-indicis",
+    "names": {
+      "pl": "M. prostownik wskaziciela",
+      "la": "Musculus extensor indicis",
+      "en": "Extensor indicis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA38525"
+    }
+  },
+  {
+    "id": "abductor-pollicis-brevis",
+    "names": {
+      "pl": "M. odwodziciel krótki kciuka",
+      "la": "Musculus abductor pollicis brevis",
+      "en": "Abductor pollicis brevis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37386"
+    }
+  },
+  {
+    "id": "flexor-pollicis-brevis",
+    "names": {
+      "pl": "M. zginacz krótki kciuka",
+      "la": "Musculus flexor pollicis brevis",
+      "en": "Flexor pollicis brevis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37388"
+    }
+  },
+  {
+    "id": "opponens-pollicis",
+    "names": {
+      "pl": "M. przeciwstawiacz kciuka",
+      "la": "Musculus opponens pollicis",
+      "en": "Opponens pollicis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37390"
+    }
+  },
+  {
+    "id": "adductor-pollicis",
+    "names": {
+      "pl": "M. przywodziciel kciuka",
+      "la": "Musculus adductor pollicis",
+      "en": "Adductor pollicis"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true
+  },
+  {
+    "id": "caput-obliquum-musculi-adductoris-pollicis",
+    "names": {
+      "pl": "M. przywodziciel kciuka – głowa skośna",
+      "la": "Caput obliquum musculi adductoris pollicis",
+      "en": "Adductor pollicis, oblique head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "adductor-pollicis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA46121"
+    }
+  },
+  {
+    "id": "caput-transversum-musculi-adductoris-pollicis",
+    "names": {
+      "pl": "M. przywodziciel kciuka – głowa poprzeczna",
+      "la": "Caput transversum musculi adductoris pollicis",
+      "en": "Adductor pollicis, transverse head"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "partOf": "adductor-pollicis",
+    "paired": true,
+    "refs": {
+      "fma": "FMA46123"
+    }
+  },
+  {
+    "id": "abductor-digiti-minimi-manus",
+    "names": {
+      "pl": "M. odwodziciel palca małego ręki",
+      "la": "Musculus abductor digiti minimi manus",
+      "en": "Abductor digiti minimi of hand"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37396"
+    }
+  },
+  {
+    "id": "flexor-digiti-minimi-brevis-manus",
+    "names": {
+      "pl": "M. zginacz krótki palca małego ręki",
+      "la": "Musculus flexor digiti minimi brevis manus",
+      "en": "Flexor digiti minimi brevis of hand"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37398"
+    }
+  },
+  {
+    "id": "opponens-digiti-minimi-manus",
+    "names": {
+      "pl": "M. przeciwstawiacz palca małego ręki",
+      "la": "Musculus opponens digiti minimi manus",
+      "en": "Opponens digiti minimi of hand"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA37400"
+    }
+  },
+  {
+    "id": "lumbricales-manus",
+    "names": {
+      "pl": "Mm. glistowate ręki",
+      "la": "Musculi lumbricales manus",
+      "en": "Lumbricals of hand"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA42398"
+    }
+  },
+  {
+    "id": "interossei-palmares",
+    "names": {
+      "pl": "Mm. międzykostne dłoniowe",
+      "la": "Musculi interossei palmares",
+      "en": "Palmar interossei"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA42402"
+    }
+  },
+  {
+    "id": "interossei-dorsales-manus",
+    "names": {
+      "pl": "Mm. międzykostne grzbietowe ręki",
+      "la": "Musculi interossei dorsales manus",
+      "en": "Dorsal interossei of hand"
+    },
+    "sectionIds": [
+      "ul-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA42404"
+    }
+  }
+]

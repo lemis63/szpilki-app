@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "p3d.ul-muscles.0001",
+    "kind": "3d",
+    "structureId": "pars-clavicularis-musculi-deltoidei",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "pars-clavicularis-musculi-deltoidei_R",
+      "point": [
+        0.0207,
+        0.3339,
+        0.0031
+      ],
+      "normal": [
+        -0.0318,
+        0.7244,
+        0.6886
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0114,
+        0.5467,
+        0.2054
+      ],
+      "target": [
+        0.0207,
+        0.3339,
+        0.0031
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0002",
+    "kind": "3d",
+    "structureId": "pars-acromialis-musculi-deltoidei",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "pars-acromialis-musculi-deltoidei_R",
+      "point": [
+        -0.0594,
+        0.2729,
+        -0.0231
+      ],
+      "normal": [
+        -0.9939,
+        0.1015,
+        -0.0434
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3227,
+        0.2998,
+        -0.0346
+      ],
+      "target": [
+        -0.0594,
+        0.2729,
+        -0.0231
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0003",
+    "kind": "3d",
+    "structureId": "pars-spinalis-musculi-deltoidei",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "pars-spinalis-musculi-deltoidei_R",
+      "point": [
+        -0.0486,
+        0.2595,
+        -0.0542
+      ],
+      "normal": [
+        -0.964,
+        0.1071,
+        -0.2436
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.364,
+        0.2945,
+        -0.1339
+      ],
+      "target": [
+        -0.0486,
+        0.2595,
+        -0.0542
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0004",
+    "kind": "3d",
+    "structureId": "supraspinatus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "supraspinatus_R",
+      "point": [
+        0.0339,
+        0.3324,
+        -0.0501
+      ],
+      "normal": [
+        -0.2574,
+        0.892,
+        -0.3717
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0246,
+        0.5352,
+        -0.1346
+      ],
+      "target": [
+        0.0339,
+        0.3324,
+        -0.0501
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0005",
+    "kind": "3d",
+    "structureId": "infraspinatus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "infraspinatus_R",
+      "point": [
+        0.0421,
+        0.2645,
+        -0.0856
+      ],
+      "normal": [
+        -0.465,
+        0.0417,
+        -0.8843
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0949,
+        0.2768,
+        -0.3462
+      ],
+      "target": [
+        0.0421,
+        0.2645,
+        -0.0856
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0006",
+    "kind": "3d",
+    "structureId": "teres-minor",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "teres-minor_R",
+      "point": [
+        0.0188,
+        0.2645,
+        -0.0592
+      ],
+      "normal": [
+        -0.351,
+        -0.6821,
+        0.6415
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0758,
+        0.0807,
+        -0.1289
+      ],
+      "target": [
+        0.0188,
+        0.2645,
+        -0.0592
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0007",
+    "kind": "3d",
+    "structureId": "teres-major",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "teres-major_R",
+      "point": [
+        0.0376,
+        0.2332,
+        -0.0546
+      ],
+      "normal": [
+        0.6452,
+        -0.0437,
+        0.7628
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1848,
+        0.2232,
+        0.1195
+      ],
+      "target": [
+        0.0376,
+        0.2332,
+        -0.0546
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0008",
+    "kind": "3d",
+    "structureId": "subscapularis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "subscapularis_R",
+      "point": [
+        0.0521,
+        0.2689,
+        -0.0438
+      ],
+      "normal": [
+        0.3134,
+        -0.5319,
+        0.7867
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1423,
+        0.1157,
+        0.1827
+      ],
+      "target": [
+        0.0521,
+        0.2689,
+        -0.0438
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0009",
+    "kind": "3d",
+    "structureId": "caput-longum-musculi-bicipitis-brachii",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-longum-musculi-bicipitis-brachii_R",
+      "point": [
+        -0.037,
+        0.1955,
+        0.011
+      ],
+      "normal": [
+        -0.2911,
+        0.1432,
+        0.9459
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1465,
+        0.5878,
+        0.3667
+      ],
+      "target": [
+        -0.037,
+        0.1955,
+        0.011
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0010",
+    "kind": "3d",
+    "structureId": "caput-breve-musculi-bicipitis-brachii",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-breve-musculi-bicipitis-brachii_R",
+      "point": [
+        -0.007,
+        0.1922,
+        0.0117
+      ],
+      "normal": [
+        0.4426,
+        0.0732,
+        0.8937
+      ]
+    },
+    "camera": {
+      "position": [
+        0.176,
+        0.2225,
+        0.3812
+      ],
+      "target": [
+        -0.007,
+        0.1922,
+        0.0117
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0011",
+    "kind": "3d",
+    "structureId": "coracobrachialis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "coracobrachialis_R",
+      "point": [
+        0.0147,
+        0.2447,
+        -0.0087
+      ],
+      "normal": [
+        0.91,
+        -0.3797,
+        -0.1667
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2509,
+        0.1462,
+        -0.052
+      ],
+      "target": [
+        0.0147,
+        0.2447,
+        -0.0087
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0012",
+    "kind": "3d",
+    "structureId": "brachialis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "brachialis_R",
+      "point": [
+        -0.0112,
+        0.0979,
+        -0.0208
+      ],
+      "normal": [
+        0.9437,
+        -0.1618,
+        -0.2886
+      ]
+    },
+    "camera": {
+      "position": [
+        0.334,
+        0.0676,
+        -0.0748
+      ],
+      "target": [
+        -0.0112,
+        0.0979,
+        -0.0208
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0013",
+    "kind": "3d",
+    "structureId": "caput-longum-musculi-tricipitis-brachii",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-longum-musculi-tricipitis-brachii_R",
+      "point": [
+        0.0075,
+        0.1637,
+        -0.0537
+      ],
+      "normal": [
+        0.9893,
+        -0.1108,
+        -0.0952
+      ]
+    },
+    "camera": {
+      "position": [
+        0.4252,
+        0.1169,
+        -0.0939
+      ],
+      "target": [
+        0.0075,
+        0.1637,
+        -0.0537
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0014",
+    "kind": "3d",
+    "structureId": "caput-laterale-musculi-tricipitis-brachii",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-laterale-musculi-tricipitis-brachii_R",
+      "point": [
+        -0.0559,
+        0.1598,
+        -0.0507
+      ],
+      "normal": [
+        -0.9316,
+        0.0289,
+        -0.3623
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4279,
+        0.1713,
+        -0.1954
+      ],
+      "target": [
+        -0.0559,
+        0.1598,
+        -0.0507
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0015",
+    "kind": "3d",
+    "structureId": "caput-mediale-musculi-tricipitis-brachii",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-mediale-musculi-tricipitis-brachii_R",
+      "point": [
+        -0.0046,
+        0.0993,
+        -0.0381
+      ],
+      "normal": [
+        0.9898,
+        -0.083,
+        0.1161
+      ]
+    },
+    "camera": {
+      "position": [
+        0.3455,
+        0.0699,
+        0.003
+      ],
+      "target": [
+        -0.0046,
+        0.0993,
+        -0.0381
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0016",
+    "kind": "3d",
+    "structureId": "anconeus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "anconeus_R",
+      "point": [
+        -0.051,
+        0.006,
+        -0.0522
+      ],
+      "normal": [
+        -0.3989,
+        -0.2464,
+        -0.8833
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.115,
+        -0.0335,
+        -0.1939
+      ],
+      "target": [
+        -0.051,
+        0.006,
+        -0.0522
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0017",
+    "kind": "3d",
+    "structureId": "caput-humerale-musculi-pronatoris-teretis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-humerale-musculi-pronatoris-teretis_R",
+      "point": [
+        -0.0525,
+        0.0047,
+        0.0037
+      ],
+      "normal": [
+        0.3355,
+        0.0054,
+        0.942
+      ]
+    },
+    "camera": {
+      "position": [
+        0.032,
+        0.0061,
+        0.2411
+      ],
+      "target": [
+        -0.0525,
+        0.0047,
+        0.0037
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0018",
+    "kind": "3d",
+    "structureId": "caput-ulnare-musculi-pronatoris-teretis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-ulnare-musculi-pronatoris-teretis_R",
+      "point": [
+        -0.0493,
+        0.0069,
+        -0.0099
+      ],
+      "normal": [
+        0.299,
+        0.2867,
+        0.9102
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0008,
+        0.0549,
+        0.1425
+      ],
+      "target": [
+        -0.0493,
+        0.0069,
+        -0.0099
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "caput-humerale-musculi-pronatoris-teretis_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0019",
+    "kind": "3d",
+    "structureId": "flexor-carpi-radialis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-carpi-radialis_R",
+      "point": [
+        -0.059,
+        -0.0694,
+        0.0252
+      ],
+      "normal": [
+        0.1767,
+        0.1145,
+        0.9776
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0199,
+        -0.0183,
+        0.4617
+      ],
+      "target": [
+        -0.059,
+        -0.0694,
+        0.0252
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0020",
+    "kind": "3d",
+    "structureId": "palmaris-longus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "palmaris-longus_R",
+      "point": [
+        -0.1054,
+        -0.2545,
+        0.0492
+      ],
+      "normal": [
+        0.011,
+        0.2941,
+        0.9557
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0997,
+        -0.1008,
+        0.5486
+      ],
+      "target": [
+        -0.1054,
+        -0.2545,
+        0.0492
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0021",
+    "kind": "3d",
+    "structureId": "caput-humerale-musculi-flexoris-carpi-ulnaris",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-humerale-musculi-flexoris-carpi-ulnaris_R",
+      "point": [
+        -0.0246,
+        -0.0631,
+        -0.0065
+      ],
+      "normal": [
+        0.9365,
+        -0.3015,
+        0.1789
+      ]
+    },
+    "camera": {
+      "position": [
+        0.3962,
+        -0.1322,
+        0.0345
+      ],
+      "target": [
+        -0.0246,
+        -0.0631,
+        -0.0065
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0022",
+    "kind": "3d",
+    "structureId": "caput-ulnare-musculi-flexoris-carpi-ulnaris",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-ulnare-musculi-flexoris-carpi-ulnaris_R",
+      "point": [
+        -0.0427,
+        -0.0673,
+        -0.0231
+      ],
+      "normal": [
+        0.0467,
+        -0.3008,
+        -0.9525
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0268,
+        -0.1699,
+        -0.3479
+      ],
+      "target": [
+        -0.0427,
+        -0.0673,
+        -0.0231
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0023",
+    "kind": "3d",
+    "structureId": "flexor-digitorum-superficialis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-digitorum-superficialis_R",
+      "point": [
+        -0.082,
+        -0.251,
+        0.0403
+      ],
+      "normal": [
+        -0.6228,
+        0.2476,
+        0.7422
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.082,
+        -0.251,
+        0.6403
+      ],
+      "target": [
+        -0.082,
+        -0.251,
+        0.0403
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "opponens-digiti-minimi-manus_R",
+      "palmaris-longus_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0024",
+    "kind": "3d",
+    "structureId": "flexor-digitorum-profundus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-digitorum-profundus_R",
+      "point": [
+        -0.0586,
+        -0.0543,
+        0.0057
+      ],
+      "normal": [
+        0.1655,
+        0.264,
+        0.9502
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0586,
+        0.484,
+        0.221
+      ],
+      "target": [
+        -0.0586,
+        -0.0543,
+        0.0057
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "flexor-carpi-radialis_R",
+      "flexor-digitorum-superficialis_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0025",
+    "kind": "3d",
+    "structureId": "flexor-pollicis-longus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-pollicis-longus_R",
+      "point": [
+        -0.0882,
+        -0.1003,
+        0.0031
+      ],
+      "normal": [
+        -0.7194,
+        0.2219,
+        0.6582
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3634,
+        -0.0154,
+        0.2549
+      ],
+      "target": [
+        -0.0882,
+        -0.1003,
+        0.0031
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "brachioradialis_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0026",
+    "kind": "3d",
+    "structureId": "pronator-quadratus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "pronator-quadratus_R",
+      "point": [
+        -0.1009,
+        -0.179,
+        0.0259
+      ],
+      "normal": [
+        -0.3722,
+        0.4695,
+        0.8006
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.141,
+        -0.1284,
+        0.1121
+      ],
+      "target": [
+        -0.1009,
+        -0.179,
+        0.0259
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0027",
+    "kind": "3d",
+    "structureId": "brachioradialis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "brachioradialis_R",
+      "point": [
+        -0.0776,
+        0.0533,
+        -0.0058
+      ],
+      "normal": [
+        -0.4148,
+        0.4082,
+        0.8132
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2149,
+        0.4863,
+        0.2634
+      ],
+      "target": [
+        -0.0776,
+        0.0533,
+        -0.0058
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0028",
+    "kind": "3d",
+    "structureId": "extensor-carpi-radialis-longus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-carpi-radialis-longus_R",
+      "point": [
+        -0.0981,
+        -0.0389,
+        -0.0153
+      ],
+      "normal": [
+        -0.8366,
+        0.1941,
+        0.5124
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3838,
+        0.3347,
+        0.1597
+      ],
+      "target": [
+        -0.0981,
+        -0.0389,
+        -0.0153
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "brachioradialis_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0029",
+    "kind": "3d",
+    "structureId": "extensor-carpi-radialis-brevis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-carpi-radialis-brevis_R",
+      "point": [
+        -0.0874,
+        -0.076,
+        -0.0237
+      ],
+      "normal": [
+        -0.7516,
+        -0.0726,
+        -0.6556
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.4401,
+        -0.1101,
+        -0.3313
+      ],
+      "target": [
+        -0.0874,
+        -0.076,
+        -0.0237
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "extensor-digitorum_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0030",
+    "kind": "3d",
+    "structureId": "extensor-digitorum",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-digitorum_R",
+      "point": [
+        -0.0883,
+        -0.2075,
+        0.0118
+      ],
+      "normal": [
+        0.1048,
+        -0.2329,
+        -0.9668
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0549,
+        -0.2817,
+        -0.5827
+      ],
+      "target": [
+        -0.0883,
+        -0.2075,
+        0.0118
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0031",
+    "kind": "3d",
+    "structureId": "extensor-carpi-ulnaris",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-carpi-ulnaris_R",
+      "point": [
+        -0.0581,
+        -0.1039,
+        -0.0176
+      ],
+      "normal": [
+        0.8168,
+        -0.1947,
+        -0.543
+      ]
+    },
+    "camera": {
+      "position": [
+        0.3075,
+        -0.1911,
+        -0.2607
+      ],
+      "target": [
+        -0.0581,
+        -0.1039,
+        -0.0176
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0032",
+    "kind": "3d",
+    "structureId": "supinator",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "supinator_R",
+      "point": [
+        -0.0772,
+        -0.0041,
+        -0.0094
+      ],
+      "normal": [
+        -0.6618,
+        0.3908,
+        0.6398
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2086,
+        0.0735,
+        0.1176
+      ],
+      "target": [
+        -0.0772,
+        -0.0041,
+        -0.0094
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "brachioradialis_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0033",
+    "kind": "3d",
+    "structureId": "abductor-pollicis-longus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "abductor-pollicis-longus_R",
+      "point": [
+        -0.0866,
+        -0.1226,
+        -0.013
+      ],
+      "normal": [
+        -0.2771,
+        -0.1305,
+        -0.9519
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1535,
+        0.0631,
+        -0.2427
+      ],
+      "target": [
+        -0.0866,
+        -0.1226,
+        -0.013
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "extensor-digitorum_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0034",
+    "kind": "3d",
+    "structureId": "extensor-pollicis-brevis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-pollicis-brevis_R",
+      "point": [
+        -0.085,
+        -0.1473,
+        -0.0033
+      ],
+      "normal": [
+        0.2425,
+        -0.2261,
+        -0.9435
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0341,
+        -0.0059,
+        -0.2012
+      ],
+      "target": [
+        -0.085,
+        -0.1473,
+        -0.0033
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "abductor-pollicis-longus_R",
+      "extensor-digitorum_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0035",
+    "kind": "3d",
+    "structureId": "extensor-pollicis-longus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-pollicis-longus_R",
+      "point": [
+        -0.0669,
+        -0.1282,
+        -0.0058
+      ],
+      "normal": [
+        0.5059,
+        -0.3337,
+        -0.7954
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0669,
+        -0.1282,
+        -0.3655
+      ],
+      "target": [
+        -0.0669,
+        -0.1282,
+        -0.0058
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "extensor-carpi-ulnaris_R",
+      "extensor-digiti-minimi_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0036",
+    "kind": "3d",
+    "structureId": "extensor-indicis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "extensor-indicis_R",
+      "point": [
+        -0.0743,
+        -0.1746,
+        0.0065
+      ],
+      "normal": [
+        0.399,
+        -0.4633,
+        -0.7913
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0623,
+        -0.3332,
+        -0.2643
+      ],
+      "target": [
+        -0.0743,
+        -0.1746,
+        0.0065
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "extensor-digiti-minimi_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0037",
+    "kind": "3d",
+    "structureId": "abductor-pollicis-brevis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "abductor-pollicis-brevis_R",
+      "point": [
+        -0.1162,
+        -0.2153,
+        0.0537
+      ],
+      "normal": [
+        0.1027,
+        0.1383,
+        0.985
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1066,
+        -0.2024,
+        0.1457
+      ],
+      "target": [
+        -0.1162,
+        -0.2153,
+        0.0537
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0038",
+    "kind": "3d",
+    "structureId": "flexor-pollicis-brevis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-pollicis-brevis_R",
+      "point": [
+        -0.1266,
+        -0.2343,
+        0.0526
+      ],
+      "normal": [
+        0.574,
+        -0.7131,
+        0.4025
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0972,
+        -0.3168,
+        0.0732
+      ],
+      "target": [
+        -0.1266,
+        -0.2343,
+        0.0526
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0039",
+    "kind": "3d",
+    "structureId": "opponens-pollicis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "opponens-pollicis_R",
+      "point": [
+        -0.1247,
+        -0.2143,
+        0.0445
+      ],
+      "normal": [
+        -0.7258,
+        0.678,
+        0.1162
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1906,
+        -0.1527,
+        0.0551
+      ],
+      "target": [
+        -0.1247,
+        -0.2143,
+        0.0445
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0040",
+    "kind": "3d",
+    "structureId": "caput-obliquum-musculi-adductoris-pollicis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-obliquum-musculi-adductoris-pollicis_R",
+      "point": [
+        -0.1111,
+        -0.2295,
+        0.0429
+      ],
+      "normal": [
+        0.3679,
+        -0.242,
+        0.8978
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.078,
+        -0.2513,
+        0.1237
+      ],
+      "target": [
+        -0.1111,
+        -0.2295,
+        0.0429
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0041",
+    "kind": "3d",
+    "structureId": "caput-transversum-musculi-adductoris-pollicis",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "caput-transversum-musculi-adductoris-pollicis_R",
+      "point": [
+        -0.1261,
+        -0.2466,
+        0.0403
+      ],
+      "normal": [
+        -0.7412,
+        -0.3548,
+        -0.5698
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1933,
+        -0.2787,
+        -0.0113
+      ],
+      "target": [
+        -0.1261,
+        -0.2466,
+        0.0403
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0042",
+    "kind": "3d",
+    "structureId": "abductor-digiti-minimi-manus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "abductor-digiti-minimi-manus_R",
+      "point": [
+        -0.0627,
+        -0.2421,
+        0.051
+      ],
+      "normal": [
+        0.6547,
+        0.3033,
+        0.6923
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0235,
+        -0.2239,
+        0.1463
+      ],
+      "target": [
+        -0.0627,
+        -0.2421,
+        0.051
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0043",
+    "kind": "3d",
+    "structureId": "flexor-digiti-minimi-brevis-manus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "flexor-digiti-minimi-brevis-manus_R",
+      "point": [
+        -0.0633,
+        -0.2438,
+        0.0468
+      ],
+      "normal": [
+        0.9211,
+        0.2988,
+        0.2494
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0267,
+        -0.2146,
+        0.0712
+      ],
+      "target": [
+        -0.0633,
+        -0.2438,
+        0.0468
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "abductor-digiti-minimi-manus_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0044",
+    "kind": "3d",
+    "structureId": "opponens-digiti-minimi-manus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "opponens-digiti-minimi-manus_R",
+      "point": [
+        -0.0617,
+        -0.2542,
+        0.0413
+      ],
+      "normal": [
+        0.9413,
+        0.246,
+        0.2312
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0101,
+        -0.2354,
+        -0.0097
+      ],
+      "target": [
+        -0.0617,
+        -0.2542,
+        0.0413
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0045",
+    "kind": "3d",
+    "structureId": "lumbricales-manus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "lumbricales-manus_R",
+      "point": [
+        -0.125,
+        -0.268,
+        0.0437
+      ],
+      "normal": [
+        -0.7469,
+        0.5239,
+        0.4095
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2945,
+        -0.2141,
+        0.0858
+      ],
+      "target": [
+        -0.125,
+        -0.268,
+        0.0437
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ul-muscles.0046",
+    "kind": "3d",
+    "structureId": "interossei-palmares",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "interossei-palmares_R",
+      "point": [
+        -0.0725,
+        -0.2388,
+        0.0352
+      ],
+      "normal": [
+        -0.5158,
+        0.3685,
+        0.7734
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1666,
+        -0.2143,
+        0.0866
+      ],
+      "target": [
+        -0.0725,
+        -0.2388,
+        0.0352
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "palmaris-longus_R"
+    ]
+  },
+  {
+    "id": "p3d.ul-muscles.0047",
+    "kind": "3d",
+    "structureId": "interossei-dorsales-manus",
+    "sectionId": "ul-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "ul-muscles",
+    "anchor": {
+      "mesh": "interossei-dorsales-manus_R",
+      "point": [
+        -0.0897,
+        -0.2573,
+        0.0279
+      ],
+      "normal": [
+        0.3172,
+        -0.3077,
+        -0.897
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.044,
+        -0.3016,
+        -0.1013
+      ],
+      "target": [
+        -0.0897,
+        -0.2573,
+        0.0279
+      ],
+      "fov": 35
+    }
+  }
+]

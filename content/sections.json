@@ -82,5 +82,17 @@
     ],
     "plateIds": [],
     "order": 7
+  },
+  {
+    "id": "ul-muscles",
+    "names": {
+      "pl": "Mięśnie kończyny górnej",
+      "en": "Upper limb muscles"
+    },
+    "modelIds": [
+      "ul-muscles"
+    ],
+    "plateIds": [],
+    "order": 8
   }
 ]

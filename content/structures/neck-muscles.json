@@ -1,0 +1,393 @@
+[
+  {
+    "id": "constrictor-pharyngis-superior",
+    "names": {
+      "pl": "Zwieracz górny gardła",
+      "la": "Musculus constrictor pharyngis superior",
+      "en": "Superior pharyngeal constrictor"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46631"
+    }
+  },
+  {
+    "id": "geniohyoideus",
+    "names": {
+      "pl": "M. bródkowo-gnykowy",
+      "la": "Musculus geniohyoideus",
+      "en": "Geniohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46326"
+    }
+  },
+  {
+    "id": "platysma",
+    "names": {
+      "pl": "M. szeroki szyi",
+      "la": "Platysma",
+      "en": "Platysma"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA45739"
+    }
+  },
+  {
+    "id": "longus-capitis",
+    "names": {
+      "pl": "M. długi głowy",
+      "la": "Musculus longus capitis",
+      "en": "Longus capitis"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46309"
+    }
+  },
+  {
+    "id": "rectus-capitis-anterior",
+    "names": {
+      "pl": "M. prosty przedni głowy",
+      "la": "Musculus rectus capitis anterior",
+      "en": "Rectus capitis anterior"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46313"
+    }
+  },
+  {
+    "id": "rectus-capitis-lateralis",
+    "names": {
+      "pl": "M. prosty boczny głowy",
+      "la": "Musculus rectus capitis lateralis",
+      "en": "Rectus capitis lateralis"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46317"
+    }
+  },
+  {
+    "id": "digastricus",
+    "names": {
+      "pl": "M. dwubrzuścowy",
+      "la": "Musculus digastricus",
+      "en": "Digastric"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46292"
+    }
+  },
+  {
+    "id": "omohyoideus",
+    "names": {
+      "pl": "M. łopatkowo-gnykowy",
+      "la": "Musculus omohyoideus",
+      "en": "Omohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13348"
+    }
+  },
+  {
+    "id": "sternocleidomastoideus",
+    "names": {
+      "pl": "M. mostkowo-obojczykowo-sutkowy",
+      "la": "Musculus sternocleidomastoideus",
+      "en": "Sternocleidomastoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13408"
+    }
+  },
+  {
+    "id": "mylohyoideus",
+    "names": {
+      "pl": "M. żuchwowo-gnykowy",
+      "la": "Musculus mylohyoideus",
+      "en": "Mylohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46321"
+    }
+  },
+  {
+    "id": "stylohyoideus",
+    "names": {
+      "pl": "M. rylcowo-gnykowy",
+      "la": "Musculus stylohyoideus",
+      "en": "Stylohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA45826"
+    }
+  },
+  {
+    "id": "venter-anterior-musculi-digastrici",
+    "names": {
+      "pl": "Brzusiec przedni m. dwubrzuścowego",
+      "la": "Venter anterior musculi digastrici",
+      "en": "Anterior belly of digastric"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "digastricus",
+    "paired": true
+  },
+  {
+    "id": "venter-posterior-musculi-digastrici",
+    "names": {
+      "pl": "Brzusiec tylny m. dwubrzuścowego",
+      "la": "Venter posterior musculi digastrici",
+      "en": "Posterior belly of digastric"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "digastricus",
+    "paired": true
+  },
+  {
+    "id": "margo-anterior-musculi-sternocleidomastoidei",
+    "names": {
+      "pl": "Przedni brzeg m. mostkowo-obojczykowo-sutkowego",
+      "la": "Margo anterior musculi sternocleidomastoidei",
+      "en": "Anterior border of sternocleidomastoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "sternocleidomastoideus",
+    "paired": true
+  },
+  {
+    "id": "venter-superior-musculi-omohyoidei",
+    "names": {
+      "pl": "Brzusiec górny m. łopatkowo-gnykowego",
+      "la": "Venter superior musculi omohyoidei",
+      "en": "Superior belly of omohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "omohyoideus",
+    "paired": true
+  },
+  {
+    "id": "margo-posterior-musculi-mylohyoidei",
+    "names": {
+      "pl": "Tylny brzeg m. żuchwowo-gnykowego",
+      "la": "Margo posterior musculi mylohyoidei",
+      "en": "Posterior border of mylohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "mylohyoideus",
+    "paired": true
+  },
+  {
+    "id": "venter-inferior-musculi-omohyoidei",
+    "names": {
+      "pl": "Brzusiec dolny m. łopatkowo-gnykowego",
+      "la": "Venter inferior musculi omohyoidei",
+      "en": "Inferior belly of omohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "omohyoideus",
+    "paired": true
+  },
+  {
+    "id": "sternohyoideus",
+    "names": {
+      "pl": "M. mostkowo-gnykowy",
+      "la": "Musculus sternohyoideus",
+      "en": "Sternohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13346"
+    }
+  },
+  {
+    "id": "hyoglossus",
+    "names": {
+      "pl": "M. gnykowo-językowy",
+      "la": "Musculus hyoglossus",
+      "en": "Hyoglossus"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46703"
+    }
+  },
+  {
+    "id": "thyrohyoideus",
+    "names": {
+      "pl": "M. tarczowo-gnykowy",
+      "la": "Musculus thyrohyoideus",
+      "en": "Thyrohyoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13352"
+    }
+  },
+  {
+    "id": "constrictor-pharyngis-medius",
+    "names": {
+      "pl": "Zwieracz środkowy gardła",
+      "la": "Musculus constrictor pharyngis medius",
+      "en": "Middle pharyngeal constrictor"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46633"
+    }
+  },
+  {
+    "id": "constrictor-pharyngis-inferior",
+    "names": {
+      "pl": "Zwieracz dolny gardła",
+      "la": "Musculus constrictor pharyngis inferior",
+      "en": "Inferior pharyngeal constrictor"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA46635"
+    }
+  },
+  {
+    "id": "sternothyroideus",
+    "names": {
+      "pl": "M. mostkowo-tarczowy",
+      "la": "Musculus sternothyroideus",
+      "en": "Sternothyroid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13350"
+    }
+  },
+  {
+    "id": "scalenus-anterior",
+    "names": {
+      "pl": "M. pochyły przedni",
+      "la": "Musculus scalenus anterior",
+      "en": "Anterior scalene"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13392"
+    }
+  },
+  {
+    "id": "scalenus-medius",
+    "names": {
+      "pl": "M. pochyły środkowy",
+      "la": "Musculus scalenus medius",
+      "en": "Middle scalene"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13390"
+    }
+  },
+  {
+    "id": "scalenus-posterior",
+    "names": {
+      "pl": "M. pochyły tylny",
+      "la": "Musculus scalenus posterior",
+      "en": "Posterior scalene"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "paired": true,
+    "refs": {
+      "fma": "FMA13388"
+    }
+  },
+  {
+    "id": "margo-posterior-musculi-sternocleidomastoidei",
+    "names": {
+      "pl": "Tylny brzeg m. mostkowo-obojczykowo-sutkowego",
+      "la": "Margo posterior musculi sternocleidomastoidei",
+      "en": "Posterior border of sternocleidomastoid"
+    },
+    "sectionIds": [
+      "neck-muscles"
+    ],
+    "partOf": "sternocleidomastoideus",
+    "paired": true
+  }
+]

@@ -95,13 +95,19 @@ export function wholeBoneTargets(
 }
 
 /** Z której strony ciała mają być ujęcia automatyczne (mięśnie grzbietu ogląda się od tyłu). */
-export type ViewSide = 'any' | 'posterior' | 'anterior';
+export type ViewSide = 'any' | 'posterior' | 'anterior' | 'right-front';
 
-/** Czy kamera ujęcia stoi po wybranej stronie punktu (przód ciała = +Z; próg ≈ 17° od płaszczyzny czołowej). */
+/**
+ * Czy kamera ujęcia stoi po wybranej stronie punktu (przód ciała = +Z, prawa strona = −X; próg ≈ 17°).
+ * right-front: z przodu albo z prawej (nie od tyłu), nigdy od strony przyśrodkowej (+X) — modele z prawą połową (szyja):
+ * od środka widać by mięśnie „od wewnątrz”, przez miejsce po narządach, których w modelu nie ma.
+ */
 export function viewOnSide(view: CameraView, point: Vec3, side: ViewSide): boolean {
   if (side === 'any') return true;
   const d = [view.position[0] - point[0], view.position[1] - point[1], view.position[2] - point[2]];
   const z = d[2]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
+  const x = d[0]! / (Math.hypot(d[0]!, d[1]!, d[2]!) || 1);
+  if (side === 'right-front') return x < 0.2 && z > -0.2 && (z > 0.2 || x < -0.3);
   return side === 'posterior' ? z < -0.3 : z > 0.3;
 }
 

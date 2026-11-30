@@ -643,6 +643,7 @@ export function EditorPage() {
                   <option value="any">dowolnie</option>
                   <option value="posterior">z tyłu</option>
                   <option value="anterior">z przodu</option>
+                  <option value="right-front">z przodu lub z prawej</option>
                 </select>
               </label>
               <Button variant="ghost" className="text-sm" onClick={contextViews}>

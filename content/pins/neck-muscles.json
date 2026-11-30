@@ -1,0 +1,750 @@
+[
+  {
+    "id": "p3d.neck-muscles.0001",
+    "kind": "3d",
+    "structureId": "platysma",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "platysma_R",
+      "point": [
+        0.0106,
+        0.0095,
+        0.0286
+      ],
+      "normal": [
+        -0.8959,
+        0.147,
+        0.4193
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3183,
+        0.0635,
+        0.1825
+      ],
+      "target": [
+        0.0106,
+        0.0095,
+        0.0286
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0002",
+    "kind": "3d",
+    "structureId": "sternocleidomastoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "sternocleidomastoideus_R",
+      "point": [
+        -0.0051,
+        0.0924,
+        -0.013
+      ],
+      "normal": [
+        -0.936,
+        0.027,
+        0.351
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.3773,
+        0.1031,
+        0.1266
+      ],
+      "target": [
+        -0.0051,
+        0.0924,
+        -0.013
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0003",
+    "kind": "3d",
+    "structureId": "scalenus-anterior",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "scalenus-anterior_R",
+      "point": [
+        0.0093,
+        -0.0296,
+        0.013
+      ],
+      "normal": [
+        0.6433,
+        -0.2696,
+        0.7166
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0093,
+        -0.1616,
+        0.0658
+      ],
+      "target": [
+        0.0093,
+        -0.0296,
+        0.013
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0004",
+    "kind": "3d",
+    "structureId": "scalenus-medius",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "scalenus-medius_R",
+      "point": [
+        0.0137,
+        0.0182,
+        -0.0027
+      ],
+      "normal": [
+        -0.8406,
+        0.2423,
+        0.4844
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0802,
+        0.1458,
+        0.0514
+      ],
+      "target": [
+        0.0137,
+        0.0182,
+        -0.0027
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0005",
+    "kind": "3d",
+    "structureId": "scalenus-posterior",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "scalenus-posterior_R",
+      "point": [
+        0.0051,
+        -0.0134,
+        -0.0147
+      ],
+      "normal": [
+        -0.6845,
+        0.678,
+        -0.268
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0437,
+        0.0992,
+        -0.0338
+      ],
+      "target": [
+        0.0051,
+        -0.0134,
+        -0.0147
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0006",
+    "kind": "3d",
+    "structureId": "venter-anterior-musculi-digastrici",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "venter-anterior-musculi-digastrici_R",
+      "point": [
+        0.0415,
+        0.0457,
+        0.0598
+      ],
+      "normal": [
+        -0.2365,
+        -0.9716,
+        0.0117
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0218,
+        -0.0352,
+        0.0941
+      ],
+      "target": [
+        0.0415,
+        0.0457,
+        0.0598
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "platysma_R"
+    ]
+  },
+  {
+    "id": "p3d.neck-muscles.0007",
+    "kind": "3d",
+    "structureId": "venter-posterior-musculi-digastrici",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "venter-posterior-musculi-digastrici_R",
+      "point": [
+        0.0124,
+        0.0839,
+        0.0092
+      ],
+      "normal": [
+        -0.7291,
+        -0.142,
+        0.6696
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1232,
+        0.0721,
+        0.0649
+      ],
+      "target": [
+        0.0124,
+        0.0839,
+        0.0092
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0008",
+    "kind": "3d",
+    "structureId": "stylohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "stylohyoideus_R",
+      "point": [
+        0.0352,
+        0.0575,
+        0.0371
+      ],
+      "normal": [
+        0.3465,
+        0.701,
+        0.6234
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0583,
+        0.1644,
+        0.0787
+      ],
+      "target": [
+        0.0352,
+        0.0575,
+        0.0371
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0009",
+    "kind": "3d",
+    "structureId": "mylohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "mylohyoideus_R",
+      "point": [
+        0.048,
+        0.0511,
+        0.045
+      ],
+      "normal": [
+        0.1813,
+        0.98,
+        -0.0826
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0636,
+        0.1354,
+        0.0723
+      ],
+      "target": [
+        0.048,
+        0.0511,
+        0.045
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0010",
+    "kind": "3d",
+    "structureId": "geniohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "geniohyoideus_R",
+      "point": [
+        0.0488,
+        0.0463,
+        0.0525
+      ],
+      "normal": [
+        0.1332,
+        -0.9007,
+        0.4134
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0608,
+        -0.0348,
+        0.0897
+      ],
+      "target": [
+        0.0488,
+        0.0463,
+        0.0525
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "platysma_R"
+    ]
+  },
+  {
+    "id": "p3d.neck-muscles.0011",
+    "kind": "3d",
+    "structureId": "omohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "omohyoideus_R",
+      "point": [
+        -0.0488,
+        -0.0545,
+        -0.0462
+      ],
+      "normal": [
+        -0.7701,
+        0.5678,
+        -0.2906
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1673,
+        0.1714,
+        -0.0909
+      ],
+      "target": [
+        -0.0488,
+        -0.0545,
+        -0.0462
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0012",
+    "kind": "3d",
+    "structureId": "sternohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "sternohyoideus_R",
+      "point": [
+        0.0276,
+        -0.0484,
+        0.0377
+      ],
+      "normal": [
+        -0.8925,
+        -0.3937,
+        -0.2202
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0749,
+        -0.197,
+        0.0124
+      ],
+      "target": [
+        0.0276,
+        -0.0484,
+        0.0377
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0013",
+    "kind": "3d",
+    "structureId": "sternothyroideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "sternothyroideus_R",
+      "point": [
+        0.0331,
+        -0.0766,
+        0.0488
+      ],
+      "normal": [
+        -0.6925,
+        -0.6543,
+        -0.304
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1362,
+        -0.1461,
+        0.0165
+      ],
+      "target": [
+        0.0331,
+        -0.0766,
+        0.0488
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0014",
+    "kind": "3d",
+    "structureId": "thyrohyoideus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "thyrohyoideus_R",
+      "point": [
+        0.0368,
+        0.0304,
+        0.0261
+      ],
+      "normal": [
+        -0.7774,
+        -0.4506,
+        0.4389
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0332,
+        0.0709,
+        0.0656
+      ],
+      "target": [
+        0.0368,
+        0.0304,
+        0.0261
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "omohyoideus_R",
+      "platysma_R"
+    ]
+  },
+  {
+    "id": "p3d.neck-muscles.0015",
+    "kind": "3d",
+    "structureId": "hyoglossus",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "hyoglossus_R",
+      "point": [
+        0.042,
+        0.0613,
+        0.0528
+      ],
+      "normal": [
+        -0.8869,
+        0.3732,
+        -0.2724
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0087,
+        0.134,
+        0.0372
+      ],
+      "target": [
+        0.042,
+        0.0613,
+        0.0528
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0016",
+    "kind": "3d",
+    "structureId": "constrictor-pharyngis-superior",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "constrictor-pharyngis-superior_R",
+      "point": [
+        0.0277,
+        0.0779,
+        0.0299
+      ],
+      "normal": [
+        0.8205,
+        0.1678,
+        0.5464
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0277,
+        0.0779,
+        0.1363
+      ],
+      "target": [
+        0.0277,
+        0.0779,
+        0.0299
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0017",
+    "kind": "3d",
+    "structureId": "constrictor-pharyngis-medius",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "constrictor-pharyngis-medius_R",
+      "point": [
+        0.0373,
+        0.0666,
+        0.0187
+      ],
+      "normal": [
+        0.8808,
+        0.0502,
+        0.4708
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0337,
+        0.0761,
+        0.1081
+      ],
+      "target": [
+        0.0373,
+        0.0666,
+        0.0187
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0018",
+    "kind": "3d",
+    "structureId": "constrictor-pharyngis-inferior",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "constrictor-pharyngis-inferior_R",
+      "point": [
+        0.0443,
+        0.0256,
+        0.0087
+      ],
+      "normal": [
+        0.1587,
+        -0.0564,
+        0.9857
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0571,
+        0.0935,
+        0.0881
+      ],
+      "target": [
+        0.0443,
+        0.0256,
+        0.0087
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0019",
+    "kind": "3d",
+    "structureId": "longus-capitis",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "longus-capitis_R",
+      "point": [
+        0.0318,
+        0.0693,
+        0.0092
+      ],
+      "normal": [
+        -0.5233,
+        0.0908,
+        0.8473
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0325,
+        0.191,
+        0.1133
+      ],
+      "target": [
+        0.0318,
+        0.0693,
+        0.0092
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0020",
+    "kind": "3d",
+    "structureId": "rectus-capitis-anterior",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "rectus-capitis-anterior_R",
+      "point": [
+        0.0326,
+        0.1001,
+        0.0024
+      ],
+      "normal": [
+        -0.7032,
+        0.387,
+        0.5964
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0307,
+        0.1349,
+        0.0561
+      ],
+      "target": [
+        0.0326,
+        0.1001,
+        0.0024
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.neck-muscles.0021",
+    "kind": "3d",
+    "structureId": "rectus-capitis-lateralis",
+    "sectionId": "neck-muscles",
+    "side": "R",
+    "createdAt": "2026-11-30",
+    "modelId": "neck-muscles",
+    "anchor": {
+      "mesh": "rectus-capitis-lateralis_R",
+      "point": [
+        0.0155,
+        0.0938,
+        -0.0081
+      ],
+      "normal": [
+        -0.6226,
+        0.0688,
+        0.7795
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0405,
+        0.1,
+        0.0621
+      ],
+      "target": [
+        0.0155,
+        0.0938,
+        -0.0081
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "venter-posterior-musculi-digastrici_R"
+    ]
+  }
+]

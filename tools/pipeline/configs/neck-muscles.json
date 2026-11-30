@@ -1,0 +1,395 @@
+{
+  "modelId": "neck-muscles",
+  "sourceIds": [
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 0.001,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "mandibula",
+      "structureId": "mandibula",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3289.obj"
+      },
+      "targetTriangles": 4000
+    },
+    {
+      "name": "os-hyoideum",
+      "structureId": "os-hyoideum",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3201.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "os-occipitale",
+      "structureId": "os-occipitale",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3309.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-temporale_R",
+      "structureId": "os-temporale",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3386.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "os-sphenoidale",
+      "structureId": "os-sphenoidale",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3394.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "maxilla_R",
+      "structureId": "maxilla",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3375.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "atlas",
+      "structureId": "atlas",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3176.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "axis",
+      "structureId": "axis",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3177.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "vertebra-cervicalis-iii",
+      "structureId": "vertebra-cervicalis-iii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3161.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-cervicalis-iv",
+      "structureId": "vertebra-cervicalis-iv",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3164.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-cervicalis-v",
+      "structureId": "vertebra-cervicalis-v",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3167.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-cervicalis-vi",
+      "structureId": "vertebra-cervicalis-vi",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3170.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-prominens",
+      "structureId": "vertebra-prominens",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3172.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-thoracica-i",
+      "structureId": "vertebra-thoracica-i",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3158.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "vertebra-thoracica-ii",
+      "structureId": "vertebra-thoracica-ii",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3160.obj"
+      },
+      "targetTriangles": 1200
+    },
+    {
+      "name": "manubrium-sterni",
+      "structureId": "manubrium-sterni",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3290.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "costa-i_R",
+      "structureId": "costa-i",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3334.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "costa-ii_R",
+      "structureId": "costa-ii",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3336.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "clavicula_R",
+      "structureId": "clavicula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3362.obj"
+      },
+      "targetTriangles": 1500
+    },
+    {
+      "name": "scapula_R",
+      "structureId": "scapula",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ3384.obj"
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "platysma_R",
+      "structureId": "platysma",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1587.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 13780
+    },
+    {
+      "name": "sternocleidomastoideus_R",
+      "structureId": "sternocleidomastoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1595.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 10344
+    },
+    {
+      "name": "scalenus-anterior_R",
+      "structureId": "scalenus-anterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1592.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2632
+    },
+    {
+      "name": "scalenus-medius_R",
+      "structureId": "scalenus-medius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1593.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 4102
+    },
+    {
+      "name": "scalenus-posterior_R",
+      "structureId": "scalenus-posterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1594.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2778
+    },
+    {
+      "name": "venter-anterior-musculi-digastrici_R",
+      "structureId": "venter-anterior-musculi-digastrici",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1556.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "venter-posterior-musculi-digastrici_R",
+      "structureId": "venter-posterior-musculi-digastrici",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1579.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2272
+    },
+    {
+      "name": "stylohyoideus_R",
+      "structureId": "stylohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1598.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1236
+    },
+    {
+      "name": "mylohyoideus_R",
+      "structureId": "mylohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1583.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1956
+    },
+    {
+      "name": "geniohyoideus_R",
+      "structureId": "geniohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1580.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "omohyoideus_R",
+      "structureId": "omohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1586.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5414
+    },
+    {
+      "name": "sternohyoideus_R",
+      "structureId": "sternohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1596.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3116
+    },
+    {
+      "name": "sternothyroideus_R",
+      "structureId": "sternothyroideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1597.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2608
+    },
+    {
+      "name": "thyrohyoideus_R",
+      "structureId": "thyrohyoideus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1599.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1450
+    },
+    {
+      "name": "hyoglossus_R",
+      "structureId": "hyoglossus",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ2751.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 2874
+    },
+    {
+      "name": "constrictor-pharyngis-superior_R",
+      "structureId": "constrictor-pharyngis-superior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ2759.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 10702
+    },
+    {
+      "name": "constrictor-pharyngis-medius_R",
+      "structureId": "constrictor-pharyngis-medius",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ2754.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 5912
+    },
+    {
+      "name": "constrictor-pharyngis-inferior_R",
+      "structureId": "constrictor-pharyngis-inferior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ2752.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 7448
+    },
+    {
+      "name": "longus-capitis_R",
+      "structureId": "longus-capitis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1582.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 3956
+    },
+    {
+      "name": "rectus-capitis-anterior_R",
+      "structureId": "rectus-capitis-anterior",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1588.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    },
+    {
+      "name": "rectus-capitis-lateralis_R",
+      "structureId": "rectus-capitis-lateralis",
+      "side": "R",
+      "source": {
+        "file": "bodyparts3d/4.0/obj/FJ1591.obj"
+      },
+      "tissue": "muscle",
+      "targetTriangles": 1000
+    }
+  ]
+}

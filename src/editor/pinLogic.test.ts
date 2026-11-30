@@ -303,4 +303,16 @@ describe('viewOnSide', () => {
     expect(viewOnSide(v(1), [0, 0, 0], 'anterior')).toBe(true);
     expect(viewOnSide(v(1), [0, 0, 0], 'any')).toBe(true);
   });
+  it('z przodu lub z prawej: nigdy od strony przyśrodkowej (+X) ani z tyłu', () => {
+    const at = (x: number, z: number) => ({
+      position: [x, 0, z] as [number, number, number],
+      target: [0, 0, 0] as [number, number, number],
+      fov: 35,
+    });
+    expect(viewOnSide(at(0, 1), [0, 0, 0], 'right-front')).toBe(true);
+    expect(viewOnSide(at(-1, 0), [0, 0, 0], 'right-front')).toBe(true);
+    expect(viewOnSide(at(1, 0), [0, 0, 0], 'right-front')).toBe(false);
+    expect(viewOnSide(at(0, -1), [0, 0, 0], 'right-front')).toBe(false);
+    expect(viewOnSide(at(-0.6, -0.6), [0, 0, 0], 'right-front')).toBe(false);
+  });
 });

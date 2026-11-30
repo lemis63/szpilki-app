@@ -1,0 +1,181 @@
+{
+  "id": "neck-muscles",
+  "src": "/models/neck-muscles.glb",
+  "contentHash": "sha256-4245d088fbbaedcba3d62420e4acc32dbb77ee1a0586938ae3c07bb3df114921",
+  "meshes": {
+    "mandibula": {
+      "structureId": "mandibula"
+    },
+    "os-hyoideum": {
+      "structureId": "os-hyoideum"
+    },
+    "os-occipitale": {
+      "structureId": "os-occipitale"
+    },
+    "os-temporale_R": {
+      "structureId": "os-temporale",
+      "side": "R"
+    },
+    "os-sphenoidale": {
+      "structureId": "os-sphenoidale"
+    },
+    "maxilla_R": {
+      "structureId": "maxilla",
+      "side": "R"
+    },
+    "atlas": {
+      "structureId": "atlas"
+    },
+    "axis": {
+      "structureId": "axis"
+    },
+    "vertebra-cervicalis-iii": {
+      "structureId": "vertebra-cervicalis-iii"
+    },
+    "vertebra-cervicalis-iv": {
+      "structureId": "vertebra-cervicalis-iv"
+    },
+    "vertebra-cervicalis-v": {
+      "structureId": "vertebra-cervicalis-v"
+    },
+    "vertebra-cervicalis-vi": {
+      "structureId": "vertebra-cervicalis-vi"
+    },
+    "vertebra-prominens": {
+      "structureId": "vertebra-prominens"
+    },
+    "vertebra-thoracica-i": {
+      "structureId": "vertebra-thoracica-i"
+    },
+    "vertebra-thoracica-ii": {
+      "structureId": "vertebra-thoracica-ii"
+    },
+    "manubrium-sterni": {
+      "structureId": "manubrium-sterni"
+    },
+    "costa-i_R": {
+      "structureId": "costa-i",
+      "side": "R"
+    },
+    "costa-ii_R": {
+      "structureId": "costa-ii",
+      "side": "R"
+    },
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
+    "platysma_R": {
+      "structureId": "platysma",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "sternocleidomastoideus_R": {
+      "structureId": "sternocleidomastoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "scalenus-anterior_R": {
+      "structureId": "scalenus-anterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "scalenus-medius_R": {
+      "structureId": "scalenus-medius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "scalenus-posterior_R": {
+      "structureId": "scalenus-posterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "venter-anterior-musculi-digastrici_R": {
+      "structureId": "venter-anterior-musculi-digastrici",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "venter-posterior-musculi-digastrici_R": {
+      "structureId": "venter-posterior-musculi-digastrici",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "stylohyoideus_R": {
+      "structureId": "stylohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "mylohyoideus_R": {
+      "structureId": "mylohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "geniohyoideus_R": {
+      "structureId": "geniohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "omohyoideus_R": {
+      "structureId": "omohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "sternohyoideus_R": {
+      "structureId": "sternohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "sternothyroideus_R": {
+      "structureId": "sternothyroideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "thyrohyoideus_R": {
+      "structureId": "thyrohyoideus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "hyoglossus_R": {
+      "structureId": "hyoglossus",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "constrictor-pharyngis-superior_R": {
+      "structureId": "constrictor-pharyngis-superior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "constrictor-pharyngis-medius_R": {
+      "structureId": "constrictor-pharyngis-medius",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "constrictor-pharyngis-inferior_R": {
+      "structureId": "constrictor-pharyngis-inferior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "longus-capitis_R": {
+      "structureId": "longus-capitis",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rectus-capitis-anterior_R": {
+      "structureId": "rectus-capitis-anterior",
+      "side": "R",
+      "tissue": "muscle"
+    },
+    "rectus-capitis-lateralis_R": {
+      "structureId": "rectus-capitis-lateralis",
+      "side": "R",
+      "tissue": "muscle"
+    }
+  },
+  "sourceIds": [
+    "bodyparts3d"
+  ]
+}

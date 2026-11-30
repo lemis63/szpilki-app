@@ -242,6 +242,63 @@ export const BP3D_MODELS: Record<string, Bp3dModel> = {
       ).map(([id, name, t]): BoneRow => [id, name, t, { tissue: 'muscle' }]),
     ],
   },
+  'neck-muscles': {
+    label: 'mięśnie szyi (prawa strona) + kości jako tło',
+    bones: [
+      // Kości tła (działy skull-osteo, spine-osteo, thorax-osteo, ul-osteo), uproszczone.
+      ...(
+        [
+          ['mandibula', 'mandible', 4000],
+          ['os-hyoideum', 'hyoid bone', 1200, 'FJ3201'],
+          ['os-occipitale', 'occipital bone', 3000],
+          ['os-temporale', 'right temporal bone', 3000],
+          ['os-sphenoidale', 'sphenoid bone', 3000],
+          ['maxilla', 'right maxilla', 3000],
+          ['atlas', 'atlas', 1500],
+          ['axis', 'axis', 1500],
+          ...['third', 'fourth', 'fifth', 'sixth'].map((o, i) => [
+            `vertebra-cervicalis-${ROMAN_LC[i + 2]}`,
+            `${o} cervical vertebra`,
+            1200,
+          ]),
+          ['vertebra-prominens', 'seventh cervical vertebra', 1200],
+          ['vertebra-thoracica-i', 'first thoracic vertebra', 1200],
+          ['vertebra-thoracica-ii', 'second thoracic vertebra', 1200],
+          ['manubrium-sterni', 'manubrium', 1500],
+          ['costa-i', 'right first rib', 1500],
+          ['costa-ii', 'right second rib', 1500],
+          ['clavicula', 'right clavicle', 1500],
+          ['scapula', 'right scapula', 3000],
+        ] as [string, string, number, string?][]
+      ).map(([id, name, t, file]): BoneRow => [id, name, t, { reduce: true, ...(file ? { file } : {}) }]),
+      // Mięśnie (pełna siatka). Dwa pliki „right digastric” to dwa brzuśce: FJ1556 przedni, FJ1579 tylny.
+      ...(
+        [
+          ['platysma', 'right platysma'],
+          ['sternocleidomastoideus', 'right sternocleidomastoid'],
+          ['scalenus-anterior', 'right scalenus anterior'],
+          ['scalenus-medius', 'right scalenus medius'],
+          ['scalenus-posterior', 'right scalenus posterior'],
+          ['venter-anterior-musculi-digastrici', 'right digastric', 'FJ1556'],
+          ['venter-posterior-musculi-digastrici', 'right digastric', 'FJ1579'],
+          ['stylohyoideus', 'right stylohyoid'],
+          ['mylohyoideus', 'right mylohyoid'],
+          ['geniohyoideus', 'right geniohyoid'],
+          ['omohyoideus', 'right omohyoid'],
+          ['sternohyoideus', 'right sternohyoid'],
+          ['sternothyroideus', 'right sternothyroid'],
+          ['thyrohyoideus', 'right thyrohyoid'],
+          ['hyoglossus', 'right hyoglossus'],
+          ['constrictor-pharyngis-superior', 'right superior pharyngeal constrictor'],
+          ['constrictor-pharyngis-medius', 'middle pharyngeal constrictor'],
+          ['constrictor-pharyngis-inferior', 'right inferior pharyngeal constrictor'],
+          ['longus-capitis', 'right longus capitis'],
+          ['rectus-capitis-anterior', 'right rectus capitis anterior'],
+          ['rectus-capitis-lateralis', 'right rectus capitis lateralis'],
+        ] as [string, string, string?][]
+      ).map(([id, name, file]): BoneRow => [id, name, 1000, { tissue: 'muscle', ...(file ? { file } : {}) }]),
+    ],
+  },
   'thorax-muscles': {
     label: 'mięśnie klatki piersiowej (prawa strona) i przepona + kości jako tło',
     bones: [

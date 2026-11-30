@@ -106,5 +106,17 @@
     ],
     "plateIds": [],
     "order": 9
+  },
+  {
+    "id": "neck-muscles",
+    "names": {
+      "pl": "Mięśnie szyi",
+      "en": "Neck muscles"
+    },
+    "modelIds": [
+      "neck-muscles"
+    ],
+    "plateIds": [],
+    "order": 10
   }
 ]

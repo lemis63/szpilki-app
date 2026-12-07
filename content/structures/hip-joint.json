@@ -1,0 +1,170 @@
+[
+  {
+    "id": "capsula-articularis-coxae",
+    "names": {
+      "pl": "Torebka stawowa stawu biodrowego",
+      "la": "Capsula articularis articulationis coxae",
+      "en": "Joint capsule of hip"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "labrum-acetabuli",
+    "names": {
+      "pl": "Obrąbek panewki",
+      "la": "Labrum acetabuli",
+      "en": "Acetabular labrum"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-iliofemorale",
+    "names": {
+      "pl": "Więzadło biodrowo-udowe",
+      "la": "Ligamentum iliofemorale",
+      "en": "Iliofemoral ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-pubofemorale",
+    "names": {
+      "pl": "Więzadło łonowo-udowe",
+      "la": "Ligamentum pubofemorale",
+      "en": "Pubofemoral ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-ischiofemorale",
+    "names": {
+      "pl": "Więzadło kulszowo-udowe",
+      "la": "Ligamentum ischiofemorale",
+      "en": "Ischiofemoral ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-capitis-femoris",
+    "names": {
+      "pl": "Więzadło głowy kości udowej",
+      "la": "Ligamentum capitis femoris",
+      "en": "Ligament of head of femur"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-transversum-acetabuli",
+    "names": {
+      "pl": "Więzadło poprzeczne panewki",
+      "la": "Ligamentum transversum acetabuli",
+      "en": "Transverse acetabular ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "membrana-obturatoria",
+    "names": {
+      "pl": "Błona zasłonowa",
+      "la": "Membrana obturatoria",
+      "en": "Obturator membrane"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-sacrotuberale",
+    "names": {
+      "pl": "Więzadło krzyżowo-guzowe",
+      "la": "Ligamentum sacrotuberale",
+      "en": "Sacrotuberous ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-sacrospinale",
+    "names": {
+      "pl": "Więzadło krzyżowo-kolcowe",
+      "la": "Ligamentum sacrospinale",
+      "en": "Sacrospinous ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-iliolumbale",
+    "names": {
+      "pl": "Więzadło biodrowo-lędźwiowe",
+      "la": "Ligamentum iliolumbale",
+      "en": "Iliolumbar ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "discus-interpubicus",
+    "names": {
+      "pl": "Krążek międzyłonowy",
+      "la": "Discus interpubicus",
+      "en": "Interpubic disc"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ligamentum-pubicum-superius",
+    "names": {
+      "pl": "Więzadło łonowe górne",
+      "la": "Ligamentum pubicum superius",
+      "en": "Superior pubic ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ligamentum-pubicum-inferius",
+    "names": {
+      "pl": "Więzadło łonowe dolne",
+      "la": "Ligamentum pubicum inferius",
+      "en": "Inferior pubic ligament"
+    },
+    "sectionIds": [
+      "hip-joint"
+    ],
+    "paired": false
+  }
+]

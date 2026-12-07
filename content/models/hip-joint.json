@@ -1,0 +1,103 @@
+{
+  "id": "hip-joint",
+  "src": "/models/hip-joint.glb",
+  "contentHash": "sha256-d8adf7d372ddffbd6b5c66af65d781f1085c0840c02a1abc8d6f071682e4971e",
+  "meshes": {
+    "os-coxae_R": {
+      "structureId": "os-coxae",
+      "side": "R"
+    },
+    "os-coxae_L": {
+      "structureId": "os-coxae",
+      "side": "L"
+    },
+    "femur_R": {
+      "structureId": "femur",
+      "side": "R"
+    },
+    "femur_L": {
+      "structureId": "femur",
+      "side": "L"
+    },
+    "os-sacrum": {
+      "structureId": "os-sacrum"
+    },
+    "os-coccygis": {
+      "structureId": "os-coccygis"
+    },
+    "vertebra-lumbalis-v": {
+      "structureId": "vertebra-lumbalis-v"
+    },
+    "capsula-articularis-coxae_R": {
+      "structureId": "capsula-articularis-coxae",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "labrum-acetabuli_R": {
+      "structureId": "labrum-acetabuli",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-iliofemorale_R": {
+      "structureId": "ligamentum-iliofemorale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-pubofemorale_R": {
+      "structureId": "ligamentum-pubofemorale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-ischiofemorale_R": {
+      "structureId": "ligamentum-ischiofemorale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-capitis-femoris_R": {
+      "structureId": "ligamentum-capitis-femoris",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-transversum-acetabuli_R": {
+      "structureId": "ligamentum-transversum-acetabuli",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "membrana-obturatoria_R": {
+      "structureId": "membrana-obturatoria",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-sacrotuberale_R": {
+      "structureId": "ligamentum-sacrotuberale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-sacrospinale_R": {
+      "structureId": "ligamentum-sacrospinale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-iliolumbale_R": {
+      "structureId": "ligamentum-iliolumbale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "discus-interpubicus": {
+      "structureId": "discus-interpubicus",
+      "tissue": "ligament"
+    },
+    "ligamentum-pubicum-superius": {
+      "structureId": "ligamentum-pubicum-superius",
+      "tissue": "ligament"
+    },
+    "ligamentum-pubicum-inferius": {
+      "structureId": "ligamentum-pubicum-inferius",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

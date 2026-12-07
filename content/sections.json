@@ -154,5 +154,17 @@
     ],
     "plateIds": [],
     "order": 13
+  },
+  {
+    "id": "hip-joint",
+    "names": {
+      "pl": "Staw biodrowy i więzadła miednicy",
+      "en": "Hip joint and pelvic ligaments"
+    },
+    "modelIds": [
+      "hip-joint"
+    ],
+    "plateIds": [],
+    "order": 14
   }
 ]

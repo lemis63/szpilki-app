@@ -1,0 +1,492 @@
+[
+  {
+    "id": "p3d.hip-joint.0001",
+    "kind": "3d",
+    "structureId": "capsula-articularis-coxae",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "capsula-articularis-coxae_R",
+      "point": [
+        -0.1135,
+        0.1321,
+        0.0207
+      ],
+      "normal": [
+        -0.7168,
+        0.5971,
+        0.3601
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2322,
+        0.2309,
+        0.0803
+      ],
+      "target": [
+        -0.1135,
+        0.1321,
+        0.0207
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0002",
+    "kind": "3d",
+    "structureId": "labrum-acetabuli",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "labrum-acetabuli_R",
+      "point": [
+        -0.0908,
+        0.1424,
+        -0.0085
+      ],
+      "normal": [
+        -0.7705,
+        -0.0388,
+        -0.6363
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1602,
+        0.0578,
+        -0.0658
+      ],
+      "target": [
+        -0.0908,
+        0.1424,
+        -0.0085
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "capsula-articularis-coxae_R"
+    ]
+  },
+  {
+    "id": "p3d.hip-joint.0003",
+    "kind": "3d",
+    "structureId": "ligamentum-iliofemorale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-iliofemorale_R",
+      "point": [
+        -0.1003,
+        0.1284,
+        0.0328
+      ],
+      "normal": [
+        -0.5004,
+        -0.0779,
+        0.8623
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0473,
+        0.1181,
+        0.1472
+      ],
+      "target": [
+        -0.1003,
+        0.1284,
+        0.0328
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0004",
+    "kind": "3d",
+    "structureId": "ligamentum-pubofemorale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-pubofemorale_R",
+      "point": [
+        -0.0765,
+        0.0915,
+        0.0182
+      ],
+      "normal": [
+        0.7094,
+        -0.6625,
+        0.2406
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0079,
+        0.0275,
+        0.0415
+      ],
+      "target": [
+        -0.0765,
+        0.0915,
+        0.0182
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0005",
+    "kind": "3d",
+    "structureId": "ligamentum-ischiofemorale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-ischiofemorale_R",
+      "point": [
+        -0.0982,
+        0.1277,
+        -0.0059
+      ],
+      "normal": [
+        -0.422,
+        -0.1037,
+        -0.9006
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1362,
+        0.1184,
+        -0.087
+      ],
+      "target": [
+        -0.0982,
+        0.1277,
+        -0.0059
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0006",
+    "kind": "3d",
+    "structureId": "ligamentum-capitis-femoris",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-capitis-femoris_R",
+      "point": [
+        -0.0598,
+        0.1307,
+        0.0186
+      ],
+      "normal": [
+        -0.921,
+        0.1702,
+        -0.3505
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1274,
+        0.0771,
+        -0.0071
+      ],
+      "target": [
+        -0.0598,
+        0.1307,
+        0.0186
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0007",
+    "kind": "3d",
+    "structureId": "ligamentum-transversum-acetabuli",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-transversum-acetabuli_R",
+      "point": [
+        -0.0632,
+        0.1189,
+        0.0176
+      ],
+      "normal": [
+        0.4833,
+        -0.845,
+        0.2288
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0197,
+        0.0428,
+        0.0382
+      ],
+      "target": [
+        -0.0632,
+        0.1189,
+        0.0176
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0008",
+    "kind": "3d",
+    "structureId": "membrana-obturatoria",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "membrana-obturatoria_R",
+      "point": [
+        -0.0388,
+        0.1099,
+        0.0223
+      ],
+      "normal": [
+        -0.637,
+        -0.6138,
+        0.4665
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1007,
+        0.0502,
+        0.0676
+      ],
+      "target": [
+        -0.0388,
+        0.1099,
+        0.0223
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0009",
+    "kind": "3d",
+    "structureId": "ligamentum-sacrotuberale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-sacrotuberale_R",
+      "point": [
+        -0.0345,
+        0.1285,
+        -0.0449
+      ],
+      "normal": [
+        -0.35,
+        0.0366,
+        -0.936
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0875,
+        0.134,
+        -0.1866
+      ],
+      "target": [
+        -0.0345,
+        0.1285,
+        -0.0449
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0010",
+    "kind": "3d",
+    "structureId": "ligamentum-sacrospinale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-sacrospinale_R",
+      "point": [
+        -0.0412,
+        0.1619,
+        -0.0414
+      ],
+      "normal": [
+        -0.6529,
+        -0.2694,
+        -0.7079
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1,
+        0.1377,
+        -0.1051
+      ],
+      "target": [
+        -0.0412,
+        0.1619,
+        -0.0414
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0011",
+    "kind": "3d",
+    "structureId": "ligamentum-iliolumbale",
+    "sectionId": "hip-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-iliolumbale_R",
+      "point": [
+        -0.0602,
+        0.2816,
+        -0.0185
+      ],
+      "normal": [
+        0.0973,
+        -0.6638,
+        0.7415
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0514,
+        0.2219,
+        0.0482
+      ],
+      "target": [
+        -0.0602,
+        0.2816,
+        -0.0185
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0012",
+    "kind": "3d",
+    "structureId": "discus-interpubicus",
+    "sectionId": "hip-joint",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "discus-interpubicus",
+      "point": [
+        0,
+        0.1182,
+        0.0708
+      ],
+      "normal": [
+        0,
+        -0.4485,
+        0.8938
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        0.0778,
+        0.1512
+      ],
+      "target": [
+        0,
+        0.1182,
+        0.0708
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0013",
+    "kind": "3d",
+    "structureId": "ligamentum-pubicum-superius",
+    "sectionId": "hip-joint",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-pubicum-superius",
+      "point": [
+        0,
+        0.1276,
+        0.0709
+      ],
+      "normal": [
+        0,
+        0.9717,
+        0.2363
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        0.2029,
+        0.1202
+      ],
+      "target": [
+        0,
+        0.1276,
+        0.0709
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.hip-joint.0014",
+    "kind": "3d",
+    "structureId": "ligamentum-pubicum-inferius",
+    "sectionId": "hip-joint",
+    "createdAt": "2026-12-07",
+    "modelId": "hip-joint",
+    "anchor": {
+      "mesh": "ligamentum-pubicum-inferius",
+      "point": [
+        0,
+        0.1118,
+        0.0668
+      ],
+      "normal": [
+        0,
+        -0.8873,
+        0.4613
+      ]
+    },
+    "camera": {
+      "position": [
+        0,
+        0.0319,
+        0.1083
+      ],
+      "target": [
+        0,
+        0.1118,
+        0.0668
+      ],
+      "fov": 35
+    }
+  }
+]

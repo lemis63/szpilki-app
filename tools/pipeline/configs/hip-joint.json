@@ -1,0 +1,302 @@
+{
+  "modelId": "hip-joint",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.02,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "os-coxae_R",
+      "structureId": "os-coxae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hip bone.r"
+        ]
+      },
+      "targetTriangles": 3788,
+      "subdivide": 1
+    },
+    {
+      "name": "os-coxae_L",
+      "structureId": "os-coxae",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hip bone.l"
+        ]
+      },
+      "targetTriangles": 3788,
+      "subdivide": 1
+    },
+    {
+      "name": "femur_R",
+      "structureId": "femur",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Femur.r"
+        ]
+      },
+      "targetTriangles": 3794,
+      "subdivide": 1
+    },
+    {
+      "name": "femur_L",
+      "structureId": "femur",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Femur.l"
+        ]
+      },
+      "targetTriangles": 3794,
+      "subdivide": 1
+    },
+    {
+      "name": "os-sacrum",
+      "structureId": "os-sacrum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sacrum"
+        ]
+      },
+      "targetTriangles": 6000
+    },
+    {
+      "name": "os-coccygis",
+      "structureId": "os-coccygis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Coccyx"
+        ]
+      },
+      "targetTriangles": 1166,
+      "subdivide": 1
+    },
+    {
+      "name": "vertebra-lumbalis-v",
+      "structureId": "vertebra-lumbalis-v",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Vertebra L5"
+        ]
+      },
+      "targetTriangles": 3000
+    },
+    {
+      "name": "capsula-articularis-coxae_R",
+      "structureId": "capsula-articularis-coxae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular capsule of hip joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "labrum-acetabuli_R",
+      "structureId": "labrum-acetabuli",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Acetabular labrum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-iliofemorale_R",
+      "structureId": "ligamentum-iliofemorale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Descending part of iliofemoral ligament.r",
+          "Transverse part of iliofemoral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-pubofemorale_R",
+      "structureId": "ligamentum-pubofemorale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pubofemoral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-ischiofemorale_R",
+      "structureId": "ligamentum-ischiofemorale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ischiofemoral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-capitis-femoris_R",
+      "structureId": "ligamentum-capitis-femoris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ligament of head of femur.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-transversum-acetabuli_R",
+      "structureId": "ligamentum-transversum-acetabuli",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transverse acetabular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "membrana-obturatoria_R",
+      "structureId": "membrana-obturatoria",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Obturator membrane.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-sacrotuberale_R",
+      "structureId": "ligamentum-sacrotuberale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sacrotuberous ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-sacrospinale_R",
+      "structureId": "ligamentum-sacrospinale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Sacrospinous ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-iliolumbale_R",
+      "structureId": "ligamentum-iliolumbale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Iliolumbar ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "discus-interpubicus",
+      "structureId": "discus-interpubicus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Interpubic disc"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-pubicum-superius",
+      "structureId": "ligamentum-pubicum-superius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior pubic ligament"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-pubicum-inferius",
+      "structureId": "ligamentum-pubicum-inferius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior pubic ligament"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    }
+  ]
+}

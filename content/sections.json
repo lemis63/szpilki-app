@@ -202,5 +202,17 @@
     ],
     "plateIds": [],
     "order": 17
+  },
+  {
+    "id": "wrist-hand-joints",
+    "names": {
+      "pl": "Staw promieniowo-nadgarstkowy i więzadła ręki",
+      "en": "Wrist joint and hand ligaments"
+    },
+    "modelIds": [
+      "wrist-hand-joints"
+    ],
+    "plateIds": [],
+    "order": 18
   }
 ]

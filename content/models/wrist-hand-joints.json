@@ -1,0 +1,232 @@
+{
+  "id": "wrist-hand-joints",
+  "src": "/models/wrist-hand-joints.glb",
+  "contentHash": "sha256-a9226f83424f0da84420bfbc3fafda7ae477033354dd75531bc10ed531673c38",
+  "meshes": {
+    "radius_R": {
+      "structureId": "radius",
+      "side": "R"
+    },
+    "ulna_R": {
+      "structureId": "ulna",
+      "side": "R"
+    },
+    "os-scaphoideum_R": {
+      "structureId": "os-scaphoideum",
+      "side": "R"
+    },
+    "os-lunatum_R": {
+      "structureId": "os-lunatum",
+      "side": "R"
+    },
+    "os-triquetrum_R": {
+      "structureId": "os-triquetrum",
+      "side": "R"
+    },
+    "os-pisiforme_R": {
+      "structureId": "os-pisiforme",
+      "side": "R"
+    },
+    "os-trapezium_R": {
+      "structureId": "os-trapezium",
+      "side": "R"
+    },
+    "os-trapezoideum_R": {
+      "structureId": "os-trapezoideum",
+      "side": "R"
+    },
+    "os-capitatum_R": {
+      "structureId": "os-capitatum",
+      "side": "R"
+    },
+    "os-hamatum_R": {
+      "structureId": "os-hamatum",
+      "side": "R"
+    },
+    "os-metacarpi-i_R": {
+      "structureId": "os-metacarpi-i",
+      "side": "R"
+    },
+    "os-metacarpi-ii_R": {
+      "structureId": "os-metacarpi-ii",
+      "side": "R"
+    },
+    "os-metacarpi-iii_R": {
+      "structureId": "os-metacarpi-iii",
+      "side": "R"
+    },
+    "os-metacarpi-iv_R": {
+      "structureId": "os-metacarpi-iv",
+      "side": "R"
+    },
+    "os-metacarpi-v_R": {
+      "structureId": "os-metacarpi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-pollicis_R": {
+      "structureId": "phalanx-proximalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-distalis-pollicis_R": {
+      "structureId": "phalanx-distalis-pollicis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-manus_R": {
+      "structureId": "phalanx-media-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-ii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-manus_R": {
+      "structureId": "phalanx-media-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iii-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-manus_R": {
+      "structureId": "phalanx-media-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-manus_R": {
+      "structureId": "phalanx-distalis-digiti-iv-manus",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-manus_R": {
+      "structureId": "phalanx-proximalis-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-manus_R": {
+      "structureId": "phalanx-media-digiti-v-manus",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-manus_R": {
+      "structureId": "phalanx-distalis-digiti-v-manus",
+      "side": "R"
+    },
+    "capsula-articularis-radiocarpalis_R": {
+      "structureId": "capsula-articularis-radiocarpalis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-carpi-radiale_R": {
+      "structureId": "ligamentum-collaterale-carpi-radiale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-carpi-ulnare_R": {
+      "structureId": "ligamentum-collaterale-carpi-ulnare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-radiocarpale-dorsale_R": {
+      "structureId": "ligamentum-radiocarpale-dorsale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-radiocarpale-palmare_R": {
+      "structureId": "ligamentum-radiocarpale-palmare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-ulnocarpale-dorsale_R": {
+      "structureId": "ligamentum-ulnocarpale-dorsale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-ulnocarpale-palmare_R": {
+      "structureId": "ligamentum-ulnocarpale-palmare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-carpi-radiatum_R": {
+      "structureId": "ligamentum-carpi-radiatum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-intercarpalia-dorsalia_R": {
+      "structureId": "ligamenta-intercarpalia-dorsalia",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-pisometacarpale_R": {
+      "structureId": "ligamentum-pisometacarpale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-carpometacarpalia-dorsalia_R": {
+      "structureId": "ligamenta-carpometacarpalia-dorsalia",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-carpometacarpalia-palmaria_R": {
+      "structureId": "ligamenta-carpometacarpalia-palmaria",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-metacarpalia-dorsalia_R": {
+      "structureId": "ligamenta-metacarpalia-dorsalia",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-metacarpalia-palmaria_R": {
+      "structureId": "ligamenta-metacarpalia-palmaria",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-metacarpale-transversum-profundum_R": {
+      "structureId": "ligamentum-metacarpale-transversum-profundum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-collateralia-articulationum-metacarpophalangearum_R": {
+      "structureId": "ligamenta-collateralia-articulationum-metacarpophalangearum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamenta-palmaria-articulationum-interphalangearum-manus_R": {
+      "structureId": "ligamenta-palmaria-articulationum-interphalangearum-manus",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-flexorum-manus_R": {
+      "structureId": "retinaculum-musculorum-flexorum-manus",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-extensorum-manus_R": {
+      "structureId": "retinaculum-musculorum-extensorum-manus",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "aponeurosis-palmaris_R": {
+      "structureId": "aponeurosis-palmaris",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-metacarpale-transversum-superficiale_R": {
+      "structureId": "ligamentum-metacarpale-transversum-superficiale",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

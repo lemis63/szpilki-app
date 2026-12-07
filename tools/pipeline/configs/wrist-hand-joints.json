@@ -1,0 +1,696 @@
+{
+  "modelId": "wrist-hand-joints",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.01,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "radius_R",
+      "structureId": "radius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radius.r"
+        ]
+      },
+      "targetTriangles": 784,
+      "subdivide": 1
+    },
+    {
+      "name": "ulna_R",
+      "structureId": "ulna",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ulna.r"
+        ]
+      },
+      "targetTriangles": 904,
+      "subdivide": 1
+    },
+    {
+      "name": "os-scaphoideum_R",
+      "structureId": "os-scaphoideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Scaphoid bone.r"
+        ]
+      },
+      "targetTriangles": 390,
+      "subdivide": 1
+    },
+    {
+      "name": "os-lunatum_R",
+      "structureId": "os-lunatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lunate bone.r"
+        ]
+      },
+      "targetTriangles": 348,
+      "subdivide": 1
+    },
+    {
+      "name": "os-triquetrum_R",
+      "structureId": "os-triquetrum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Triquetrum bone.r"
+        ]
+      },
+      "targetTriangles": 176,
+      "subdivide": 1
+    },
+    {
+      "name": "os-pisiforme_R",
+      "structureId": "os-pisiforme",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pisiform bone.r"
+        ]
+      },
+      "targetTriangles": 278,
+      "subdivide": 1
+    },
+    {
+      "name": "os-trapezium_R",
+      "structureId": "os-trapezium",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Trapezium bone.r"
+        ]
+      },
+      "targetTriangles": 500,
+      "subdivide": 1
+    },
+    {
+      "name": "os-trapezoideum_R",
+      "structureId": "os-trapezoideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Trapezoid bone.r"
+        ]
+      },
+      "targetTriangles": 364,
+      "subdivide": 1
+    },
+    {
+      "name": "os-capitatum_R",
+      "structureId": "os-capitatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Capitate bone.r"
+        ]
+      },
+      "targetTriangles": 472,
+      "subdivide": 1
+    },
+    {
+      "name": "os-hamatum_R",
+      "structureId": "os-hamatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hamate bone.r"
+        ]
+      },
+      "targetTriangles": 536,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metacarpi-i_R",
+      "structureId": "os-metacarpi-i",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "First metacarpal bone.r"
+        ]
+      },
+      "targetTriangles": 682,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metacarpi-ii_R",
+      "structureId": "os-metacarpi-ii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Second metacarpal bone.r"
+        ]
+      },
+      "targetTriangles": 764,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metacarpi-iii_R",
+      "structureId": "os-metacarpi-iii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Third metacarpal bone.r"
+        ]
+      },
+      "targetTriangles": 708,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metacarpi-iv_R",
+      "structureId": "os-metacarpi-iv",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fourth metacarpal bone.r"
+        ]
+      },
+      "targetTriangles": 642,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metacarpi-v_R",
+      "structureId": "os-metacarpi-v",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fifth metacarpal bone.r"
+        ]
+      },
+      "targetTriangles": 512,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-pollicis_R",
+      "structureId": "phalanx-proximalis-pollicis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of first finger of hand.r"
+        ]
+      },
+      "targetTriangles": 328,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-pollicis_R",
+      "structureId": "phalanx-distalis-pollicis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of first finger of hand.r"
+        ]
+      },
+      "targetTriangles": 222,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-ii-manus_R",
+      "structureId": "phalanx-proximalis-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of second finger of hand.r"
+        ]
+      },
+      "targetTriangles": 414,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-ii-manus_R",
+      "structureId": "phalanx-media-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of second finger of hand.r"
+        ]
+      },
+      "targetTriangles": 314,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-ii-manus_R",
+      "structureId": "phalanx-distalis-digiti-ii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of second finger of hand.r"
+        ]
+      },
+      "targetTriangles": 250,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iii-manus_R",
+      "structureId": "phalanx-proximalis-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of third finger of hand.r"
+        ]
+      },
+      "targetTriangles": 440,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-iii-manus_R",
+      "structureId": "phalanx-media-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of third finger of hand.r"
+        ]
+      },
+      "targetTriangles": 360,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-iii-manus_R",
+      "structureId": "phalanx-distalis-digiti-iii-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of third finger of hand.r"
+        ]
+      },
+      "targetTriangles": 192,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iv-manus_R",
+      "structureId": "phalanx-proximalis-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of fourth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 368,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-iv-manus_R",
+      "structureId": "phalanx-media-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of fourth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 446,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-iv-manus_R",
+      "structureId": "phalanx-distalis-digiti-iv-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of fourth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 134,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-v-manus_R",
+      "structureId": "phalanx-proximalis-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of fifth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 560,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-v-manus_R",
+      "structureId": "phalanx-media-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of fifth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 292,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-v-manus_R",
+      "structureId": "phalanx-distalis-digiti-v-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of fifth finger of hand.r"
+        ]
+      },
+      "targetTriangles": 192,
+      "subdivide": 1
+    },
+    {
+      "name": "capsula-articularis-radiocarpalis_R",
+      "structureId": "capsula-articularis-radiocarpalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular capsule of radiocarpal joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-collaterale-carpi-radiale_R",
+      "structureId": "ligamentum-collaterale-carpi-radiale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radial collateral ligament of wrist joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-collaterale-carpi-ulnare_R",
+      "structureId": "ligamentum-collaterale-carpi-ulnare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ulnar collateral ligament of wrist joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-radiocarpale-dorsale_R",
+      "structureId": "ligamentum-radiocarpale-dorsale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal radiocarpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-radiocarpale-palmare_R",
+      "structureId": "ligamentum-radiocarpale-palmare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radioscaphocapitate ligament.r",
+          "Radiocapitate ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-ulnocarpale-dorsale_R",
+      "structureId": "ligamentum-ulnocarpale-dorsale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal ulnocarpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-ulnocarpale-palmare_R",
+      "structureId": "ligamentum-ulnocarpale-palmare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ulnolunate ligament.r",
+          "Ulnotriquetral ligament.r",
+          "Ulnocapitate ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-carpi-radiatum_R",
+      "structureId": "ligamentum-carpi-radiatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radiate carpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-intercarpalia-dorsalia_R",
+      "structureId": "ligamenta-intercarpalia-dorsalia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal intercarpal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-pisometacarpale_R",
+      "structureId": "ligamentum-pisometacarpale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pisometacarpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-carpometacarpalia-dorsalia_R",
+      "structureId": "ligamenta-carpometacarpalia-dorsalia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal carpometacarpal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-carpometacarpalia-palmaria_R",
+      "structureId": "ligamenta-carpometacarpalia-palmaria",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palmar carpometacarpal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-metacarpalia-dorsalia_R",
+      "structureId": "ligamenta-metacarpalia-dorsalia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal metacarpal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-metacarpalia-palmaria_R",
+      "structureId": "ligamenta-metacarpalia-palmaria",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palmar metacarpal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-metacarpale-transversum-profundum_R",
+      "structureId": "ligamentum-metacarpale-transversum-profundum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Deep transverse metacarpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-collateralia-articulationum-metacarpophalangearum_R",
+      "structureId": "ligamenta-collateralia-articulationum-metacarpophalangearum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Collateral metacarpophalangeal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamenta-palmaria-articulationum-interphalangearum-manus_R",
+      "structureId": "ligamenta-palmaria-articulationum-interphalangearum-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palmar interphalangeal ligaments.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-flexorum-manus_R",
+      "structureId": "retinaculum-musculorum-flexorum-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Flexor retinaculum of wrist.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-extensorum-manus_R",
+      "structureId": "retinaculum-musculorum-extensorum-manus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Extensor retinaculum of wrist.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "aponeurosis-palmaris_R",
+      "structureId": "aponeurosis-palmaris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palmar aponeurosis.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-metacarpale-transversum-superficiale_R",
+      "structureId": "ligamentum-metacarpale-transversum-superficiale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superficial transverse metacarpal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    }
+  ]
+}

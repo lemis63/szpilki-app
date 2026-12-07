@@ -1,0 +1,254 @@
+[
+  {
+    "id": "capsula-articularis-radiocarpalis",
+    "names": {
+      "pl": "Torebka stawowa stawu promieniowo-nadgarstkowego",
+      "la": "Capsula articularis articulationis radiocarpalis",
+      "en": "Joint capsule of wrist"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-carpi-radiale",
+    "names": {
+      "pl": "Więzadło poboczne promieniowe nadgarstka",
+      "la": "Ligamentum collaterale carpi radiale",
+      "en": "Radial collateral ligament of wrist joint"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-carpi-ulnare",
+    "names": {
+      "pl": "Więzadło poboczne łokciowe nadgarstka",
+      "la": "Ligamentum collaterale carpi ulnare",
+      "en": "Ulnar collateral ligament of wrist joint"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-radiocarpale-dorsale",
+    "names": {
+      "pl": "Więzadło promieniowo-nadgarstkowe grzbietowe",
+      "la": "Ligamentum radiocarpale dorsale",
+      "en": "Dorsal radiocarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-radiocarpale-palmare",
+    "names": {
+      "pl": "Więzadło promieniowo-nadgarstkowe dłoniowe",
+      "la": "Ligamentum radiocarpale palmare",
+      "en": "Palmar radiocarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-ulnocarpale-dorsale",
+    "names": {
+      "pl": "Więzadło łokciowo-nadgarstkowe grzbietowe",
+      "la": "Ligamentum ulnocarpale dorsale",
+      "en": "Dorsal ulnocarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-ulnocarpale-palmare",
+    "names": {
+      "pl": "Więzadło łokciowo-nadgarstkowe dłoniowe",
+      "la": "Ligamentum ulnocarpale palmare",
+      "en": "Palmar ulnocarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-carpi-radiatum",
+    "names": {
+      "pl": "Więzadło promieniste nadgarstka",
+      "la": "Ligamentum carpi radiatum",
+      "en": "Radiate carpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-intercarpalia-dorsalia",
+    "names": {
+      "pl": "Więzadła międzynadgarstkowe grzbietowe",
+      "la": "Ligamenta intercarpalia dorsalia",
+      "en": "Dorsal intercarpal ligaments"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-pisometacarpale",
+    "names": {
+      "pl": "Więzadło grochowato-śródręczne",
+      "la": "Ligamentum pisometacarpale",
+      "en": "Pisometacarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-carpometacarpalia-dorsalia",
+    "names": {
+      "pl": "Więzadła nadgarstkowo-śródręczne grzbietowe",
+      "la": "Ligamenta carpometacarpalia dorsalia",
+      "en": "Dorsal carpometacarpal ligaments"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-carpometacarpalia-palmaria",
+    "names": {
+      "pl": "Więzadła nadgarstkowo-śródręczne dłoniowe",
+      "la": "Ligamenta carpometacarpalia palmaria",
+      "en": "Palmar carpometacarpal ligaments"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-metacarpalia-dorsalia",
+    "names": {
+      "pl": "Więzadła śródręczne grzbietowe",
+      "la": "Ligamenta metacarpalia dorsalia",
+      "en": "Dorsal metacarpal ligaments"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-metacarpalia-palmaria",
+    "names": {
+      "pl": "Więzadła śródręczne dłoniowe",
+      "la": "Ligamenta metacarpalia palmaria",
+      "en": "Palmar metacarpal ligaments"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-metacarpale-transversum-profundum",
+    "names": {
+      "pl": "Więzadło poprzeczne głębokie śródręcza",
+      "la": "Ligamentum metacarpale transversum profundum",
+      "en": "Deep transverse metacarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-collateralia-articulationum-metacarpophalangearum",
+    "names": {
+      "pl": "Więzadła poboczne stawów śródręczno-paliczkowych",
+      "la": "Ligamenta collateralia articulationum metacarpophalangearum",
+      "en": "Collateral ligaments of metacarpophalangeal joints"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamenta-palmaria-articulationum-interphalangearum-manus",
+    "names": {
+      "pl": "Więzadła dłoniowe stawów międzypaliczkowych ręki",
+      "la": "Ligamenta palmaria articulationum interphalangearum manus",
+      "en": "Palmar ligaments of interphalangeal joints of hand"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-flexorum-manus",
+    "names": {
+      "pl": "Troczek zginaczy (ręki)",
+      "la": "Retinaculum musculorum flexorum",
+      "en": "Flexor retinaculum of wrist"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-extensorum-manus",
+    "names": {
+      "pl": "Troczek prostowników (ręki)",
+      "la": "Retinaculum musculorum extensorum",
+      "en": "Extensor retinaculum of wrist"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "aponeurosis-palmaris",
+    "names": {
+      "pl": "Rozcięgno dłoniowe",
+      "la": "Aponeurosis palmaris",
+      "en": "Palmar aponeurosis"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-metacarpale-transversum-superficiale",
+    "names": {
+      "pl": "Więzadło poprzeczne powierzchowne śródręcza",
+      "la": "Ligamentum metacarpale transversum superficiale",
+      "en": "Superficial transverse metacarpal ligament"
+    },
+    "sectionIds": [
+      "wrist-hand-joints"
+    ],
+    "paired": true
+  }
+]

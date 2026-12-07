@@ -1,0 +1,135 @@
+{
+  "id": "shoulder-joint",
+  "src": "/models/shoulder-joint.glb",
+  "contentHash": "sha256-d6e580280a81e54b4529d0ad073b7b696357d138a0ded67d5e2b2401c07b4252",
+  "meshes": {
+    "scapula_R": {
+      "structureId": "scapula",
+      "side": "R"
+    },
+    "clavicula_R": {
+      "structureId": "clavicula",
+      "side": "R"
+    },
+    "clavicula_L": {
+      "structureId": "clavicula",
+      "side": "L"
+    },
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    },
+    "manubrium-sterni": {
+      "structureId": "manubrium-sterni"
+    },
+    "costa-i_R": {
+      "structureId": "costa-i",
+      "side": "R"
+    },
+    "costa-i_L": {
+      "structureId": "costa-i",
+      "side": "L"
+    },
+    "cartilago-costalis-i_R": {
+      "structureId": "cartilago-costalis-i",
+      "side": "R"
+    },
+    "cartilago-costalis-i_L": {
+      "structureId": "cartilago-costalis-i",
+      "side": "L"
+    },
+    "capsula-articularis-humeri_R": {
+      "structureId": "capsula-articularis-humeri",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "labrum-glenoidale_R": {
+      "structureId": "labrum-glenoidale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-glenohumerale-superius_R": {
+      "structureId": "ligamentum-glenohumerale-superius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-glenohumerale-medium_R": {
+      "structureId": "ligamentum-glenohumerale-medium",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-glenohumerale-inferius_R": {
+      "structureId": "ligamentum-glenohumerale-inferius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-coracohumerale_R": {
+      "structureId": "ligamentum-coracohumerale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-transversum-humeri_R": {
+      "structureId": "ligamentum-transversum-humeri",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-coracoacromiale_R": {
+      "structureId": "ligamentum-coracoacromiale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-transversum-scapulae-superius_R": {
+      "structureId": "ligamentum-transversum-scapulae-superius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-transversum-scapulae-inferius_R": {
+      "structureId": "ligamentum-transversum-scapulae-inferius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-acromioclaviculare_R": {
+      "structureId": "ligamentum-acromioclaviculare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-trapezoideum_R": {
+      "structureId": "ligamentum-trapezoideum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-conoideum_R": {
+      "structureId": "ligamentum-conoideum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "discus-articularis-articulationis-sternoclavicularis_R": {
+      "structureId": "discus-articularis-articulationis-sternoclavicularis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-sternoclaviculare-anterius_R": {
+      "structureId": "ligamentum-sternoclaviculare-anterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-sternoclaviculare-posterius_R": {
+      "structureId": "ligamentum-sternoclaviculare-posterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-interclaviculare": {
+      "structureId": "ligamentum-interclaviculare",
+      "tissue": "ligament"
+    },
+    "ligamentum-costoclaviculare_R": {
+      "structureId": "ligamentum-costoclaviculare",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

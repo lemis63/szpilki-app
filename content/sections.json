@@ -178,5 +178,17 @@
     ],
     "plateIds": [],
     "order": 15
+  },
+  {
+    "id": "shoulder-joint",
+    "names": {
+      "pl": "Staw ramienny i połączenia obręczy barkowej",
+      "en": "Shoulder joint and shoulder girdle joints"
+    },
+    "modelIds": [
+      "shoulder-joint"
+    ],
+    "plateIds": [],
+    "order": 16
   }
 ]

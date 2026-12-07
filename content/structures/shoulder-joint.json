@@ -1,0 +1,218 @@
+[
+  {
+    "id": "capsula-articularis-humeri",
+    "names": {
+      "pl": "Torebka stawowa stawu ramiennego",
+      "la": "Capsula articularis articulationis humeri",
+      "en": "Joint capsule of shoulder"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "labrum-glenoidale",
+    "names": {
+      "pl": "Obrąbek stawowy (panewkowy)",
+      "la": "Labrum glenoidale",
+      "en": "Glenoid labrum"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-glenohumerale-superius",
+    "names": {
+      "pl": "Więzadło obrąbkowo-ramienne górne",
+      "la": "Ligamentum glenohumerale superius",
+      "en": "Superior glenohumeral ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-glenohumerale-medium",
+    "names": {
+      "pl": "Więzadło obrąbkowo-ramienne środkowe",
+      "la": "Ligamentum glenohumerale medium",
+      "en": "Middle glenohumeral ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-glenohumerale-inferius",
+    "names": {
+      "pl": "Więzadło obrąbkowo-ramienne dolne",
+      "la": "Ligamentum glenohumerale inferius",
+      "en": "Inferior glenohumeral ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-coracohumerale",
+    "names": {
+      "pl": "Więzadło kruczo-ramienne",
+      "la": "Ligamentum coracohumerale",
+      "en": "Coracohumeral ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-transversum-humeri",
+    "names": {
+      "pl": "Więzadło poprzeczne kości ramiennej",
+      "la": "Ligamentum transversum humeri",
+      "en": "Transverse humeral ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-coracoacromiale",
+    "names": {
+      "pl": "Więzadło kruczo-barkowe",
+      "la": "Ligamentum coracoacromiale",
+      "en": "Coraco-acromial ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-transversum-scapulae-superius",
+    "names": {
+      "pl": "Więzadło poprzeczne górne łopatki",
+      "la": "Ligamentum transversum scapulae superius",
+      "en": "Superior transverse scapular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-transversum-scapulae-inferius",
+    "names": {
+      "pl": "Więzadło poprzeczne dolne łopatki",
+      "la": "Ligamentum transversum scapulae inferius",
+      "en": "Inferior transverse scapular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-acromioclaviculare",
+    "names": {
+      "pl": "Więzadło barkowo-obojczykowe",
+      "la": "Ligamentum acromioclaviculare",
+      "en": "Acromioclavicular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-trapezoideum",
+    "names": {
+      "pl": "Więzadło czworoboczne",
+      "la": "Ligamentum trapezoideum",
+      "en": "Trapezoid ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-conoideum",
+    "names": {
+      "pl": "Więzadło stożkowate",
+      "la": "Ligamentum conoideum",
+      "en": "Conoid ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "discus-articularis-articulationis-sternoclavicularis",
+    "names": {
+      "pl": "Krążek stawowy stawu mostkowo-obojczykowego",
+      "la": "Discus articularis articulationis sternoclavicularis",
+      "en": "Articular disc of sternoclavicular joint"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-sternoclaviculare-anterius",
+    "names": {
+      "pl": "Więzadło mostkowo-obojczykowe przednie",
+      "la": "Ligamentum sternoclaviculare anterius",
+      "en": "Anterior sternoclavicular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-sternoclaviculare-posterius",
+    "names": {
+      "pl": "Więzadło mostkowo-obojczykowe tylne",
+      "la": "Ligamentum sternoclaviculare posterius",
+      "en": "Posterior sternoclavicular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-interclaviculare",
+    "names": {
+      "pl": "Więzadło międzyobojczykowe",
+      "la": "Ligamentum interclaviculare",
+      "en": "Interclavicular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ligamentum-costoclaviculare",
+    "names": {
+      "pl": "Więzadło żebrowo-obojczykowe",
+      "la": "Ligamentum costoclaviculare",
+      "en": "Costoclavicular ligament"
+    },
+    "sectionIds": [
+      "shoulder-joint"
+    ],
+    "paired": true
+  }
+]

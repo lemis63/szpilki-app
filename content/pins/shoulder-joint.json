@@ -1,0 +1,634 @@
+[
+  {
+    "id": "p3d.shoulder-joint.0001",
+    "kind": "3d",
+    "structureId": "capsula-articularis-humeri",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "capsula-articularis-humeri_R",
+      "point": [
+        -0.1155,
+        0.1122,
+        -0.0354
+      ],
+      "normal": [
+        -0.1039,
+        -0.2134,
+        -0.9714
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1292,
+        0.0841,
+        -0.1635
+      ],
+      "target": [
+        -0.1155,
+        0.1122,
+        -0.0354
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0002",
+    "kind": "3d",
+    "structureId": "labrum-glenoidale",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "labrum-glenoidale_R",
+      "point": [
+        -0.1057,
+        0.0947,
+        -0.018
+      ],
+      "normal": [
+        -0.5151,
+        -0.8052,
+        0.2937
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1521,
+        0.0222,
+        0.0084
+      ],
+      "target": [
+        -0.1057,
+        0.0947,
+        -0.018
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "capsula-articularis-humeri_R"
+    ]
+  },
+  {
+    "id": "p3d.shoulder-joint.0003",
+    "kind": "3d",
+    "structureId": "ligamentum-glenohumerale-superius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-glenohumerale-superius_R",
+      "point": [
+        -0.1027,
+        0.1331,
+        -0.0025
+      ],
+      "normal": [
+        0.5786,
+        0.489,
+        0.6528
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0726,
+        0.1586,
+        0.0784
+      ],
+      "target": [
+        -0.1027,
+        0.1331,
+        -0.0025
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0004",
+    "kind": "3d",
+    "structureId": "ligamentum-glenohumerale-medium",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-glenohumerale-medium_R",
+      "point": [
+        -0.1038,
+        0.1224,
+        0.0046
+      ],
+      "normal": [
+        0.5734,
+        0.2478,
+        0.7809
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.075,
+        0.1348,
+        0.089
+      ],
+      "target": [
+        -0.1038,
+        0.1224,
+        0.0046
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0005",
+    "kind": "3d",
+    "structureId": "ligamentum-glenohumerale-inferius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-glenohumerale-inferius_R",
+      "point": [
+        -0.0966,
+        0.1092,
+        -0.0036
+      ],
+      "normal": [
+        0.6888,
+        -0.3243,
+        0.6484
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0346,
+        0.08,
+        0.0548
+      ],
+      "target": [
+        -0.0966,
+        0.1092,
+        -0.0036
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0006",
+    "kind": "3d",
+    "structureId": "ligamentum-coracohumerale",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-coracohumerale_R",
+      "point": [
+        -0.1199,
+        0.1281,
+        0.0082
+      ],
+      "normal": [
+        -0.1235,
+        0.4417,
+        0.8886
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.131,
+        0.1679,
+        0.0882
+      ],
+      "target": [
+        -0.1199,
+        0.1281,
+        0.0082
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0007",
+    "kind": "3d",
+    "structureId": "ligamentum-transversum-humeri",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-transversum-humeri_R",
+      "point": [
+        -0.1342,
+        0.122,
+        0.0097
+      ],
+      "normal": [
+        -0.0488,
+        -0.0617,
+        0.9969
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1386,
+        0.1164,
+        0.0994
+      ],
+      "target": [
+        -0.1342,
+        0.122,
+        0.0097
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0008",
+    "kind": "3d",
+    "structureId": "ligamentum-coracoacromiale",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-coracoacromiale_R",
+      "point": [
+        -0.1003,
+        0.1409,
+        -0.004
+      ],
+      "normal": [
+        0.1523,
+        0.8771,
+        0.4555
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0866,
+        0.2198,
+        0.037
+      ],
+      "target": [
+        -0.1003,
+        0.1409,
+        -0.004
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0009",
+    "kind": "3d",
+    "structureId": "ligamentum-transversum-scapulae-superius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-transversum-scapulae-superius_R",
+      "point": [
+        -0.0619,
+        0.1284,
+        -0.0314
+      ],
+      "normal": [
+        0.6922,
+        -0.4765,
+        0.5421
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0004,
+        0.0855,
+        0.0174
+      ],
+      "target": [
+        -0.0619,
+        0.1284,
+        -0.0314
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0010",
+    "kind": "3d",
+    "structureId": "ligamentum-transversum-scapulae-inferius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-transversum-scapulae-inferius_R",
+      "point": [
+        -0.0988,
+        0.1164,
+        -0.041
+      ],
+      "normal": [
+        0.7481,
+        -0.0618,
+        0.6607
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1888,
+        0.1164,
+        -0.041
+      ],
+      "target": [
+        -0.0988,
+        0.1164,
+        -0.041
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0011",
+    "kind": "3d",
+    "structureId": "ligamentum-acromioclaviculare",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-acromioclaviculare_R",
+      "point": [
+        -0.11,
+        0.1532,
+        -0.0258
+      ],
+      "normal": [
+        -0.6261,
+        0.7552,
+        -0.1941
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1663,
+        0.2212,
+        -0.0433
+      ],
+      "target": [
+        -0.11,
+        0.1532,
+        -0.0258
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0012",
+    "kind": "3d",
+    "structureId": "ligamentum-trapezoideum",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-trapezoideum_R",
+      "point": [
+        -0.0768,
+        0.1413,
+        -0.0042
+      ],
+      "normal": [
+        0.0454,
+        0.4245,
+        0.9043
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0727,
+        0.1795,
+        0.0772
+      ],
+      "target": [
+        -0.0768,
+        0.1413,
+        -0.0042
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0013",
+    "kind": "3d",
+    "structureId": "ligamentum-conoideum",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-conoideum_R",
+      "point": [
+        -0.0613,
+        0.1371,
+        -0.0121
+      ],
+      "normal": [
+        0.6025,
+        -0.6211,
+        0.5012
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0071,
+        0.0812,
+        0.033
+      ],
+      "target": [
+        -0.0613,
+        0.1371,
+        -0.0121
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0014",
+    "kind": "3d",
+    "structureId": "discus-articularis-articulationis-sternoclavicularis",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "discus-articularis-articulationis-sternoclavicularis_R",
+      "point": [
+        0.0353,
+        0.1402,
+        0.0532
+      ],
+      "normal": [
+        -0.8102,
+        0.5142,
+        -0.2813
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0088,
+        0.2172,
+        0.0379
+      ],
+      "target": [
+        0.0353,
+        0.1402,
+        0.0532
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0015",
+    "kind": "3d",
+    "structureId": "ligamentum-sternoclaviculare-anterius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-sternoclaviculare-anterius_R",
+      "point": [
+        0.0279,
+        0.1361,
+        0.0677
+      ],
+      "normal": [
+        0.0708,
+        0.424,
+        0.9029
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0343,
+        0.1743,
+        0.149
+      ],
+      "target": [
+        0.0279,
+        0.1361,
+        0.0677
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0016",
+    "kind": "3d",
+    "structureId": "ligamentum-sternoclaviculare-posterius",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-sternoclaviculare-posterius_R",
+      "point": [
+        0.0264,
+        0.1283,
+        0.0443
+      ],
+      "normal": [
+        -0.5928,
+        -0.4883,
+        -0.6404
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.027,
+        0.0844,
+        -0.0133
+      ],
+      "target": [
+        0.0264,
+        0.1283,
+        0.0443
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0017",
+    "kind": "3d",
+    "structureId": "ligamentum-interclaviculare",
+    "sectionId": "shoulder-joint",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-interclaviculare",
+      "point": [
+        0.0397,
+        0.1368,
+        0.0527
+      ],
+      "normal": [
+        -0.1078,
+        0.6979,
+        0.7081
+      ]
+    },
+    "camera": {
+      "position": [
+        0.03,
+        0.1996,
+        0.1164
+      ],
+      "target": [
+        0.0397,
+        0.1368,
+        0.0527
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.shoulder-joint.0018",
+    "kind": "3d",
+    "structureId": "ligamentum-costoclaviculare",
+    "sectionId": "shoulder-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "shoulder-joint",
+    "anchor": {
+      "mesh": "ligamentum-costoclaviculare_R",
+      "point": [
+        0.0164,
+        0.1285,
+        0.0555
+      ],
+      "normal": [
+        -0.5008,
+        -0.201,
+        0.8419
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0287,
+        0.1104,
+        0.1313
+      ],
+      "target": [
+        0.0164,
+        0.1285,
+        0.0555
+      ],
+      "fov": 35
+    }
+  }
+]

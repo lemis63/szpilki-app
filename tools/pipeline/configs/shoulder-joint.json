@@ -1,0 +1,389 @@
+{
+  "modelId": "shoulder-joint",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "scapula_R",
+      "structureId": "scapula",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Scapula.r"
+        ]
+      },
+      "targetTriangles": 7000,
+      "subdivide": 1
+    },
+    {
+      "name": "clavicula_R",
+      "structureId": "clavicula",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Clavicle.r"
+        ]
+      },
+      "targetTriangles": 1550,
+      "subdivide": 1
+    },
+    {
+      "name": "clavicula_L",
+      "structureId": "clavicula",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Clavicle.l"
+        ]
+      },
+      "targetTriangles": 1550,
+      "subdivide": 1
+    },
+    {
+      "name": "humerus_R",
+      "structureId": "humerus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Humerus.r"
+        ]
+      },
+      "targetTriangles": 4280,
+      "subdivide": 1
+    },
+    {
+      "name": "manubrium-sterni",
+      "structureId": "manubrium-sterni",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Manubrium of sternum"
+        ]
+      },
+      "targetTriangles": 2662,
+      "subdivide": 1
+    },
+    {
+      "name": "costa-i_R",
+      "structureId": "costa-i",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "First rib.r"
+        ]
+      },
+      "targetTriangles": 3210,
+      "subdivide": 1
+    },
+    {
+      "name": "costa-i_L",
+      "structureId": "costa-i",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "First rib.l"
+        ]
+      },
+      "targetTriangles": 3210,
+      "subdivide": 1
+    },
+    {
+      "name": "cartilago-costalis-i_R",
+      "structureId": "cartilago-costalis-i",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costal cartilage of first rib.r"
+        ]
+      },
+      "targetTriangles": 462,
+      "subdivide": 1
+    },
+    {
+      "name": "cartilago-costalis-i_L",
+      "structureId": "cartilago-costalis-i",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costal cartilage of first rib.l"
+        ]
+      },
+      "targetTriangles": 462,
+      "subdivide": 1
+    },
+    {
+      "name": "capsula-articularis-humeri_R",
+      "structureId": "capsula-articularis-humeri",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular capsule of glenohumeral joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "labrum-glenoidale_R",
+      "structureId": "labrum-glenoidale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Glenoid labrum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-glenohumerale-superius_R",
+      "structureId": "ligamentum-glenohumerale-superius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior glenohumeral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-glenohumerale-medium_R",
+      "structureId": "ligamentum-glenohumerale-medium",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle glenohumeral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-glenohumerale-inferius_R",
+      "structureId": "ligamentum-glenohumerale-inferius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior glenohumeral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-coracohumerale_R",
+      "structureId": "ligamentum-coracohumerale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Coracohumeral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-transversum-humeri_R",
+      "structureId": "ligamentum-transversum-humeri",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transverse humeral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-coracoacromiale_R",
+      "structureId": "ligamentum-coracoacromiale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Coraco-acromial ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-transversum-scapulae-superius_R",
+      "structureId": "ligamentum-transversum-scapulae-superius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior transverse scapular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-transversum-scapulae-inferius_R",
+      "structureId": "ligamentum-transversum-scapulae-inferius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior transverse scapular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-acromioclaviculare_R",
+      "structureId": "ligamentum-acromioclaviculare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Acromioclavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-trapezoideum_R",
+      "structureId": "ligamentum-trapezoideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Trapezoid ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-conoideum_R",
+      "structureId": "ligamentum-conoideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Conoid ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "discus-articularis-articulationis-sternoclavicularis_R",
+      "structureId": "discus-articularis-articulationis-sternoclavicularis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular disc of sternoclavicular joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-sternoclaviculare-anterius_R",
+      "structureId": "ligamentum-sternoclaviculare-anterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior sternoclavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-sternoclaviculare-posterius_R",
+      "structureId": "ligamentum-sternoclaviculare-posterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior sternoclavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-interclaviculare",
+      "structureId": "ligamentum-interclaviculare",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Interclavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-costoclaviculare_R",
+      "structureId": "ligamentum-costoclaviculare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Costoclavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    }
+  ]
+}

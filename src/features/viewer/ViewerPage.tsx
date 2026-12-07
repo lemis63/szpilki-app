@@ -110,7 +110,7 @@ export function ViewerPage() {
         </div>
       )}
 
-      <div className="bottom-nav px-safe-4 absolute inset-x-0 flex flex-col items-end gap-2 pb-3">
+      <div className="bottom-clear-nav px-safe-4 absolute inset-x-0 flex flex-col items-end gap-2 pb-3">
         {model && webgl && (
           <div className="flex gap-2">
             {hidden.length > 0 && (

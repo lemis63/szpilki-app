@@ -31,7 +31,7 @@ export function AppShell() {
           <Outlet />
         </main>
       ) : (
-        <main className="pt-safe pb-nav px-safe-4 mx-auto w-full max-w-content flex-1">
+        <main className="pt-safe pb-clear-nav px-safe-4 mx-auto w-full max-w-content flex-1">
           <div className="pt-4">
             <Outlet />
           </div>

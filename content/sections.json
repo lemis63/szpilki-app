@@ -166,5 +166,17 @@
     ],
     "plateIds": [],
     "order": 14
+  },
+  {
+    "id": "ankle-foot-joints",
+    "names": {
+      "pl": "Staw skokowy i więzadła stopy",
+      "en": "Ankle joint and foot ligaments"
+    },
+    "modelIds": [
+      "ankle-foot-joints"
+    ],
+    "plateIds": [],
+    "order": 15
   }
 ]

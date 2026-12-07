@@ -1,0 +1,849 @@
+[
+  {
+    "id": "p3d.ankle-foot-joints.0001",
+    "kind": "3d",
+    "structureId": "membrana-interossea-cruris",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "membrana-interossea-cruris_R",
+      "point": [
+        -0.0096,
+        0.0829,
+        -0.0513
+      ],
+      "normal": [
+        -0.6326,
+        0.001,
+        0.7745
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2877,
+        0.0833,
+        0.2892
+      ],
+      "target": [
+        -0.0096,
+        0.0829,
+        -0.0513
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0002",
+    "kind": "3d",
+    "structureId": "ligamentum-tibiofibulare-anterius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-tibiofibulare-anterius_R",
+      "point": [
+        -0.0133,
+        -0.1327,
+        -0.0561
+      ],
+      "normal": [
+        -0.9253,
+        -0.0139,
+        0.379
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0966,
+        -0.134,
+        -0.022
+      ],
+      "target": [
+        -0.0133,
+        -0.1327,
+        -0.0561
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0003",
+    "kind": "3d",
+    "structureId": "ligamentum-tibiofibulare-posterius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-tibiofibulare-posterius_R",
+      "point": [
+        -0.0023,
+        -0.1276,
+        -0.0819
+      ],
+      "normal": [
+        0.4093,
+        -0.0456,
+        0.9113
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0023,
+        -0.1276,
+        -0.1719
+      ],
+      "target": [
+        -0.0023,
+        -0.1276,
+        -0.0819
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0004",
+    "kind": "3d",
+    "structureId": "pars-tibionavicularis-ligamenti-collateralis-medialis",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "pars-tibionavicularis-ligamenti-collateralis-medialis_R",
+      "point": [
+        0.0364,
+        -0.1491,
+        -0.0478
+      ],
+      "normal": [
+        0.9594,
+        -0.1104,
+        -0.2595
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1227,
+        -0.159,
+        -0.0712
+      ],
+      "target": [
+        0.0364,
+        -0.1491,
+        -0.0478
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0005",
+    "kind": "3d",
+    "structureId": "pars-tibiocalcanea-ligamenti-collateralis-medialis",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "pars-tibiocalcanea-ligamenti-collateralis-medialis_R",
+      "point": [
+        0.0368,
+        -0.1529,
+        -0.0567
+      ],
+      "normal": [
+        0.932,
+        -0.2504,
+        0.2622
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1207,
+        -0.1754,
+        -0.0331
+      ],
+      "target": [
+        0.0368,
+        -0.1529,
+        -0.0567
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0006",
+    "kind": "3d",
+    "structureId": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis_R",
+      "point": [
+        0.0377,
+        -0.1478,
+        -0.0625
+      ],
+      "normal": [
+        0.9533,
+        -0.2175,
+        0.2098
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0955,
+        -0.2156,
+        -0.0498
+      ],
+      "target": [
+        0.0377,
+        -0.1478,
+        -0.0625
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0007",
+    "kind": "3d",
+    "structureId": "ligamentum-talofibulare-anterius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talofibulare-anterius_R",
+      "point": [
+        -0.0039,
+        -0.1546,
+        -0.0585
+      ],
+      "normal": [
+        -0.3107,
+        -0.4915,
+        0.8136
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0039,
+        -0.1546,
+        0.0315
+      ],
+      "target": [
+        -0.0039,
+        -0.1546,
+        -0.0585
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0008",
+    "kind": "3d",
+    "structureId": "ligamentum-talofibulare-posterius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talofibulare-posterius_R",
+      "point": [
+        -0.0025,
+        -0.1552,
+        -0.0798
+      ],
+      "normal": [
+        0.1232,
+        0.0429,
+        -0.9915
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0086,
+        -0.1513,
+        -0.169
+      ],
+      "target": [
+        -0.0025,
+        -0.1552,
+        -0.0798
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0009",
+    "kind": "3d",
+    "structureId": "ligamentum-calcaneofibulare",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-calcaneofibulare_R",
+      "point": [
+        -0.0037,
+        -0.1609,
+        -0.082
+      ],
+      "normal": [
+        0.2919,
+        0.1689,
+        0.9414
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0037,
+        -0.1609,
+        -0.172
+      ],
+      "target": [
+        -0.0037,
+        -0.1609,
+        -0.082
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0010",
+    "kind": "3d",
+    "structureId": "ligamentum-talocalcaneum-interosseum",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talocalcaneum-interosseum_R",
+      "point": [
+        0.0095,
+        -0.169,
+        -0.0628
+      ],
+      "normal": [
+        -0.045,
+        0.0559,
+        0.9974
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.024,
+        -0.1274,
+        0.0097
+      ],
+      "target": [
+        0.0095,
+        -0.169,
+        -0.0628
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "retinaculum-musculorum-fibularium-superius_R"
+    ]
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0011",
+    "kind": "3d",
+    "structureId": "ligamentum-talocalcaneum-laterale",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talocalcaneum-laterale_R",
+      "point": [
+        -0.0022,
+        -0.1687,
+        -0.0756
+      ],
+      "normal": [
+        -0.9711,
+        -0.2324,
+        -0.055
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0896,
+        -0.1896,
+        -0.0805
+      ],
+      "target": [
+        -0.0022,
+        -0.1687,
+        -0.0756
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0012",
+    "kind": "3d",
+    "structureId": "ligamentum-talocalcaneum-mediale",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talocalcaneum-mediale_R",
+      "point": [
+        0.0363,
+        -0.1629,
+        -0.0683
+      ],
+      "normal": [
+        0.9628,
+        -0.2699,
+        0.0095
+      ]
+    },
+    "camera": {
+      "position": [
+        0.123,
+        -0.1872,
+        -0.0674
+      ],
+      "target": [
+        0.0363,
+        -0.1629,
+        -0.0683
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0013",
+    "kind": "3d",
+    "structureId": "ligamentum-talonaviculare",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-talonaviculare_R",
+      "point": [
+        0.0206,
+        -0.1433,
+        -0.0319
+      ],
+      "normal": [
+        0.3274,
+        0.9186,
+        0.2214
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0919,
+        -0.0899,
+        -0.019
+      ],
+      "target": [
+        0.0206,
+        -0.1433,
+        -0.0319
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0014",
+    "kind": "3d",
+    "structureId": "ligamentum-calcaneonaviculare-plantare",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-calcaneonaviculare-plantare_R",
+      "point": [
+        0.025,
+        -0.1685,
+        -0.0421
+      ],
+      "normal": [
+        0.3719,
+        -0.9049,
+        0.2071
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0585,
+        -0.2499,
+        -0.0235
+      ],
+      "target": [
+        0.025,
+        -0.1685,
+        -0.0421
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0015",
+    "kind": "3d",
+    "structureId": "ligamentum-bifurcatum",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-bifurcatum_R",
+      "point": [
+        0.0016,
+        -0.1598,
+        -0.0389
+      ],
+      "normal": [
+        0.0282,
+        0.9038,
+        -0.427
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0576,
+        -0.0985,
+        -0.0679
+      ],
+      "target": [
+        0.0016,
+        -0.1598,
+        -0.0389
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0016",
+    "kind": "3d",
+    "structureId": "ligamentum-calcaneocuboideum-dorsale",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-calcaneocuboideum-dorsale_R",
+      "point": [
+        -0.0102,
+        -0.1706,
+        -0.0479
+      ],
+      "normal": [
+        -0.9515,
+        0.2367,
+        -0.1964
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0958,
+        -0.1493,
+        -0.0656
+      ],
+      "target": [
+        -0.0102,
+        -0.1706,
+        -0.0479
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0017",
+    "kind": "3d",
+    "structureId": "ligamentum-plantare-longum",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-plantare-longum_R",
+      "point": [
+        0.0106,
+        -0.1881,
+        -0.0401
+      ],
+      "normal": [
+        0.605,
+        -0.7756,
+        0.18
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1824,
+        -0.1881,
+        -0.0401
+      ],
+      "target": [
+        0.0106,
+        -0.1881,
+        -0.0401
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0018",
+    "kind": "3d",
+    "structureId": "ligamentum-calcaneocuboideum-plantare",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "ligamentum-calcaneocuboideum-plantare_R",
+      "point": [
+        0.0046,
+        -0.1898,
+        -0.0452
+      ],
+      "normal": [
+        0.3601,
+        -0.8791,
+        0.3124
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0256,
+        -0.2412,
+        0.0256
+      ],
+      "target": [
+        0.0046,
+        -0.1898,
+        -0.0452
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "aponeurosis-plantaris_R",
+      "ligamentum-plantare-longum_R"
+    ]
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0019",
+    "kind": "3d",
+    "structureId": "aponeurosis-plantaris",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "aponeurosis-plantaris_R",
+      "point": [
+        0.0114,
+        -0.2036,
+        -0.0212
+      ],
+      "normal": [
+        0.4076,
+        -0.9103,
+        0.0725
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1063,
+        -0.4156,
+        -0.0043
+      ],
+      "target": [
+        0.0114,
+        -0.2036,
+        -0.0212
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0020",
+    "kind": "3d",
+    "structureId": "retinaculum-musculorum-extensorum-superius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "retinaculum-musculorum-extensorum-superius_R",
+      "point": [
+        0.0037,
+        -0.0941,
+        -0.0428
+      ],
+      "normal": [
+        -0.5965,
+        -0.0027,
+        0.8026
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.05,
+        -0.0943,
+        0.0294
+      ],
+      "target": [
+        0.0037,
+        -0.0941,
+        -0.0428
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0021",
+    "kind": "3d",
+    "structureId": "retinaculum-musculorum-extensorum-inferius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "retinaculum-musculorum-extensorum-inferius_R",
+      "point": [
+        0.0013,
+        -0.1229,
+        -0.0358
+      ],
+      "normal": [
+        -0.4626,
+        0.4688,
+        0.7525
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0458,
+        -0.0752,
+        0.0407
+      ],
+      "target": [
+        0.0013,
+        -0.1229,
+        -0.0358
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0022",
+    "kind": "3d",
+    "structureId": "retinaculum-musculorum-flexorum-pedis",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "retinaculum-musculorum-flexorum-pedis_R",
+      "point": [
+        0.0379,
+        -0.1674,
+        -0.0933
+      ],
+      "normal": [
+        -0.907,
+        0.1088,
+        0.4068
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1783,
+        -0.1674,
+        -0.0933
+      ],
+      "target": [
+        0.0379,
+        -0.1674,
+        -0.0933
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0023",
+    "kind": "3d",
+    "structureId": "retinaculum-musculorum-fibularium-superius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "retinaculum-musculorum-fibularium-superius_R",
+      "point": [
+        -0.0141,
+        -0.1535,
+        -0.0441
+      ],
+      "normal": [
+        -0.9595,
+        0.2676,
+        -0.0882
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1772,
+        -0.108,
+        -0.0591
+      ],
+      "target": [
+        -0.0141,
+        -0.1535,
+        -0.0441
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.ankle-foot-joints.0024",
+    "kind": "3d",
+    "structureId": "retinaculum-musculorum-fibularium-inferius",
+    "sectionId": "ankle-foot-joints",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "ankle-foot-joints",
+    "anchor": {
+      "mesh": "retinaculum-musculorum-fibularium-inferius_R",
+      "point": [
+        -0.0227,
+        -0.1705,
+        -0.0186
+      ],
+      "normal": [
+        -0.9792,
+        0.1932,
+        -0.062
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1126,
+        -0.1528,
+        -0.0243
+      ],
+      "target": [
+        -0.0227,
+        -0.1705,
+        -0.0186
+      ],
+      "fov": 35
+    }
+  }
+]

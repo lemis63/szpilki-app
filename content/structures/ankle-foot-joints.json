@@ -1,0 +1,290 @@
+[
+  {
+    "id": "membrana-interossea-cruris",
+    "names": {
+      "pl": "Błona międzykostna goleni",
+      "la": "Membrana interossea cruris",
+      "en": "Interosseous membrane of leg"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-tibiofibulare-anterius",
+    "names": {
+      "pl": "Więzadło piszczelowo-strzałkowe przednie",
+      "la": "Ligamentum tibiofibulare anterius",
+      "en": "Anterior tibiofibular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-tibiofibulare-posterius",
+    "names": {
+      "pl": "Więzadło piszczelowo-strzałkowe tylne",
+      "la": "Ligamentum tibiofibulare posterius",
+      "en": "Posterior tibiofibular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-tibionavicularis-ligamenti-collateralis-medialis",
+    "names": {
+      "pl": "Więzadło przyśrodkowe (trójgraniaste) — część piszczelowo-łódkowa",
+      "la": "Ligamentum collaterale mediale, pars tibionavicularis",
+      "en": "Deltoid ligament, tibionavicular part"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-tibiocalcanea-ligamenti-collateralis-medialis",
+    "names": {
+      "pl": "Więzadło przyśrodkowe (trójgraniaste) — część piszczelowo-piętowa",
+      "la": "Ligamentum collaterale mediale, pars tibiocalcanea",
+      "en": "Deltoid ligament, tibiocalcaneal part"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis",
+    "names": {
+      "pl": "Więzadło przyśrodkowe (trójgraniaste) — część piszczelowo-skokowa tylna",
+      "la": "Ligamentum collaterale mediale, pars tibiotalaris posterior",
+      "en": "Deltoid ligament, posterior tibiotalar part"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talofibulare-anterius",
+    "names": {
+      "pl": "Więzadło skokowo-strzałkowe przednie",
+      "la": "Ligamentum talofibulare anterius",
+      "en": "Anterior talofibular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talofibulare-posterius",
+    "names": {
+      "pl": "Więzadło skokowo-strzałkowe tylne",
+      "la": "Ligamentum talofibulare posterius",
+      "en": "Posterior talofibular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-calcaneofibulare",
+    "names": {
+      "pl": "Więzadło piętowo-strzałkowe",
+      "la": "Ligamentum calcaneofibulare",
+      "en": "Calcaneofibular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talocalcaneum-interosseum",
+    "names": {
+      "pl": "Więzadło skokowo-piętowe międzykostne",
+      "la": "Ligamentum talocalcaneum interosseum",
+      "en": "Interosseous talocalcaneal ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talocalcaneum-laterale",
+    "names": {
+      "pl": "Więzadło skokowo-piętowe boczne",
+      "la": "Ligamentum talocalcaneum laterale",
+      "en": "Lateral talocalcaneal ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talocalcaneum-mediale",
+    "names": {
+      "pl": "Więzadło skokowo-piętowe przyśrodkowe",
+      "la": "Ligamentum talocalcaneum mediale",
+      "en": "Medial talocalcaneal ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-talonaviculare",
+    "names": {
+      "pl": "Więzadło skokowo-łódkowe",
+      "la": "Ligamentum talonaviculare",
+      "en": "Talonavicular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-calcaneonaviculare-plantare",
+    "names": {
+      "pl": "Więzadło piętowo-łódkowe podeszwowe",
+      "la": "Ligamentum calcaneonaviculare plantare",
+      "en": "Plantar calcaneonavicular ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-bifurcatum",
+    "names": {
+      "pl": "Więzadło rozdwojone",
+      "la": "Ligamentum bifurcatum",
+      "en": "Bifurcate ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-calcaneocuboideum-dorsale",
+    "names": {
+      "pl": "Więzadło piętowo-sześcienne grzbietowe",
+      "la": "Ligamentum calcaneocuboideum dorsale",
+      "en": "Dorsal calcaneocuboid ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-plantare-longum",
+    "names": {
+      "pl": "Więzadło podeszwowe długie",
+      "la": "Ligamentum plantare longum",
+      "en": "Long plantar ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-calcaneocuboideum-plantare",
+    "names": {
+      "pl": "Więzadło piętowo-sześcienne podeszwowe",
+      "la": "Ligamentum calcaneocuboideum plantare",
+      "en": "Plantar calcaneocuboid ligament"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "aponeurosis-plantaris",
+    "names": {
+      "pl": "Rozcięgno podeszwowe",
+      "la": "Aponeurosis plantaris",
+      "en": "Plantar aponeurosis"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-extensorum-superius",
+    "names": {
+      "pl": "Troczek górny prostowników",
+      "la": "Retinaculum musculorum extensorum superius",
+      "en": "Superior extensor retinaculum"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-extensorum-inferius",
+    "names": {
+      "pl": "Troczek dolny prostowników",
+      "la": "Retinaculum musculorum extensorum inferius",
+      "en": "Inferior extensor retinaculum"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-flexorum-pedis",
+    "names": {
+      "pl": "Troczek zginaczy (stopy)",
+      "la": "Retinaculum musculorum flexorum pedis",
+      "en": "Flexor retinaculum of ankle"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-fibularium-superius",
+    "names": {
+      "pl": "Troczek górny mięśni strzałkowych",
+      "la": "Retinaculum musculorum fibularium superius",
+      "en": "Superior fibular retinaculum"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  },
+  {
+    "id": "retinaculum-musculorum-fibularium-inferius",
+    "names": {
+      "pl": "Troczek dolny mięśni strzałkowych",
+      "la": "Retinaculum musculorum fibularium inferius",
+      "en": "Inferior fibular retinaculum"
+    },
+    "sectionIds": [
+      "ankle-foot-joints"
+    ],
+    "paired": true
+  }
+]

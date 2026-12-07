@@ -1,0 +1,243 @@
+{
+  "id": "ankle-foot-joints",
+  "src": "/models/ankle-foot-joints.glb",
+  "contentHash": "sha256-d45594333cba05dff8914f1fa88141d64d1a2c66a82a48e7311d51fb5521d886",
+  "meshes": {
+    "tibia_R": {
+      "structureId": "tibia",
+      "side": "R"
+    },
+    "fibula_R": {
+      "structureId": "fibula",
+      "side": "R"
+    },
+    "talus_R": {
+      "structureId": "talus",
+      "side": "R"
+    },
+    "calcaneus_R": {
+      "structureId": "calcaneus",
+      "side": "R"
+    },
+    "os-naviculare_R": {
+      "structureId": "os-naviculare",
+      "side": "R"
+    },
+    "os-cuboideum_R": {
+      "structureId": "os-cuboideum",
+      "side": "R"
+    },
+    "os-cuneiforme-mediale_R": {
+      "structureId": "os-cuneiforme-mediale",
+      "side": "R"
+    },
+    "os-cuneiforme-intermedium_R": {
+      "structureId": "os-cuneiforme-intermedium",
+      "side": "R"
+    },
+    "os-cuneiforme-laterale_R": {
+      "structureId": "os-cuneiforme-laterale",
+      "side": "R"
+    },
+    "os-metatarsi-i_R": {
+      "structureId": "os-metatarsi-i",
+      "side": "R"
+    },
+    "os-metatarsi-ii_R": {
+      "structureId": "os-metatarsi-ii",
+      "side": "R"
+    },
+    "os-metatarsi-iii_R": {
+      "structureId": "os-metatarsi-iii",
+      "side": "R"
+    },
+    "os-metatarsi-iv_R": {
+      "structureId": "os-metatarsi-iv",
+      "side": "R"
+    },
+    "os-metatarsi-v_R": {
+      "structureId": "os-metatarsi-v",
+      "side": "R"
+    },
+    "phalanx-proximalis-hallucis_R": {
+      "structureId": "phalanx-proximalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-distalis-hallucis_R": {
+      "structureId": "phalanx-distalis-hallucis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-ii-pedis_R": {
+      "structureId": "phalanx-media-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-ii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-ii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iii-pedis_R": {
+      "structureId": "phalanx-media-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iii-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iii-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-iv-pedis_R": {
+      "structureId": "phalanx-media-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-iv-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-iv-pedis",
+      "side": "R"
+    },
+    "phalanx-proximalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-proximalis-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-media-digiti-v-pedis_R": {
+      "structureId": "phalanx-media-digiti-v-pedis",
+      "side": "R"
+    },
+    "phalanx-distalis-digiti-v-pedis_R": {
+      "structureId": "phalanx-distalis-digiti-v-pedis",
+      "side": "R"
+    },
+    "membrana-interossea-cruris_R": {
+      "structureId": "membrana-interossea-cruris",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-tibiofibulare-anterius_R": {
+      "structureId": "ligamentum-tibiofibulare-anterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-tibiofibulare-posterius_R": {
+      "structureId": "ligamentum-tibiofibulare-posterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "pars-tibionavicularis-ligamenti-collateralis-medialis_R": {
+      "structureId": "pars-tibionavicularis-ligamenti-collateralis-medialis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "pars-tibiocalcanea-ligamenti-collateralis-medialis_R": {
+      "structureId": "pars-tibiocalcanea-ligamenti-collateralis-medialis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis_R": {
+      "structureId": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talofibulare-anterius_R": {
+      "structureId": "ligamentum-talofibulare-anterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talofibulare-posterius_R": {
+      "structureId": "ligamentum-talofibulare-posterius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-calcaneofibulare_R": {
+      "structureId": "ligamentum-calcaneofibulare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talocalcaneum-interosseum_R": {
+      "structureId": "ligamentum-talocalcaneum-interosseum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talocalcaneum-laterale_R": {
+      "structureId": "ligamentum-talocalcaneum-laterale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talocalcaneum-mediale_R": {
+      "structureId": "ligamentum-talocalcaneum-mediale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-talonaviculare_R": {
+      "structureId": "ligamentum-talonaviculare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-calcaneonaviculare-plantare_R": {
+      "structureId": "ligamentum-calcaneonaviculare-plantare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-bifurcatum_R": {
+      "structureId": "ligamentum-bifurcatum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-calcaneocuboideum-dorsale_R": {
+      "structureId": "ligamentum-calcaneocuboideum-dorsale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-plantare-longum_R": {
+      "structureId": "ligamentum-plantare-longum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-calcaneocuboideum-plantare_R": {
+      "structureId": "ligamentum-calcaneocuboideum-plantare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "aponeurosis-plantaris_R": {
+      "structureId": "aponeurosis-plantaris",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-extensorum-superius_R": {
+      "structureId": "retinaculum-musculorum-extensorum-superius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-extensorum-inferius_R": {
+      "structureId": "retinaculum-musculorum-extensorum-inferius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-flexorum-pedis_R": {
+      "structureId": "retinaculum-musculorum-flexorum-pedis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-fibularium-superius_R": {
+      "structureId": "retinaculum-musculorum-fibularium-superius",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "retinaculum-musculorum-fibularium-inferius_R": {
+      "structureId": "retinaculum-musculorum-fibularium-inferius",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

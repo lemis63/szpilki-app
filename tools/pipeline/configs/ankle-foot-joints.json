@@ -1,0 +1,724 @@
+{
+  "modelId": "ankle-foot-joints",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "tibia_R",
+      "structureId": "tibia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tibia.r"
+        ]
+      },
+      "targetTriangles": 1670,
+      "subdivide": 1
+    },
+    {
+      "name": "fibula_R",
+      "structureId": "fibula",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fibula.r"
+        ]
+      },
+      "targetTriangles": 1264,
+      "subdivide": 1
+    },
+    {
+      "name": "talus_R",
+      "structureId": "talus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Talus.r"
+        ]
+      },
+      "targetTriangles": 1350,
+      "subdivide": 1
+    },
+    {
+      "name": "calcaneus_R",
+      "structureId": "calcaneus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Calcaneus.r"
+        ]
+      },
+      "targetTriangles": 1448,
+      "subdivide": 1
+    },
+    {
+      "name": "os-naviculare_R",
+      "structureId": "os-naviculare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Navicular bone.r"
+        ]
+      },
+      "targetTriangles": 732,
+      "subdivide": 1
+    },
+    {
+      "name": "os-cuboideum_R",
+      "structureId": "os-cuboideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Cuboid bone.r"
+        ]
+      },
+      "targetTriangles": 998,
+      "subdivide": 1
+    },
+    {
+      "name": "os-cuneiforme-mediale_R",
+      "structureId": "os-cuneiforme-mediale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial cuneiform bone.r"
+        ]
+      },
+      "targetTriangles": 992,
+      "subdivide": 1
+    },
+    {
+      "name": "os-cuneiforme-intermedium_R",
+      "structureId": "os-cuneiforme-intermedium",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Intermediate cuneiform bone.r"
+        ]
+      },
+      "targetTriangles": 444,
+      "subdivide": 1
+    },
+    {
+      "name": "os-cuneiforme-laterale_R",
+      "structureId": "os-cuneiforme-laterale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral cuneiform bone.r"
+        ]
+      },
+      "targetTriangles": 638,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metatarsi-i_R",
+      "structureId": "os-metatarsi-i",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "First metatarsal bone.r"
+        ]
+      },
+      "targetTriangles": 1088,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metatarsi-ii_R",
+      "structureId": "os-metatarsi-ii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Second metatarsal bone.r"
+        ]
+      },
+      "targetTriangles": 690,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metatarsi-iii_R",
+      "structureId": "os-metatarsi-iii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Third metatarsal bone.r"
+        ]
+      },
+      "targetTriangles": 814,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metatarsi-iv_R",
+      "structureId": "os-metatarsi-iv",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fourth metatarsal bone.r"
+        ]
+      },
+      "targetTriangles": 834,
+      "subdivide": 1
+    },
+    {
+      "name": "os-metatarsi-v_R",
+      "structureId": "os-metatarsi-v",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fifth metatarsal bone.r"
+        ]
+      },
+      "targetTriangles": 894,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-hallucis_R",
+      "structureId": "phalanx-proximalis-hallucis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of first finger of foot.r"
+        ]
+      },
+      "targetTriangles": 532,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-hallucis_R",
+      "structureId": "phalanx-distalis-hallucis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of first finger of foot.r"
+        ]
+      },
+      "targetTriangles": 466,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-ii-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of second finger of foot.r"
+        ]
+      },
+      "targetTriangles": 426,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-ii-pedis_R",
+      "structureId": "phalanx-media-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of second finger of foot.r"
+        ]
+      },
+      "targetTriangles": 382,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-ii-pedis_R",
+      "structureId": "phalanx-distalis-digiti-ii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of second finger of foot.r"
+        ]
+      },
+      "targetTriangles": 236,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iii-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of third finger of foot.r"
+        ]
+      },
+      "targetTriangles": 460,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-iii-pedis_R",
+      "structureId": "phalanx-media-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of third finger of foot.r"
+        ]
+      },
+      "targetTriangles": 400,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-iii-pedis_R",
+      "structureId": "phalanx-distalis-digiti-iii-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of third finger of foot.r"
+        ]
+      },
+      "targetTriangles": 318,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-iv-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of fourth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 460,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-iv-pedis_R",
+      "structureId": "phalanx-media-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of fourth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 448,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-iv-pedis_R",
+      "structureId": "phalanx-distalis-digiti-iv-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of fourth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 278,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-proximalis-digiti-v-pedis_R",
+      "structureId": "phalanx-proximalis-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Proximal phalanx of fifth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 516,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-media-digiti-v-pedis_R",
+      "structureId": "phalanx-media-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle phalanx of fifth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 216,
+      "subdivide": 1
+    },
+    {
+      "name": "phalanx-distalis-digiti-v-pedis_R",
+      "structureId": "phalanx-distalis-digiti-v-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Distal phalanx of fifth finger of foot.r"
+        ]
+      },
+      "targetTriangles": 236,
+      "subdivide": 1
+    },
+    {
+      "name": "membrana-interossea-cruris_R",
+      "structureId": "membrana-interossea-cruris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Interosseous membrane of leg.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-tibiofibulare-anterius_R",
+      "structureId": "ligamentum-tibiofibulare-anterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior tibiofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-tibiofibulare-posterius_R",
+      "structureId": "ligamentum-tibiofibulare-posterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior tibiofibular ligament.r",
+          "Transverse tibiofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-tibionavicularis-ligamenti-collateralis-medialis_R",
+      "structureId": "pars-tibionavicularis-ligamenti-collateralis-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tibionavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-tibiocalcanea-ligamenti-collateralis-medialis_R",
+      "structureId": "pars-tibiocalcanea-ligamenti-collateralis-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tibiocalcaneal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis_R",
+      "structureId": "pars-tibiotalaris-posterior-ligamenti-collateralis-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior tibiotalar ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talofibulare-anterius_R",
+      "structureId": "ligamentum-talofibulare-anterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior talofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talofibulare-posterius_R",
+      "structureId": "ligamentum-talofibulare-posterius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior talofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-calcaneofibulare_R",
+      "structureId": "ligamentum-calcaneofibulare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Calcaneofibular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talocalcaneum-interosseum_R",
+      "structureId": "ligamentum-talocalcaneum-interosseum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Talocalcaneal interosseous ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talocalcaneum-laterale_R",
+      "structureId": "ligamentum-talocalcaneum-laterale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral talocalcaneal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talocalcaneum-mediale_R",
+      "structureId": "ligamentum-talocalcaneum-mediale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial talocalcaneal ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-talonaviculare_R",
+      "structureId": "ligamentum-talonaviculare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Talonavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-calcaneonaviculare-plantare_R",
+      "structureId": "ligamentum-calcaneonaviculare-plantare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Plantar calcaneonavicular ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-bifurcatum_R",
+      "structureId": "ligamentum-bifurcatum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Calcaneonavicular ligament.r",
+          "Calcaneocuboid ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-calcaneocuboideum-dorsale_R",
+      "structureId": "ligamentum-calcaneocuboideum-dorsale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal calcaneocuboid ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-plantare-longum_R",
+      "structureId": "ligamentum-plantare-longum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Long plantar ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-calcaneocuboideum-plantare_R",
+      "structureId": "ligamentum-calcaneocuboideum-plantare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Plantar calcaneocuboid ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "aponeurosis-plantaris_R",
+      "structureId": "aponeurosis-plantaris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Plantar aponeurosis.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-extensorum-superius_R",
+      "structureId": "retinaculum-musculorum-extensorum-superius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior extensor retinaculum of ankle.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-extensorum-inferius_R",
+      "structureId": "retinaculum-musculorum-extensorum-inferius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior extensor retinaculum of ankle.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-flexorum-pedis_R",
+      "structureId": "retinaculum-musculorum-flexorum-pedis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Flexor retinaculum of ankle.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-fibularium-superius_R",
+      "structureId": "retinaculum-musculorum-fibularium-superius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior fibular retinaculum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "retinaculum-musculorum-fibularium-inferius_R",
+      "structureId": "retinaculum-musculorum-fibularium-inferius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior fibular retinaculum.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    }
+  ]
+}

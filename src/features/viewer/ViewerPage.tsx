@@ -3,24 +3,37 @@
  * karta z nazwą stukniętej kości na dole. Bez edycji nazw (pełna edycja: Ustawienia → Edytuj nazwy struktur).
  */
 import { ChevronDown, Eye, EyeOff, RotateCcw } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import type { AnswerLang } from '@/core/content/schemas';
 import { getModel, getStructure, sections } from '@/content/bundle';
 import { ReportButton } from '@/features/feedback/ReportButton';
 import { AnswerNames } from '@/features/pin/AnswerNames';
+import { ProDialog } from '@/features/pro/ProDialog';
+import { useEntitlements } from '@/hooks/useEntitlements';
 import { useT } from '@/i18n/useT';
+import { track } from '@/lib/analytics';
 import { ModelViewer, type ModelViewerLabels } from '@/three/ModelViewer';
 import { isWebGLAvailable } from '@/three/webgl';
 
 export function ViewerPage() {
   const { t, lang } = useT();
   const [params, setParams] = useSearchParams();
-  const section = sections.find((s) => s.id === params.get('section')) ?? sections[0];
+  const { isSectionUnlocked } = useEntitlements();
+  const [proOpen, setProOpen] = useState(false);
+  // Zablokowany dział z adresu → pierwszy dostępny (symulacja planu darmowego w dev).
+  const requested = sections.find((s) => s.id === params.get('section'));
+  const section =
+    requested && isSectionUnlocked(requested.id)
+      ? requested
+      : (sections.find((s) => isSectionUnlocked(s.id)) ?? sections[0]);
   const [selectedMesh, setSelectedMesh] = useState<string | null>(null);
   const [resetSignal, setResetSignal] = useState(0);
   // Meshe schowane przez użytkownika (np. mięśnie powierzchowne, żeby stuknąć głębokie). Kasowane przy zmianie działu.
   const [hidden, setHidden] = useState<string[]>([]);
+  useEffect(() => {
+    if (section) track('section_opened', { sectionId: section.id, mode: 'atlas' });
+  }, [section]);
   const webgl = useMemo(() => isWebGLAvailable(), []);
   // Język interfejsu najpierw, łacina pod spodem, trzeci język jako etykieta.
   const langs: AnswerLang[] = lang === 'pl' ? ['pl', 'la', 'en'] : ['en', 'la', 'pl'];
@@ -65,12 +78,16 @@ export function ViewerPage() {
       </div>
 
       {section && (
-        <div className="pt-safe pointer-events-none absolute inset-x-0 top-0 flex justify-center px-4">
+        <div className="pt-safe px-safe-4 pointer-events-none absolute inset-x-0 top-0 flex justify-center">
           <label className="pointer-events-auto relative mt-3">
             <span className="sr-only">{t('viewer.section')}</span>
             <select
               value={section.id}
               onChange={(e) => {
+                if (!isSectionUnlocked(e.target.value)) {
+                  setProOpen(true);
+                  return;
+                }
                 setSelectedMesh(null);
                 setHidden([]);
                 setParams({ section: e.target.value }, { replace: true });
@@ -79,7 +96,7 @@ export function ViewerPage() {
             >
               {sections.map((s) => (
                 <option key={s.id} value={s.id}>
-                  {s.names[lang]}
+                  {isSectionUnlocked(s.id) ? s.names[lang] : t('pro.lockedOption', { name: s.names[lang] })}
                 </option>
               ))}
             </select>
@@ -93,7 +110,7 @@ export function ViewerPage() {
         </div>
       )}
 
-      <div className="bottom-nav absolute inset-x-0 flex flex-col items-end gap-2 px-4 pb-3">
+      <div className="bottom-nav px-safe-4 absolute inset-x-0 flex flex-col items-end gap-2 pb-3">
         {model && webgl && (
           <div className="flex gap-2">
             {hidden.length > 0 && (
@@ -140,6 +157,7 @@ export function ViewerPage() {
           )}
         </section>
       </div>
+      <ProDialog open={proOpen} onClose={() => setProOpen(false)} />
     </div>
   );
 }

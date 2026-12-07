@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { buildOverrideLayer, overrideToStore, resolveName, type NameOverride } from '@/core/names';
+import { track } from '@/lib/analytics';
 import { NamesContext, type NamesValue } from './context';
 
 /**
@@ -8,6 +9,11 @@ import { NamesContext, type NamesValue } from './context';
  */
 export function NamesProvider({ children }: { children: ReactNode }) {
   const [overrides, setOverrides] = useState<NameOverride[]>([]);
+
+  const reload = useCallback(async () => {
+    const { namesRepo } = await import('@/storage');
+    setOverrides(await namesRepo.listOverrides());
+  }, []);
 
   useEffect(() => {
     import('@/storage')
@@ -23,6 +29,7 @@ export function NamesProvider({ children }: { children: ReactNode }) {
     const value = overrideToStore(structure, lang, raw);
     const others = (list: NameOverride[]) =>
       list.filter((o) => !(o.structureId === structure.id && o.lang === lang));
+    track('name_edited', { lang, action: value === null ? 'reset' : 'set' });
     if (value === null) {
       await namesRepo.deleteOverride(structure.id, lang);
       setOverrides(others);
@@ -39,8 +46,9 @@ export function NamesProvider({ children }: { children: ReactNode }) {
       resolveDefault: (structure, lang) => resolveName(structure, lang),
       setName,
       overrideCount: overrides.length,
+      reload,
     }),
-    [layer, setName, overrides.length],
+    [layer, setName, overrides.length, reload],
   );
 
   return <NamesContext value={value}>{children}</NamesContext>;

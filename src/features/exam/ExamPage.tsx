@@ -18,7 +18,10 @@ import {
   type ExamState,
 } from '@/core/session';
 import { pins, sections } from '@/content/bundle';
+import { LockedSection } from '@/features/pro/ProDialog';
+import { useEntitlements } from '@/hooks/useEntitlements';
 import { useT } from '@/i18n/useT';
+import { track } from '@/lib/analytics';
 import { progressRepo } from '@/storage';
 import { Button } from '@/ui/Button';
 import { Card, Page } from '@/ui/Page';
@@ -41,6 +44,7 @@ export function ExamPage() {
   const [pending, setPending] = useState<ExamState | null | undefined>(undefined);
   const [stored, setStored] = useState<{ id: string; exam: ExamState | null } | null>(null);
   const [saveFailed, setSaveFailed] = useState(false);
+  const { isSectionUnlocked } = useEntitlements();
 
   const section =
     sections.find((s) => s.id === (params.get('section') ?? exam?.config.sectionIds[0])) ?? sections[0];
@@ -65,7 +69,19 @@ export function ExamPage() {
     if (!exam.pinIds.length) return;
     progressRepo
       .recordExam(exam, structureOf)
-      .then((rec) => setParams({ result: rec.id }, { replace: true }))
+      .then((rec) => {
+        track(
+          'exam_completed',
+          {
+            sectionId: rec.sectionIds[0] ?? '',
+            score: rec.scorePct,
+            passed: rec.passed,
+            pinCount: exam.pinIds.length,
+          },
+          rec.id,
+        );
+        setParams({ result: rec.id }, { replace: true });
+      })
       .catch(() => setSaveFailed(true));
   }, [exam, setParams]);
 
@@ -80,6 +96,7 @@ export function ExamPage() {
 
   const start = (config: ExamConfig) => {
     setPending(null);
+    track('section_opened', { sectionId: config.sectionIds[0] ?? '', mode: 'exam' });
     setExam(createExam(pins, config, { now: Date.now(), rng: Math.random, id: newId() }));
   };
   const quit = () => {
@@ -117,6 +134,8 @@ export function ExamPage() {
         </p>
       </Card>
     );
+  } else if (section && !isSectionUnlocked(section.id)) {
+    return <LockedSection />;
   } else if (section) {
     content = (
       <Page title={t('exam.setup.title')} back="/" backLabel={t('nav.home')}>

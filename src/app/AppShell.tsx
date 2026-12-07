@@ -11,7 +11,7 @@ const NAV: { to: string; label: MessageKey; icon: LucideIcon; end?: boolean }[] 
 ];
 
 /** Trasy, które należą do zakładki Profil (Ustawienia, Edycja nazw, Źródła). */
-const PROFILE_ROUTES = ['/settings', '/sources'];
+const PROFILE_ROUTES = ['/settings', '/sources', '/privacy'];
 
 /** Aktywna zakładka: dopasowanie trasy albo podstrona Profilu. */
 function isProfileTab(to: string, isActive: boolean, pathname: string): boolean {
@@ -31,7 +31,7 @@ export function AppShell() {
           <Outlet />
         </main>
       ) : (
-        <main className="pt-safe pb-nav mx-auto w-full max-w-content flex-1 px-4">
+        <main className="pt-safe pb-nav px-safe-4 mx-auto w-full max-w-content flex-1">
           <div className="pt-4">
             <Outlet />
           </div>
@@ -40,7 +40,7 @@ export function AppShell() {
 
       <nav
         aria-label={t('nav.main')}
-        className="glass pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-border"
+        className="glass pb-safe px-safe fixed inset-x-0 bottom-0 z-20 border-t border-border"
       >
         <div className="mx-auto flex h-nav max-w-content items-stretch">
           {NAV.map(({ to, label, icon: Icon, end }) => (

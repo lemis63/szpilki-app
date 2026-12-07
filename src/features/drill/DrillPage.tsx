@@ -11,7 +11,10 @@ import { eligiblePins, type Grade } from '@/core/session';
 import { hardPins } from '@/core/stats';
 import { pins, sections } from '@/content/bundle';
 import { PinScreen } from '@/features/pin/PinScreen';
+import { LockedSection } from '@/features/pro/ProDialog';
+import { useEntitlements } from '@/hooks/useEntitlements';
 import { useT } from '@/i18n/useT';
+import { track } from '@/lib/analytics';
 import { buttonClass } from '@/ui/buttonClass';
 import { Card } from '@/ui/Page';
 
@@ -29,13 +32,19 @@ export function DrillPage() {
   const [params] = useSearchParams();
   // ?mode=hard — „Powtórz trudne” z Profilu: trudne szpilki ze wszystkich działów (pula ustalona na starcie).
   const hardMode = params.get('mode') === 'hard';
+  const { isSectionUnlocked } = useEntitlements();
   const section = hardMode
     ? undefined
     : (sections.find((s) => s.id === params.get('section')) ?? sections[0]);
   const basePins = useMemo(() => {
-    const ids = hardMode ? sections.map((s) => s.id) : section ? [section.id] : [];
+    // „Powtórz trudne” bierze tylko działy dostępne w planie użytkownika.
+    const ids = hardMode
+      ? sections.filter((s) => isSectionUnlocked(s.id)).map((s) => s.id)
+      : section
+        ? [section.id]
+        : [];
     return eligiblePins(pins, { sectionIds: ids, source: '3d' }) as Pin3D[];
-  }, [hardMode, section]);
+  }, [hardMode, section, isSectionUnlocked]);
   const pinById = useMemo(() => new Map(basePins.map((p) => [p.id, p])), [basePins]);
   const [pool, setPool] = useState<Pin3D[] | null>(null);
   const answerLangs: AnswerLang[] = lang === 'pl' ? ['pl', 'la'] : ['en', 'la'];
@@ -46,6 +55,11 @@ export function DrillPage() {
   const [recent, setRecent] = useState<string[]>([]);
   const [stats, setStats] = useState({ known: 0, unknown: 0 });
   const [saveFailed, setSaveFailed] = useState(false);
+
+  const sectionKey = hardMode ? 'hard' : (section?.id ?? '');
+  useEffect(() => {
+    track('section_opened', { sectionId: sectionKey, mode: 'drill' }, `${sessionId}:${sectionKey}`);
+  }, [sectionKey, sessionId]);
 
   // Postęp z bazy, potem pierwsza szpilka z kolejki.
   useEffect(() => {
@@ -70,6 +84,7 @@ export function DrillPage() {
       if (!current || !progress) return;
       const pin = pinById.get(current.pinId);
       if (!pin) return;
+      track('drill_pin_rated', { known: g === 'known' });
       const now = Date.now();
       const answer = {
         sessionId,
@@ -98,6 +113,8 @@ export function DrillPage() {
     },
     [current, progress, pinById, recent, pool, sessionId],
   );
+
+  if (section && !isSectionUnlocked(section.id)) return <LockedSection />;
 
   if (!basePins.length || pool?.length === 0) {
     return (

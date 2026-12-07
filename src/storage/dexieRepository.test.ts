@@ -164,3 +164,38 @@ describe('trening', () => {
     expect(await r.getProgress()).toHaveLength(1);
   });
 });
+
+describe('kopia zapasowa', () => {
+  it('eksport → przywrócenie na czystym urządzeniu odtwarza postęp, historię i nazwy', async () => {
+    const a = storage();
+    await a.progress.recordExam(exam('e1', ['known', 'unknown']), structureOf);
+    await a.progress.recordDrillAnswer({
+      sessionId: 'd1',
+      pinId: 'p3d.ul-osteo.0003',
+      structureId: 's3',
+      grade: 'known',
+      at: 9000,
+      msToReveal: 100,
+    });
+    await a.names.setOverride({ structureId: 's1', lang: 'pl', value: 'Moja nazwa', updatedAt: 1 });
+    await a.progress.saveActiveExam(examReducer(exam('e2', []), { type: 'reveal', now: 1 }));
+
+    const { createBackup, parseBackup } = await import('@/core/backup');
+    const file = JSON.parse(
+      JSON.stringify(createBackup(await a.backup.exportData(), { now: 1, appVersion: 't' })),
+    );
+    const parsed = parseBackup(file);
+    expect(parsed.ok).toBe(true);
+    if (!parsed.ok) return;
+
+    const b = storage();
+    await b.names.setOverride({ structureId: 's2', lang: 'la', value: 'Stara', updatedAt: 1 });
+    await b.progress.saveActiveExam(examReducer(exam('e3', []), { type: 'reveal', now: 1 }));
+    await b.backup.restoreData(parsed.value.data);
+
+    expect(await b.progress.listExams()).toHaveLength(1);
+    expect(await b.progress.getProgress()).toEqual(await a.progress.getProgress());
+    expect(await b.names.listOverrides()).toEqual(await a.names.listOverrides());
+    expect(await b.progress.loadActiveExam()).toBeNull();
+  });
+});

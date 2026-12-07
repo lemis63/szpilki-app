@@ -8,6 +8,7 @@ const fallback: NamesValue = {
   resolveDefault: (s, lang) => resolveName(s, lang),
   setName: () => Promise.reject(new Error('Brak NamesProvider')),
   overrideCount: 0,
+  reload: () => Promise.resolve(),
 };
 
 export function useNames(): NamesValue {

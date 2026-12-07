@@ -2,6 +2,7 @@ import type { RouteObject } from 'react-router';
 import { HomePage } from '@/features/home/HomePage';
 import { ProfilePage } from '@/features/profile/ProfilePage';
 import { NamesPage } from '@/features/names/NamesPage';
+import { PrivacyPage } from '@/features/privacy/PrivacyPage';
 import { SettingsPage } from '@/features/settings/SettingsPage';
 import { SourcesPage } from '@/features/sources/SourcesPage';
 import { AppShell } from './AppShell';
@@ -67,6 +68,7 @@ export const routes: RouteObject[] = [
       { path: 'settings', Component: SettingsPage },
       { path: 'settings/names', Component: NamesPage },
       { path: 'sources', Component: SourcesPage },
+      { path: 'privacy', Component: PrivacyPage },
       { path: '*', Component: NotFoundPage },
     ],
   },

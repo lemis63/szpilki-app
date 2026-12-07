@@ -3,6 +3,7 @@
  * Jedna baza „szpilki”, kilka repozytoriów (postęp, nazwy własne).
  */
 import { Dexie, type EntityTable } from 'dexie';
+import type { BackupData } from '@/core/backup';
 import type { NameOverride } from '@/core/names';
 import {
   drillAnswerRecords,
@@ -12,6 +13,7 @@ import {
   type ReviewLog,
 } from '@/core/progress';
 import type { ExamState } from '@/core/session';
+import type { BackupRepository } from './BackupRepository';
 import type { NamesRepository } from './NamesRepository';
 import type { ProgressRepository } from './ProgressRepository';
 
@@ -48,6 +50,7 @@ class SzpilkiDb extends Dexie {
 export interface DexieStorage {
   progress: ProgressRepository;
   names: NamesRepository;
+  backup: BackupRepository;
   close(): void;
 }
 
@@ -123,5 +126,30 @@ export function openDexieStorage(dbName = 'szpilki'): DexieStorage {
     },
   };
 
-  return { progress, names, close: () => db.close() };
+  const backup: BackupRepository = {
+    async exportData(): Promise<BackupData> {
+      return db.transaction('r', [db.exams, db.reviews, db.progress, db.overrides], async () => {
+        const [exams, reviews, progress, overrides] = await Promise.all([
+          db.exams.toArray(),
+          db.reviews.toArray(),
+          db.progress.toArray(),
+          db.overrides.toArray(),
+        ]);
+        return { exams, reviews, progress, overrides };
+      });
+    },
+
+    async restoreData(data) {
+      const tables = [db.exams, db.reviews, db.progress, db.overrides, db.kv];
+      await db.transaction('rw', tables, async () => {
+        await Promise.all(tables.map((t) => t.clear()));
+        await db.exams.bulkPut(data.exams);
+        await db.reviews.bulkPut(data.reviews);
+        await db.progress.bulkPut(data.progress);
+        await db.overrides.bulkPut(data.overrides);
+      });
+    },
+  };
+
+  return { progress, names, backup, close: () => db.close() };
 }

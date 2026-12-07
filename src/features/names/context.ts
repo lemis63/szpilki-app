@@ -11,6 +11,8 @@ export interface NamesValue {
   setName(structure: Structure, lang: AnswerLang, raw: string): Promise<void>;
   /** Liczba nazw własnych (Ustawienia, M9). */
   overrideCount: number;
+  /** Wczytuje nazwy własne z bazy od nowa (po imporcie paczki lub przywróceniu kopii). */
+  reload(): Promise<void>;
 }
 
 export const NamesContext = createContext<NamesValue | null>(null);

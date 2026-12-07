@@ -132,7 +132,14 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Formaty eksportu (`szpilki.namepack`, `szpilki.backup`) mają `schemaVersion` — zmiana formatu = migracja, nigdy cichy break.
 - Zgłoś błąd: zewnętrzny formularz z `VITE_FEEDBACK_URL`, w parametrach wyłącznie `pinId`, `structureId`, `appVersion`,
   `uiLang`. Żadnych danych o postępach ani nazwach własnych w URL.
-- Vercel Analytics (bez cookies). Bez innych trackerów.
+- Analityka: Vercel Analytics (odsłony, bez cookies) + zdarzenia przez `track()` z `src/lib/analytics.ts`
+  (TelemetryDeck, klucz `VITE_TELEMETRYDECK_APP_ID`; brak klucza = no-op). Zdarzenia tylko z listy `AnalyticsEvents`,
+  nigdy treści wpisane przez użytkownika ani PII. Wyłącznik w Ustawieniach. Bez innych trackerów.
+- Kopia zapasowa (`szpilki.backup`) i paczka nazw (`szpilki.namepack`): formaty i walidacja w `src/core/backup.ts`,
+  zapis przez `backupRepo` / `namesRepo`. Nowa tabela w Dexie = dopisz ją do eksportu i przywracania kopii.
+- Uprawnienia (pod przyszłą wersję Pro): `useEntitlements()` z `src/hooks/useEntitlements.ts`, logika w
+  `src/core/entitlements.ts`. Dziś wszystko odblokowane; plan „Darmowy” tylko jako symulacja w dev (Ustawienia).
+  Bez płatności i bez logowania — aplikacja zostaje offline-first.
 
 ## Komendy
 

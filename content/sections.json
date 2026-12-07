@@ -190,5 +190,17 @@
     ],
     "plateIds": [],
     "order": 16
+  },
+  {
+    "id": "elbow-joint",
+    "names": {
+      "pl": "Staw łokciowy i połączenia kości przedramienia",
+      "en": "Elbow joint and forearm joints"
+    },
+    "modelIds": [
+      "elbow-joint"
+    ],
+    "plateIds": [],
+    "order": 17
   }
 ]

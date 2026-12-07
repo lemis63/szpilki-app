@@ -1,0 +1,201 @@
+{
+  "modelId": "elbow-joint",
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "humerus_R",
+      "structureId": "humerus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Humerus.r"
+        ]
+      },
+      "targetTriangles": 4280,
+      "subdivide": 1
+    },
+    {
+      "name": "radius_R",
+      "structureId": "radius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radius.r"
+        ]
+      },
+      "targetTriangles": 784,
+      "subdivide": 1
+    },
+    {
+      "name": "ulna_R",
+      "structureId": "ulna",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ulna.r"
+        ]
+      },
+      "targetTriangles": 904,
+      "subdivide": 1
+    },
+    {
+      "name": "capsula-articularis-cubiti_R",
+      "structureId": "capsula-articularis-cubiti",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular capsule of elbow joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-collaterale-ulnare_R",
+      "structureId": "ligamentum-collaterale-ulnare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ulnar collateral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-collaterale-radiale_R",
+      "structureId": "ligamentum-collaterale-radiale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Radial collateral ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-anulare-radii_R",
+      "structureId": "ligamentum-anulare-radii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Annular ligament of radius.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-quadratum_R",
+      "structureId": "ligamentum-quadratum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Quadrate ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "chorda-obliqua_R",
+      "structureId": "chorda-obliqua",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Oblique cord.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "membrana-interossea-antebrachii_R",
+      "structureId": "membrana-interossea-antebrachii",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Interosseous membrane of forearm.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "discus-articularis-articulationis-radioulnaris-distalis_R",
+      "structureId": "discus-articularis-articulationis-radioulnaris-distalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Articular disc of distal radio-ulnar joint.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-radioulnare-dorsale_R",
+      "structureId": "ligamentum-radioulnare-dorsale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Dorsal radio-ulnar ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    },
+    {
+      "name": "ligamentum-radioulnare-palmare_R",
+      "structureId": "ligamentum-radioulnare-palmare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Palmar radio-ulnar ligament.r"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 5000,
+      "subdivide": 1
+    }
+  ]
+}

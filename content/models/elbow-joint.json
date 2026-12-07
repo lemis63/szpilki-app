@@ -1,0 +1,73 @@
+{
+  "id": "elbow-joint",
+  "src": "/models/elbow-joint.glb",
+  "contentHash": "sha256-912a810793560671dc11f7de2d357a12131cc560d7a87f99980b6f1b1c3bd495",
+  "meshes": {
+    "humerus_R": {
+      "structureId": "humerus",
+      "side": "R"
+    },
+    "radius_R": {
+      "structureId": "radius",
+      "side": "R"
+    },
+    "ulna_R": {
+      "structureId": "ulna",
+      "side": "R"
+    },
+    "capsula-articularis-cubiti_R": {
+      "structureId": "capsula-articularis-cubiti",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-ulnare_R": {
+      "structureId": "ligamentum-collaterale-ulnare",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-collaterale-radiale_R": {
+      "structureId": "ligamentum-collaterale-radiale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-anulare-radii_R": {
+      "structureId": "ligamentum-anulare-radii",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-quadratum_R": {
+      "structureId": "ligamentum-quadratum",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "chorda-obliqua_R": {
+      "structureId": "chorda-obliqua",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "membrana-interossea-antebrachii_R": {
+      "structureId": "membrana-interossea-antebrachii",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "discus-articularis-articulationis-radioulnaris-distalis_R": {
+      "structureId": "discus-articularis-articulationis-radioulnaris-distalis",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-radioulnare-dorsale_R": {
+      "structureId": "ligamentum-radioulnare-dorsale",
+      "side": "R",
+      "tissue": "ligament"
+    },
+    "ligamentum-radioulnare-palmare_R": {
+      "structureId": "ligamentum-radioulnare-palmare",
+      "side": "R",
+      "tissue": "ligament"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy",
+    "bodyparts3d"
+  ]
+}

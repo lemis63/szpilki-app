@@ -1,0 +1,352 @@
+[
+  {
+    "id": "p3d.elbow-joint.0001",
+    "kind": "3d",
+    "structureId": "capsula-articularis-cubiti",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "capsula-articularis-cubiti_R",
+      "point": [
+        -0.003,
+        -0.0232,
+        -0.0022
+      ],
+      "normal": [
+        -0.1043,
+        0.3019,
+        0.9476
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0171,
+        0.0176,
+        0.1259
+      ],
+      "target": [
+        -0.003,
+        -0.0232,
+        -0.0022
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0002",
+    "kind": "3d",
+    "structureId": "ligamentum-collaterale-ulnare",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-collaterale-ulnare_R",
+      "point": [
+        0.0047,
+        -0.039,
+        0.0004
+      ],
+      "normal": [
+        0.065,
+        -0.164,
+        0.9843
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0106,
+        -0.0538,
+        0.089
+      ],
+      "target": [
+        0.0047,
+        -0.039,
+        0.0004
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0003",
+    "kind": "3d",
+    "structureId": "ligamentum-collaterale-radiale",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-collaterale-radiale_R",
+      "point": [
+        -0.033,
+        -0.0298,
+        -0.0165
+      ],
+      "normal": [
+        -0.9841,
+        0.1517,
+        -0.0919
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1216,
+        -0.0161,
+        -0.0248
+      ],
+      "target": [
+        -0.033,
+        -0.0298,
+        -0.0165
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0004",
+    "kind": "3d",
+    "structureId": "ligamentum-anulare-radii",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-anulare-radii_R",
+      "point": [
+        -0.0313,
+        -0.0489,
+        -0.0143
+      ],
+      "normal": [
+        -0.876,
+        -0.4637,
+        -0.1331
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1101,
+        -0.0906,
+        -0.0263
+      ],
+      "target": [
+        -0.0313,
+        -0.0489,
+        -0.0143
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0005",
+    "kind": "3d",
+    "structureId": "ligamentum-quadratum",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-quadratum_R",
+      "point": [
+        -0.0131,
+        -0.0566,
+        -0.0159
+      ],
+      "normal": [
+        0.4863,
+        0.2676,
+        0.8318
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0307,
+        -0.0325,
+        0.059
+      ],
+      "target": [
+        -0.0131,
+        -0.0566,
+        -0.0159
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0006",
+    "kind": "3d",
+    "structureId": "chorda-obliqua",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "chorda-obliqua_R",
+      "point": [
+        -0.0134,
+        -0.0742,
+        -0.009
+      ],
+      "normal": [
+        0.5883,
+        -0.0568,
+        0.8066
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0395,
+        -0.0793,
+        0.0636
+      ],
+      "target": [
+        -0.0134,
+        -0.0742,
+        -0.009
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0007",
+    "kind": "3d",
+    "structureId": "membrana-interossea-antebrachii",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "membrana-interossea-antebrachii_R",
+      "point": [
+        -0.0311,
+        -0.1847,
+        0.0092
+      ],
+      "normal": [
+        0.1145,
+        -0.2653,
+        -0.9573
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0058,
+        -0.0443,
+        -0.2026
+      ],
+      "target": [
+        -0.0311,
+        -0.1847,
+        0.0092
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0008",
+    "kind": "3d",
+    "structureId": "discus-articularis-articulationis-radioulnaris-distalis",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "discus-articularis-articulationis-radioulnaris-distalis_R",
+      "point": [
+        -0.0372,
+        -0.2681,
+        0.0318
+      ],
+      "normal": [
+        -0.2378,
+        -0.9264,
+        0.292
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0586,
+        -0.3515,
+        0.0581
+      ],
+      "target": [
+        -0.0372,
+        -0.2681,
+        0.0318
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0009",
+    "kind": "3d",
+    "structureId": "ligamentum-radioulnare-dorsale",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-radioulnare-dorsale_R",
+      "point": [
+        -0.0384,
+        -0.2621,
+        0.0249
+      ],
+      "normal": [
+        -0.1769,
+        0.0614,
+        0.9823
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0384,
+        -0.2621,
+        -0.0651
+      ],
+      "target": [
+        -0.0384,
+        -0.2621,
+        0.0249
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.elbow-joint.0010",
+    "kind": "3d",
+    "structureId": "ligamentum-radioulnare-palmare",
+    "sectionId": "elbow-joint",
+    "side": "R",
+    "createdAt": "2026-12-07",
+    "modelId": "elbow-joint",
+    "anchor": {
+      "mesh": "ligamentum-radioulnare-palmare_R",
+      "point": [
+        -0.0331,
+        -0.2584,
+        0.0397
+      ],
+      "normal": [
+        -0.1071,
+        0.5938,
+        0.7975
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0971,
+        -0.2206,
+        0.0904
+      ],
+      "target": [
+        -0.0331,
+        -0.2584,
+        0.0397
+      ],
+      "fov": 35
+    }
+  }
+]

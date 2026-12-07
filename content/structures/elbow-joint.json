@@ -1,0 +1,122 @@
+[
+  {
+    "id": "capsula-articularis-cubiti",
+    "names": {
+      "pl": "Torebka stawowa stawu łokciowego",
+      "la": "Capsula articularis articulationis cubiti",
+      "en": "Joint capsule of elbow"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-ulnare",
+    "names": {
+      "pl": "Więzadło poboczne łokciowe",
+      "la": "Ligamentum collaterale ulnare",
+      "en": "Ulnar collateral ligament"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-collaterale-radiale",
+    "names": {
+      "pl": "Więzadło poboczne promieniowe",
+      "la": "Ligamentum collaterale radiale",
+      "en": "Radial collateral ligament"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-anulare-radii",
+    "names": {
+      "pl": "Więzadło obrączkowate kości promieniowej",
+      "la": "Ligamentum anulare radii",
+      "en": "Annular ligament of radius"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-quadratum",
+    "names": {
+      "pl": "Więzadło czworokątne",
+      "la": "Ligamentum quadratum",
+      "en": "Quadrate ligament"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "chorda-obliqua",
+    "names": {
+      "pl": "Struna skośna",
+      "la": "Chorda obliqua",
+      "en": "Oblique cord"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "membrana-interossea-antebrachii",
+    "names": {
+      "pl": "Błona międzykostna przedramienia",
+      "la": "Membrana interossea antebrachii",
+      "en": "Interosseous membrane of forearm"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "discus-articularis-articulationis-radioulnaris-distalis",
+    "names": {
+      "pl": "Krążek stawowy stawu promieniowo-łokciowego dalszego",
+      "la": "Discus articularis articulationis radioulnaris distalis",
+      "en": "Articular disc of distal radio-ulnar joint"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-radioulnare-dorsale",
+    "names": {
+      "pl": "Więzadło promieniowo-łokciowe grzbietowe",
+      "la": "Ligamentum radioulnare dorsale",
+      "en": "Dorsal radio-ulnar ligament"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ligamentum-radioulnare-palmare",
+    "names": {
+      "pl": "Więzadło promieniowo-łokciowe dłoniowe",
+      "la": "Ligamentum radioulnare palmare",
+      "en": "Palmar radio-ulnar ligament"
+    },
+    "sectionIds": [
+      "elbow-joint"
+    ],
+    "paired": true
+  }
+]

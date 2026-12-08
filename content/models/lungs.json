@@ -1,0 +1,238 @@
+{
+  "id": "lungs",
+  "src": "/models/lungs.glb",
+  "contentHash": "sha256-9705c29516bcca7c3f4eb1ab11bb5130cbe60bc4cd0d4e7b4268cd774b1a4364",
+  "meshes": {
+    "trachea": {
+      "structureId": "trachea",
+      "tissue": "organ"
+    },
+    "bronchus-principalis_R": {
+      "structureId": "bronchus-principalis",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-principalis_L": {
+      "structureId": "bronchus-principalis",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "arteria-pulmonalis_R": {
+      "structureId": "arteria-pulmonalis",
+      "side": "R",
+      "tissue": "vein",
+      "thin": true
+    },
+    "arteria-pulmonalis_L": {
+      "structureId": "arteria-pulmonalis",
+      "side": "L",
+      "tissue": "vein",
+      "thin": true
+    },
+    "vena-pulmonalis-superior_R": {
+      "structureId": "vena-pulmonalis-superior",
+      "side": "R",
+      "tissue": "artery",
+      "thin": true
+    },
+    "vena-pulmonalis-superior_L": {
+      "structureId": "vena-pulmonalis-superior",
+      "side": "L",
+      "tissue": "artery",
+      "thin": true
+    },
+    "vena-pulmonalis-inferior_R": {
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "R",
+      "tissue": "artery",
+      "thin": true
+    },
+    "vena-pulmonalis-inferior_L": {
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "L",
+      "tissue": "artery",
+      "thin": true
+    },
+    "lobus-superior-pulmonis-dextri": {
+      "structureId": "lobus-superior-pulmonis-dextri",
+      "tissue": "organ"
+    },
+    "lobus-medius-pulmonis-dextri": {
+      "structureId": "lobus-medius-pulmonis-dextri",
+      "tissue": "organ"
+    },
+    "lobus-inferior-pulmonis-dextri": {
+      "structureId": "lobus-inferior-pulmonis-dextri",
+      "tissue": "organ"
+    },
+    "lobus-superior-pulmonis-sinistri": {
+      "structureId": "lobus-superior-pulmonis-sinistri",
+      "tissue": "organ"
+    },
+    "lobus-inferior-pulmonis-sinistri": {
+      "structureId": "lobus-inferior-pulmonis-sinistri",
+      "tissue": "organ"
+    },
+    "bronchus-lobaris-superior_R": {
+      "structureId": "bronchus-lobaris-superior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lobaris-superior_L": {
+      "structureId": "bronchus-lobaris-superior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-intermedius": {
+      "structureId": "bronchus-intermedius",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lobaris-medius": {
+      "structureId": "bronchus-lobaris-medius",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lobaris-inferior_R": {
+      "structureId": "bronchus-lobaris-inferior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lobaris-inferior_L": {
+      "structureId": "bronchus-lobaris-inferior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-apicalis": {
+      "structureId": "bronchus-segmentalis-apicalis",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-posterior": {
+      "structureId": "bronchus-segmentalis-posterior",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-apicoposterior": {
+      "structureId": "bronchus-segmentalis-apicoposterior",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-anterior_R": {
+      "structureId": "bronchus-segmentalis-anterior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-anterior_L": {
+      "structureId": "bronchus-segmentalis-anterior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-lateralis": {
+      "structureId": "bronchus-segmentalis-lateralis",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-medialis": {
+      "structureId": "bronchus-segmentalis-medialis",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lingularis-superior": {
+      "structureId": "bronchus-lingularis-superior",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-lingularis-inferior": {
+      "structureId": "bronchus-lingularis-inferior",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-superior_R": {
+      "structureId": "bronchus-segmentalis-superior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-superior_L": {
+      "structureId": "bronchus-segmentalis-superior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-medialis_R": {
+      "structureId": "bronchus-segmentalis-basalis-medialis",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-medialis_L": {
+      "structureId": "bronchus-segmentalis-basalis-medialis",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-anterior_R": {
+      "structureId": "bronchus-segmentalis-basalis-anterior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-anterior_L": {
+      "structureId": "bronchus-segmentalis-basalis-anterior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-lateralis_R": {
+      "structureId": "bronchus-segmentalis-basalis-lateralis",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-lateralis_L": {
+      "structureId": "bronchus-segmentalis-basalis-lateralis",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-posterior_R": {
+      "structureId": "bronchus-segmentalis-basalis-posterior",
+      "side": "R",
+      "tissue": "organ",
+      "thin": true
+    },
+    "bronchus-segmentalis-basalis-posterior_L": {
+      "structureId": "bronchus-segmentalis-basalis-posterior",
+      "side": "L",
+      "tissue": "organ",
+      "thin": true
+    },
+    "arteria-lobaris-superior": {
+      "structureId": "arteria-lobaris-superior",
+      "tissue": "vein",
+      "thin": true
+    },
+    "arteria-lobaris-media": {
+      "structureId": "arteria-lobaris-media",
+      "tissue": "vein",
+      "thin": true
+    },
+    "arteria-lobaris-inferior": {
+      "structureId": "arteria-lobaris-inferior",
+      "tissue": "vein",
+      "thin": true
+    }
+  },
+  "sourceIds": [
+    "z-anatomy"
+  ]
+}

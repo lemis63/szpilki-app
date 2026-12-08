@@ -76,6 +76,8 @@ export const model3d = z.strictObject({
       side: side.optional(),
       /** Tkanka mesha (kolor w viewerze); brak = kość. Mięśnie: --color-muscle, więzadła i chrząstki: --color-ligament. */
       tissue: z.enum(['bone', 'muscle', 'ligament', 'nerve', 'artery', 'vein', 'organ']).optional(),
+      /** Cienka rurka (oskrzele, naczynie) — edytor stawia szpilkę bez wymogu otoczenia tym samym meshem. */
+      thin: z.boolean().optional(),
     }),
   ),
   sourceIds: z.array(slug).min(1),

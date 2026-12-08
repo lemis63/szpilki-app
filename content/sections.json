@@ -250,5 +250,17 @@
     ],
     "plateIds": [],
     "order": 21
+  },
+  {
+    "id": "lungs",
+    "names": {
+      "pl": "Płuca i drzewo oskrzelowe",
+      "en": "Lungs and bronchial tree"
+    },
+    "modelIds": [
+      "lungs"
+    ],
+    "plateIds": [],
+    "order": 22
   }
 ]

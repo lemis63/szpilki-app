@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "p3d.lungs.0001",
+    "kind": "3d",
+    "structureId": "trachea",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "trachea",
+      "point": [
+        0.0004,
+        0.094,
+        -0.0015
+      ],
+      "normal": [
+        -0.0829,
+        -0.248,
+        0.9652
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.014,
+        0.051,
+        0.1658
+      ],
+      "target": [
+        0.0004,
+        0.094,
+        -0.0015
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0002",
+    "kind": "3d",
+    "structureId": "bronchus-principalis",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-principalis_R",
+      "point": [
+        -0.0064,
+        0.0457,
+        -0.016
+      ],
+      "normal": [
+        -0.0436,
+        -0.2888,
+        0.9564
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0099,
+        0.0941,
+        0.0598
+      ],
+      "target": [
+        -0.0064,
+        0.0457,
+        -0.016
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0003",
+    "kind": "3d",
+    "structureId": "arteria-pulmonalis",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "arteria-pulmonalis_R",
+      "point": [
+        -0.0113,
+        0.0238,
+        -0.0033
+      ],
+      "normal": [
+        -0.2046,
+        -0.1117,
+        0.9725
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0251,
+        -0.0445,
+        0.0624
+      ],
+      "target": [
+        -0.0113,
+        0.0238,
+        -0.0033
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0004",
+    "kind": "3d",
+    "structureId": "vena-pulmonalis-superior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "vena-pulmonalis-superior_R",
+      "point": [
+        -0.0261,
+        0.0087,
+        -0.0156
+      ],
+      "normal": [
+        0.7613,
+        0.6466,
+        0.0488
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0236,
+        0.0509,
+        0.0464
+      ],
+      "target": [
+        -0.0261,
+        0.0087,
+        -0.0156
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0005",
+    "kind": "3d",
+    "structureId": "vena-pulmonalis-inferior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "vena-pulmonalis-inferior_R",
+      "point": [
+        -0.0128,
+        -0.0195,
+        -0.0297
+      ],
+      "normal": [
+        -0.3392,
+        0.366,
+        0.8666
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0433,
+        0.0134,
+        0.0483
+      ],
+      "target": [
+        -0.0128,
+        -0.0195,
+        -0.0297
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0006",
+    "kind": "3d",
+    "structureId": "lobus-superior-pulmonis-dextri",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "lobus-superior-pulmonis-dextri",
+      "point": [
+        -0.0625,
+        0.0468,
+        0.0323
+      ],
+      "normal": [
+        -0.4552,
+        0.4691,
+        0.7568
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2225,
+        0.2117,
+        0.2983
+      ],
+      "target": [
+        -0.0625,
+        0.0468,
+        0.0323
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0007",
+    "kind": "3d",
+    "structureId": "lobus-medius-pulmonis-dextri",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "lobus-medius-pulmonis-dextri",
+      "point": [
+        -0.064,
+        -0.0464,
+        0.0812
+      ],
+      "normal": [
+        -0.304,
+        0.4004,
+        0.8644
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1628,
+        0.0837,
+        0.3621
+      ],
+      "target": [
+        -0.064,
+        -0.0464,
+        0.0812
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0008",
+    "kind": "3d",
+    "structureId": "lobus-inferior-pulmonis-dextri",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "lobus-inferior-pulmonis-dextri",
+      "point": [
+        -0.1277,
+        -0.0539,
+        -0.0051
+      ],
+      "normal": [
+        -0.9895,
+        0.1371,
+        0.0464
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.5462,
+        0.0041,
+        0.0145
+      ],
+      "target": [
+        -0.1277,
+        -0.0539,
+        -0.0051
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0009",
+    "kind": "3d",
+    "structureId": "lobus-superior-pulmonis-sinistri",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "lobus-superior-pulmonis-sinistri",
+      "point": [
+        0.0667,
+        0.0114,
+        0.047
+      ],
+      "normal": [
+        0.4337,
+        0.3725,
+        0.8204
+      ]
+    },
+    "camera": {
+      "position": [
+        0.258,
+        0.1757,
+        0.4088
+      ],
+      "target": [
+        0.0667,
+        0.0114,
+        0.047
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0010",
+    "kind": "3d",
+    "structureId": "lobus-inferior-pulmonis-sinistri",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "lobus-inferior-pulmonis-sinistri",
+      "point": [
+        0.1275,
+        -0.0503,
+        -0.0016
+      ],
+      "normal": [
+        0.978,
+        0.1742,
+        0.1146
+      ]
+    },
+    "camera": {
+      "position": [
+        0.5487,
+        0.0247,
+        0.0478
+      ],
+      "target": [
+        0.1275,
+        -0.0503,
+        -0.0016
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0011",
+    "kind": "3d",
+    "structureId": "bronchus-lobaris-superior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-lobaris-superior_R",
+      "point": [
+        -0.0307,
+        0.0359,
+        -0.0215
+      ],
+      "normal": [
+        -0.279,
+        -0.5579,
+        0.7816
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0558,
+        -0.0143,
+        0.0488
+      ],
+      "target": [
+        -0.0307,
+        0.0359,
+        -0.0215
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0012",
+    "kind": "3d",
+    "structureId": "bronchus-intermedius",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-intermedius",
+      "point": [
+        -0.0139,
+        0.0192,
+        -0.0286
+      ],
+      "normal": [
+        0.8662,
+        -0.4957,
+        0.0637
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0641,
+        -0.0254,
+        -0.0229
+      ],
+      "target": [
+        -0.0139,
+        0.0192,
+        -0.0286
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0013",
+    "kind": "3d",
+    "structureId": "bronchus-lobaris-medius",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-lobaris-medius",
+      "point": [
+        -0.0314,
+        -0.0036,
+        -0.0194
+      ],
+      "normal": [
+        0.901,
+        -0.1311,
+        0.4135
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0497,
+        -0.0154,
+        0.0178
+      ],
+      "target": [
+        -0.0314,
+        -0.0036,
+        -0.0194
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0014",
+    "kind": "3d",
+    "structureId": "bronchus-lobaris-inferior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-lobaris-inferior_R",
+      "point": [
+        -0.0266,
+        -0.0004,
+        -0.0281
+      ],
+      "normal": [
+        0.6918,
+        -0.595,
+        0.409
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0583,
+        -0.0734,
+        0.0221
+      ],
+      "target": [
+        -0.0266,
+        -0.0004,
+        -0.0281
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0015",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-apicalis",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-apicalis",
+      "point": [
+        -0.0344,
+        0.1115,
+        -0.0302
+      ],
+      "normal": [
+        -0.7412,
+        0.6607,
+        -0.1189
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0008,
+        0.258,
+        0.0046
+      ],
+      "target": [
+        -0.0344,
+        0.1115,
+        -0.0302
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0016",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-posterior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-posterior",
+      "point": [
+        -0.0779,
+        0.0728,
+        -0.0606
+      ],
+      "normal": [
+        -0.4545,
+        -0.699,
+        0.552
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0779,
+        0.0728,
+        -0.2267
+      ],
+      "target": [
+        -0.0779,
+        0.0728,
+        -0.0606
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0017",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-apicoposterior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-apicoposterior",
+      "point": [
+        0.0884,
+        0.0435,
+        -0.0688
+      ],
+      "normal": [
+        -0.0569,
+        0.9478,
+        -0.3136
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0818,
+        0.1533,
+        -0.2094
+      ],
+      "target": [
+        0.0884,
+        0.0435,
+        -0.0688
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0018",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-anterior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-anterior_R",
+      "point": [
+        -0.0573,
+        0.0386,
+        0.0376
+      ],
+      "normal": [
+        0.4231,
+        -0.3009,
+        0.8547
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0573,
+        0.0386,
+        0.2138
+      ],
+      "target": [
+        -0.0573,
+        0.0386,
+        0.0376
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0019",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-lateralis",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-lateralis",
+      "point": [
+        -0.1186,
+        -0.0215,
+        -0.0029
+      ],
+      "normal": [
+        -0.4914,
+        0.5535,
+        0.6724
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2497,
+        0.0307,
+        0.0605
+      ],
+      "target": [
+        -0.1186,
+        -0.0215,
+        -0.0029
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0020",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-medialis",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-medialis",
+      "point": [
+        -0.053,
+        -0.0388,
+        0.0375
+      ],
+      "normal": [
+        -0.7709,
+        0.6311,
+        0.0858
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1329,
+        0.0266,
+        0.1397
+      ],
+      "target": [
+        -0.053,
+        -0.0388,
+        0.0375
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "lobus-medius-pulmonis-dextri"
+    ]
+  },
+  {
+    "id": "p3d.lungs.0021",
+    "kind": "3d",
+    "structureId": "bronchus-lingularis-superior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-lingularis-superior",
+      "point": [
+        0.0807,
+        -0.0296,
+        0.0636
+      ],
+      "normal": [
+        0.391,
+        -0.8947,
+        0.2159
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2219,
+        -0.0277,
+        0.1416
+      ],
+      "target": [
+        0.0807,
+        -0.0296,
+        0.0636
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0022",
+    "kind": "3d",
+    "structureId": "bronchus-lingularis-inferior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-lingularis-inferior",
+      "point": [
+        0.1051,
+        -0.0357,
+        0.0438
+      ],
+      "normal": [
+        -0.3349,
+        0.9119,
+        0.2374
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1923,
+        0.1049,
+        0.0804
+      ],
+      "target": [
+        0.1051,
+        -0.0357,
+        0.0438
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0023",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-superior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-superior_R",
+      "point": [
+        -0.0802,
+        0.0209,
+        -0.0802
+      ],
+      "normal": [
+        -0.1387,
+        -0.6892,
+        -0.7112
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1129,
+        0.0706,
+        -0.248
+      ],
+      "target": [
+        -0.0802,
+        0.0209,
+        -0.0802
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0024",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-basalis-medialis",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-basalis-medialis_R",
+      "point": [
+        -0.0363,
+        -0.0489,
+        -0.0322
+      ],
+      "normal": [
+        -0.7058,
+        -0.0368,
+        -0.7075
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0865,
+        -0.1155,
+        -0.0825
+      ],
+      "target": [
+        -0.0363,
+        -0.0489,
+        -0.0322
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0025",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-basalis-anterior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-basalis-anterior_R",
+      "point": [
+        -0.0879,
+        -0.0446,
+        -0.013
+      ],
+      "normal": [
+        0.1969,
+        -0.6897,
+        0.6968
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0568,
+        -0.1537,
+        0.0972
+      ],
+      "target": [
+        -0.0879,
+        -0.0446,
+        -0.013
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "lobus-inferior-pulmonis-dextri"
+    ]
+  },
+  {
+    "id": "p3d.lungs.0026",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-basalis-lateralis",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-basalis-lateralis_R",
+      "point": [
+        -0.1203,
+        -0.1023,
+        -0.0222
+      ],
+      "normal": [
+        -0.1618,
+        -0.7777,
+        -0.6075
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0766,
+        -0.1023,
+        -0.0222
+      ],
+      "target": [
+        -0.1203,
+        -0.1023,
+        -0.0222
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0027",
+    "kind": "3d",
+    "structureId": "bronchus-segmentalis-basalis-posterior",
+    "sectionId": "lungs",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "bronchus-segmentalis-basalis-posterior_R",
+      "point": [
+        -0.041,
+        -0.0982,
+        -0.0558
+      ],
+      "normal": [
+        -0.8926,
+        0.2627,
+        0.3664
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1481,
+        -0.1747,
+        -0.0118
+      ],
+      "target": [
+        -0.041,
+        -0.0982,
+        -0.0558
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0028",
+    "kind": "3d",
+    "structureId": "arteria-lobaris-superior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "arteria-lobaris-superior",
+      "point": [
+        -0.0048,
+        0.0291,
+        -0.0023
+      ],
+      "normal": [
+        -0.3491,
+        -0.0808,
+        0.9336
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0921,
+        0.0089,
+        0.0061
+      ],
+      "target": [
+        -0.0048,
+        0.0291,
+        -0.0023
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0029",
+    "kind": "3d",
+    "structureId": "arteria-lobaris-media",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "arteria-lobaris-media",
+      "point": [
+        -0.051,
+        0.002,
+        -0.0199
+      ],
+      "normal": [
+        -0.6212,
+        -0.0871,
+        0.7788
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0208,
+        -0.0074,
+        0.0644
+      ],
+      "target": [
+        -0.051,
+        0.002,
+        -0.0199
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.lungs.0030",
+    "kind": "3d",
+    "structureId": "arteria-lobaris-inferior",
+    "sectionId": "lungs",
+    "createdAt": "2026-12-08",
+    "modelId": "lungs",
+    "anchor": {
+      "mesh": "arteria-lobaris-inferior",
+      "point": [
+        -0.056,
+        -0.0304,
+        -0.041
+      ],
+      "normal": [
+        0.0042,
+        -0.5848,
+        0.8112
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1161,
+        -0.0696,
+        0.0134
+      ],
+      "target": [
+        -0.056,
+        -0.0304,
+        -0.041
+      ],
+      "fov": 35
+    }
+  }
+]

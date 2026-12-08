@@ -116,7 +116,7 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Układ modelu: metry, Y w górę, przód ciała → +Z, **prawa strona ciała = −X**. BodyParts3D: Z w górę, prawa = −X,
   pliki często zawierają parę kości (wybór przez `source.half`).
   Dekoder Draco hostowany lokalnie w `public/draco/` (działa offline i w Capacitorze — nie z CDN).
-- Działy mięśni: mesh ma `tissue: 'muscle'` (kolor `--color-muscle`); mózgowie i nerwy — `tissue: 'nerve'` (`--color-nerve`); naczynia — `artery` / `vein` (`--color-artery` / `--color-vein`; krążenie płucne w konwencji atlasów: pień i tętnice płucne niebieskie, żyły płucne czerwone); narządy — `organ` (`--color-organ`, także ściany serca), kości z innych działów są tłem (bez szpilek).
+- Działy mięśni: mesh ma `tissue: 'muscle'` (kolor `--color-muscle`); mózgowie i nerwy — `tissue: 'nerve'` (`--color-nerve`); naczynia — `artery` / `vein` (`--color-artery` / `--color-vein`; krążenie płucne w konwencji atlasów: pień i tętnice płucne niebieskie, żyły płucne czerwone); narządy — `organ` (`--color-organ`, także ściany serca), kości z innych działów są tłem (bez szpilek). Cienkie rurki (oskrzela z krzywych) mają w modelu `thin: true` — edytor nie wymaga wokół punktu pasa tego mesha.
   Szpilka na mięśniu głębokim ma `hiddenMeshes` — mięśnie powierzchowne chowane przy tej szpilce (viewer, egzamin,
   podgląd w edytorze). Edytor wylicza je sam („Szkice: całe kości”); kości nigdy nie są chowane.
 - Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
@@ -148,7 +148,8 @@ Aktualizuj przy każdym nowym dziale. Szczegóły działów: `docs/dzial-<id>.md
 
 **III. Narządy wewnętrzne**
 9. Klatka piersiowa i śródpiersie ⚠️ — ✅ serce, naczynia wieńcowe, wielkie naczynia, tchawica, oskrzela główne, grasica
-   (`heart-mediastinum`); ❌ płuca (płaty, drzewo oskrzelowe), przełyk (w Z-Anatomy krzywa bez geometrii)
+   (`heart-mediastinum`); płaty, oskrzela płatowe i segmentowe, tętnice płatowe (`lungs`); ❌ segmenty, szczeliny i wnęka
+   płuca (w Z-Anatomy tylko etykiety), przełyk (krzywa bez geometrii)
 10. Jama brzuszna ❌ (narządy, pień trzewny, t. krezkowe, nerki, nadnercza)
 11. Miednica i krocze ❌ (pęcherz, odbytnica, narządy płciowe, naczynia biodrowe wewnętrzne)
 

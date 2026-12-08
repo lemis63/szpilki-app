@@ -23,6 +23,8 @@ export const meshJob = z.strictObject({
   }),
   /** Tkanka (kolor w viewerze); brak = kość. */
   tissue: z.enum(['bone', 'muscle', 'ligament', 'nerve', 'artery', 'vein', 'organ']).optional(),
+  /** Cienka rurka (np. oskrzele z krzywej Z-Anatomy) — edytor nie wymaga wokół punktu pasa tego samego mesha. */
+  thin: z.boolean().optional(),
   /** Docelowa liczba trójkątów po decymacji (jeśli źródło ma mniej — bez zmian). */
   targetTriangles: z.number().int().min(100),
   /** Poziomy wygładzenia (Catmull-Clark) po decymacji — kanciaste siatki źródła (Z-Anatomy); ×4 trójkąty na poziom. */

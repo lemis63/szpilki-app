@@ -391,7 +391,8 @@
       "en": "Pulmonary artery"
     },
     "sectionIds": [
-      "heart-mediastinum"
+      "heart-mediastinum",
+      "lungs"
     ],
     "paired": true
   },
@@ -403,7 +404,8 @@
       "en": "Superior pulmonary vein"
     },
     "sectionIds": [
-      "heart-mediastinum"
+      "heart-mediastinum",
+      "lungs"
     ],
     "paired": true
   },
@@ -415,7 +417,8 @@
       "en": "Inferior pulmonary vein"
     },
     "sectionIds": [
-      "heart-mediastinum"
+      "heart-mediastinum",
+      "lungs"
     ],
     "paired": true
   },
@@ -499,7 +502,8 @@
       "en": "Trachea"
     },
     "sectionIds": [
-      "heart-mediastinum"
+      "heart-mediastinum",
+      "lungs"
     ],
     "paired": false
   },
@@ -511,7 +515,8 @@
       "en": "Main bronchus"
     },
     "sectionIds": [
-      "heart-mediastinum"
+      "heart-mediastinum",
+      "lungs"
     ],
     "paired": true
   },

@@ -1,0 +1,626 @@
+{
+  "modelId": "lungs",
+  "sourceIds": [
+    "z-anatomy"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "trachea",
+      "structureId": "trachea",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Trachea"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4756
+    },
+    {
+      "name": "bronchus-principalis_R",
+      "structureId": "bronchus-principalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right main bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-principalis_L",
+      "structureId": "bronchus-principalis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left main bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "arteria-pulmonalis_R",
+      "structureId": "arteria-pulmonalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right pulmonary artery"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "arteria-pulmonalis_L",
+      "structureId": "arteria-pulmonalis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left pulmonary artery"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "vena-pulmonalis-superior_R",
+      "structureId": "vena-pulmonalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right superior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "vena-pulmonalis-superior_L",
+      "structureId": "vena-pulmonalis-superior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left superior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "vena-pulmonalis-inferior_R",
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right inferior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "vena-pulmonalis-inferior_L",
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left inferior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "lobus-superior-pulmonis-dextri",
+      "structureId": "lobus-superior-pulmonis-dextri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior lobe of right lung"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4000,
+      "subdivide": 1
+    },
+    {
+      "name": "lobus-medius-pulmonis-dextri",
+      "structureId": "lobus-medius-pulmonis-dextri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle lobe of right lung"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4000,
+      "subdivide": 1
+    },
+    {
+      "name": "lobus-inferior-pulmonis-dextri",
+      "structureId": "lobus-inferior-pulmonis-dextri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior lobe of right lung"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4000,
+      "subdivide": 1
+    },
+    {
+      "name": "lobus-superior-pulmonis-sinistri",
+      "structureId": "lobus-superior-pulmonis-sinistri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior lobe of left lung"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4000,
+      "subdivide": 1
+    },
+    {
+      "name": "lobus-inferior-pulmonis-sinistri",
+      "structureId": "lobus-inferior-pulmonis-sinistri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior lobe of left lung"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4000,
+      "subdivide": 1
+    },
+    {
+      "name": "bronchus-lobaris-superior_R",
+      "structureId": "bronchus-lobaris-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right superior lobar bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lobaris-superior_L",
+      "structureId": "bronchus-lobaris-superior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left superior lobar bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-intermedius",
+      "structureId": "bronchus-intermedius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Intermediate bronchus.r"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lobaris-medius",
+      "structureId": "bronchus-lobaris-medius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle lobar bronchus.r"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lobaris-inferior_R",
+      "structureId": "bronchus-lobaris-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right inferior lobar bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lobaris-inferior_L",
+      "structureId": "bronchus-lobaris-inferior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left inferior lobar bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-apicalis",
+      "structureId": "bronchus-segmentalis-apicalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Apical segmental bronchus of right lung (BI)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-posterior",
+      "structureId": "bronchus-segmentalis-posterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior segmental bronchus of right lung (BII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-apicoposterior",
+      "structureId": "bronchus-segmentalis-apicoposterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Apicoposterior segmental bronchus of left lung (BI+BII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-anterior_R",
+      "structureId": "bronchus-segmentalis-anterior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior segmental bronchus of right lung (BIII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-anterior_L",
+      "structureId": "bronchus-segmentalis-anterior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior segmental bronchus of left lung (BIII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-lateralis",
+      "structureId": "bronchus-segmentalis-lateralis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral segmental bronchus of right lung (BIV)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-medialis",
+      "structureId": "bronchus-segmentalis-medialis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial segmental bronchus of right lung (BV)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lingularis-superior",
+      "structureId": "bronchus-lingularis-superior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior lingular segmental bronchus of left lung (BIV)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-lingularis-inferior",
+      "structureId": "bronchus-lingularis-inferior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior lingular segmental bronchus of left lung (BV)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-superior_R",
+      "structureId": "bronchus-segmentalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior segmental bronchus of right lung (BVI)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-superior_L",
+      "structureId": "bronchus-segmentalis-superior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior segmental bronchus of left lung (BVI)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-medialis_R",
+      "structureId": "bronchus-segmentalis-basalis-medialis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial basal segmental bronchus of right lung (BVII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-medialis_L",
+      "structureId": "bronchus-segmentalis-basalis-medialis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial basal segmental bronchus of left lung (BVII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-anterior_R",
+      "structureId": "bronchus-segmentalis-basalis-anterior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior basal segmental bronchus of right lung (BVIII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-anterior_L",
+      "structureId": "bronchus-segmentalis-basalis-anterior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior basal segmental bronchus of left lung (BVIII)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-lateralis_R",
+      "structureId": "bronchus-segmentalis-basalis-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral basal segmental bronchus of right lung (BIX)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-lateralis_L",
+      "structureId": "bronchus-segmentalis-basalis-lateralis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral basal segmental bronchus of left lung (BIX)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-posterior_R",
+      "structureId": "bronchus-segmentalis-basalis-posterior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior basal segmental bronchus of right lung (BX)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "bronchus-segmentalis-basalis-posterior_L",
+      "structureId": "bronchus-segmentalis-basalis-posterior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior basal segmental bronchus of left lung (BX)"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "arteria-lobaris-superior",
+      "structureId": "arteria-lobaris-superior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior lobar artery of right lung"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "arteria-lobaris-media",
+      "structureId": "arteria-lobaris-media",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle lobar artery of right lung"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    },
+    {
+      "name": "arteria-lobaris-inferior",
+      "structureId": "arteria-lobaris-inferior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior lobar artery of right lung"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 800,
+      "subdivide": 1,
+      "thin": true
+    }
+  ]
+}

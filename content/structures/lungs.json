@@ -1,0 +1,302 @@
+[
+  {
+    "id": "lobus-superior-pulmonis-dextri",
+    "names": {
+      "pl": "Płat górny płuca prawego",
+      "la": "Lobus superior pulmonis dextri",
+      "en": "Superior lobe of right lung"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lobus-medius-pulmonis-dextri",
+    "names": {
+      "pl": "Płat środkowy płuca prawego",
+      "la": "Lobus medius pulmonis dextri",
+      "en": "Middle lobe of right lung"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lobus-inferior-pulmonis-dextri",
+    "names": {
+      "pl": "Płat dolny płuca prawego",
+      "la": "Lobus inferior pulmonis dextri",
+      "en": "Inferior lobe of right lung"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lobus-superior-pulmonis-sinistri",
+    "names": {
+      "pl": "Płat górny płuca lewego",
+      "la": "Lobus superior pulmonis sinistri",
+      "en": "Superior lobe of left lung"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lobus-inferior-pulmonis-sinistri",
+    "names": {
+      "pl": "Płat dolny płuca lewego",
+      "la": "Lobus inferior pulmonis sinistri",
+      "en": "Inferior lobe of left lung"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-lobaris-superior",
+    "names": {
+      "pl": "Oskrzele płatowe górne",
+      "la": "Bronchus lobaris superior",
+      "en": "Superior lobar bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-intermedius",
+    "names": {
+      "pl": "Oskrzele pośrednie",
+      "la": "Bronchus intermedius",
+      "en": "Intermediate bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-lobaris-medius",
+    "names": {
+      "pl": "Oskrzele płatowe środkowe",
+      "la": "Bronchus lobaris medius",
+      "en": "Middle lobar bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-lobaris-inferior",
+    "names": {
+      "pl": "Oskrzele płatowe dolne",
+      "la": "Bronchus lobaris inferior",
+      "en": "Inferior lobar bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-apicalis",
+    "names": {
+      "pl": "Oskrzele segmentowe szczytowe (B I)",
+      "la": "Bronchus segmentalis apicalis",
+      "en": "Apical segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-segmentalis-posterior",
+    "names": {
+      "pl": "Oskrzele segmentowe tylne (B II)",
+      "la": "Bronchus segmentalis posterior",
+      "en": "Posterior segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-segmentalis-apicoposterior",
+    "names": {
+      "pl": "Oskrzele segmentowe szczytowo-tylne (B I+II)",
+      "la": "Bronchus segmentalis apicoposterior",
+      "en": "Apicoposterior segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-segmentalis-anterior",
+    "names": {
+      "pl": "Oskrzele segmentowe przednie (B III)",
+      "la": "Bronchus segmentalis anterior",
+      "en": "Anterior segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-lateralis",
+    "names": {
+      "pl": "Oskrzele segmentowe boczne (B IV)",
+      "la": "Bronchus segmentalis lateralis",
+      "en": "Lateral segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-segmentalis-medialis",
+    "names": {
+      "pl": "Oskrzele segmentowe przyśrodkowe (B V)",
+      "la": "Bronchus segmentalis medialis",
+      "en": "Medial segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-lingularis-superior",
+    "names": {
+      "pl": "Oskrzele języczkowe górne (B IV)",
+      "la": "Bronchus lingularis superior",
+      "en": "Superior lingular bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-lingularis-inferior",
+    "names": {
+      "pl": "Oskrzele języczkowe dolne (B V)",
+      "la": "Bronchus lingularis inferior",
+      "en": "Inferior lingular bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-segmentalis-superior",
+    "names": {
+      "pl": "Oskrzele segmentowe górne (B VI)",
+      "la": "Bronchus segmentalis superior",
+      "en": "Superior segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-basalis-medialis",
+    "names": {
+      "pl": "Oskrzele segmentowe podstawne przyśrodkowe (B VII)",
+      "la": "Bronchus segmentalis basalis medialis",
+      "en": "Medial basal segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-basalis-anterior",
+    "names": {
+      "pl": "Oskrzele segmentowe podstawne przednie (B VIII)",
+      "la": "Bronchus segmentalis basalis anterior",
+      "en": "Anterior basal segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-basalis-lateralis",
+    "names": {
+      "pl": "Oskrzele segmentowe podstawne boczne (B IX)",
+      "la": "Bronchus segmentalis basalis lateralis",
+      "en": "Lateral basal segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "bronchus-segmentalis-basalis-posterior",
+    "names": {
+      "pl": "Oskrzele segmentowe podstawne tylne (B X)",
+      "la": "Bronchus segmentalis basalis posterior",
+      "en": "Posterior basal segmental bronchus"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": true
+  },
+  {
+    "id": "arteria-lobaris-superior",
+    "names": {
+      "pl": "Tętnica płatowa górna",
+      "la": "Arteria lobaris superior",
+      "en": "Superior lobar artery"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-lobaris-media",
+    "names": {
+      "pl": "Tętnica płatowa środkowa",
+      "la": "Arteria lobaris media",
+      "en": "Middle lobar artery"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-lobaris-inferior",
+    "names": {
+      "pl": "Tętnica płatowa dolna",
+      "la": "Arteria lobaris inferior",
+      "en": "Inferior lobar artery"
+    },
+    "sectionIds": [
+      "lungs"
+    ],
+    "paired": false
+  }
+]

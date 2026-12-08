@@ -75,7 +75,7 @@ export const model3d = z.strictObject({
       structureId: slug,
       side: side.optional(),
       /** Tkanka mesha (kolor w viewerze); brak = kość. Mięśnie: --color-muscle, więzadła i chrząstki: --color-ligament. */
-      tissue: z.enum(['bone', 'muscle', 'ligament']).optional(),
+      tissue: z.enum(['bone', 'muscle', 'ligament', 'nerve']).optional(),
     }),
   ),
   sourceIds: z.array(slug).min(1),

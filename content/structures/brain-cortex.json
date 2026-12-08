@@ -1,0 +1,602 @@
+[
+  {
+    "id": "gyrus-frontalis-superior",
+    "names": {
+      "pl": "Zakręt czołowy górny",
+      "la": "Gyrus frontalis superior",
+      "en": "Superior frontal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-frontalis-medius",
+    "names": {
+      "pl": "Zakręt czołowy środkowy",
+      "la": "Gyrus frontalis medius",
+      "en": "Middle frontal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-opercularis-gyri-frontalis-inferioris",
+    "names": {
+      "pl": "Zakręt czołowy dolny — część wieczkowa",
+      "la": "Gyrus frontalis inferior, pars opercularis",
+      "en": "Inferior frontal gyrus, opercular part"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-triangularis-gyri-frontalis-inferioris",
+    "names": {
+      "pl": "Zakręt czołowy dolny — część trójkątna",
+      "la": "Gyrus frontalis inferior, pars triangularis",
+      "en": "Inferior frontal gyrus, triangular part"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pars-orbitalis-gyri-frontalis-inferioris",
+    "names": {
+      "pl": "Zakręt czołowy dolny — część oczodołowa",
+      "la": "Gyrus frontalis inferior, pars orbitalis",
+      "en": "Inferior frontal gyrus, orbital part"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-precentralis",
+    "names": {
+      "pl": "Zakręt przedśrodkowy",
+      "la": "Gyrus precentralis",
+      "en": "Precentral gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-paracentralis",
+    "names": {
+      "pl": "Płacik okołośrodkowy",
+      "la": "Lobulus paracentralis",
+      "en": "Paracentral lobule"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-rectus",
+    "names": {
+      "pl": "Zakręt prosty",
+      "la": "Gyrus rectus",
+      "en": "Straight gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyri-orbitales",
+    "names": {
+      "pl": "Zakręty oczodołowe",
+      "la": "Gyri orbitales",
+      "en": "Orbital gyri"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-frontalis-superior",
+    "names": {
+      "pl": "Bruzda czołowa górna",
+      "la": "Sulcus frontalis superior",
+      "en": "Superior frontal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-frontalis-inferior",
+    "names": {
+      "pl": "Bruzda czołowa dolna",
+      "la": "Sulcus frontalis inferior",
+      "en": "Inferior frontal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-precentralis",
+    "names": {
+      "pl": "Bruzda przedśrodkowa",
+      "la": "Sulcus precentralis",
+      "en": "Precentral sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-olfactorius",
+    "names": {
+      "pl": "Bruzda węchowa",
+      "la": "Sulcus olfactorius",
+      "en": "Olfactory sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulci-orbitales",
+    "names": {
+      "pl": "Bruzdy oczodołowe",
+      "la": "Sulci orbitales",
+      "en": "Orbital sulci"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-centralis",
+    "names": {
+      "pl": "Bruzda środkowa",
+      "la": "Sulcus centralis",
+      "en": "Central sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-lateralis",
+    "names": {
+      "pl": "Bruzda boczna",
+      "la": "Sulcus lateralis",
+      "en": "Lateral sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-parietooccipitalis",
+    "names": {
+      "pl": "Bruzda ciemieniowo-potyliczna",
+      "la": "Sulcus parietooccipitalis",
+      "en": "Parieto-occipital sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-collateralis",
+    "names": {
+      "pl": "Bruzda poboczna",
+      "la": "Sulcus collateralis",
+      "en": "Collateral sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-postcentralis",
+    "names": {
+      "pl": "Zakręt zaśrodkowy",
+      "la": "Gyrus postcentralis",
+      "en": "Postcentral gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-parietalis-superior",
+    "names": {
+      "pl": "Płacik ciemieniowy górny",
+      "la": "Lobulus parietalis superior",
+      "en": "Superior parietal lobule"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-supramarginalis",
+    "names": {
+      "pl": "Zakręt nadbrzeżny",
+      "la": "Gyrus supramarginalis",
+      "en": "Supramarginal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-angularis",
+    "names": {
+      "pl": "Zakręt kątowy",
+      "la": "Gyrus angularis",
+      "en": "Angular gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "precuneus",
+    "names": {
+      "pl": "Przedklinek",
+      "la": "Precuneus",
+      "en": "Precuneus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-postcentralis",
+    "names": {
+      "pl": "Bruzda zaśrodkowa",
+      "la": "Sulcus postcentralis",
+      "en": "Postcentral sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-intraparietalis",
+    "names": {
+      "pl": "Bruzda śródciemieniowa",
+      "la": "Sulcus intraparietalis",
+      "en": "Intraparietal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-subparietalis",
+    "names": {
+      "pl": "Bruzda podciemieniowa",
+      "la": "Sulcus subparietalis",
+      "en": "Subparietal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "cuneus",
+    "names": {
+      "pl": "Klinek",
+      "la": "Cuneus",
+      "en": "Cuneus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-lingualis",
+    "names": {
+      "pl": "Zakręt językowaty",
+      "la": "Gyrus lingualis",
+      "en": "Lingual gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyri-occipitales-superiores",
+    "names": {
+      "pl": "Zakręty potyliczne górne",
+      "la": "Gyri occipitales superiores",
+      "en": "Superior occipital gyri"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-occipitalis-lateralis",
+    "names": {
+      "pl": "Zakręt potyliczny boczny (środkowy)",
+      "la": "Gyrus occipitalis lateralis",
+      "en": "Lateral occipital gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-occipitalis-inferior",
+    "names": {
+      "pl": "Zakręt potyliczny dolny",
+      "la": "Gyrus occipitalis inferior",
+      "en": "Inferior occipital gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "polus-occipitalis",
+    "names": {
+      "pl": "Biegun potyliczny",
+      "la": "Polus occipitalis",
+      "en": "Occipital pole"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-calcarinus",
+    "names": {
+      "pl": "Bruzda ostrogowa",
+      "la": "Sulcus calcarinus",
+      "en": "Calcarine sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-occipitalis-transversus",
+    "names": {
+      "pl": "Bruzda potyliczna poprzeczna",
+      "la": "Sulcus occipitalis transversus",
+      "en": "Transverse occipital sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-lunatus",
+    "names": {
+      "pl": "Bruzda księżycowata",
+      "la": "Sulcus lunatus",
+      "en": "Lunate sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-temporalis-superior",
+    "names": {
+      "pl": "Zakręt skroniowy górny",
+      "la": "Gyrus temporalis superior",
+      "en": "Superior temporal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyri-temporales-transversi",
+    "names": {
+      "pl": "Zakręty skroniowe poprzeczne (Heschla)",
+      "la": "Gyri temporales transversi",
+      "en": "Transverse temporal gyri"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-temporalis-medius",
+    "names": {
+      "pl": "Zakręt skroniowy środkowy",
+      "la": "Gyrus temporalis medius",
+      "en": "Middle temporal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-temporalis-inferior",
+    "names": {
+      "pl": "Zakręt skroniowy dolny",
+      "la": "Gyrus temporalis inferior",
+      "en": "Inferior temporal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "polus-temporalis",
+    "names": {
+      "pl": "Biegun skroniowy",
+      "la": "Polus temporalis",
+      "en": "Temporal pole"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-occipitotemporalis-lateralis",
+    "names": {
+      "pl": "Zakręt potyliczno-skroniowy boczny",
+      "la": "Gyrus occipitotemporalis lateralis",
+      "en": "Lateral occipitotemporal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-parahippocampalis",
+    "names": {
+      "pl": "Zakręt przyhipokampowy",
+      "la": "Gyrus parahippocampalis",
+      "en": "Parahippocampal gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-temporalis-superior",
+    "names": {
+      "pl": "Bruzda skroniowa górna",
+      "la": "Sulcus temporalis superior",
+      "en": "Superior temporal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-temporalis-inferior",
+    "names": {
+      "pl": "Bruzda skroniowa dolna",
+      "la": "Sulcus temporalis inferior",
+      "en": "Inferior temporal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-occipitotemporalis",
+    "names": {
+      "pl": "Bruzda potyliczno-skroniowa",
+      "la": "Sulcus occipitotemporalis",
+      "en": "Occipitotemporal sulcus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "gyrus-cinguli",
+    "names": {
+      "pl": "Zakręt obręczy",
+      "la": "Gyrus cinguli",
+      "en": "Cingulate gyrus"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-cinguli",
+    "names": {
+      "pl": "Bruzda obręczy (część brzeżna)",
+      "la": "Sulcus cinguli, pars marginalis",
+      "en": "Cingulate sulcus, marginal part"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "insula",
+    "names": {
+      "pl": "Wyspa",
+      "la": "Insula",
+      "en": "Insula"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "sulcus-circularis-insulae",
+    "names": {
+      "pl": "Bruzda okólna wyspy",
+      "la": "Sulcus circularis insulae",
+      "en": "Circular sulcus of insula"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-callosum",
+    "names": {
+      "pl": "Ciało modzelowate",
+      "la": "Corpus callosum",
+      "en": "Corpus callosum"
+    },
+    "sectionIds": [
+      "brain-cortex"
+    ],
+    "paired": false
+  }
+]

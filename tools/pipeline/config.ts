@@ -22,7 +22,7 @@ export const meshJob = z.strictObject({
     half: z.enum(['-X', '+X']).optional(),
   }),
   /** Tkanka (kolor w viewerze); brak = kość. */
-  tissue: z.enum(['bone', 'muscle', 'ligament']).optional(),
+  tissue: z.enum(['bone', 'muscle', 'ligament', 'nerve']).optional(),
   /** Docelowa liczba trójkątów po decymacji (jeśli źródło ma mniej — bez zmian). */
   targetTriangles: z.number().int().min(100),
   /** Poziomy wygładzenia (Catmull-Clark) po decymacji — kanciaste siatki źródła (Z-Anatomy); ×4 trójkąty na poziom. */

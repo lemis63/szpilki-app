@@ -1,0 +1,259 @@
+{
+  "id": "brain-cortex",
+  "src": "/models/brain-cortex.glb",
+  "contentHash": "sha256-fea062dcf050dad225d219d05bb2e4194b4ee097c9a31107388d167d7c6614d5",
+  "meshes": {
+    "gyrus-frontalis-superior_R": {
+      "structureId": "gyrus-frontalis-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-frontalis-medius_R": {
+      "structureId": "gyrus-frontalis-medius",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "pars-opercularis-gyri-frontalis-inferioris_R": {
+      "structureId": "pars-opercularis-gyri-frontalis-inferioris",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "pars-triangularis-gyri-frontalis-inferioris_R": {
+      "structureId": "pars-triangularis-gyri-frontalis-inferioris",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "pars-orbitalis-gyri-frontalis-inferioris_R": {
+      "structureId": "pars-orbitalis-gyri-frontalis-inferioris",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-precentralis_R": {
+      "structureId": "gyrus-precentralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-paracentralis_R": {
+      "structureId": "lobulus-paracentralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-rectus_R": {
+      "structureId": "gyrus-rectus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyri-orbitales_R": {
+      "structureId": "gyri-orbitales",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-frontalis-superior_R": {
+      "structureId": "sulcus-frontalis-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-frontalis-inferior_R": {
+      "structureId": "sulcus-frontalis-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-precentralis_R": {
+      "structureId": "sulcus-precentralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-olfactorius_R": {
+      "structureId": "sulcus-olfactorius",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulci-orbitales_R": {
+      "structureId": "sulci-orbitales",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-centralis_R": {
+      "structureId": "sulcus-centralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-lateralis_R": {
+      "structureId": "sulcus-lateralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-parietooccipitalis_R": {
+      "structureId": "sulcus-parietooccipitalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-collateralis_R": {
+      "structureId": "sulcus-collateralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-postcentralis_R": {
+      "structureId": "gyrus-postcentralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-parietalis-superior_R": {
+      "structureId": "lobulus-parietalis-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-supramarginalis_R": {
+      "structureId": "gyrus-supramarginalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-angularis_R": {
+      "structureId": "gyrus-angularis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "precuneus_R": {
+      "structureId": "precuneus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-postcentralis_R": {
+      "structureId": "sulcus-postcentralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-intraparietalis_R": {
+      "structureId": "sulcus-intraparietalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-subparietalis_R": {
+      "structureId": "sulcus-subparietalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "cuneus_R": {
+      "structureId": "cuneus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-lingualis_R": {
+      "structureId": "gyrus-lingualis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyri-occipitales-superiores_R": {
+      "structureId": "gyri-occipitales-superiores",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-occipitalis-lateralis_R": {
+      "structureId": "gyrus-occipitalis-lateralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-occipitalis-inferior_R": {
+      "structureId": "gyrus-occipitalis-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "polus-occipitalis_R": {
+      "structureId": "polus-occipitalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-calcarinus_R": {
+      "structureId": "sulcus-calcarinus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-occipitalis-transversus_R": {
+      "structureId": "sulcus-occipitalis-transversus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-lunatus_R": {
+      "structureId": "sulcus-lunatus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-temporalis-superior_R": {
+      "structureId": "gyrus-temporalis-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyri-temporales-transversi_R": {
+      "structureId": "gyri-temporales-transversi",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-temporalis-medius_R": {
+      "structureId": "gyrus-temporalis-medius",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-temporalis-inferior_R": {
+      "structureId": "gyrus-temporalis-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "polus-temporalis_R": {
+      "structureId": "polus-temporalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-occipitotemporalis-lateralis_R": {
+      "structureId": "gyrus-occipitotemporalis-lateralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-parahippocampalis_R": {
+      "structureId": "gyrus-parahippocampalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-temporalis-superior_R": {
+      "structureId": "sulcus-temporalis-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-temporalis-inferior_R": {
+      "structureId": "sulcus-temporalis-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-occipitotemporalis_R": {
+      "structureId": "sulcus-occipitotemporalis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "gyrus-cinguli_R": {
+      "structureId": "gyrus-cinguli",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-cinguli_R": {
+      "structureId": "sulcus-cinguli",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "insula_R": {
+      "structureId": "insula",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "sulcus-circularis-insulae_R": {
+      "structureId": "sulcus-circularis-insulae",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "corpus-callosum": {
+      "structureId": "corpus-callosum",
+      "tissue": "nerve"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy"
+  ]
+}

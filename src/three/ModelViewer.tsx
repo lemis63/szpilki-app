@@ -120,6 +120,7 @@ interface ViewerColors {
   bone: string;
   muscle: string;
   ligament: string;
+  nerve: string;
   highlight: string;
 }
 
@@ -129,6 +130,7 @@ function readColors(): ViewerColors {
     bone: readToken('--color-bone'),
     muscle: readToken('--color-muscle'),
     ligament: readToken('--color-ligament'),
+    nerve: readToken('--color-nerve'),
     highlight: readToken('--color-bone-highlight'),
   };
 }
@@ -239,6 +241,8 @@ function LoadedModel({
         metalness: 0,
         side: DoubleSide,
       }),
+      // Tkanka nerwowa: matowa, miękka powierzchnia zakrętów.
+      nerve: new MeshStandardMaterial({ color: new Color(colors.nerve), roughness: 0.7, metalness: 0 }),
       highlight: new MeshStandardMaterial({
         color: new Color(colors.highlight),
         roughness: 0.6,
@@ -258,6 +262,7 @@ function LoadedModel({
       bone: withAO(materials.bone),
       muscle: withAO(materials.muscle),
       ligament: withAO(materials.ligament),
+      nerve: withAO(materials.nerve),
     };
   }, [materials]);
   useEffect(() => () => Object.values(materials).forEach((m) => m.dispose()), [materials]);
@@ -278,7 +283,9 @@ function LoadedModel({
             ? set.muscle
             : tissue === 'ligament'
               ? set.ligament
-              : set.bone;
+              : tissue === 'nerve'
+                ? set.nerve
+                : set.bone;
       obj.visible = !hidden.has(obj.name);
     });
     invalidate();

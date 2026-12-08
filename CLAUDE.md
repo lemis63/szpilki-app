@@ -116,7 +116,7 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
 - Układ modelu: metry, Y w górę, przód ciała → +Z, **prawa strona ciała = −X**. BodyParts3D: Z w górę, prawa = −X,
   pliki często zawierają parę kości (wybór przez `source.half`).
   Dekoder Draco hostowany lokalnie w `public/draco/` (działa offline i w Capacitorze — nie z CDN).
-- Działy mięśni: mesh ma `tissue: 'muscle'` (kolor `--color-muscle`), kości z innych działów są tłem (bez szpilek).
+- Działy mięśni: mesh ma `tissue: 'muscle'` (kolor `--color-muscle`); mózgowie i nerwy — `tissue: 'nerve'` (`--color-nerve`), kości z innych działów są tłem (bez szpilek).
   Szpilka na mięśniu głębokim ma `hiddenMeshes` — mięśnie powierzchowne chowane przy tej szpilce (viewer, egzamin,
   podgląd w edytorze). Edytor wylicza je sam („Szkice: całe kości”); kości nigdy nie są chowane.
 - Budżet wydajności (iPhone): ≤ 10 MB `.glb` na dział, ≤ 300k trójkątów na scenie, bez tekstur (kolor z materiału/tokenu),
@@ -125,6 +125,40 @@ tools/pipeline/ pipeline modeli 3D (Blender headless + gltf-transform) i walidac
   model działu w całości z jednego źródła, bo układy są przesunięte — `docs/pipeline.md`), plansze Sobotta 1909 (domena publiczna).
   Każde nowe źródło **musi** trafić do `content/sources.json` → ekran „Źródła / Atrybucja”.
   Zmodyfikowane `.glb` są publikowane w osobnym repo (CC BY-SA).
+
+## Spis działów (plan treści)
+
+Docelowy zakres wg autora (2026-12-08). Status: ✅ jest · ⚠️ częściowo · ❌ brak. ID działu w nawiasie.
+Aktualizuj przy każdym nowym dziale. Szczegóły działów: `docs/dzial-<id>.md`, stan: `docs/stan-projektu.md`.
+
+**I. Osteologia**
+1. Kończyna górna — kości ✅ (`ul-osteo`; szpilki na detalach tylko na k. ramiennej — brak detali reszty kości)
+2. Kończyna dolna i miednica — kości ✅ (`ll-osteo`; szpilki tylko „cała kość”, słownik ma detale)
+3. Kręgosłup i klatka piersiowa — kości ✅ (`spine-osteo`, `thorax-osteo`; tylko „cała kość”)
+4. Czaszka ⚠️ (`skull-osteo`; tylko 15 całych kości — brak dołów czaszki, otworów podstawy, oczodołu, jamy nosowej)
+
+**II. Stawy i układ ruchu**
+5. Stawy i więzadła ⚠️ — ✅ kolanowy (`knee-joint`), biodrowy + miednica (`hip-joint`), skokowy + stopa
+   (`ankle-foot-joints`), ramienny + obręcz (`shoulder-joint`), łokciowy (`elbow-joint`), nadgarstek + ręka
+   (`wrist-hand-joints`); ⚠️ skroniowo-żuchwowy (więzadła w `head-muscles`); ❌ połączenia kręgosłupa
+6. Kończyna górna — mięśnie ✅ (`ul-muscles`); ❌ naczynia, nerwy (splot ramienny), dół pachowy i łokciowy
+7. Kończyna dolna — mięśnie ✅ (`ll-muscles`); ❌ naczynia, nerwy (splot lędźwiowo-krzyżowy), dół podkolanowy
+8. Grzbiet, ściana klatki i brzucha ✅ (`back-muscles`, `thorax-muscles` z przeponą, `abdominal-muscles`);
+   ❌ kanał pachwinowy
+
+**III. Narządy wewnętrzne**
+9. Klatka piersiowa i śródpiersie ❌ (serce, wielkie naczynia, płuca, tchawica, przełyk)
+10. Jama brzuszna ❌ (narządy, pień trzewny, t. krezkowe, nerki, nadnercza)
+11. Miednica i krocze ❌ (pęcherz, odbytnica, narządy płciowe, naczynia biodrowe wewnętrzne)
+
+**IV. Głowa, szyja i OUN**
+12. Głowa i szyja — części miękkie ⚠️ (`head-muscles` bez m. policzkowego, `neck-muscles`); ❌ krtań, gardło,
+    tarczyca, nerwy czaszkowe, t. szyjne, trójkąty szyi
+13. Ośrodkowy układ nerwowy ⚠️ — ✅ płaty, zakręty i bruzdy (`brain-cortex`); ❌ pień mózgu, móżdżek, międzymózgowie,
+    jądra podstawy, komory, koło Willisa
+14. Narządy zmysłów ❌ (gałka oczna z mięśniami, ucho zewnętrzne/środkowe/wewnętrzne)
+
+Źródło brakujących działów: Z-Anatomy (ma wszystkie powyższe układy).
 
 ## Dane użytkownika i prywatność
 

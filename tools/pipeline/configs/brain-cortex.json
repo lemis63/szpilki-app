@@ -1,0 +1,730 @@
+{
+  "modelId": "brain-cortex",
+  "sourceIds": [
+    "z-anatomy"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.01,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "gyrus-frontalis-superior_R",
+      "structureId": "gyrus-frontalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior frontal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 3175,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-frontalis-medius_R",
+      "structureId": "gyrus-frontalis-medius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle frontal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1935,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-opercularis-gyri-frontalis-inferioris_R",
+      "structureId": "pars-opercularis-gyri-frontalis-inferioris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Opercular part of inferior frontal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 629,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-triangularis-gyri-frontalis-inferioris_R",
+      "structureId": "pars-triangularis-gyri-frontalis-inferioris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Triangular part of inferior frontal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 428,
+      "subdivide": 1
+    },
+    {
+      "name": "pars-orbitalis-gyri-frontalis-inferioris_R",
+      "structureId": "pars-orbitalis-gyri-frontalis-inferioris",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Orbital part of  inferior frontal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 158,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-precentralis_R",
+      "structureId": "gyrus-precentralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Precentral gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1302,
+      "subdivide": 1
+    },
+    {
+      "name": "lobulus-paracentralis_R",
+      "structureId": "lobulus-paracentralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Paracentral gyrus and sulcus*.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 634,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-rectus_R",
+      "structureId": "gyrus-rectus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Straight gyrus (Gyrus rectus).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 432,
+      "subdivide": 1
+    },
+    {
+      "name": "gyri-orbitales_R",
+      "structureId": "gyri-orbitales",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Orbital gyri.r",
+          "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+          "Transverse frontopolar gyrus and sulcus*.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2049,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-frontalis-superior_R",
+      "structureId": "sulcus-frontalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior frontal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1097,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-frontalis-inferior_R",
+      "structureId": "sulcus-frontalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior frontal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 631,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-precentralis_R",
+      "structureId": "sulcus-precentralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Precentral sulcus (inferior part)*.r",
+          "Precentral sulcus (Superior part)*.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1146,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-olfactorius_R",
+      "structureId": "sulcus-olfactorius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Olfactory sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 466,
+      "subdivide": 1
+    },
+    {
+      "name": "sulci-orbitales_R",
+      "structureId": "sulci-orbitales",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Orbital sulci (H-shaped orbital sulci*).r",
+          "Orbital sulci (Lateral Orbital sulcus*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 818,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-centralis_R",
+      "structureId": "sulcus-centralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Central sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1224,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-lateralis_R",
+      "structureId": "sulcus-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lat_Fis-post.r",
+          "Lat_Fis-ant-Horizont.r",
+          "Lat_Fis-ant-Vertical.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 721,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-parietooccipitalis_R",
+      "structureId": "sulcus-parietooccipitalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Parieto-occipital sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1391,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-collateralis_R",
+      "structureId": "sulcus-collateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Collateral sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 971,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-postcentralis_R",
+      "structureId": "gyrus-postcentralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Postcentral gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 980,
+      "subdivide": 1
+    },
+    {
+      "name": "lobulus-parietalis-superior_R",
+      "structureId": "lobulus-parietalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior parietal lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1019,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-supramarginalis_R",
+      "structureId": "gyrus-supramarginalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Supramarginal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1284,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-angularis_R",
+      "structureId": "gyrus-angularis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Angular gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1284,
+      "subdivide": 1
+    },
+    {
+      "name": "precuneus_R",
+      "structureId": "precuneus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Precuneus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1105,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-postcentralis_R",
+      "structureId": "sulcus-postcentralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Postcentral sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1011,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-intraparietalis_R",
+      "structureId": "sulcus-intraparietalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Intraparietal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 724,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-subparietalis_R",
+      "structureId": "sulcus-subparietalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Subparietal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 477,
+      "subdivide": 1
+    },
+    {
+      "name": "cuneus_R",
+      "structureId": "cuneus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Cuneus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 804,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-lingualis_R",
+      "structureId": "gyrus-lingualis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lingual gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1409,
+      "subdivide": 1
+    },
+    {
+      "name": "gyri-occipitales-superiores_R",
+      "structureId": "gyri-occipitales-superiores",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior occipital gyri.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 570,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-occipitalis-lateralis_R",
+      "structureId": "gyrus-occipitalis-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral occipital gyrus (Middle occipital gyrus*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 726,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-occipitalis-inferior_R",
+      "structureId": "gyrus-occipitalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior occipital gyrus and sulcus*.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 760,
+      "subdivide": 1
+    },
+    {
+      "name": "polus-occipitalis_R",
+      "structureId": "polus-occipitalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Occipital pole.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 811,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-calcarinus_R",
+      "structureId": "sulcus-calcarinus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Calcarine sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 741,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-occipitalis-transversus_R",
+      "structureId": "sulcus-occipitalis-transversus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transverse occipital sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 583,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-lunatus_R",
+      "structureId": "sulcus-lunatus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lunate sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 325,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-temporalis-superior_R",
+      "structureId": "gyrus-temporalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior temporal gyrus (Lateral part).r",
+          "Temporal plane.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1384,
+      "subdivide": 1
+    },
+    {
+      "name": "gyri-temporales-transversi_R",
+      "structureId": "gyri-temporales-transversi",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Transverse temporal gyri.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 199,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-temporalis-medius_R",
+      "structureId": "gyrus-temporalis-medius",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle temporal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1115,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-temporalis-inferior_R",
+      "structureId": "gyrus-temporalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior temporal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1273,
+      "subdivide": 1
+    },
+    {
+      "name": "polus-temporalis_R",
+      "structureId": "polus-temporalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Temporal pole.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 445,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-occipitotemporalis-lateralis_R",
+      "structureId": "gyrus-occipitotemporalis-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral occipitotemporal gyrus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 736,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-parahippocampalis_R",
+      "structureId": "gyrus-parahippocampalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial occipitotemporal gyrus (Parahippocampal*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 729,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-temporalis-superior_R",
+      "structureId": "sulcus-temporalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior temporal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2018,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-temporalis-inferior_R",
+      "structureId": "sulcus-temporalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior temporal sulcus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 209,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-occipitotemporalis_R",
+      "structureId": "sulcus-occipitotemporalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Occipitotemporal sulcus (Lateral part*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 414,
+      "subdivide": 1
+    },
+    {
+      "name": "gyrus-cinguli_R",
+      "structureId": "gyrus-cinguli",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Cingulate gyrus (Posteroventral part*).r",
+          "Cingulate gyrus and sulcus (Middle anterior part).r",
+          "Cingulate gyrus and sulcus (Middle posterior part).r",
+          "Cingulate gyrus and sulcus (Posterior dorsal part).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1737,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-cinguli_R",
+      "structureId": "sulcus-cinguli",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Cingulate sulcus (Marginal part*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 462,
+      "subdivide": 1
+    },
+    {
+      "name": "insula_R",
+      "structureId": "insula",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Insula (Subcentral gyrus and ant. and post. sulci*).r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 629,
+      "subdivide": 1
+    },
+    {
+      "name": "sulcus-circularis-insulae_R",
+      "structureId": "sulcus-circularis-insulae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Circular sulcus of insula.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 678,
+      "subdivide": 1
+    },
+    {
+      "name": "corpus-callosum",
+      "structureId": "corpus-callosum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Corpus callosum"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 3397,
+      "subdivide": 1
+    }
+  ]
+}

@@ -214,5 +214,17 @@
     ],
     "plateIds": [],
     "order": 18
+  },
+  {
+    "id": "brain-cortex",
+    "names": {
+      "pl": "Mózgowie: płaty, zakręty i bruzdy",
+      "en": "Brain: lobes, gyri and sulci"
+    },
+    "modelIds": [
+      "brain-cortex"
+    ],
+    "plateIds": [],
+    "order": 19
   }
 ]

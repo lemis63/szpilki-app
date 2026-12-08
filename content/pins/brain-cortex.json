@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "p3d.brain-cortex.0001",
+    "kind": "3d",
+    "structureId": "gyrus-frontalis-superior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-frontalis-superior_R",
+      "point": [
+        0.0081,
+        0.0491,
+        0.0331
+      ],
+      "normal": [
+        -0.5482,
+        0.3882,
+        0.7408
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1039,
+        0.1284,
+        0.1844
+      ],
+      "target": [
+        0.0081,
+        0.0491,
+        0.0331
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0002",
+    "kind": "3d",
+    "structureId": "gyrus-frontalis-medius",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-frontalis-medius_R",
+      "point": [
+        -0.0101,
+        0.0187,
+        0.0726
+      ],
+      "normal": [
+        -0.3354,
+        0.6949,
+        0.6361
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.081,
+        0.1656,
+        0.0168
+      ],
+      "target": [
+        -0.0101,
+        0.0187,
+        0.0726
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0003",
+    "kind": "3d",
+    "structureId": "pars-opercularis-gyri-frontalis-inferioris",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "pars-opercularis-gyri-frontalis-inferioris_R",
+      "point": [
+        -0.0345,
+        -0.0013,
+        0.0336
+      ],
+      "normal": [
+        -0.8747,
+        -0.3066,
+        0.3753
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1132,
+        -0.0289,
+        0.0674
+      ],
+      "target": [
+        -0.0345,
+        -0.0013,
+        0.0336
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0004",
+    "kind": "3d",
+    "structureId": "pars-triangularis-gyri-frontalis-inferioris",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "pars-triangularis-gyri-frontalis-inferioris_R",
+      "point": [
+        -0.0344,
+        0.0025,
+        0.0448
+      ],
+      "normal": [
+        -0.9404,
+        -0.1432,
+        0.3085
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.119,
+        -0.0104,
+        0.0726
+      ],
+      "target": [
+        -0.0344,
+        0.0025,
+        0.0448
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0005",
+    "kind": "3d",
+    "structureId": "pars-orbitalis-gyri-frontalis-inferioris",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "pars-orbitalis-gyri-frontalis-inferioris_R",
+      "point": [
+        -0.0157,
+        -0.0101,
+        0.0421
+      ],
+      "normal": [
+        0.5677,
+        0.4106,
+        -0.7136
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0628,
+        0.0119,
+        0.0039
+      ],
+      "target": [
+        -0.0157,
+        -0.0101,
+        0.0421
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0006",
+    "kind": "3d",
+    "structureId": "gyrus-precentralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-precentralis_R",
+      "point": [
+        -0.0334,
+        0.0272,
+        0.0033
+      ],
+      "normal": [
+        -0.9447,
+        -0.2384,
+        0.2252
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1231,
+        0.0046,
+        0.1102
+      ],
+      "target": [
+        -0.0334,
+        0.0272,
+        0.0033
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0007",
+    "kind": "3d",
+    "structureId": "lobulus-paracentralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "lobulus-paracentralis_R",
+      "point": [
+        0.0191,
+        0.0402,
+        -0.0248
+      ],
+      "normal": [
+        0.7691,
+        -0.0841,
+        0.6336
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0883,
+        0.0326,
+        0.0322
+      ],
+      "target": [
+        0.0191,
+        0.0402,
+        -0.0248
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0008",
+    "kind": "3d",
+    "structureId": "gyrus-rectus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-rectus_R",
+      "point": [
+        0.0159,
+        -0.0188,
+        0.0848
+      ],
+      "normal": [
+        -0.1105,
+        -0.5747,
+        0.8109
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0046,
+        -0.0776,
+        0.1678
+      ],
+      "target": [
+        0.0159,
+        -0.0188,
+        0.0848
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0009",
+    "kind": "3d",
+    "structureId": "gyri-orbitales",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyri-orbitales_R",
+      "point": [
+        -0.0056,
+        -0.0131,
+        0.083
+      ],
+      "normal": [
+        -0.8581,
+        -0.1567,
+        0.489
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0762,
+        -0.026,
+        0.1973
+      ],
+      "target": [
+        -0.0056,
+        -0.0131,
+        0.083
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0010",
+    "kind": "3d",
+    "structureId": "sulcus-frontalis-superior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-frontalis-superior_R",
+      "point": [
+        0.0022,
+        0.0256,
+        0.0385
+      ],
+      "normal": [
+        0.6146,
+        -0.4471,
+        0.6499
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0475,
+        -0.0737,
+        0.0864
+      ],
+      "target": [
+        0.0022,
+        0.0256,
+        0.0385
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0011",
+    "kind": "3d",
+    "structureId": "sulcus-frontalis-inferior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-frontalis-inferior_R",
+      "point": [
+        -0.0208,
+        0.0189,
+        0.0578
+      ],
+      "normal": [
+        -0.2062,
+        0.8082,
+        0.5516
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.04,
+        0.0941,
+        0.1092
+      ],
+      "target": [
+        -0.0208,
+        0.0189,
+        0.0578
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0012",
+    "kind": "3d",
+    "structureId": "sulcus-precentralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-precentralis_R",
+      "point": [
+        -0.0137,
+        0.0236,
+        0.0022
+      ],
+      "normal": [
+        0.0534,
+        -0.9503,
+        -0.3068
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0699,
+        -0.0597,
+        -0.0247
+      ],
+      "target": [
+        -0.0137,
+        0.0236,
+        0.0022
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0013",
+    "kind": "3d",
+    "structureId": "sulcus-olfactorius",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-olfactorius_R",
+      "point": [
+        0.0069,
+        -0.0238,
+        0.0264
+      ],
+      "normal": [
+        0.3525,
+        -0.0602,
+        -0.9339
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0393,
+        -0.0293,
+        -0.0595
+      ],
+      "target": [
+        0.0069,
+        -0.0238,
+        0.0264
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0014",
+    "kind": "3d",
+    "structureId": "sulci-orbitales",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulci-orbitales_R",
+      "point": [
+        0.0015,
+        -0.0134,
+        0.0568
+      ],
+      "normal": [
+        0.9263,
+        0.3523,
+        -0.1339
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0868,
+        0.019,
+        0.0445
+      ],
+      "target": [
+        0.0015,
+        -0.0134,
+        0.0568
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0015",
+    "kind": "3d",
+    "structureId": "sulcus-centralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-centralis_R",
+      "point": [
+        -0.0124,
+        0.0217,
+        -0.007
+      ],
+      "normal": [
+        0.6633,
+        -0.7064,
+        0.2472
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0362,
+        -0.0961,
+        0.0111
+      ],
+      "target": [
+        -0.0124,
+        0.0217,
+        -0.007
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0016",
+    "kind": "3d",
+    "structureId": "sulcus-lateralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-lateralis_R",
+      "point": [
+        -0.0138,
+        -0.0045,
+        -0.0157
+      ],
+      "normal": [
+        0.4654,
+        -0.6625,
+        0.5869
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0465,
+        -0.0904,
+        0.0604
+      ],
+      "target": [
+        -0.0138,
+        -0.0045,
+        -0.0157
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0017",
+    "kind": "3d",
+    "structureId": "sulcus-parietooccipitalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-parietooccipitalis_R",
+      "point": [
+        0.0032,
+        0.0167,
+        -0.0515
+      ],
+      "normal": [
+        -0.2009,
+        0.1108,
+        0.9733
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0112,
+        -0.0397,
+        0.0181
+      ],
+      "target": [
+        0.0032,
+        0.0167,
+        -0.0515
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0018",
+    "kind": "3d",
+    "structureId": "sulcus-collateralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-collateralis_R",
+      "point": [
+        -0.0081,
+        -0.0301,
+        -0.0185
+      ],
+      "normal": [
+        0.4691,
+        0.7447,
+        0.4748
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1069,
+        0.0325,
+        0.0214
+      ],
+      "target": [
+        -0.0081,
+        -0.0301,
+        -0.0185
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0019",
+    "kind": "3d",
+    "structureId": "gyrus-postcentralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-postcentralis_R",
+      "point": [
+        -0.0378,
+        0.0274,
+        -0.0102
+      ],
+      "normal": [
+        -0.7532,
+        0.4436,
+        0.4857
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1401,
+        0.0876,
+        0.0558
+      ],
+      "target": [
+        -0.0378,
+        0.0274,
+        -0.0102
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0020",
+    "kind": "3d",
+    "structureId": "lobulus-parietalis-superior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "lobulus-parietalis-superior_R",
+      "point": [
+        0.0012,
+        0.0403,
+        -0.056
+      ],
+      "normal": [
+        -0.3718,
+        0.12,
+        -0.9205
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0375,
+        0.0528,
+        -0.1517
+      ],
+      "target": [
+        0.0012,
+        0.0403,
+        -0.056
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0021",
+    "kind": "3d",
+    "structureId": "gyrus-supramarginalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-supramarginalis_R",
+      "point": [
+        -0.0425,
+        0.0144,
+        -0.0265
+      ],
+      "normal": [
+        -0.7595,
+        -0.2819,
+        -0.5862
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1232,
+        -0.0156,
+        -0.0888
+      ],
+      "target": [
+        -0.0425,
+        0.0144,
+        -0.0265
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0022",
+    "kind": "3d",
+    "structureId": "gyrus-angularis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-angularis_R",
+      "point": [
+        -0.0296,
+        0.0125,
+        -0.0565
+      ],
+      "normal": [
+        -0.7746,
+        0.5915,
+        -0.2237
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1226,
+        0.0835,
+        -0.0834
+      ],
+      "target": [
+        -0.0296,
+        0.0125,
+        -0.0565
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0023",
+    "kind": "3d",
+    "structureId": "precuneus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "precuneus_R",
+      "point": [
+        0.0204,
+        0.0166,
+        -0.0517
+      ],
+      "normal": [
+        0.7622,
+        0.4022,
+        -0.5072
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1188,
+        0.0685,
+        -0.1172
+      ],
+      "target": [
+        0.0204,
+        0.0166,
+        -0.0517
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0024",
+    "kind": "3d",
+    "structureId": "sulcus-postcentralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-postcentralis_R",
+      "point": [
+        -0.0133,
+        0.0196,
+        -0.0178
+      ],
+      "normal": [
+        0.8233,
+        0.2615,
+        0.5037
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0629,
+        -0.0395,
+        0.0288
+      ],
+      "target": [
+        -0.0133,
+        0.0196,
+        -0.0178
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0025",
+    "kind": "3d",
+    "structureId": "sulcus-intraparietalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-intraparietalis_R",
+      "point": [
+        0.0002,
+        0.0206,
+        -0.0408
+      ],
+      "normal": [
+        0.8782,
+        -0.1403,
+        0.4572
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0039,
+        -0.0058,
+        0.0452
+      ],
+      "target": [
+        0.0002,
+        0.0206,
+        -0.0408
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0026",
+    "kind": "3d",
+    "structureId": "sulcus-subparietalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-subparietalis_R",
+      "point": [
+        0.0198,
+        0.022,
+        -0.0336
+      ],
+      "normal": [
+        0.7436,
+        -0.0064,
+        -0.6686
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1057,
+        0.0213,
+        -0.0069
+      ],
+      "target": [
+        0.0198,
+        0.022,
+        -0.0336
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0027",
+    "kind": "3d",
+    "structureId": "cuneus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "cuneus_R",
+      "point": [
+        0.0216,
+        -0.0111,
+        -0.0658
+      ],
+      "normal": [
+        0.9999,
+        -0.0144,
+        0.0024
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1119,
+        -0.0124,
+        -0.0656
+      ],
+      "target": [
+        0.0216,
+        -0.0111,
+        -0.0658
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0028",
+    "kind": "3d",
+    "structureId": "gyrus-lingualis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-lingualis_R",
+      "point": [
+        0.0211,
+        -0.0308,
+        -0.0569
+      ],
+      "normal": [
+        0.9807,
+        0.1577,
+        -0.1159
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1312,
+        -0.0131,
+        -0.0699
+      ],
+      "target": [
+        0.0211,
+        -0.0308,
+        -0.0569
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0029",
+    "kind": "3d",
+    "structureId": "gyri-occipitales-superiores",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyri-occipitales-superiores_R",
+      "point": [
+        0.005,
+        -0.0024,
+        -0.0804
+      ],
+      "normal": [
+        -0.3405,
+        0.0031,
+        -0.9402
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0177,
+        0.0579,
+        -0.1432
+      ],
+      "target": [
+        0.005,
+        -0.0024,
+        -0.0804
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0030",
+    "kind": "3d",
+    "structureId": "gyrus-occipitalis-lateralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-occipitalis-lateralis_R",
+      "point": [
+        -0.0245,
+        -0.0189,
+        -0.07
+      ],
+      "normal": [
+        -0.7125,
+        0.0175,
+        -0.7014
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0886,
+        -0.0173,
+        -0.1331
+      ],
+      "target": [
+        -0.0245,
+        -0.0189,
+        -0.07
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0031",
+    "kind": "3d",
+    "structureId": "gyrus-occipitalis-inferior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-occipitalis-inferior_R",
+      "point": [
+        -0.0265,
+        -0.0373,
+        -0.061
+      ],
+      "normal": [
+        -0.8228,
+        0.0309,
+        -0.5675
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1006,
+        -0.0345,
+        -0.1121
+      ],
+      "target": [
+        -0.0265,
+        -0.0373,
+        -0.061
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0032",
+    "kind": "3d",
+    "structureId": "polus-occipitalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "polus-occipitalis_R",
+      "point": [
+        0.0056,
+        -0.0344,
+        -0.088
+      ],
+      "normal": [
+        -0.0982,
+        -0.3531,
+        -0.9304
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0032,
+        -0.0662,
+        -0.1717
+      ],
+      "target": [
+        0.0056,
+        -0.0344,
+        -0.088
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0033",
+    "kind": "3d",
+    "structureId": "sulcus-calcarinus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-calcarinus_R",
+      "point": [
+        0.0125,
+        -0.0205,
+        -0.0568
+      ],
+      "normal": [
+        0.4481,
+        -0.7785,
+        0.4395
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0568,
+        -0.0974,
+        -0.0134
+      ],
+      "target": [
+        0.0125,
+        -0.0205,
+        -0.0568
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "gyrus-lingualis_R"
+    ]
+  },
+  {
+    "id": "p3d.brain-cortex.0034",
+    "kind": "3d",
+    "structureId": "sulcus-occipitalis-transversus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-occipitalis-transversus_R",
+      "point": [
+        -0.0046,
+        -0.0163,
+        -0.0615
+      ],
+      "normal": [
+        -0.1255,
+        -0.3333,
+        0.9344
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0046,
+        -0.0163,
+        0.0285
+      ],
+      "target": [
+        -0.0046,
+        -0.0163,
+        -0.0615
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0035",
+    "kind": "3d",
+    "structureId": "sulcus-lunatus",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-lunatus_R",
+      "point": [
+        -0.0144,
+        -0.0203,
+        -0.0619
+      ],
+      "normal": [
+        -0.4842,
+        -0.0425,
+        0.8739
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0144,
+        -0.0203,
+        0.0281
+      ],
+      "target": [
+        -0.0144,
+        -0.0203,
+        -0.0619
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0036",
+    "kind": "3d",
+    "structureId": "gyrus-temporalis-superior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-temporalis-superior_R",
+      "point": [
+        -0.0454,
+        -0.0126,
+        -0.0006
+      ],
+      "normal": [
+        -0.9766,
+        0.0418,
+        0.2109
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1996,
+        -0.006,
+        0.0327
+      ],
+      "target": [
+        -0.0454,
+        -0.0126,
+        -0.0006
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0037",
+    "kind": "3d",
+    "structureId": "gyri-temporales-transversi",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyri-temporales-transversi_R",
+      "point": [
+        -0.0208,
+        -0.0083,
+        -0.0031
+      ],
+      "normal": [
+        0.8374,
+        0.334,
+        0.4327
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0651,
+        0.0082,
+        0.0183
+      ],
+      "target": [
+        -0.0208,
+        -0.0083,
+        -0.0031
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0038",
+    "kind": "3d",
+    "structureId": "gyrus-temporalis-medius",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-temporalis-medius_R",
+      "point": [
+        -0.0435,
+        -0.027,
+        -0.0177
+      ],
+      "normal": [
+        -0.9422,
+        -0.1937,
+        0.2735
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.2024,
+        -0.0597,
+        0.0284
+      ],
+      "target": [
+        -0.0435,
+        -0.027,
+        -0.0177
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0039",
+    "kind": "3d",
+    "structureId": "gyrus-temporalis-inferior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-temporalis-inferior_R",
+      "point": [
+        -0.0291,
+        -0.0461,
+        -0.0173
+      ],
+      "normal": [
+        0.0219,
+        -0.9522,
+        0.3048
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0263,
+        -0.1676,
+        0.0727
+      ],
+      "target": [
+        -0.0291,
+        -0.0461,
+        -0.0173
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0040",
+    "kind": "3d",
+    "structureId": "polus-temporalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "polus-temporalis_R",
+      "point": [
+        -0.015,
+        -0.0451,
+        0.0449
+      ],
+      "normal": [
+        0.0259,
+        -0.1616,
+        0.9865
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0127,
+        -0.0596,
+        0.1337
+      ],
+      "target": [
+        -0.015,
+        -0.0451,
+        0.0449
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0041",
+    "kind": "3d",
+    "structureId": "gyrus-occipitotemporalis-lateralis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-occipitotemporalis-lateralis_R",
+      "point": [
+        -0.0127,
+        -0.0403,
+        -0.0266
+      ],
+      "normal": [
+        0.8456,
+        -0.5293,
+        -0.0691
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0742,
+        -0.0947,
+        -0.0337
+      ],
+      "target": [
+        -0.0127,
+        -0.0403,
+        -0.0266
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0042",
+    "kind": "3d",
+    "structureId": "gyrus-parahippocampalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-parahippocampalis_R",
+      "point": [
+        0.0013,
+        -0.0393,
+        -0.0013
+      ],
+      "normal": [
+        0.7781,
+        -0.5676,
+        -0.2691
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0886,
+        -0.103,
+        -0.0315
+      ],
+      "target": [
+        0.0013,
+        -0.0393,
+        -0.0013
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0043",
+    "kind": "3d",
+    "structureId": "sulcus-temporalis-superior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-temporalis-superior_R",
+      "point": [
+        -0.0252,
+        -0.0144,
+        -0.0236
+      ],
+      "normal": [
+        0.5101,
+        0.7386,
+        0.4408
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1009,
+        -0.0543,
+        0.0854
+      ],
+      "target": [
+        -0.0252,
+        -0.0144,
+        -0.0236
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0044",
+    "kind": "3d",
+    "structureId": "sulcus-temporalis-inferior",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-temporalis-inferior_R",
+      "point": [
+        -0.0203,
+        -0.0387,
+        0.0052
+      ],
+      "normal": [
+        0.9775,
+        0.1968,
+        0.0762
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0107,
+        0.0401,
+        0.0357
+      ],
+      "target": [
+        -0.0203,
+        -0.0387,
+        0.0052
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0045",
+    "kind": "3d",
+    "structureId": "sulcus-occipitotemporalis",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-occipitotemporalis_R",
+      "point": [
+        -0.0217,
+        -0.0325,
+        -0.0217
+      ],
+      "normal": [
+        -0.6242,
+        0.6456,
+        0.4401
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0083,
+        0.0376,
+        0.0261
+      ],
+      "target": [
+        -0.0217,
+        -0.0325,
+        -0.0217
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0046",
+    "kind": "3d",
+    "structureId": "gyrus-cinguli",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "gyrus-cinguli_R",
+      "point": [
+        0.0217,
+        0.008,
+        -0.0301
+      ],
+      "normal": [
+        0.9967,
+        0.0157,
+        -0.0794
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1841,
+        0.0106,
+        -0.043
+      ],
+      "target": [
+        0.0217,
+        0.008,
+        -0.0301
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0047",
+    "kind": "3d",
+    "structureId": "sulcus-cinguli",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-cinguli_R",
+      "point": [
+        0.007,
+        0.0292,
+        -0.0244
+      ],
+      "normal": [
+        0.0185,
+        0.4843,
+        0.8747
+      ]
+    },
+    "camera": {
+      "position": [
+        0.007,
+        0.0292,
+        0.0656
+      ],
+      "target": [
+        0.007,
+        0.0292,
+        -0.0244
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0048",
+    "kind": "3d",
+    "structureId": "insula",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "insula_R",
+      "point": [
+        -0.0429,
+        -0.0037,
+        0.0068
+      ],
+      "normal": [
+        -0.9456,
+        -0.0582,
+        0.3202
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.128,
+        -0.0089,
+        0.0356
+      ],
+      "target": [
+        -0.0429,
+        -0.0037,
+        0.0068
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0049",
+    "kind": "3d",
+    "structureId": "sulcus-circularis-insulae",
+    "sectionId": "brain-cortex",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "sulcus-circularis-insulae_R",
+      "point": [
+        -0.01,
+        -0.0017,
+        0.0199
+      ],
+      "normal": [
+        0.726,
+        -0.2422,
+        -0.6436
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0592,
+        -0.0248,
+        -0.0414
+      ],
+      "target": [
+        -0.01,
+        -0.0017,
+        0.0199
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.brain-cortex.0050",
+    "kind": "3d",
+    "structureId": "corpus-callosum",
+    "sectionId": "brain-cortex",
+    "createdAt": "2026-12-08",
+    "modelId": "brain-cortex",
+    "anchor": {
+      "mesh": "corpus-callosum",
+      "point": [
+        0.022,
+        -0.0057,
+        0.0479
+      ],
+      "normal": [
+        0.0164,
+        0.2239,
+        0.9745
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1312,
+        0.021,
+        0.164
+      ],
+      "target": [
+        0.022,
+        -0.0057,
+        0.0479
+      ],
+      "fov": 35
+    }
+  }
+]

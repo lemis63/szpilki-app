@@ -1,0 +1,700 @@
+{
+  "modelId": "brain-deep",
+  "sourceIds": [
+    "z-anatomy"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.008,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "medulla-oblongata",
+      "structureId": "medulla-oblongata",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medulla oblongata.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "pyramis-medullae-oblongatae_R",
+      "structureId": "pyramis-medullae-oblongatae",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pyramid of medulla oblongata.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 816,
+      "subdivide": 1
+    },
+    {
+      "name": "oliva_R",
+      "structureId": "oliva",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Olive.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 816,
+      "subdivide": 1
+    },
+    {
+      "name": "pons",
+      "structureId": "pons",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pons.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "mesencephalon",
+      "structureId": "mesencephalon",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Midbrain.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "basis-pedunculi-cerebri_R",
+      "structureId": "basis-pedunculi-cerebri",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Base of peduncle.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "colliculus-superior_R",
+      "structureId": "colliculus-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior colliculus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 389,
+      "subdivide": 1
+    },
+    {
+      "name": "colliculus-inferior_R",
+      "structureId": "colliculus-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior colliculus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 394,
+      "subdivide": 1
+    },
+    {
+      "name": "nucleus-ruber_R",
+      "structureId": "nucleus-ruber",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Red nucleus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 136,
+      "subdivide": 1
+    },
+    {
+      "name": "lingula-cerebelli",
+      "structureId": "lingula-cerebelli",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lingula of cerebellum"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 874,
+      "subdivide": 1
+    },
+    {
+      "name": "lobulus-centralis",
+      "structureId": "lobulus-centralis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Central lobule"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 855,
+      "subdivide": 1
+    },
+    {
+      "name": "culmen",
+      "structureId": "culmen",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Culmen"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2378
+    },
+    {
+      "name": "declive",
+      "structureId": "declive",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Declive"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2125
+    },
+    {
+      "name": "folium-vermis",
+      "structureId": "folium-vermis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Folium of vermis"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 690,
+      "subdivide": 1
+    },
+    {
+      "name": "tuber-vermis",
+      "structureId": "tuber-vermis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tuber of vermis"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1001,
+      "subdivide": 1
+    },
+    {
+      "name": "pyramis-vermis",
+      "structureId": "pyramis-vermis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pyramis of vermis"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 1005,
+      "subdivide": 1
+    },
+    {
+      "name": "uvula-vermis",
+      "structureId": "uvula-vermis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Uvula of vermis"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2176
+    },
+    {
+      "name": "nodulus",
+      "structureId": "nodulus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Nodule of vermis"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 860,
+      "subdivide": 1
+    },
+    {
+      "name": "ala-lobuli-centralis_R",
+      "structureId": "ala-lobuli-centralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Wing of central lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 3144
+    },
+    {
+      "name": "lobulus-quadrangularis-anterior_R",
+      "structureId": "lobulus-quadrangularis-anterior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior quadrangular lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "lobulus-quadrangularis-posterior_R",
+      "structureId": "lobulus-quadrangularis-posterior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior quadrangular lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 3618
+    },
+    {
+      "name": "lobulus-semilunaris-superior_R",
+      "structureId": "lobulus-semilunaris-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior semilunar lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "lobulus-semilunaris-inferior_R",
+      "structureId": "lobulus-semilunaris-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior semilunar lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "lobulus-gracilis_R",
+      "structureId": "lobulus-gracilis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Gracile lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "lobulus-biventer_R",
+      "structureId": "lobulus-biventer",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Biventral lobule.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "tonsilla-cerebelli_R",
+      "structureId": "tonsilla-cerebelli",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Tonsil of cerebellum.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 3638
+    },
+    {
+      "name": "flocculus_R",
+      "structureId": "flocculus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Flocculus.r",
+          "Peduncle of flocculus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "pedunculus-cerebellaris-superior_R",
+      "structureId": "pedunculus-cerebellaris-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior cerebellar peduncle.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "thalamus_R",
+      "structureId": "thalamus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Thalamus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 644,
+      "subdivide": 1
+    },
+    {
+      "name": "hypothalamus",
+      "structureId": "hypothalamus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hypothalamus"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4258
+    },
+    {
+      "name": "corpus-mammillare_R",
+      "structureId": "corpus-mammillare",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Mamillary body.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 187,
+      "subdivide": 1
+    },
+    {
+      "name": "corpus-geniculatum-laterale_R",
+      "structureId": "corpus-geniculatum-laterale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral geniculate body.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 513,
+      "subdivide": 1
+    },
+    {
+      "name": "corpus-geniculatum-mediale_R",
+      "structureId": "corpus-geniculatum-mediale",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Medial geniculate body.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 168,
+      "subdivide": 1
+    },
+    {
+      "name": "chiasma-opticum",
+      "structureId": "chiasma-opticum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Optic chiasm.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 757,
+      "subdivide": 1
+    },
+    {
+      "name": "tractus-opticus_R",
+      "structureId": "tractus-opticus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Optic tract.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2332
+    },
+    {
+      "name": "glandula-pinealis",
+      "structureId": "glandula-pinealis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pineal gland"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 539,
+      "subdivide": 1
+    },
+    {
+      "name": "habenula",
+      "structureId": "habenula",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Habenula"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 326,
+      "subdivide": 1
+    },
+    {
+      "name": "stria-medullaris-thalami_R",
+      "structureId": "stria-medullaris-thalami",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Stria medullaris thalami.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 716,
+      "subdivide": 1
+    },
+    {
+      "name": "commissura-posterior",
+      "structureId": "commissura-posterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior commissure"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 700,
+      "subdivide": 1
+    },
+    {
+      "name": "nucleus-caudatus_R",
+      "structureId": "nucleus-caudatus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Caudate nucleus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2570
+    },
+    {
+      "name": "putamen_R",
+      "structureId": "putamen",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Putamen.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 978,
+      "subdivide": 1
+    },
+    {
+      "name": "globus-pallidus_R",
+      "structureId": "globus-pallidus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Globus pallidus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "corpus-amygdaloideum_R",
+      "structureId": "corpus-amygdaloideum",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Amygdaloid body.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 326,
+      "subdivide": 1
+    },
+    {
+      "name": "hippocampus_R",
+      "structureId": "hippocampus",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hippocampus.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 867,
+      "subdivide": 1
+    },
+    {
+      "name": "fornix_R",
+      "structureId": "fornix",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fornix.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2158
+    },
+    {
+      "name": "septum-pellucidum",
+      "structureId": "septum-pellucidum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Septum pellucidum"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2388
+    },
+    {
+      "name": "commissura-anterior",
+      "structureId": "commissura-anterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior commissure"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 687,
+      "subdivide": 1
+    },
+    {
+      "name": "ventriculus-lateralis_R",
+      "structureId": "ventriculus-lateralis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Lateral ventricle.r"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 2898
+    },
+    {
+      "name": "ventriculus-tertius",
+      "structureId": "ventriculus-tertius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Third ventricle"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4315
+    },
+    {
+      "name": "aqueductus-mesencephali",
+      "structureId": "aqueductus-mesencephali",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Aqueduct of midbrain"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 432,
+      "subdivide": 1
+    },
+    {
+      "name": "ventriculus-quartus",
+      "structureId": "ventriculus-quartus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Fourth ventricle"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4500
+    },
+    {
+      "name": "corpus-callosum",
+      "structureId": "corpus-callosum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Corpus callosum"
+        ]
+      },
+      "tissue": "nerve",
+      "targetTriangles": 4000
+    }
+  ]
+}

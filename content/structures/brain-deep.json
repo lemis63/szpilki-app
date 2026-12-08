@@ -1,0 +1,614 @@
+[
+  {
+    "id": "medulla-oblongata",
+    "names": {
+      "pl": "Rdzeń przedłużony",
+      "la": "Medulla oblongata",
+      "en": "Medulla oblongata"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "pyramis-medullae-oblongatae",
+    "names": {
+      "pl": "Piramida rdzenia przedłużonego",
+      "la": "Pyramis medullae oblongatae",
+      "en": "Pyramid of medulla oblongata"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "oliva",
+    "names": {
+      "pl": "Oliwka",
+      "la": "Oliva",
+      "en": "Olive"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pons",
+    "names": {
+      "pl": "Most",
+      "la": "Pons",
+      "en": "Pons"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "mesencephalon",
+    "names": {
+      "pl": "Śródmózgowie",
+      "la": "Mesencephalon",
+      "en": "Midbrain"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "basis-pedunculi-cerebri",
+    "names": {
+      "pl": "Podstawa konaru mózgu",
+      "la": "Basis pedunculi cerebri",
+      "en": "Base of cerebral peduncle"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "colliculus-superior",
+    "names": {
+      "pl": "Wzgórek górny",
+      "la": "Colliculus superior",
+      "en": "Superior colliculus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "colliculus-inferior",
+    "names": {
+      "pl": "Wzgórek dolny",
+      "la": "Colliculus inferior",
+      "en": "Inferior colliculus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "nucleus-ruber",
+    "names": {
+      "pl": "Jądro czerwienne",
+      "la": "Nucleus ruber",
+      "en": "Red nucleus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lingula-cerebelli",
+    "names": {
+      "pl": "Języczek móżdżku",
+      "la": "Lingula cerebelli",
+      "en": "Lingula of cerebellum"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "lobulus-centralis",
+    "names": {
+      "pl": "Płacik środkowy",
+      "la": "Lobulus centralis",
+      "en": "Central lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "culmen",
+    "names": {
+      "pl": "Szczyt",
+      "la": "Culmen",
+      "en": "Culmen"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "declive",
+    "names": {
+      "pl": "Spadzistość",
+      "la": "Declive",
+      "en": "Declive"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "folium-vermis",
+    "names": {
+      "pl": "Liść robaka",
+      "la": "Folium vermis",
+      "en": "Folium of vermis"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "tuber-vermis",
+    "names": {
+      "pl": "Guz robaka",
+      "la": "Tuber vermis",
+      "en": "Tuber of vermis"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "pyramis-vermis",
+    "names": {
+      "pl": "Piramida robaka",
+      "la": "Pyramis vermis",
+      "en": "Pyramis of vermis"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "uvula-vermis",
+    "names": {
+      "pl": "Czopek robaka",
+      "la": "Uvula vermis",
+      "en": "Uvula of vermis"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "nodulus",
+    "names": {
+      "pl": "Grudka",
+      "la": "Nodulus",
+      "en": "Nodule of vermis"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ala-lobuli-centralis",
+    "names": {
+      "pl": "Skrzydło płacika środkowego",
+      "la": "Ala lobuli centralis",
+      "en": "Wing of central lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-quadrangularis-anterior",
+    "names": {
+      "pl": "Płacik czworokątny przedni",
+      "la": "Lobulus quadrangularis anterior",
+      "en": "Anterior quadrangular lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-quadrangularis-posterior",
+    "names": {
+      "pl": "Płacik czworokątny tylny (prosty)",
+      "la": "Lobulus quadrangularis posterior",
+      "en": "Posterior quadrangular lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-semilunaris-superior",
+    "names": {
+      "pl": "Płacik półksiężycowaty górny",
+      "la": "Lobulus semilunaris superior",
+      "en": "Superior semilunar lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-semilunaris-inferior",
+    "names": {
+      "pl": "Płacik półksiężycowaty dolny",
+      "la": "Lobulus semilunaris inferior",
+      "en": "Inferior semilunar lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-gracilis",
+    "names": {
+      "pl": "Płacik smukły",
+      "la": "Lobulus gracilis",
+      "en": "Gracile lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "lobulus-biventer",
+    "names": {
+      "pl": "Płacik dwubrzuścowy",
+      "la": "Lobulus biventer",
+      "en": "Biventral lobule"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "tonsilla-cerebelli",
+    "names": {
+      "pl": "Migdałek móżdżku",
+      "la": "Tonsilla cerebelli",
+      "en": "Tonsil of cerebellum"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "flocculus",
+    "names": {
+      "pl": "Kłaczek",
+      "la": "Flocculus",
+      "en": "Flocculus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "pedunculus-cerebellaris-superior",
+    "names": {
+      "pl": "Konar móżdżku górny",
+      "la": "Pedunculus cerebellaris superior",
+      "en": "Superior cerebellar peduncle"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "thalamus",
+    "names": {
+      "pl": "Wzgórze",
+      "la": "Thalamus",
+      "en": "Thalamus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "hypothalamus",
+    "names": {
+      "pl": "Podwzgórze",
+      "la": "Hypothalamus",
+      "en": "Hypothalamus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "corpus-mammillare",
+    "names": {
+      "pl": "Ciało suteczkowate",
+      "la": "Corpus mammillare",
+      "en": "Mammillary body"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-geniculatum-laterale",
+    "names": {
+      "pl": "Ciało kolankowate boczne",
+      "la": "Corpus geniculatum laterale",
+      "en": "Lateral geniculate body"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-geniculatum-mediale",
+    "names": {
+      "pl": "Ciało kolankowate przyśrodkowe",
+      "la": "Corpus geniculatum mediale",
+      "en": "Medial geniculate body"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "chiasma-opticum",
+    "names": {
+      "pl": "Skrzyżowanie wzrokowe",
+      "la": "Chiasma opticum",
+      "en": "Optic chiasm"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "tractus-opticus",
+    "names": {
+      "pl": "Pasmo wzrokowe",
+      "la": "Tractus opticus",
+      "en": "Optic tract"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "glandula-pinealis",
+    "names": {
+      "pl": "Szyszynka",
+      "la": "Glandula pinealis",
+      "en": "Pineal gland"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "habenula",
+    "names": {
+      "pl": "Uzdeczka",
+      "la": "Habenula",
+      "en": "Habenula"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "stria-medullaris-thalami",
+    "names": {
+      "pl": "Prążek rdzenny wzgórza",
+      "la": "Stria medullaris thalami",
+      "en": "Stria medullaris of thalamus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "commissura-posterior",
+    "names": {
+      "pl": "Spoidło tylne",
+      "la": "Commissura posterior",
+      "en": "Posterior commissure"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "nucleus-caudatus",
+    "names": {
+      "pl": "Jądro ogoniaste",
+      "la": "Nucleus caudatus",
+      "en": "Caudate nucleus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "putamen",
+    "names": {
+      "pl": "Skorupa",
+      "la": "Putamen",
+      "en": "Putamen"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "globus-pallidus",
+    "names": {
+      "pl": "Gałka blada",
+      "la": "Globus pallidus",
+      "en": "Globus pallidus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "corpus-amygdaloideum",
+    "names": {
+      "pl": "Ciało migdałowate",
+      "la": "Corpus amygdaloideum",
+      "en": "Amygdaloid body"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "hippocampus",
+    "names": {
+      "pl": "Hipokamp",
+      "la": "Hippocampus",
+      "en": "Hippocampus"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "fornix",
+    "names": {
+      "pl": "Sklepienie",
+      "la": "Fornix",
+      "en": "Fornix"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "septum-pellucidum",
+    "names": {
+      "pl": "Przegroda przezroczysta",
+      "la": "Septum pellucidum",
+      "en": "Septum pellucidum"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "commissura-anterior",
+    "names": {
+      "pl": "Spoidło przednie",
+      "la": "Commissura anterior",
+      "en": "Anterior commissure"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ventriculus-lateralis",
+    "names": {
+      "pl": "Komora boczna",
+      "la": "Ventriculus lateralis",
+      "en": "Lateral ventricle"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": true
+  },
+  {
+    "id": "ventriculus-tertius",
+    "names": {
+      "pl": "Komora trzecia",
+      "la": "Ventriculus tertius",
+      "en": "Third ventricle"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "aqueductus-mesencephali",
+    "names": {
+      "pl": "Wodociąg śródmózgowia",
+      "la": "Aqueductus mesencephali",
+      "en": "Aqueduct of midbrain"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ventriculus-quartus",
+    "names": {
+      "pl": "Komora czwarta",
+      "la": "Ventriculus quartus",
+      "en": "Fourth ventricle"
+    },
+    "sectionIds": [
+      "brain-deep"
+    ],
+    "paired": false
+  }
+]

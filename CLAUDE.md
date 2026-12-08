@@ -154,8 +154,8 @@ Aktualizuj przy każdym nowym dziale. Szczegóły działów: `docs/dzial-<id>.md
 **IV. Głowa, szyja i OUN**
 12. Głowa i szyja — części miękkie ⚠️ (`head-muscles` bez m. policzkowego, `neck-muscles`); ❌ krtań, gardło,
     tarczyca, nerwy czaszkowe, t. szyjne, trójkąty szyi
-13. Ośrodkowy układ nerwowy ⚠️ — ✅ płaty, zakręty i bruzdy (`brain-cortex`); ❌ pień mózgu, móżdżek, międzymózgowie,
-    jądra podstawy, komory, koło Willisa
+13. Ośrodkowy układ nerwowy ✅ — płaty, zakręty i bruzdy (`brain-cortex`); pień, móżdżek, międzymózgowie, jądra podstawy,
+    komory (`brain-deep`); ❌ koło Willisa i opony (razem z naczyniami)
 14. Narządy zmysłów ❌ (gałka oczna z mięśniami, ucho zewnętrzne/środkowe/wewnętrzne)
 
 Źródło brakujących działów: Z-Anatomy (ma wszystkie powyższe układy).

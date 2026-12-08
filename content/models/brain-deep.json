@@ -1,0 +1,247 @@
+{
+  "id": "brain-deep",
+  "src": "/models/brain-deep.glb",
+  "contentHash": "sha256-01ab5e1d858c0be7496af4498dd929bff146dd6714c76c1240dc6deafcf27da9",
+  "meshes": {
+    "medulla-oblongata": {
+      "structureId": "medulla-oblongata",
+      "tissue": "nerve"
+    },
+    "pyramis-medullae-oblongatae_R": {
+      "structureId": "pyramis-medullae-oblongatae",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "oliva_R": {
+      "structureId": "oliva",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "pons": {
+      "structureId": "pons",
+      "tissue": "nerve"
+    },
+    "mesencephalon": {
+      "structureId": "mesencephalon",
+      "tissue": "nerve"
+    },
+    "basis-pedunculi-cerebri_R": {
+      "structureId": "basis-pedunculi-cerebri",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "colliculus-superior_R": {
+      "structureId": "colliculus-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "colliculus-inferior_R": {
+      "structureId": "colliculus-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "nucleus-ruber_R": {
+      "structureId": "nucleus-ruber",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lingula-cerebelli": {
+      "structureId": "lingula-cerebelli",
+      "tissue": "nerve"
+    },
+    "lobulus-centralis": {
+      "structureId": "lobulus-centralis",
+      "tissue": "nerve"
+    },
+    "culmen": {
+      "structureId": "culmen",
+      "tissue": "nerve"
+    },
+    "declive": {
+      "structureId": "declive",
+      "tissue": "nerve"
+    },
+    "folium-vermis": {
+      "structureId": "folium-vermis",
+      "tissue": "nerve"
+    },
+    "tuber-vermis": {
+      "structureId": "tuber-vermis",
+      "tissue": "nerve"
+    },
+    "pyramis-vermis": {
+      "structureId": "pyramis-vermis",
+      "tissue": "nerve"
+    },
+    "uvula-vermis": {
+      "structureId": "uvula-vermis",
+      "tissue": "nerve"
+    },
+    "nodulus": {
+      "structureId": "nodulus",
+      "tissue": "nerve"
+    },
+    "ala-lobuli-centralis_R": {
+      "structureId": "ala-lobuli-centralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-quadrangularis-anterior_R": {
+      "structureId": "lobulus-quadrangularis-anterior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-quadrangularis-posterior_R": {
+      "structureId": "lobulus-quadrangularis-posterior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-semilunaris-superior_R": {
+      "structureId": "lobulus-semilunaris-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-semilunaris-inferior_R": {
+      "structureId": "lobulus-semilunaris-inferior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-gracilis_R": {
+      "structureId": "lobulus-gracilis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "lobulus-biventer_R": {
+      "structureId": "lobulus-biventer",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "tonsilla-cerebelli_R": {
+      "structureId": "tonsilla-cerebelli",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "flocculus_R": {
+      "structureId": "flocculus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "pedunculus-cerebellaris-superior_R": {
+      "structureId": "pedunculus-cerebellaris-superior",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "thalamus_R": {
+      "structureId": "thalamus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "hypothalamus": {
+      "structureId": "hypothalamus",
+      "tissue": "nerve"
+    },
+    "corpus-mammillare_R": {
+      "structureId": "corpus-mammillare",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "corpus-geniculatum-laterale_R": {
+      "structureId": "corpus-geniculatum-laterale",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "corpus-geniculatum-mediale_R": {
+      "structureId": "corpus-geniculatum-mediale",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "chiasma-opticum": {
+      "structureId": "chiasma-opticum",
+      "tissue": "nerve"
+    },
+    "tractus-opticus_R": {
+      "structureId": "tractus-opticus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "glandula-pinealis": {
+      "structureId": "glandula-pinealis",
+      "tissue": "nerve"
+    },
+    "habenula": {
+      "structureId": "habenula",
+      "tissue": "nerve"
+    },
+    "stria-medullaris-thalami_R": {
+      "structureId": "stria-medullaris-thalami",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "commissura-posterior": {
+      "structureId": "commissura-posterior",
+      "tissue": "nerve"
+    },
+    "nucleus-caudatus_R": {
+      "structureId": "nucleus-caudatus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "putamen_R": {
+      "structureId": "putamen",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "globus-pallidus_R": {
+      "structureId": "globus-pallidus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "corpus-amygdaloideum_R": {
+      "structureId": "corpus-amygdaloideum",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "hippocampus_R": {
+      "structureId": "hippocampus",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "fornix_R": {
+      "structureId": "fornix",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "septum-pellucidum": {
+      "structureId": "septum-pellucidum",
+      "tissue": "nerve"
+    },
+    "commissura-anterior": {
+      "structureId": "commissura-anterior",
+      "tissue": "nerve"
+    },
+    "ventriculus-lateralis_R": {
+      "structureId": "ventriculus-lateralis",
+      "side": "R",
+      "tissue": "nerve"
+    },
+    "ventriculus-tertius": {
+      "structureId": "ventriculus-tertius",
+      "tissue": "nerve"
+    },
+    "aqueductus-mesencephali": {
+      "structureId": "aqueductus-mesencephali",
+      "tissue": "nerve"
+    },
+    "ventriculus-quartus": {
+      "structureId": "ventriculus-quartus",
+      "tissue": "nerve"
+    },
+    "corpus-callosum": {
+      "structureId": "corpus-callosum",
+      "tissue": "nerve"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy"
+  ]
+}

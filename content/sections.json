@@ -226,5 +226,17 @@
     ],
     "plateIds": [],
     "order": 19
+  },
+  {
+    "id": "brain-deep",
+    "names": {
+      "pl": "Mózgowie: pień, móżdżek, międzymózgowie i komory",
+      "en": "Brain: brainstem, cerebellum, diencephalon and ventricles"
+    },
+    "modelIds": [
+      "brain-deep"
+    ],
+    "plateIds": [],
+    "order": 20
   }
 ]

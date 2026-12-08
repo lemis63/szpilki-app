@@ -238,5 +238,17 @@
     ],
     "plateIds": [],
     "order": 20
+  },
+  {
+    "id": "heart-mediastinum",
+    "names": {
+      "pl": "Serce i śródpiersie",
+      "en": "Heart and mediastinum"
+    },
+    "modelIds": [
+      "heart-mediastinum"
+    ],
+    "plateIds": [],
+    "order": 21
   }
 ]

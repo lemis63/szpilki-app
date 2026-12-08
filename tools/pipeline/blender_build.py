@@ -89,8 +89,9 @@ def import_source(path, objects, imp):
         for o in [o for o in bpy.data.objects if o not in before and o not in keep]:
             bpy.data.objects.remove(o, do_unlink=True)
         # Modyfikatory (np. wygładzanie + pogrubienie więzadeł z kilku trójkątów) stosujemy — liczy się kształt końcowy.
+        # Krzywe (naczynia, oskrzela w Z-Anatomy: krzywa + bevel) zamieniamy na mesh tak samo.
         for obj in keep:
-            if obj.type == "MESH" and obj.modifiers:
+            if (obj.type == "MESH" and obj.modifiers) or obj.type == "CURVE":
                 select_only([obj])
                 bpy.ops.object.convert(target="MESH")
     else:

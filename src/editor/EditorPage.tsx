@@ -128,7 +128,9 @@ export function EditorPage() {
    */
   const sightFor = useCallback(
     (mesh: string, distance: number, hidden: readonly string[] = [], relax = false): SightOptions => {
-      const muscle = isSoft(model?.meshes[mesh]?.tissue);
+      const tissue = model?.meshes[mesh]?.tissue;
+      // Naczynia to cienkie rurki — okno wokół punktu nie zmieści się na nich; traktujemy je jak kości.
+      const muscle = isSoft(tissue) && tissue !== 'artery' && tissue !== 'vein';
       // relax: węższe okno — ostatnia próba dla cienkich mięśni (podeszwowy, strzałkowy trzeci…).
       const factor = muscle && !relax ? 2 : 1;
       return { clearance: clearanceFor(distance) * factor, ignore: hidden, surround: muscle };

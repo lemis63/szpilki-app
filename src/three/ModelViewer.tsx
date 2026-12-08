@@ -121,6 +121,9 @@ interface ViewerColors {
   muscle: string;
   ligament: string;
   nerve: string;
+  artery: string;
+  vein: string;
+  organ: string;
   highlight: string;
 }
 
@@ -131,6 +134,9 @@ function readColors(): ViewerColors {
     muscle: readToken('--color-muscle'),
     ligament: readToken('--color-ligament'),
     nerve: readToken('--color-nerve'),
+    artery: readToken('--color-artery'),
+    vein: readToken('--color-vein'),
+    organ: readToken('--color-organ'),
     highlight: readToken('--color-bone-highlight'),
   };
 }
@@ -243,6 +249,10 @@ function LoadedModel({
       }),
       // Tkanka nerwowa: matowa, miękka powierzchnia zakrętów.
       nerve: new MeshStandardMaterial({ color: new Color(colors.nerve), roughness: 0.7, metalness: 0 }),
+      // Naczynia i narządy: wilgotny połysk.
+      artery: new MeshStandardMaterial({ color: new Color(colors.artery), roughness: 0.4, metalness: 0 }),
+      vein: new MeshStandardMaterial({ color: new Color(colors.vein), roughness: 0.4, metalness: 0 }),
+      organ: new MeshStandardMaterial({ color: new Color(colors.organ), roughness: 0.5, metalness: 0 }),
       highlight: new MeshStandardMaterial({
         color: new Color(colors.highlight),
         roughness: 0.6,
@@ -263,12 +273,15 @@ function LoadedModel({
       muscle: withAO(materials.muscle),
       ligament: withAO(materials.ligament),
       nerve: withAO(materials.nerve),
+      artery: withAO(materials.artery),
+      vein: withAO(materials.vein),
+      organ: withAO(materials.organ),
     };
   }, [materials]);
   useEffect(() => () => Object.values(materials).forEach((m) => m.dispose()), [materials]);
   useEffect(() => () => Object.values(shaded).forEach((m) => m.dispose()), [shaded]);
 
-  // Kolorowanie meshy: wybrany → highlight, mięśnie → kolor mięśni, pozostałe → kość.
+  // Kolorowanie meshy: wybrany → highlight, pozostałe → kolor swojej tkanki (brak tkanki = kość).
   // Ukryte meshe (szpilka na mięśniu głębokim chowa powierzchowne) — visible = false.
   useLayoutEffect(() => {
     const hidden = new Set(hiddenMeshes);
@@ -276,16 +289,7 @@ function LoadedModel({
       if (!(obj instanceof Mesh)) return;
       const tissue = model.meshes[obj.name]?.tissue;
       const set = obj.geometry.getAttribute('color') ? shaded : materials;
-      obj.material =
-        obj.name === selectedMesh
-          ? materials.highlight
-          : tissue === 'muscle'
-            ? set.muscle
-            : tissue === 'ligament'
-              ? set.ligament
-              : tissue === 'nerve'
-                ? set.nerve
-                : set.bone;
+      obj.material = obj.name === selectedMesh ? materials.highlight : set[tissue ?? 'bone'];
       obj.visible = !hidden.has(obj.name);
     });
     invalidate();

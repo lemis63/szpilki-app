@@ -55,6 +55,9 @@
   --p-muscle-500: #b4534b;
   --p-ligament-200: #c4d3dc;
   --p-nerve-200: #d9c2b8;
+  --p-artery-500: #c2413a;
+  --p-vein-500: #4a6fb0;
+  --p-organ-300: #c9a18f;
   --p-viewport-950: #050506;
 
   --p-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -110,6 +113,9 @@
   --color-ligament: var(--p-ligament-200); /* więzadła, łąkotki, torebki (działy stawów) */
   --color-muscle: var(--p-muscle-500); /* mięśnie (działy mięśni); kości w tle zostają --color-bone */
   --color-nerve: var(--p-nerve-200); /* tkanka nerwowa (mózgowie, nerwy) */
+  --color-artery: var(--p-artery-500); /* tętnice */
+  --color-vein: var(--p-vein-500); /* żyły */
+  --color-organ: var(--p-organ-300); /* narządy (tchawica, przełyk, grasica…) */
 
   /* Wypełnienia gradientowe (utility w index.css: surface-card, btn-pearl, btn-frost) */
   --gradient-card: linear-gradient(180deg, var(--p-white-a055) 0%, var(--p-white-a02) 100%);

@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "p3d.heart-mediastinum.0001",
+    "kind": "3d",
+    "structureId": "atrium-dextrum",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "atrium-dextrum",
+      "point": [
+        -0.0145,
+        -0.0213,
+        0.0476
+      ],
+      "normal": [
+        -0.6596,
+        0.35,
+        0.6651
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1441,
+        0.0475,
+        0.1783
+      ],
+      "target": [
+        -0.0145,
+        -0.0213,
+        0.0476
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0002",
+    "kind": "3d",
+    "structureId": "atrium-sinistrum",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "atrium-sinistrum",
+      "point": [
+        0.058,
+        0.0059,
+        0.0203
+      ],
+      "normal": [
+        0.7792,
+        0.3441,
+        0.524
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2278,
+        0.0809,
+        0.1345
+      ],
+      "target": [
+        0.058,
+        0.0059,
+        0.0203
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0003",
+    "kind": "3d",
+    "structureId": "ventriculus-dexter",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "ventriculus-dexter",
+      "point": [
+        0.0197,
+        -0.0316,
+        0.0645
+      ],
+      "normal": [
+        -0.1109,
+        0.0049,
+        0.9938
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0037,
+        -0.0306,
+        0.2745
+      ],
+      "target": [
+        0.0197,
+        -0.0316,
+        0.0645
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0004",
+    "kind": "3d",
+    "structureId": "ventriculus-sinister",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "ventriculus-sinister",
+      "point": [
+        0.0806,
+        -0.0352,
+        0.012
+      ],
+      "normal": [
+        0.9703,
+        0.2175,
+        -0.1056
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2967,
+        0.0132,
+        -0.0115
+      ],
+      "target": [
+        0.0806,
+        -0.0352,
+        0.012
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0005",
+    "kind": "3d",
+    "structureId": "cuspis-septalis-valvae-tricuspidalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "cuspis-septalis-valvae-tricuspidalis",
+      "point": [
+        0.0069,
+        -0.0275,
+        0.0195
+      ],
+      "normal": [
+        -0.4137,
+        -0.2816,
+        0.8658
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0134,
+        -0.0413,
+        0.1061
+      ],
+      "target": [
+        0.0069,
+        -0.0275,
+        0.0195
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0006",
+    "kind": "3d",
+    "structureId": "cuspis-posterior-valvae-tricuspidalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "cuspis-posterior-valvae-tricuspidalis",
+      "point": [
+        -0.0182,
+        -0.0466,
+        0.0174
+      ],
+      "normal": [
+        -0.9344,
+        0.2764,
+        -0.2249
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1023,
+        -0.0217,
+        -0.0028
+      ],
+      "target": [
+        -0.0182,
+        -0.0466,
+        0.0174
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "atrium-dextrum"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0007",
+    "kind": "3d",
+    "structureId": "cuspis-posterior-valvae-mitralis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "cuspis-posterior-valvae-mitralis",
+      "point": [
+        0.0385,
+        -0.0474,
+        -0.0058
+      ],
+      "normal": [
+        -0.5756,
+        -0.4458,
+        0.6856
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.024,
+        -0.0958,
+        0.0686
+      ],
+      "target": [
+        0.0385,
+        -0.0474,
+        -0.0058
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0008",
+    "kind": "3d",
+    "structureId": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+      "point": [
+        0.0355,
+        -0.0046,
+        0.0426
+      ],
+      "normal": [
+        0.1589,
+        -0.8078,
+        0.5677
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0498,
+        -0.0773,
+        0.0937
+      ],
+      "target": [
+        0.0355,
+        -0.0046,
+        0.0426
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0009",
+    "kind": "3d",
+    "structureId": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+      "point": [
+        0.0143,
+        -0.0005,
+        0.0378
+      ],
+      "normal": [
+        -0.6367,
+        -0.6639,
+        0.3923
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0218,
+        -0.0382,
+        0.1111
+      ],
+      "target": [
+        0.0143,
+        -0.0005,
+        0.0378
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0010",
+    "kind": "3d",
+    "structureId": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+      "point": [
+        0.0383,
+        -0.0019,
+        0.0172
+      ],
+      "normal": [
+        0.6068,
+        -0.3433,
+        -0.7169
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0929,
+        -0.0328,
+        -0.0473
+      ],
+      "target": [
+        0.0383,
+        -0.0019,
+        0.0172
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-sinister"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0011",
+    "kind": "3d",
+    "structureId": "valvula-coronaria-dextra-valvae-aortae",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-coronaria-dextra-valvae-aortae",
+      "point": [
+        0.0138,
+        -0.0039,
+        0.0198
+      ],
+      "normal": [
+        0.213,
+        -0.307,
+        0.9276
+      ]
+    },
+    "camera": {
+      "position": [
+        0.033,
+        -0.0315,
+        0.1033
+      ],
+      "target": [
+        0.0138,
+        -0.0039,
+        0.0198
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0012",
+    "kind": "3d",
+    "structureId": "valvula-coronaria-sinistra-valvae-aortae",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-coronaria-sinistra-valvae-aortae",
+      "point": [
+        0.0274,
+        0.0012,
+        0.0048
+      ],
+      "normal": [
+        0.9312,
+        0.3646,
+        0.0062
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0899,
+        0.0257,
+        -0.0552
+      ],
+      "target": [
+        0.0274,
+        0.0012,
+        0.0048
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "atrium-sinistrum"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0013",
+    "kind": "3d",
+    "structureId": "valvula-non-coronaria-valvae-aortae",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "valvula-non-coronaria-valvae-aortae",
+      "point": [
+        0.0144,
+        -0.009,
+        0.0043
+      ],
+      "normal": [
+        0.5651,
+        -0.7228,
+        0.3978
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0653,
+        -0.0741,
+        0.0401
+      ],
+      "target": [
+        0.0144,
+        -0.009,
+        0.0043
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0014",
+    "kind": "3d",
+    "structureId": "musculus-papillaris-anterior-ventriculi-dextri",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "musculus-papillaris-anterior-ventriculi-dextri",
+      "point": [
+        0.0394,
+        -0.0482,
+        0.0562
+      ],
+      "normal": [
+        -0.3824,
+        0.398,
+        -0.8339
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0336,
+        -0.0255,
+        0.0087
+      ],
+      "target": [
+        0.0394,
+        -0.0482,
+        0.0562
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0015",
+    "kind": "3d",
+    "structureId": "musculus-papillaris-posterior-ventriculi-dextri",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "musculus-papillaris-posterior-ventriculi-dextri",
+      "point": [
+        0.0114,
+        -0.0687,
+        0.0319
+      ],
+      "normal": [
+        -0.9413,
+        0.1773,
+        -0.2874
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0771,
+        -0.0602,
+        0.0181
+      ],
+      "target": [
+        0.0114,
+        -0.0687,
+        0.0319
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0016",
+    "kind": "3d",
+    "structureId": "musculus-papillaris-septalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "musculus-papillaris-septalis",
+      "point": [
+        0.0215,
+        -0.0271,
+        0.0254
+      ],
+      "normal": [
+        -0.3122,
+        0.6501,
+        0.6928
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0066,
+        0.0314,
+        0.0877
+      ],
+      "target": [
+        0.0215,
+        -0.0271,
+        0.0254
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "ventriculus-dexter"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0017",
+    "kind": "3d",
+    "structureId": "musculus-papillaris-posterior-ventriculi-sinistri",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "musculus-papillaris-posterior-ventriculi-sinistri",
+      "point": [
+        0.0725,
+        -0.0477,
+        0.0253
+      ],
+      "normal": [
+        -0.9726,
+        0.1127,
+        0.2034
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0018,
+        -0.0391,
+        -0.0279
+      ],
+      "target": [
+        0.0725,
+        -0.0477,
+        0.0253
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0018",
+    "kind": "3d",
+    "structureId": "arteria-coronaria-sinistra",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arteria-coronaria-sinistra",
+      "point": [
+        0.0341,
+        0.0094,
+        0.0065
+      ],
+      "normal": [
+        0.6397,
+        0.4054,
+        -0.653
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0917,
+        0.0459,
+        -0.0523
+      ],
+      "target": [
+        0.0341,
+        0.0094,
+        0.0065
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "atrium-sinistrum"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0019",
+    "kind": "3d",
+    "structureId": "ramus-interventricularis-anterior",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "ramus-interventricularis-anterior",
+      "point": [
+        0.0446,
+        0.0042,
+        0.014
+      ],
+      "normal": [
+        0.206,
+        0.9128,
+        0.3527
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0446,
+        0.1528,
+        0.0734
+      ],
+      "target": [
+        0.0446,
+        0.0042,
+        0.014
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "atrium-sinistrum"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0020",
+    "kind": "3d",
+    "structureId": "sinus-coronarius",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "sinus-coronarius",
+      "point": [
+        0.0447,
+        -0.0391,
+        -0.0328
+      ],
+      "normal": [
+        0.5409,
+        -0.2032,
+        -0.8162
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0998,
+        -0.0598,
+        -0.116
+      ],
+      "target": [
+        0.0447,
+        -0.0391,
+        -0.0328
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0021",
+    "kind": "3d",
+    "structureId": "vena-cardiaca-media",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-cardiaca-media",
+      "point": [
+        0.0072,
+        -0.0643,
+        0.0024
+      ],
+      "normal": [
+        -0.4827,
+        -0.6938,
+        -0.5345
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0332,
+        -0.1223,
+        -0.1176
+      ],
+      "target": [
+        0.0072,
+        -0.0643,
+        0.0024
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0022",
+    "kind": "3d",
+    "structureId": "aorta-ascendens",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "aorta-ascendens",
+      "point": [
+        -0.0005,
+        0.0414,
+        0.0251
+      ],
+      "normal": [
+        -0.4076,
+        0.2009,
+        0.8908
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0973,
+        0.0563,
+        0.091
+      ],
+      "target": [
+        -0.0005,
+        0.0414,
+        0.0251
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0023",
+    "kind": "3d",
+    "structureId": "arcus-aortae",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arcus-aortae",
+      "point": [
+        0.0119,
+        0.0591,
+        0.0192
+      ],
+      "normal": [
+        0.3231,
+        0.4427,
+        0.8365
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0609,
+        0.1262,
+        0.146
+      ],
+      "target": [
+        0.0119,
+        0.0591,
+        0.0192
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0024",
+    "kind": "3d",
+    "structureId": "aorta-thoracica",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "aorta-thoracica",
+      "point": [
+        0.0152,
+        -0.0315,
+        -0.0551
+      ],
+      "normal": [
+        -0.3342,
+        -0.2659,
+        -0.9042
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0699,
+        -0.0992,
+        -0.2853
+      ],
+      "target": [
+        0.0152,
+        -0.0315,
+        -0.0551
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0025",
+    "kind": "3d",
+    "structureId": "truncus-brachiocephalicus",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "truncus-brachiocephalicus",
+      "point": [
+        -0.001,
+        0.0817,
+        0.0041
+      ],
+      "normal": [
+        -0.3909,
+        -0.6929,
+        0.6058
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0479,
+        0.1065,
+        0.0768
+      ],
+      "target": [
+        -0.001,
+        0.0817,
+        0.0041
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0026",
+    "kind": "3d",
+    "structureId": "arteria-carotis-communis",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arteria-carotis-communis_R",
+      "point": [
+        -0.0229,
+        0.1315,
+        -0.0039
+      ],
+      "normal": [
+        -0.5369,
+        0.0929,
+        0.8385
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0906,
+        0.1432,
+        0.1019
+      ],
+      "target": [
+        -0.0229,
+        0.1315,
+        -0.0039
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0027",
+    "kind": "3d",
+    "structureId": "arteria-subclavia",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arteria-subclavia_R",
+      "point": [
+        -0.0242,
+        0.0992,
+        -0.0094
+      ],
+      "normal": [
+        -0.8471,
+        0.1633,
+        0.5057
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1194,
+        0.1175,
+        0.0474
+      ],
+      "target": [
+        -0.0242,
+        0.0992,
+        -0.0094
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0028",
+    "kind": "3d",
+    "structureId": "truncus-pulmonalis",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "truncus-pulmonalis",
+      "point": [
+        0.0422,
+        0.0251,
+        0.0111
+      ],
+      "normal": [
+        0.9319,
+        -0.3299,
+        -0.1509
+      ]
+    },
+    "camera": {
+      "position": [
+        0.1421,
+        -0.0103,
+        0.0914
+      ],
+      "target": [
+        0.0422,
+        0.0251,
+        0.0111
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0029",
+    "kind": "3d",
+    "structureId": "arteria-pulmonalis",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arteria-pulmonalis_R",
+      "point": [
+        -0.034,
+        0.021,
+        -0.0176
+      ],
+      "normal": [
+        -0.5141,
+        0.6992,
+        0.4968
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0833,
+        0.088,
+        0.03
+      ],
+      "target": [
+        -0.034,
+        0.021,
+        -0.0176
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0030",
+    "kind": "3d",
+    "structureId": "vena-pulmonalis-superior",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-pulmonalis-superior_R",
+      "point": [
+        -0.0347,
+        0.0059,
+        -0.0221
+      ],
+      "normal": [
+        -0.8168,
+        -0.2776,
+        -0.5057
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1082,
+        -0.0191,
+        -0.0676
+      ],
+      "target": [
+        -0.0347,
+        0.0059,
+        -0.0221
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0031",
+    "kind": "3d",
+    "structureId": "vena-pulmonalis-inferior",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-pulmonalis-inferior_R",
+      "point": [
+        -0.0084,
+        -0.0251,
+        -0.0356
+      ],
+      "normal": [
+        -0.0724,
+        -0.5942,
+        0.8011
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0491,
+        -0.0664,
+        0.02
+      ],
+      "target": [
+        -0.0084,
+        -0.0251,
+        -0.0356
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0032",
+    "kind": "3d",
+    "structureId": "vena-cava-superior",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-cava-superior",
+      "point": [
+        -0.0163,
+        0.042,
+        0.0147
+      ],
+      "normal": [
+        -0.0893,
+        -0.1051,
+        0.9904
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0243,
+        0.0325,
+        0.1038
+      ],
+      "target": [
+        -0.0163,
+        0.042,
+        0.0147
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0033",
+    "kind": "3d",
+    "structureId": "vena-cava-inferior",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-cava-inferior",
+      "point": [
+        -0.0134,
+        -0.0999,
+        0.0004
+      ],
+      "normal": [
+        -0.3279,
+        -0.0694,
+        0.9422
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0634,
+        -0.1105,
+        0.144
+      ],
+      "target": [
+        -0.0134,
+        -0.0999,
+        0.0004
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0034",
+    "kind": "3d",
+    "structureId": "vena-brachiocephalica",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-brachiocephalica_R",
+      "point": [
+        -0.0169,
+        0.0751,
+        0.0103
+      ],
+      "normal": [
+        0.2384,
+        0.5446,
+        0.8041
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0046,
+        0.1241,
+        0.0827
+      ],
+      "target": [
+        -0.0169,
+        0.0751,
+        0.0103
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0035",
+    "kind": "3d",
+    "structureId": "vena-subclavia",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-subclavia_R",
+      "point": [
+        -0.0573,
+        0.0991,
+        -0.0052
+      ],
+      "normal": [
+        -0.0954,
+        0.9216,
+        0.3762
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0689,
+        0.2112,
+        0.0406
+      ],
+      "target": [
+        -0.0573,
+        0.0991,
+        -0.0052
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0036",
+    "kind": "3d",
+    "structureId": "vena-azygos",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-azygos",
+      "point": [
+        -0.0095,
+        0.0376,
+        -0.044
+      ],
+      "normal": [
+        0.903,
+        0.3087,
+        -0.2988
+      ]
+    },
+    "camera": {
+      "position": [
+        0.2906,
+        0.1402,
+        -0.1433
+      ],
+      "target": [
+        -0.0095,
+        0.0376,
+        -0.044
+      ],
+      "fov": 35
+    },
+    "hiddenMeshes": [
+      "aorta-thoracica",
+      "arcus-aortae"
+    ]
+  },
+  {
+    "id": "p3d.heart-mediastinum.0037",
+    "kind": "3d",
+    "structureId": "trachea",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "trachea",
+      "point": [
+        -0.0108,
+        0.0911,
+        -0.018
+      ],
+      "normal": [
+        -0.9221,
+        -0.3301,
+        -0.202
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.1707,
+        0.0339,
+        -0.053
+      ],
+      "target": [
+        -0.0108,
+        0.0911,
+        -0.018
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0038",
+    "kind": "3d",
+    "structureId": "bronchus-principalis",
+    "sectionId": "heart-mediastinum",
+    "side": "R",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "bronchus-principalis_R",
+      "point": [
+        -0.0157,
+        0.0428,
+        -0.0299
+      ],
+      "normal": [
+        -0.8912,
+        0.4434,
+        0.0959
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0959,
+        0.0827,
+        -0.0213
+      ],
+      "target": [
+        -0.0157,
+        0.0428,
+        -0.0299
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0039",
+    "kind": "3d",
+    "structureId": "thymus",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "thymus",
+      "point": [
+        0.0179,
+        0.0246,
+        0.0371
+      ],
+      "normal": [
+        0.0768,
+        0.1089,
+        0.9911
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0278,
+        0.0387,
+        0.1651
+      ],
+      "target": [
+        0.0179,
+        0.0246,
+        0.0371
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0040",
+    "kind": "3d",
+    "structureId": "arteria-coronaria-dextra",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "arteria-coronaria-dextra",
+      "point": [
+        0.0039,
+        -0.0441,
+        0.0588
+      ],
+      "normal": [
+        0.3642,
+        0.5666,
+        0.7391
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0856,
+        0.083,
+        0.2246
+      ],
+      "target": [
+        0.0039,
+        -0.0441,
+        0.0588
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0041",
+    "kind": "3d",
+    "structureId": "ramus-circumflexus",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "ramus-circumflexus",
+      "point": [
+        0.071,
+        -0.0367,
+        -0.0111
+      ],
+      "normal": [
+        -0.7719,
+        -0.5131,
+        0.3754
+      ]
+    },
+    "camera": {
+      "position": [
+        0.071,
+        -0.0367,
+        -0.1676
+      ],
+      "target": [
+        0.071,
+        -0.0367,
+        -0.0111
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0042",
+    "kind": "3d",
+    "structureId": "vena-cardiaca-magna",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-cardiaca-magna",
+      "point": [
+        0.0571,
+        -0.0271,
+        0.0488
+      ],
+      "normal": [
+        -0.0646,
+        0.478,
+        0.876
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0449,
+        0.0633,
+        0.2145
+      ],
+      "target": [
+        0.0571,
+        -0.0271,
+        0.0488
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0043",
+    "kind": "3d",
+    "structureId": "vena-ventriculi-sinistri-posterior",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-ventriculi-sinistri-posterior",
+      "point": [
+        0.0646,
+        -0.0675,
+        -0.0062
+      ],
+      "normal": [
+        -0.6964,
+        0.1771,
+        0.6955
+      ]
+    },
+    "camera": {
+      "position": [
+        0.0646,
+        -0.0675,
+        -0.1535
+      ],
+      "target": [
+        0.0646,
+        -0.0675,
+        -0.0062
+      ],
+      "fov": 35
+    }
+  },
+  {
+    "id": "p3d.heart-mediastinum.0044",
+    "kind": "3d",
+    "structureId": "vena-hemiazygos",
+    "sectionId": "heart-mediastinum",
+    "createdAt": "2026-12-08",
+    "modelId": "heart-mediastinum",
+    "anchor": {
+      "mesh": "vena-hemiazygos",
+      "point": [
+        0.0188,
+        -0.1189,
+        -0.0488
+      ],
+      "normal": [
+        -0.4217,
+        0.2097,
+        0.8822
+      ]
+    },
+    "camera": {
+      "position": [
+        -0.0194,
+        -0.0999,
+        0.1125
+      ],
+      "target": [
+        0.0188,
+        -0.1189,
+        -0.0488
+      ],
+      "fov": 35
+    }
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "id": "heart-mediastinum",
+  "src": "/models/heart-mediastinum.glb",
+  "contentHash": "sha256-4be9ef1ae1d5b62835398e8462f465c5e76b02de3f6e4631a44ea4efd0c2fb34",
+  "meshes": {
+    "atrium-dextrum": {
+      "structureId": "atrium-dextrum",
+      "tissue": "organ"
+    },
+    "atrium-sinistrum": {
+      "structureId": "atrium-sinistrum",
+      "tissue": "organ"
+    },
+    "ventriculus-dexter": {
+      "structureId": "ventriculus-dexter",
+      "tissue": "organ"
+    },
+    "ventriculus-sinister": {
+      "structureId": "ventriculus-sinister",
+      "tissue": "organ"
+    },
+    "cuspis-septalis-valvae-tricuspidalis": {
+      "structureId": "cuspis-septalis-valvae-tricuspidalis",
+      "tissue": "ligament"
+    },
+    "cuspis-posterior-valvae-tricuspidalis": {
+      "structureId": "cuspis-posterior-valvae-tricuspidalis",
+      "tissue": "ligament"
+    },
+    "cuspis-posterior-valvae-mitralis": {
+      "structureId": "cuspis-posterior-valvae-mitralis",
+      "tissue": "ligament"
+    },
+    "valvula-semilunaris-anterior-valvae-trunci-pulmonalis": {
+      "structureId": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+      "tissue": "ligament"
+    },
+    "valvula-semilunaris-dextra-valvae-trunci-pulmonalis": {
+      "structureId": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+      "tissue": "ligament"
+    },
+    "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis": {
+      "structureId": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+      "tissue": "ligament"
+    },
+    "valvula-coronaria-dextra-valvae-aortae": {
+      "structureId": "valvula-coronaria-dextra-valvae-aortae",
+      "tissue": "ligament"
+    },
+    "valvula-coronaria-sinistra-valvae-aortae": {
+      "structureId": "valvula-coronaria-sinistra-valvae-aortae",
+      "tissue": "ligament"
+    },
+    "valvula-non-coronaria-valvae-aortae": {
+      "structureId": "valvula-non-coronaria-valvae-aortae",
+      "tissue": "ligament"
+    },
+    "musculus-papillaris-anterior-ventriculi-dextri": {
+      "structureId": "musculus-papillaris-anterior-ventriculi-dextri",
+      "tissue": "organ"
+    },
+    "musculus-papillaris-posterior-ventriculi-dextri": {
+      "structureId": "musculus-papillaris-posterior-ventriculi-dextri",
+      "tissue": "organ"
+    },
+    "musculus-papillaris-septalis": {
+      "structureId": "musculus-papillaris-septalis",
+      "tissue": "organ"
+    },
+    "musculus-papillaris-posterior-ventriculi-sinistri": {
+      "structureId": "musculus-papillaris-posterior-ventriculi-sinistri",
+      "tissue": "organ"
+    },
+    "arteria-coronaria-dextra": {
+      "structureId": "arteria-coronaria-dextra",
+      "tissue": "artery"
+    },
+    "arteria-coronaria-sinistra": {
+      "structureId": "arteria-coronaria-sinistra",
+      "tissue": "artery"
+    },
+    "ramus-interventricularis-anterior": {
+      "structureId": "ramus-interventricularis-anterior",
+      "tissue": "artery"
+    },
+    "ramus-circumflexus": {
+      "structureId": "ramus-circumflexus",
+      "tissue": "artery"
+    },
+    "sinus-coronarius": {
+      "structureId": "sinus-coronarius",
+      "tissue": "vein"
+    },
+    "vena-cardiaca-magna": {
+      "structureId": "vena-cardiaca-magna",
+      "tissue": "vein"
+    },
+    "vena-cardiaca-media": {
+      "structureId": "vena-cardiaca-media",
+      "tissue": "vein"
+    },
+    "vena-ventriculi-sinistri-posterior": {
+      "structureId": "vena-ventriculi-sinistri-posterior",
+      "tissue": "vein"
+    },
+    "aorta-ascendens": {
+      "structureId": "aorta-ascendens",
+      "tissue": "artery"
+    },
+    "arcus-aortae": {
+      "structureId": "arcus-aortae",
+      "tissue": "artery"
+    },
+    "aorta-thoracica": {
+      "structureId": "aorta-thoracica",
+      "tissue": "artery"
+    },
+    "truncus-brachiocephalicus": {
+      "structureId": "truncus-brachiocephalicus",
+      "tissue": "artery"
+    },
+    "arteria-carotis-communis_R": {
+      "structureId": "arteria-carotis-communis",
+      "side": "R",
+      "tissue": "artery"
+    },
+    "arteria-carotis-communis_L": {
+      "structureId": "arteria-carotis-communis",
+      "side": "L",
+      "tissue": "artery"
+    },
+    "arteria-subclavia_R": {
+      "structureId": "arteria-subclavia",
+      "side": "R",
+      "tissue": "artery"
+    },
+    "arteria-subclavia_L": {
+      "structureId": "arteria-subclavia",
+      "side": "L",
+      "tissue": "artery"
+    },
+    "truncus-pulmonalis": {
+      "structureId": "truncus-pulmonalis",
+      "tissue": "vein"
+    },
+    "arteria-pulmonalis_R": {
+      "structureId": "arteria-pulmonalis",
+      "side": "R",
+      "tissue": "vein"
+    },
+    "arteria-pulmonalis_L": {
+      "structureId": "arteria-pulmonalis",
+      "side": "L",
+      "tissue": "vein"
+    },
+    "vena-pulmonalis-superior_R": {
+      "structureId": "vena-pulmonalis-superior",
+      "side": "R",
+      "tissue": "artery"
+    },
+    "vena-pulmonalis-superior_L": {
+      "structureId": "vena-pulmonalis-superior",
+      "side": "L",
+      "tissue": "artery"
+    },
+    "vena-pulmonalis-inferior_R": {
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "R",
+      "tissue": "artery"
+    },
+    "vena-pulmonalis-inferior_L": {
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "L",
+      "tissue": "artery"
+    },
+    "vena-cava-superior": {
+      "structureId": "vena-cava-superior",
+      "tissue": "vein"
+    },
+    "vena-cava-inferior": {
+      "structureId": "vena-cava-inferior",
+      "tissue": "vein"
+    },
+    "vena-brachiocephalica_R": {
+      "structureId": "vena-brachiocephalica",
+      "side": "R",
+      "tissue": "vein"
+    },
+    "vena-brachiocephalica_L": {
+      "structureId": "vena-brachiocephalica",
+      "side": "L",
+      "tissue": "vein"
+    },
+    "vena-subclavia_R": {
+      "structureId": "vena-subclavia",
+      "side": "R",
+      "tissue": "vein"
+    },
+    "vena-subclavia_L": {
+      "structureId": "vena-subclavia",
+      "side": "L",
+      "tissue": "vein"
+    },
+    "vena-azygos": {
+      "structureId": "vena-azygos",
+      "tissue": "vein"
+    },
+    "vena-hemiazygos": {
+      "structureId": "vena-hemiazygos",
+      "tissue": "vein"
+    },
+    "trachea": {
+      "structureId": "trachea",
+      "tissue": "organ"
+    },
+    "bronchus-principalis_R": {
+      "structureId": "bronchus-principalis",
+      "side": "R",
+      "tissue": "organ"
+    },
+    "bronchus-principalis_L": {
+      "structureId": "bronchus-principalis",
+      "side": "L",
+      "tissue": "organ"
+    },
+    "thymus": {
+      "structureId": "thymus",
+      "tissue": "organ"
+    }
+  },
+  "sourceIds": [
+    "z-anatomy"
+  ]
+}

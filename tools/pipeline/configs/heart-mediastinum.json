@@ -1,0 +1,702 @@
+{
+  "modelId": "heart-mediastinum",
+  "sourceIds": [
+    "z-anatomy"
+  ],
+  "compression": "draco",
+  "import": {
+    "scale": 1,
+    "upAxis": "Z",
+    "forwardAxis": "Y"
+  },
+  "center": "bounds",
+  "bakeAO": true,
+  "aoDistance": 0.015,
+  "budget": {
+    "maxTriangles": 300000,
+    "maxBytes": 10485760
+  },
+  "meshes": [
+    {
+      "name": "atrium-dextrum",
+      "structureId": "atrium-dextrum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right atrium"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 5641
+    },
+    {
+      "name": "atrium-sinistrum",
+      "structureId": "atrium-sinistrum",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left atrium"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 5105
+    },
+    {
+      "name": "ventriculus-dexter",
+      "structureId": "ventriculus-dexter",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 5533
+    },
+    {
+      "name": "ventriculus-sinister",
+      "structureId": "ventriculus-sinister",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 5532
+    },
+    {
+      "name": "cuspis-septalis-valvae-tricuspidalis",
+      "structureId": "cuspis-septalis-valvae-tricuspidalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Septal leaflet of right atrioventricular valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 8000
+    },
+    {
+      "name": "cuspis-posterior-valvae-tricuspidalis",
+      "structureId": "cuspis-posterior-valvae-tricuspidalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior leaflet of right atrioventricular valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 8000
+    },
+    {
+      "name": "cuspis-posterior-valvae-mitralis",
+      "structureId": "cuspis-posterior-valvae-mitralis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Posterior leaflet of left atrioventricular valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 7640
+    },
+    {
+      "name": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+      "structureId": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior semilunar leaflet of pulmonary valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 2546
+    },
+    {
+      "name": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+      "structureId": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right semilunar leaflet of pulmonary valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 2735
+    },
+    {
+      "name": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+      "structureId": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left semilunar leaflet of pulmonary valve"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 1992
+    },
+    {
+      "name": "valvula-coronaria-dextra-valvae-aortae",
+      "structureId": "valvula-coronaria-dextra-valvae-aortae",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right coronary leaflet"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 780,
+      "subdivide": 1
+    },
+    {
+      "name": "valvula-coronaria-sinistra-valvae-aortae",
+      "structureId": "valvula-coronaria-sinistra-valvae-aortae",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left coronary leaflet"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 777,
+      "subdivide": 1
+    },
+    {
+      "name": "valvula-non-coronaria-valvae-aortae",
+      "structureId": "valvula-non-coronaria-valvae-aortae",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Non-coronary leaflet"
+        ]
+      },
+      "tissue": "ligament",
+      "targetTriangles": 269,
+      "subdivide": 1
+    },
+    {
+      "name": "musculus-papillaris-anterior-ventriculi-dextri",
+      "structureId": "musculus-papillaris-anterior-ventriculi-dextri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior papillary muscle of right ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 1544
+    },
+    {
+      "name": "musculus-papillaris-posterior-ventriculi-dextri",
+      "structureId": "musculus-papillaris-posterior-ventriculi-dextri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior papillary muscle of right ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 927,
+      "subdivide": 1
+    },
+    {
+      "name": "musculus-papillaris-septalis",
+      "structureId": "musculus-papillaris-septalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Septal papillary muscle of right ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 717,
+      "subdivide": 1
+    },
+    {
+      "name": "musculus-papillaris-posterior-ventriculi-sinistri",
+      "structureId": "musculus-papillaris-posterior-ventriculi-sinistri",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior papillary muscle of left ventricle"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 1560
+    },
+    {
+      "name": "arteria-coronaria-dextra",
+      "structureId": "arteria-coronaria-dextra",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right coronary artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-coronaria-sinistra",
+      "structureId": "arteria-coronaria-sinistra",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left coronary artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "ramus-interventricularis-anterior",
+      "structureId": "ramus-interventricularis-anterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Anterior interventricular artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "ramus-circumflexus",
+      "structureId": "ramus-circumflexus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Circumflex artery of heart"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "sinus-coronarius",
+      "structureId": "sinus-coronarius",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Coronary sinus"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-cardiaca-magna",
+      "structureId": "vena-cardiaca-magna",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Great cardiac vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-cardiaca-media",
+      "structureId": "vena-cardiaca-media",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Middle cardiac vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-ventriculi-sinistri-posterior",
+      "structureId": "vena-ventriculi-sinistri-posterior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior vein of left ventricle",
+          "Inferior vein of left ventricle (//Posterior '')"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "aorta-ascendens",
+      "structureId": "aorta-ascendens",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Ascending aorta"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arcus-aortae",
+      "structureId": "arcus-aortae",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Aortic arch"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "aorta-thoracica",
+      "structureId": "aorta-thoracica",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Thoracic aorta"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "truncus-brachiocephalicus",
+      "structureId": "truncus-brachiocephalicus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Brachiocephalic trunk"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-carotis-communis_R",
+      "structureId": "arteria-carotis-communis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right common carotid artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-carotis-communis_L",
+      "structureId": "arteria-carotis-communis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left common carotid artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-subclavia_R",
+      "structureId": "arteria-subclavia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right subclavian artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-subclavia_L",
+      "structureId": "arteria-subclavia",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left subclavian artery"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "truncus-pulmonalis",
+      "structureId": "truncus-pulmonalis",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Pulmonary trunk",
+          "Bifurcation of pulmonary trunk"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-pulmonalis_R",
+      "structureId": "arteria-pulmonalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right pulmonary artery"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "arteria-pulmonalis_L",
+      "structureId": "arteria-pulmonalis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left pulmonary artery"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-pulmonalis-superior_R",
+      "structureId": "vena-pulmonalis-superior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right superior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-pulmonalis-superior_L",
+      "structureId": "vena-pulmonalis-superior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left superior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-pulmonalis-inferior_R",
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right inferior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-pulmonalis-inferior_L",
+      "structureId": "vena-pulmonalis-inferior",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left inferior pulmonary vein"
+        ]
+      },
+      "tissue": "artery",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-cava-superior",
+      "structureId": "vena-cava-superior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Superior vena cava"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-cava-inferior",
+      "structureId": "vena-cava-inferior",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Inferior vena cava (thoracic part)"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-brachiocephalica_R",
+      "structureId": "vena-brachiocephalica",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right brachiocephalic vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-brachiocephalica_L",
+      "structureId": "vena-brachiocephalica",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left brachiocephalic vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-subclavia_R",
+      "structureId": "vena-subclavia",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right subclavian vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-subclavia_L",
+      "structureId": "vena-subclavia",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left subclavian vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-azygos",
+      "structureId": "vena-azygos",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Azygos vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "vena-hemiazygos",
+      "structureId": "vena-hemiazygos",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Hemi-azygos vein"
+        ]
+      },
+      "tissue": "vein",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "trachea",
+      "structureId": "trachea",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Trachea"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 4756
+    },
+    {
+      "name": "bronchus-principalis_R",
+      "structureId": "bronchus-principalis",
+      "side": "R",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right main bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "bronchus-principalis_L",
+      "structureId": "bronchus-principalis",
+      "side": "L",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Left main bronchus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 1500,
+      "subdivide": 1
+    },
+    {
+      "name": "thymus",
+      "structureId": "thymus",
+      "source": {
+        "file": "z-anatomy/Startup.blend",
+        "objects": [
+          "Right lobe of thymus",
+          "Left lobe of thymus"
+        ]
+      },
+      "tissue": "organ",
+      "targetTriangles": 8000
+    }
+  ]
+}

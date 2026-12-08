@@ -1,0 +1,530 @@
+[
+  {
+    "id": "atrium-dextrum",
+    "names": {
+      "pl": "Przedsionek prawy",
+      "la": "Atrium dextrum",
+      "en": "Right atrium"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "atrium-sinistrum",
+    "names": {
+      "pl": "Przedsionek lewy",
+      "la": "Atrium sinistrum",
+      "en": "Left atrium"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ventriculus-dexter",
+    "names": {
+      "pl": "Komora prawa",
+      "la": "Ventriculus dexter",
+      "en": "Right ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ventriculus-sinister",
+    "names": {
+      "pl": "Komora lewa",
+      "la": "Ventriculus sinister",
+      "en": "Left ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "cuspis-septalis-valvae-tricuspidalis",
+    "names": {
+      "pl": "Płatek przegrodowy zastawki trójdzielnej",
+      "la": "Cuspis septalis valvae tricuspidalis",
+      "en": "Septal leaflet of tricuspid valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "cuspis-posterior-valvae-tricuspidalis",
+    "names": {
+      "pl": "Płatek tylny zastawki trójdzielnej",
+      "la": "Cuspis posterior valvae tricuspidalis",
+      "en": "Posterior leaflet of tricuspid valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "cuspis-posterior-valvae-mitralis",
+    "names": {
+      "pl": "Płatek tylny zastawki mitralnej",
+      "la": "Cuspis posterior valvae mitralis",
+      "en": "Posterior leaflet of mitral valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-semilunaris-anterior-valvae-trunci-pulmonalis",
+    "names": {
+      "pl": "Płatek półksiężycowaty przedni zastawki pnia płucnego",
+      "la": "Valvula semilunaris anterior valvae trunci pulmonalis",
+      "en": "Anterior semilunar leaflet of pulmonary valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-semilunaris-dextra-valvae-trunci-pulmonalis",
+    "names": {
+      "pl": "Płatek półksiężycowaty prawy zastawki pnia płucnego",
+      "la": "Valvula semilunaris dextra valvae trunci pulmonalis",
+      "en": "Right semilunar leaflet of pulmonary valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-semilunaris-sinistra-valvae-trunci-pulmonalis",
+    "names": {
+      "pl": "Płatek półksiężycowaty lewy zastawki pnia płucnego",
+      "la": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+      "en": "Left semilunar leaflet of pulmonary valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-coronaria-dextra-valvae-aortae",
+    "names": {
+      "pl": "Płatek wieńcowy prawy zastawki aorty",
+      "la": "Valvula coronaria dextra valvae aortae",
+      "en": "Right coronary leaflet of aortic valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-coronaria-sinistra-valvae-aortae",
+    "names": {
+      "pl": "Płatek wieńcowy lewy zastawki aorty",
+      "la": "Valvula coronaria sinistra valvae aortae",
+      "en": "Left coronary leaflet of aortic valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "valvula-non-coronaria-valvae-aortae",
+    "names": {
+      "pl": "Płatek niewieńcowy zastawki aorty",
+      "la": "Valvula non coronaria valvae aortae",
+      "en": "Non-coronary leaflet of aortic valve"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "musculus-papillaris-anterior-ventriculi-dextri",
+    "names": {
+      "pl": "Mięsień brodawkowaty przedni komory prawej",
+      "la": "Musculus papillaris anterior ventriculi dextri",
+      "en": "Anterior papillary muscle of right ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "musculus-papillaris-posterior-ventriculi-dextri",
+    "names": {
+      "pl": "Mięsień brodawkowaty tylny komory prawej",
+      "la": "Musculus papillaris posterior ventriculi dextri",
+      "en": "Posterior papillary muscle of right ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "musculus-papillaris-septalis",
+    "names": {
+      "pl": "Mięsień brodawkowaty przegrodowy",
+      "la": "Musculus papillaris septalis",
+      "en": "Septal papillary muscle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "musculus-papillaris-posterior-ventriculi-sinistri",
+    "names": {
+      "pl": "Mięsień brodawkowaty tylny komory lewej",
+      "la": "Musculus papillaris posterior ventriculi sinistri",
+      "en": "Posterior papillary muscle of left ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-coronaria-dextra",
+    "names": {
+      "pl": "Tętnica wieńcowa prawa",
+      "la": "Arteria coronaria dextra",
+      "en": "Right coronary artery"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-coronaria-sinistra",
+    "names": {
+      "pl": "Tętnica wieńcowa lewa",
+      "la": "Arteria coronaria sinistra",
+      "en": "Left coronary artery"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ramus-interventricularis-anterior",
+    "names": {
+      "pl": "Gałąź międzykomorowa przednia",
+      "la": "Ramus interventricularis anterior",
+      "en": "Anterior interventricular branch"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "ramus-circumflexus",
+    "names": {
+      "pl": "Gałąź okalająca",
+      "la": "Ramus circumflexus",
+      "en": "Circumflex branch"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "sinus-coronarius",
+    "names": {
+      "pl": "Zatoka wieńcowa",
+      "la": "Sinus coronarius",
+      "en": "Coronary sinus"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-cardiaca-magna",
+    "names": {
+      "pl": "Żyła sercowa wielka",
+      "la": "Vena cardiaca magna",
+      "en": "Great cardiac vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-cardiaca-media",
+    "names": {
+      "pl": "Żyła sercowa średnia",
+      "la": "Vena cardiaca media",
+      "en": "Middle cardiac vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-ventriculi-sinistri-posterior",
+    "names": {
+      "pl": "Żyła tylna komory lewej",
+      "la": "Vena ventriculi sinistri posterior",
+      "en": "Posterior vein of left ventricle"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "aorta-ascendens",
+    "names": {
+      "pl": "Aorta wstępująca",
+      "la": "Aorta ascendens",
+      "en": "Ascending aorta"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arcus-aortae",
+    "names": {
+      "pl": "Łuk aorty",
+      "la": "Arcus aortae",
+      "en": "Aortic arch"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "aorta-thoracica",
+    "names": {
+      "pl": "Aorta piersiowa",
+      "la": "Aorta thoracica",
+      "en": "Thoracic aorta"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "truncus-brachiocephalicus",
+    "names": {
+      "pl": "Pień ramienno-głowowy",
+      "la": "Truncus brachiocephalicus",
+      "en": "Brachiocephalic trunk"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-carotis-communis",
+    "names": {
+      "pl": "Tętnica szyjna wspólna",
+      "la": "Arteria carotis communis",
+      "en": "Common carotid artery"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "arteria-subclavia",
+    "names": {
+      "pl": "Tętnica podobojczykowa",
+      "la": "Arteria subclavia",
+      "en": "Subclavian artery"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "truncus-pulmonalis",
+    "names": {
+      "pl": "Pień płucny",
+      "la": "Truncus pulmonalis",
+      "en": "Pulmonary trunk"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "arteria-pulmonalis",
+    "names": {
+      "pl": "Tętnica płucna",
+      "la": "Arteria pulmonalis",
+      "en": "Pulmonary artery"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vena-pulmonalis-superior",
+    "names": {
+      "pl": "Żyła płucna górna",
+      "la": "Vena pulmonalis superior",
+      "en": "Superior pulmonary vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vena-pulmonalis-inferior",
+    "names": {
+      "pl": "Żyła płucna dolna",
+      "la": "Vena pulmonalis inferior",
+      "en": "Inferior pulmonary vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vena-cava-superior",
+    "names": {
+      "pl": "Żyła główna górna",
+      "la": "Vena cava superior",
+      "en": "Superior vena cava"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-cava-inferior",
+    "names": {
+      "pl": "Żyła główna dolna",
+      "la": "Vena cava inferior",
+      "en": "Inferior vena cava"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-brachiocephalica",
+    "names": {
+      "pl": "Żyła ramienno-głowowa",
+      "la": "Vena brachiocephalica",
+      "en": "Brachiocephalic vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vena-subclavia",
+    "names": {
+      "pl": "Żyła podobojczykowa",
+      "la": "Vena subclavia",
+      "en": "Subclavian vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "vena-azygos",
+    "names": {
+      "pl": "Żyła nieparzysta",
+      "la": "Vena azygos",
+      "en": "Azygos vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "vena-hemiazygos",
+    "names": {
+      "pl": "Żyła nieparzysta krótka",
+      "la": "Vena hemiazygos",
+      "en": "Hemi-azygos vein"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "trachea",
+    "names": {
+      "pl": "Tchawica",
+      "la": "Trachea",
+      "en": "Trachea"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  },
+  {
+    "id": "bronchus-principalis",
+    "names": {
+      "pl": "Oskrzele główne",
+      "la": "Bronchus principalis",
+      "en": "Main bronchus"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": true
+  },
+  {
+    "id": "thymus",
+    "names": {
+      "pl": "Grasica",
+      "la": "Thymus",
+      "en": "Thymus"
+    },
+    "sectionIds": [
+      "heart-mediastinum"
+    ],
+    "paired": false
+  }
+]
